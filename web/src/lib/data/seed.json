@@ -1,2394 +1,1497 @@
 {
   "sessions": [
     {
-      "id": "r8-may-extra",
-      "name": "令和8年5月臨時会",
-      "kind": "臨時会",
-      "starts_on": "2026-05-15",
-      "ends_on": "2026-05-15",
-      "status": "held",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf",
-      "sort_order": 1,
-      "summary": "5月15日に開催。議案5件・報告6件・番号なし2件の計13件で、採決した全件が賛成19・反対0でした（議長は採決不参加）。"
-    },
-    {
       "id": "r8-june",
       "name": "令和8年6月定例会",
       "kind": "定例会",
-      "starts_on": "2026-06-08",
-      "ends_on": "2026-07-08",
+      "starts_on": "2026-06-10",
+      "ends_on": "2026-06-24",
       "status": "held",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC99%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%8821%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
+      "sort_order": 1,
+      "summary": "6月10日から24日までの15日間。条例3件、補正予算4件、専決3件、報告3件の13件が上程され、選挙と継続調査を合わせて15件を収録。一般会計補正予算（第1号）は修正可決でした。一般質問7人の答弁要旨は市議会だより第99号に掲載済みですが目視転記待ちです。"
+    },
+    {
+      "id": "r8-july-extra",
+      "name": "令和8年7月臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-07-31",
+      "ends_on": "2026-07-31",
+      "status": "held",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "sort_order": 2,
-      "summary": "6月8日から7月8日までの31日間。議案30件・報告3件と末尾の選挙／議員派遣1件（公式PDF抽出では1行に結合し、2件かどうか目視確認待ち）の計34件として収録。採決した全件が賛成19・反対0でした。一般質問12人の答弁要旨は議会だよりNo.102に掲載済みですが目視転記待ちです。"
+      "summary": "7月31日に開催され、2件の議案審議が行われました。一般会計補正予算（第4号）は賛成10・反対1で可決されました。"
     },
     {
       "id": "r8-september",
       "name": "令和8年9月定例会",
       "kind": "定例会",
-      "starts_on": "2026-08-24",
-      "ends_on": "2026-09-30",
+      "starts_on": "2026-09-02",
+      "ends_on": "2026-10-05",
       "status": "held",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "sort_order": 3,
-      "summary": "8月24日から9月30日までの38日間。市長提出20件・報告6件・発議2件・議員派遣1件の計29件。決算認定5件（議第74・75・76・77・81号）は賛成18・反対1で認定、その他は反対0でした。一般質問13人の答弁要旨は議会だよりNo.103に掲載済みですが目視転記待ちです。"
+      "summary": "9月2日から10月5日までの34日間。決算11件、条例22件、補正予算8件、報告3件、人事2件の46件と議員発議2件の計48件を収録。議員定数を13から12にする発議は賛成6・反対4で可決されました。一般質問6人の答弁要旨は市議会だより第100号に掲載済みですが目視転記待ちです。"
     },
     {
-      "id": "r8-november",
-      "name": "令和8年11月定例会",
+      "id": "r8-december",
+      "name": "令和8年12月定例会",
       "kind": "定例会",
-      "starts_on": "2026-11-16",
-      "ends_on": "2026-12-18",
+      "starts_on": null,
+      "ends_on": null,
       "status": "held",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/category/090000shigikai/index.html",
       "sort_order": 4,
-      "summary": "11月16日から12月18日までの33日間。提出議案18件・報告2件の計20件の議案件目一覧と代表質問3人・一般質問6人の通告は公式公表済みですが、議決結果は2026-12-24時点で公式サイト未公表のため結果は未公表と明記しています。答弁要旨も議会だより未掲載のため通告段階です。"
+      "summary": "2026年12月24日確認時点で、議案一覧・審議結果・一般質問は公式サイトに未掲載です（会議録の最新は令和8年3月定例会、一般質問一覧の最新は令和8年6月定例会、市議会だより最新第100号は9月定例会と7月臨時会を掲載）。公式掲載後に追加します。"
     },
     {
-      "id": "r9-february",
-      "name": "令和9年2月定例会",
+      "id": "r9-march",
+      "name": "令和9年3月定例会",
       "kind": "定例会",
-      "starts_on": "2027-02-15",
-      "ends_on": "2027-03-23",
+      "starts_on": null,
+      "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/2/teireikairinjikainittei.html",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/category/090000shigikai/index.html",
       "sort_order": 5,
-      "summary": "2027年2月15日から3月23日まで開催予定です。議案・質問は未公表です。"
+      "summary": "開催予定です。日程・議案・質問者は公式サイトで未公表です。"
     }
   ],
   "bills": [
     {
-      "id": "fukuroi-r8-may-extra-01",
-      "session_id": "r8-may-extra",
-      "number_label": "議第35号",
-      "kind": "議案",
-      "title": "袋井市固定資産評価審査委員会委員の選任につき同意を求めることについて",
-      "result": "同意（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "fukuroi-r8-may-extra-02",
-      "session_id": "r8-may-extra",
-      "number_label": "議第36号",
-      "kind": "議案",
-      "title": "袋井市固定資産評価審査委員会委員の選任につき同意を求めることについて",
-      "result": "同意（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "fukuroi-r8-may-extra-03",
-      "session_id": "r8-may-extra",
-      "number_label": "議第37号",
-      "kind": "議案",
-      "title": "袋井市固定資産評価審査委員会委員の選任につき同意を求めることについて",
-      "result": "同意（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "fukuroi-r8-may-extra-04",
-      "session_id": "r8-may-extra",
-      "number_label": "議第38号",
-      "kind": "議案",
-      "title": "袋井市教育委員会教育長の任命につき同意を求めることについて",
-      "result": "同意（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "fukuroi-r8-may-extra-05",
-      "session_id": "r8-may-extra",
-      "number_label": "議第39号",
-      "kind": "議案",
-      "title": "袋井市教育委員会委員の任命につき同意を求めることについて",
-      "result": "同意（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "fukuroi-r8-may-extra-06",
-      "session_id": "r8-may-extra",
+      "id": "shimoda-r8-june-01",
+      "session_id": "r8-june",
       "number_label": "報第3号",
       "kind": "報告",
-      "title": "専決処分の承認を求めることについて（袋井市税条例の一部改正について）",
-      "result": "承認（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "fukuroi-r8-may-extra-07",
-      "session_id": "r8-may-extra",
-      "number_label": "報第4号",
-      "kind": "報告",
-      "title": "専決処分の承認を求めることについて（袋井市都市計画税条例の一部改正について）",
-      "result": "承認（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "fukuroi-r8-may-extra-08",
-      "session_id": "r8-may-extra",
-      "number_label": "報第5号",
-      "kind": "報告",
-      "title": "専決処分の承認を求めることについて（袋井市国民健康保険税条例の一部改正について）",
-      "result": "承認（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "fukuroi-r8-may-extra-09",
-      "session_id": "r8-may-extra",
-      "number_label": "報第6号",
-      "kind": "報告",
-      "title": "専決処分の報告について（損害賠償額の決定及び和解について）",
-      "result": "議決なし（報告）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "fukuroi-r8-may-extra-10",
-      "session_id": "r8-may-extra",
-      "number_label": "報第7号",
-      "kind": "報告",
-      "title": "専決処分の報告について（損害賠償額の決定及び和解について）",
-      "result": "議決なし（報告）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "fukuroi-r8-may-extra-11",
-      "session_id": "r8-may-extra",
-      "number_label": "報第8号",
-      "kind": "報告",
-      "title": "専決処分の報告について（損害賠償額の決定及び和解について）",
-      "result": "議決なし（報告）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "fukuroi-r8-may-extra-12",
-      "session_id": "r8-may-extra",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "議員派遣について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "fukuroi-r8-may-extra-13",
-      "session_id": "r8-may-extra",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "閉会中継続調査の申出書（民生文教委員会、建設経済委員会）",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "fukuroi-r8-june-01",
-      "session_id": "r8-june",
-      "number_label": "議第40号",
-      "kind": "議案",
-      "title": "令和８年度袋井市一般会計補正予算（第１号）について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "title": "専決処分の承認を求めることについて（令和7年度下田市一般会計補正予算（第10号））",
+      "result": "承認",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC99%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%8821%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "fukuroi-r8-june-02",
+      "id": "shimoda-r8-june-02",
       "session_id": "r8-june",
-      "number_label": "議第41号",
-      "kind": "議案",
-      "title": "袋井市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "number_label": "報第4号",
+      "kind": "報告",
+      "title": "専決処分の承認を求めることについて（下田市税賦課徴収条例の一部を改正する条例の制定について）",
+      "result": "承認",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC99%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%8821%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "fukuroi-r8-june-03",
+      "id": "shimoda-r8-june-03",
       "session_id": "r8-june",
-      "number_label": "議第42号",
-      "kind": "議案",
-      "title": "袋井市公告式条例の一部改正について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "number_label": "報第5号",
+      "kind": "報告",
+      "title": "専決処分の承認を求めることについて（下田市国民健康保険税条例の一部を改正する条例の制定について）",
+      "result": "承認",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC99%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%8821%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "fukuroi-r8-june-04",
+      "id": "shimoda-r8-june-04",
       "session_id": "r8-june",
-      "number_label": "議第43号",
-      "kind": "議案",
-      "title": "袋井市行政手続条例の一部改正について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "number_label": "報第6号",
+      "kind": "報告",
+      "title": "令和7年度下田市一般会計繰越明許費繰越計算書の報告について",
+      "result": "議決不要",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC99%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%8821%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "fukuroi-r8-june-05",
+      "id": "shimoda-r8-june-05",
       "session_id": "r8-june",
-      "number_label": "議第44号",
-      "kind": "議案",
-      "title": "袋井市消防団員等公務災害補償条例の一部改正について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "number_label": "報第7号",
+      "kind": "報告",
+      "title": "令和7年度下田市水道事業会計予算繰越計算書の報告について",
+      "result": "議決不要",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC99%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%8821%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "fukuroi-r8-june-06",
+      "id": "shimoda-r8-june-06",
       "session_id": "r8-june",
-      "number_label": "議第45号",
-      "kind": "議案",
-      "title": "袋井市病院事業の設置等に関する条例の一部改正について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "number_label": "報第8号",
+      "kind": "報告",
+      "title": "令和7年度下田市公共下水道事業会計予算繰越計算書の報告について",
+      "result": "議決不要",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC99%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%8821%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "fukuroi-r8-june-07",
-      "session_id": "r8-june",
-      "number_label": "議第46号",
-      "kind": "議案",
-      "title": "袋井市水道事業及び公共下水道事業の設置等に関する条例の一部改正について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "fukuroi-r8-june-08",
-      "session_id": "r8-june",
-      "number_label": "議第47号",
-      "kind": "議案",
-      "title": "袋井市水道事業給水条例の一部改正について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "fukuroi-r8-june-09",
+      "id": "shimoda-r8-june-07",
       "session_id": "r8-june",
       "number_label": "議第48号",
       "kind": "議案",
-      "title": "袋井市監査委員に関する条例の一部改正について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "title": "下田市監査委員に関する条例等の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC99%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%8821%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "shimoda-r8-june-08",
+      "session_id": "r8-june",
+      "number_label": "議第49号",
+      "kind": "議案",
+      "title": "下田市税賦課徴収条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC99%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%8821%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "shimoda-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "議第50号",
+      "kind": "議案",
+      "title": "下田市消防団員等公務災害補償条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC99%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%8821%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "fukuroi-r8-june-10",
+      "id": "shimoda-r8-june-10",
       "session_id": "r8-june",
-      "number_label": "議第49号",
+      "number_label": "議第51号",
       "kind": "議案",
-      "title": "袋井市消防団消防ポンプ自動車売買契約の締結について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "title": "令和8年度下田市一般会計補正予算（第1号）",
+      "result": "修正可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC99%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%8821%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "fukuroi-r8-june-11",
+      "id": "shimoda-r8-june-11",
       "session_id": "r8-june",
-      "number_label": "議第50号",
+      "number_label": "議第52号",
       "kind": "議案",
-      "title": "工事請負契約の締結について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "title": "令和8年度下田市国民健康保険事業特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC99%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%8821%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "fukuroi-r8-june-12",
+      "id": "shimoda-r8-june-12",
       "session_id": "r8-june",
-      "number_label": "議第51号",
+      "number_label": "議第53号",
       "kind": "議案",
-      "title": "建設工事委託に関する協定の締結について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "title": "令和8年度下田市介護保険特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC99%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%8821%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "fukuroi-r8-june-13",
+      "id": "shimoda-r8-june-13",
       "session_id": "r8-june",
-      "number_label": "議第52号",
+      "number_label": "議第54号",
       "kind": "議案",
-      "title": "市道の路線認定について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "title": "令和8年度下田市一般会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC99%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%8821%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "fukuroi-r8-june-14",
+      "id": "shimoda-r8-june-14",
       "session_id": "r8-june",
-      "number_label": "議第53号",
-      "kind": "議案",
-      "title": "市道の路線廃止について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "number_label": "選挙",
+      "kind": "選挙",
+      "title": "静岡県後期高齢者医療広域連合議会議員選挙",
+      "result": "結果は公式資料に表示なし",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC99%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%8821%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "fukuroi-r8-june-15",
+      "id": "shimoda-r8-june-15",
       "session_id": "r8-june",
-      "number_label": "議第54号",
-      "kind": "議案",
-      "title": "袋井市農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "常任委員会の閉会中の継続調査について",
+      "result": "結果は公式資料に表示なし",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC99%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%8821%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "fukuroi-r8-june-16",
-      "session_id": "r8-june",
+      "id": "shimoda-r8-july-extra-01",
+      "session_id": "r8-july-extra",
+      "number_label": "報第9号",
+      "kind": "報告",
+      "title": "専決処分の承認を求めることについて（令和8年度下田市一般会計補正予算（第3号））",
+      "result": "承認",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "shimoda-r8-july-extra-02",
+      "session_id": "r8-july-extra",
       "number_label": "議第55号",
       "kind": "議案",
-      "title": "袋井市農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "title": "令和8年度下田市一般会計補正予算（第4号）",
+      "result": "原案可決（賛成10・反対1）",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "shimoda-r8-september-01",
+      "session_id": "r8-september",
+      "number_label": "認第1号",
+      "kind": "認定",
+      "title": "令和7年度下田市一般会計歳入歳出決算認定について",
+      "result": "原案認定（賛成8・反対2・欠席1）",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "shimoda-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "認第2号",
+      "kind": "認定",
+      "title": "令和7年度下田市稲梓財産区特別会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "shimoda-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "認第3号",
+      "kind": "認定",
+      "title": "令和7年度下田市下田駅前広場整備事業特別会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "shimoda-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "認第4号",
+      "kind": "認定",
+      "title": "令和7年度下田市公共用地取得特別会計歳入歳出決算認定について",
+      "result": "原案認定（賛成9・反対1・欠席1）",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "shimoda-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "認第5号",
+      "kind": "認定",
+      "title": "令和7年度下田市国民健康保険事業特別会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "shimoda-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "認第6号",
+      "kind": "認定",
+      "title": "令和7年度下田市介護保険特別会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "shimoda-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "認第7号",
+      "kind": "認定",
+      "title": "令和7年度下田市後期高齢者医療特別会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "shimoda-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "認第8号",
+      "kind": "認定",
+      "title": "令和7年度下田市水道事業会計歳入歳出決算認定について",
+      "result": "原案認定（賛成9・反対1・欠席1）",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "shimoda-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "認第9号",
+      "kind": "認定",
+      "title": "令和7年度下田市公共下水道事業会計歳入歳出決算認定について",
+      "result": "原案認定（賛成9・反対1・欠席1）",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "shimoda-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "認第10号",
+      "kind": "認定",
+      "title": "令和7年度下田市漁業集落排水事業会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "shimoda-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "認第11号",
+      "kind": "認定",
+      "title": "令和7年度南伊豆地域清掃施設組合会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "shimoda-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "報第10号",
+      "kind": "報告",
+      "title": "令和7年度決算に基づく下田市健全化判断比率の報告について",
+      "result": "議決不要",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "shimoda-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "報第11号",
+      "kind": "報告",
+      "title": "令和7年度決算に基づく下田市公営企業の資金不足比率の報告について",
+      "result": "議決不要",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "shimoda-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "報第12号",
+      "kind": "報告",
+      "title": "債権放棄の報告について",
+      "result": "議決不要",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "shimoda-r8-september-15",
+      "session_id": "r8-september",
+      "number_label": "諮第1号",
+      "kind": "諮問",
+      "title": "人権擁護委員の候補者の推薦につき意見を求めることについて",
+      "result": "適任",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "shimoda-r8-september-16",
+      "session_id": "r8-september",
+      "number_label": "議第56号",
+      "kind": "議案",
+      "title": "下田市固定資産評価審査委員会委員の選任について",
+      "result": "同意",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "fukuroi-r8-june-17",
-      "session_id": "r8-june",
-      "number_label": "議第56号",
+      "id": "shimoda-r8-september-17",
+      "session_id": "r8-september",
+      "number_label": "議第57号",
       "kind": "議案",
-      "title": "袋井市農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "title": "下田市税賦課徴収条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "fukuroi-r8-june-18",
-      "session_id": "r8-june",
-      "number_label": "議第57号",
+      "id": "shimoda-r8-september-18",
+      "session_id": "r8-september",
+      "number_label": "議第58号",
       "kind": "議案",
-      "title": "袋井市農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "title": "下田市入湯税基金条例の制定について",
+      "result": "原案可決（賛成9・反対1・欠席1）",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "fukuroi-r8-june-19",
-      "session_id": "r8-june",
-      "number_label": "議第58号",
+      "id": "shimoda-r8-september-19",
+      "session_id": "r8-september",
+      "number_label": "議第59号",
       "kind": "議案",
-      "title": "袋井市農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "title": "下田市民文化会館条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "fukuroi-r8-june-20",
-      "session_id": "r8-june",
-      "number_label": "議第59号",
+      "id": "shimoda-r8-september-20",
+      "session_id": "r8-september",
+      "number_label": "議第60号",
       "kind": "議案",
-      "title": "袋井市農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "title": "下田市立公民館設置管理条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "fukuroi-r8-june-21",
-      "session_id": "r8-june",
-      "number_label": "議第60号",
+      "id": "shimoda-r8-september-21",
+      "session_id": "r8-september",
+      "number_label": "議第61号",
       "kind": "議案",
-      "title": "袋井市農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "title": "下田市立吉佐美運動公園の設置及び管理に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "fukuroi-r8-june-22",
-      "session_id": "r8-june",
-      "number_label": "議第61号",
+      "id": "shimoda-r8-september-22",
+      "session_id": "r8-september",
+      "number_label": "議第62号",
       "kind": "議案",
-      "title": "袋井市農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "title": "下田市民スポーツセンター条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
       "sort_order": 22
     },
     {
-      "id": "fukuroi-r8-june-23",
-      "session_id": "r8-june",
-      "number_label": "議第62号",
+      "id": "shimoda-r8-september-23",
+      "session_id": "r8-september",
+      "number_label": "議第63号",
       "kind": "議案",
-      "title": "袋井市農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "title": "下田市立学校施設の使用に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
       "sort_order": 23
     },
     {
-      "id": "fukuroi-r8-june-24",
-      "session_id": "r8-june",
-      "number_label": "議第63号",
+      "id": "shimoda-r8-september-24",
+      "session_id": "r8-september",
+      "number_label": "議第64号",
       "kind": "議案",
-      "title": "袋井市農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "title": "下田市吉田松陰寓寄処設置管理条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
       "sort_order": 24
     },
     {
-      "id": "fukuroi-r8-june-25",
-      "session_id": "r8-june",
-      "number_label": "議第64号",
+      "id": "shimoda-r8-september-25",
+      "session_id": "r8-september",
+      "number_label": "議第65号",
       "kind": "議案",
-      "title": "袋井市農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "title": "下田市外ケ岡交流拠点施設条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
       "sort_order": 25
     },
     {
-      "id": "fukuroi-r8-june-26",
-      "session_id": "r8-june",
-      "number_label": "議第65号",
+      "id": "shimoda-r8-september-26",
+      "session_id": "r8-september",
+      "number_label": "議第66号",
       "kind": "議案",
-      "title": "袋井市農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "title": "下田市旧澤村邸条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
       "sort_order": 26
     },
     {
-      "id": "fukuroi-r8-june-27",
-      "session_id": "r8-june",
-      "number_label": "議第66号",
+      "id": "shimoda-r8-september-27",
+      "session_id": "r8-september",
+      "number_label": "議第67号",
       "kind": "議案",
-      "title": "袋井市農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "title": "下田市営温水シャワー施設の設置及び管理に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
       "sort_order": 27
     },
     {
-      "id": "fukuroi-r8-june-28",
-      "session_id": "r8-june",
-      "number_label": "議第67号",
+      "id": "shimoda-r8-september-28",
+      "session_id": "r8-september",
+      "number_label": "議第68号",
       "kind": "議案",
-      "title": "袋井市農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "title": "下田市都市公園条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
       "sort_order": 28
     },
     {
-      "id": "fukuroi-r8-june-29",
-      "session_id": "r8-june",
-      "number_label": "議第68号",
+      "id": "shimoda-r8-september-29",
+      "session_id": "r8-september",
+      "number_label": "議第69号",
       "kind": "議案",
-      "title": "袋井市農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "title": "下田市ペリーロード駐車場条例の一部を改正する条例の制定について",
+      "result": "修正可決（修正案は賛成9・反対1・欠席1、修正案を除く部分は全員賛成）",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
       "sort_order": 29
     },
     {
-      "id": "fukuroi-r8-june-30",
-      "session_id": "r8-june",
-      "number_label": "議第69号",
+      "id": "shimoda-r8-september-30",
+      "session_id": "r8-september",
+      "number_label": "議第70号",
       "kind": "議案",
-      "title": "袋井市農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "title": "下田市立基幹集落センターの設置及び管理に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
       "sort_order": 30
     },
     {
-      "id": "fukuroi-r8-june-31",
-      "session_id": "r8-june",
-      "number_label": "報第9号",
-      "kind": "報告",
-      "title": "令和７年度袋井市一般会計繰越明許費繰越計算書について",
-      "result": "議決なし（報告）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "id": "shimoda-r8-september-31",
+      "session_id": "r8-september",
+      "number_label": "議第71号",
+      "kind": "議案",
+      "title": "下田市保健休養林爪木崎自然公園設置管理条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
       "sort_order": 31
     },
     {
-      "id": "fukuroi-r8-june-32",
-      "session_id": "r8-june",
-      "number_label": "報第10号",
-      "kind": "報告",
-      "title": "令和７年度袋井市水道事業会計予算繰越計算書について",
-      "result": "議決なし（報告）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "id": "shimoda-r8-september-32",
+      "session_id": "r8-september",
+      "number_label": "議第72号",
+      "kind": "議案",
+      "title": "下田市総合福祉会館の設置及び管理に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
       "sort_order": 32
     },
     {
-      "id": "fukuroi-r8-june-33",
-      "session_id": "r8-june",
-      "number_label": "報第11号",
-      "kind": "報告",
-      "title": "令和７年度袋井市下水道事業会計予算繰越計算書について",
-      "result": "議決なし（報告）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "id": "shimoda-r8-september-33",
+      "session_id": "r8-september",
+      "number_label": "議第73号",
+      "kind": "議案",
+      "title": "下田市手数料条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
       "sort_order": 33
     },
     {
-      "id": "fukuroi-r8-june-34",
-      "session_id": "r8-june",
-      "number_label": "選挙",
-      "kind": "選挙",
-      "title": "静岡県後期高齢者広域医療連合議会議員選挙／議員派遣について（公式PDF抽出では1行に結合し、選挙と議員派遣の2件かどうか目視確認待ち）",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "id": "shimoda-r8-september-34",
+      "session_id": "r8-september",
+      "number_label": "議第74号",
+      "kind": "議案",
+      "title": "下田市手数料条例及び下田市印鑑条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
       "sort_order": 34
     },
     {
-      "id": "fukuroi-r8-september-01",
-      "session_id": "r8-september",
-      "number_label": "議第70号",
-      "kind": "議案",
-      "title": "令和８年度袋井市一般会計補正予算（第２号）について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "fukuroi-r8-september-02",
-      "session_id": "r8-september",
-      "number_label": "議第71号",
-      "kind": "議案",
-      "title": "令和８年度袋井市国民健康保険特別会計補正予算（第１号）について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "fukuroi-r8-september-03",
-      "session_id": "r8-september",
-      "number_label": "議第72号",
-      "kind": "議案",
-      "title": "令和８年度袋井市介護保険特別会計補正予算（第１号）について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "fukuroi-r8-september-04",
-      "session_id": "r8-september",
-      "number_label": "議第73号",
-      "kind": "議案",
-      "title": "令和８年度袋井市水道事業会計補正予算（第１号）について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "fukuroi-r8-september-05",
-      "session_id": "r8-september",
-      "number_label": "議第74号",
-      "kind": "議案",
-      "title": "令和７年度袋井市一般会計歳入歳出決算認定について",
-      "result": "認定（賛成18・反対1）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "fukuroi-r8-september-06",
+      "id": "shimoda-r8-september-35",
       "session_id": "r8-september",
       "number_label": "議第75号",
       "kind": "議案",
-      "title": "令和７年度袋井市国民健康保険特別会計歳入歳出決算認定について",
-      "result": "認定（賛成18・反対1）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
+      "title": "下田市家庭的保育事業等の設備及び運営に関する基準を定める条例及び下田市乳幼児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
-      "sort_order": 6
+      "sort_order": 35
     },
     {
-      "id": "fukuroi-r8-september-07",
+      "id": "shimoda-r8-september-36",
       "session_id": "r8-september",
       "number_label": "議第76号",
       "kind": "議案",
-      "title": "令和７年度袋井市後期高齢者医療特別会計歳入歳出決算認定について",
-      "result": "認定（賛成18・反対1）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
+      "title": "下田市認定こども園条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
-      "sort_order": 7
+      "sort_order": 36
     },
     {
-      "id": "fukuroi-r8-september-08",
+      "id": "shimoda-r8-september-37",
       "session_id": "r8-september",
       "number_label": "議第77号",
       "kind": "議案",
-      "title": "令和７年度袋井市介護保険特別会計歳入歳出決算認定について",
-      "result": "認定（賛成18・反対1）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
+      "title": "下田市営住宅条例の一部を改正する条例の制定について",
+      "result": "原案可決（賛成9・反対1・欠席1）",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
-      "sort_order": 8
+      "sort_order": 37
     },
     {
-      "id": "fukuroi-r8-september-09",
+      "id": "shimoda-r8-september-38",
       "session_id": "r8-september",
       "number_label": "議第78号",
       "kind": "議案",
-      "title": "令和７年度袋井市駐車場事業特別会計歳入歳出決算認定について",
-      "result": "認定（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
+      "title": "下田市景観まちづくり条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
-      "sort_order": 9
+      "sort_order": 38
     },
     {
-      "id": "fukuroi-r8-september-10",
+      "id": "shimoda-r8-september-39",
       "session_id": "r8-september",
       "number_label": "議第79号",
       "kind": "議案",
-      "title": "令和７年度袋井市墓地事業特別会計歳入歳出決算認定について",
-      "result": "認定（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
+      "title": "令和8年度下田市一般会計補正予算（第5号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
-      "sort_order": 10
+      "sort_order": 39
     },
     {
-      "id": "fukuroi-r8-september-11",
+      "id": "shimoda-r8-september-40",
       "session_id": "r8-september",
       "number_label": "議第80号",
       "kind": "議案",
-      "title": "令和７年度袋井市水道事業剰余金処分計算書について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
+      "title": "令和8年度下田市稲梓財産区特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
-      "sort_order": 11
+      "sort_order": 40
     },
     {
-      "id": "fukuroi-r8-september-12",
+      "id": "shimoda-r8-september-41",
       "session_id": "r8-september",
       "number_label": "議第81号",
       "kind": "議案",
-      "title": "令和７年度袋井市水道事業会計決算認定について",
-      "result": "認定（賛成18・反対1）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
+      "title": "令和8年度下田市下田駅前広場整備事業特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
-      "sort_order": 12
+      "sort_order": 41
     },
     {
-      "id": "fukuroi-r8-september-13",
+      "id": "shimoda-r8-september-42",
       "session_id": "r8-september",
       "number_label": "議第82号",
       "kind": "議案",
-      "title": "令和７年度袋井市下水道事業会計決算認定について",
-      "result": "認定（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
+      "title": "令和8年度下田市国民健康保険事業特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
-      "sort_order": 13
+      "sort_order": 42
     },
     {
-      "id": "fukuroi-r8-september-14",
+      "id": "shimoda-r8-september-43",
       "session_id": "r8-september",
       "number_label": "議第83号",
       "kind": "議案",
-      "title": "令和７年度袋井市病院事業会計決算認定について",
-      "result": "認定（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
+      "title": "令和8年度下田市介護保険特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
-      "sort_order": 14
+      "sort_order": 43
     },
     {
-      "id": "fukuroi-r8-september-15",
+      "id": "shimoda-r8-september-44",
       "session_id": "r8-september",
       "number_label": "議第84号",
       "kind": "議案",
-      "title": "袋井市消防団員の定員、任免、報酬、費用弁償及び服務等に関する条例の一部改正について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
+      "title": "令和8年度下田市後期高齢者医療特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
-      "sort_order": 15
+      "sort_order": 44
     },
     {
-      "id": "fukuroi-r8-september-16",
+      "id": "shimoda-r8-september-45",
       "session_id": "r8-september",
       "number_label": "議第85号",
       "kind": "議案",
-      "title": "袋井市印鑑条例の一部改正について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
+      "title": "令和8年度下田市水道事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
-      "sort_order": 16
+      "sort_order": 45
     },
     {
-      "id": "fukuroi-r8-september-17",
+      "id": "shimoda-r8-september-46",
       "session_id": "r8-september",
       "number_label": "議第86号",
       "kind": "議案",
-      "title": "袋井市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
+      "title": "令和8年度下田市公共下水道事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
-      "sort_order": 17
+      "sort_order": 46
     },
     {
-      "id": "fukuroi-r8-september-18",
-      "session_id": "r8-september",
-      "number_label": "議第87号",
-      "kind": "議案",
-      "title": "袋井市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "fukuroi-r8-september-19",
-      "session_id": "r8-september",
-      "number_label": "議第88号",
-      "kind": "議案",
-      "title": "市道の路線認定について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "fukuroi-r8-september-20",
-      "session_id": "r8-september",
-      "number_label": "議第89号",
-      "kind": "議案",
-      "title": "市道の路線廃止について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "fukuroi-r8-september-21",
-      "session_id": "r8-september",
-      "number_label": "報第12号",
-      "kind": "報告",
-      "title": "令和７年度決算における健全化判断比率等について",
-      "result": "議決なし（報告）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "fukuroi-r8-september-22",
-      "session_id": "r8-september",
-      "number_label": "報第13号",
-      "kind": "報告",
-      "title": "専決処分の報告について（損害賠償額の決定及び和解について）",
-      "result": "議決なし（報告）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 22
-    },
-    {
-      "id": "fukuroi-r8-september-23",
-      "session_id": "r8-september",
-      "number_label": "報第14号",
-      "kind": "報告",
-      "title": "専決処分の報告について（損害賠償額の決定及び和解について）",
-      "result": "議決なし（報告）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 23
-    },
-    {
-      "id": "fukuroi-r8-september-24",
-      "session_id": "r8-september",
-      "number_label": "報第15号",
-      "kind": "報告",
-      "title": "専決処分の報告について（損害賠償額の決定及び和解について）",
-      "result": "議決なし（報告）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 24
-    },
-    {
-      "id": "fukuroi-r8-september-25",
-      "session_id": "r8-september",
-      "number_label": "報第16号",
-      "kind": "報告",
-      "title": "専決処分の報告について（損害賠償額の決定及び和解について）",
-      "result": "議決なし（報告）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 25
-    },
-    {
-      "id": "fukuroi-r8-september-26",
-      "session_id": "r8-september",
-      "number_label": "報第17号",
-      "kind": "報告",
-      "title": "専決処分の報告について（損害賠償額の決定及び和解について）",
-      "result": "議決なし（報告）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 26
-    },
-    {
-      "id": "fukuroi-r8-september-27",
-      "session_id": "r8-september",
-      "number_label": "発議第3号",
-      "kind": "発議",
-      "title": "多文化共生社会実現のための予算措置と法整備を求める意見書の提出について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 27
-    },
-    {
-      "id": "fukuroi-r8-september-28",
+      "id": "shimoda-r8-september-47",
       "session_id": "r8-september",
       "number_label": "発議第4号",
       "kind": "発議",
-      "title": "自動車運転中の「ながらスマホ」根絶に向けた実効的対策強化を求める意見書の提出について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
+      "title": "静岡県高等学校遠距離通学費補助制度の拡充を求める意見書の提出について",
+      "result": "原案可決",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
-      "sort_order": 28
+      "sort_order": 47
     },
     {
-      "id": "fukuroi-r8-september-29",
+      "id": "shimoda-r8-september-48",
       "session_id": "r8-september",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "議員派遣について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
+      "number_label": "発議第5号",
+      "kind": "発議",
+      "title": "下田市議会議員の定数を定める条例の一部を改正する条例の制定について",
+      "result": "原案可決（賛成6・反対4・欠席1）",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "source_is_pdf": true,
-      "sort_order": 29
-    },
-    {
-      "id": "fukuroi-r8-november-01",
-      "session_id": "r8-november",
-      "number_label": "議第90号",
-      "kind": "議案",
-      "title": "令和８年度袋井市一般会計補正予算（第３号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "fukuroi-r8-november-02",
-      "session_id": "r8-november",
-      "number_label": "議第91号",
-      "kind": "議案",
-      "title": "令和８年度袋井市国民健康保険特別会計補正予算（第２号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "fukuroi-r8-november-03",
-      "session_id": "r8-november",
-      "number_label": "議第92号",
-      "kind": "議案",
-      "title": "令和８年度袋井市介護保険特別会計補正予算（第２号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "fukuroi-r8-november-04",
-      "session_id": "r8-november",
-      "number_label": "議第93号",
-      "kind": "議案",
-      "title": "令和８年度袋井市水道事業会計補正予算（第２号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "fukuroi-r8-november-05",
-      "session_id": "r8-november",
-      "number_label": "議第94号",
-      "kind": "議案",
-      "title": "令和８年度袋井市下水道事業会計補正予算（第１号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "fukuroi-r8-november-06",
-      "session_id": "r8-november",
-      "number_label": "議第95号",
-      "kind": "議案",
-      "title": "袋井市議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "fukuroi-r8-november-07",
-      "session_id": "r8-november",
-      "number_label": "議第96号",
-      "kind": "議案",
-      "title": "袋井市特別職の職員で常勤のものの給料等に関する条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "fukuroi-r8-november-08",
-      "session_id": "r8-november",
-      "number_label": "議第97号",
-      "kind": "議案",
-      "title": "袋井市職員の給与に関する条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "fukuroi-r8-november-09",
-      "session_id": "r8-november",
-      "number_label": "議第98号",
-      "kind": "議案",
-      "title": "袋井市認可地縁団体印鑑条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "fukuroi-r8-november-10",
-      "session_id": "r8-november",
-      "number_label": "議第99号",
-      "kind": "議案",
-      "title": "袋井市税条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "fukuroi-r8-november-11",
-      "session_id": "r8-november",
-      "number_label": "議第100号",
-      "kind": "議案",
-      "title": "袋井市都市計画税条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "fukuroi-r8-november-12",
-      "session_id": "r8-november",
-      "number_label": "議第101号",
-      "kind": "議案",
-      "title": "袋井市運動施設条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "fukuroi-r8-november-13",
-      "session_id": "r8-november",
-      "number_label": "議第102号",
-      "kind": "議案",
-      "title": "袋井市水道事業給水条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "fukuroi-r8-november-14",
-      "session_id": "r8-november",
-      "number_label": "議第103号",
-      "kind": "議案",
-      "title": "袋井市立学校設置条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "fukuroi-r8-november-15",
-      "session_id": "r8-november",
-      "number_label": "議第104号",
-      "kind": "議案",
-      "title": "財産の譲与について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "fukuroi-r8-november-16",
-      "session_id": "r8-november",
-      "number_label": "議第105号",
-      "kind": "議案",
-      "title": "緊急防災工事計画の変更について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "fukuroi-r8-november-17",
-      "session_id": "r8-november",
-      "number_label": "議第106号",
-      "kind": "議案",
-      "title": "袋井市改良住宅及び再開発住宅の指定管理者の指定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "fukuroi-r8-november-18",
-      "session_id": "r8-november",
-      "number_label": "議第107号",
-      "kind": "議案",
-      "title": "静岡地方税滞納整理機構規約の変更について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "fukuroi-r8-november-19",
-      "session_id": "r8-november",
-      "number_label": "報第18号",
-      "kind": "報告",
-      "title": "専決処分の報告について（損害賠償額の決定及び和解について）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "fukuroi-r8-november-20",
-      "session_id": "r8-november",
-      "number_label": "報第19号",
-      "kind": "報告",
-      "title": "専決処分の報告について（損害賠償額の決定及び和解について）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
+      "sort_order": 48
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "fukuroi-r8-may-extra-01",
+      "bill_id": "shimoda-r8-june-01",
       "level": "normal",
-      "summary": "「袋井市固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年5月臨時会の公式資料に議第35号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年5月臨時会の公式資料に議第35号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
+      "summary": "「専決処分の承認を求めることについて（令和7年度下田市一般会計補正予算（第10号））」は、令和8年6月定例会の公式資料に報第3号として掲載されています。結果は「承認」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「専決処分の承認を求めることについて（令和7年度下田市一般会計補正予算（第10号））」は、令和8年6月定例会の公式資料に報第3号として掲載されています。結果は「承認」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC99%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%8821%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-may-extra-02",
+      "bill_id": "shimoda-r8-june-02",
       "level": "normal",
-      "summary": "「袋井市固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年5月臨時会の公式資料に議第36号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年5月臨時会の公式資料に議第36号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
+      "summary": "「専決処分の承認を求めることについて（下田市税賦課徴収条例の一部を改正する条例の制定について）」は、令和8年6月定例会の公式資料に報第4号として掲載されています。結果は「承認」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「専決処分の承認を求めることについて（下田市税賦課徴収条例の一部を改正する条例の制定について）」は、令和8年6月定例会の公式資料に報第4号として掲載されています。結果は「承認」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC99%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%8821%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-may-extra-03",
+      "bill_id": "shimoda-r8-june-03",
       "level": "normal",
-      "summary": "「袋井市固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年5月臨時会の公式資料に議第37号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年5月臨時会の公式資料に議第37号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
+      "summary": "「専決処分の承認を求めることについて（下田市国民健康保険税条例の一部を改正する条例の制定について）」は、令和8年6月定例会の公式資料に報第5号として掲載されています。結果は「承認」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「専決処分の承認を求めることについて（下田市国民健康保険税条例の一部を改正する条例の制定について）」は、令和8年6月定例会の公式資料に報第5号として掲載されています。結果は「承認」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC99%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%8821%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-may-extra-04",
+      "bill_id": "shimoda-r8-june-04",
       "level": "normal",
-      "summary": "「袋井市教育委員会教育長の任命につき同意を求めることについて」は、令和8年5月臨時会の公式資料に議第38号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市教育委員会教育長の任命につき同意を求めることについて」は、令和8年5月臨時会の公式資料に議第38号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
+      "summary": "「令和7年度下田市一般会計繰越明許費繰越計算書の報告について」は、令和8年6月定例会の公式資料に報第6号として掲載されています。結果は「議決不要」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「令和7年度下田市一般会計繰越明許費繰越計算書の報告について」は、令和8年6月定例会の公式資料に報第6号として掲載されています。結果は「議決不要」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC99%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%8821%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-may-extra-05",
+      "bill_id": "shimoda-r8-june-05",
       "level": "normal",
-      "summary": "「袋井市教育委員会委員の任命につき同意を求めることについて」は、令和8年5月臨時会の公式資料に議第39号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市教育委員会委員の任命につき同意を求めることについて」は、令和8年5月臨時会の公式資料に議第39号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
+      "summary": "「令和7年度下田市水道事業会計予算繰越計算書の報告について」は、令和8年6月定例会の公式資料に報第7号として掲載されています。結果は「議決不要」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「令和7年度下田市水道事業会計予算繰越計算書の報告について」は、令和8年6月定例会の公式資料に報第7号として掲載されています。結果は「議決不要」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC99%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%8821%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-may-extra-06",
+      "bill_id": "shimoda-r8-june-06",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（袋井市税条例の一部改正について）」は、令和8年5月臨時会の公式資料に報第3号として掲載されています。結果は「承認（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認を求めることについて（袋井市税条例の一部改正について）」は、令和8年5月臨時会の公式資料に報第3号として掲載されています。結果は「承認（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
+      "summary": "「令和7年度下田市公共下水道事業会計予算繰越計算書の報告について」は、令和8年6月定例会の公式資料に報第8号として掲載されています。結果は「議決不要」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「令和7年度下田市公共下水道事業会計予算繰越計算書の報告について」は、令和8年6月定例会の公式資料に報第8号として掲載されています。結果は「議決不要」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC99%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%8821%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-may-extra-07",
+      "bill_id": "shimoda-r8-june-07",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（袋井市都市計画税条例の一部改正について）」は、令和8年5月臨時会の公式資料に報第4号として掲載されています。結果は「承認（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認を求めることについて（袋井市都市計画税条例の一部改正について）」は、令和8年5月臨時会の公式資料に報第4号として掲載されています。結果は「承認（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
+      "summary": "「下田市監査委員に関する条例等の一部を改正する条例の制定について」は、令和8年6月定例会の公式資料に議第48号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「下田市監査委員に関する条例等の一部を改正する条例の制定について」は、令和8年6月定例会の公式資料に議第48号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC99%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%8821%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-may-extra-08",
+      "bill_id": "shimoda-r8-june-08",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（袋井市国民健康保険税条例の一部改正について）」は、令和8年5月臨時会の公式資料に報第5号として掲載されています。結果は「承認（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認を求めることについて（袋井市国民健康保険税条例の一部改正について）」は、令和8年5月臨時会の公式資料に報第5号として掲載されています。結果は「承認（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
+      "summary": "「下田市税賦課徴収条例の一部を改正する条例の制定について」は、令和8年6月定例会の公式資料に議第49号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「下田市税賦課徴収条例の一部を改正する条例の制定について」は、令和8年6月定例会の公式資料に議第49号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC99%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%8821%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-may-extra-09",
+      "bill_id": "shimoda-r8-june-09",
       "level": "normal",
-      "summary": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年5月臨時会の公式資料に報第6号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年5月臨時会の公式資料に報第6号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
+      "summary": "「下田市消防団員等公務災害補償条例の一部を改正する条例の制定について」は、令和8年6月定例会の公式資料に議第50号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「下田市消防団員等公務災害補償条例の一部を改正する条例の制定について」は、令和8年6月定例会の公式資料に議第50号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC99%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%8821%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-may-extra-10",
+      "bill_id": "shimoda-r8-june-10",
       "level": "normal",
-      "summary": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年5月臨時会の公式資料に報第7号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年5月臨時会の公式資料に報第7号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
+      "summary": "「令和8年度下田市一般会計補正予算（第1号）」は、令和8年6月定例会の公式資料に議第51号として掲載されています。結果は「修正可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「令和8年度下田市一般会計補正予算（第1号）」は、令和8年6月定例会の公式資料に議第51号として掲載されています。結果は「修正可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC99%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%8821%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-may-extra-11",
+      "bill_id": "shimoda-r8-june-11",
       "level": "normal",
-      "summary": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年5月臨時会の公式資料に報第8号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年5月臨時会の公式資料に報第8号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
+      "summary": "「令和8年度下田市国民健康保険事業特別会計補正予算（第1号）」は、令和8年6月定例会の公式資料に議第52号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「令和8年度下田市国民健康保険事業特別会計補正予算（第1号）」は、令和8年6月定例会の公式資料に議第52号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC99%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%8821%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-may-extra-12",
+      "bill_id": "shimoda-r8-june-12",
       "level": "normal",
-      "summary": "「議員派遣について」は、令和8年5月臨時会の公式資料にその他として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議員派遣について」は、令和8年5月臨時会の公式資料にその他として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
+      "summary": "「令和8年度下田市介護保険特別会計補正予算（第1号）」は、令和8年6月定例会の公式資料に議第53号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「令和8年度下田市介護保険特別会計補正予算（第1号）」は、令和8年6月定例会の公式資料に議第53号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC99%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%8821%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-may-extra-13",
+      "bill_id": "shimoda-r8-june-13",
       "level": "normal",
-      "summary": "「閉会中継続調査の申出書（民生文教委員会、建設経済委員会）」は、令和8年5月臨時会の公式資料にその他として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「閉会中継続調査の申出書（民生文教委員会、建設経済委員会）」は、令和8年5月臨時会の公式資料にその他として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
+      "summary": "「令和8年度下田市一般会計補正予算（第2号）」は、令和8年6月定例会の公式資料に議第54号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「令和8年度下田市一般会計補正予算（第2号）」は、令和8年6月定例会の公式資料に議第54号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC99%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%8821%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-01",
+      "bill_id": "shimoda-r8-june-14",
       "level": "normal",
-      "summary": "「令和８年度袋井市一般会計補正予算（第１号）について」は、令和8年6月定例会の公式資料に議第40号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度袋井市一般会計補正予算（第１号）について」は、令和8年6月定例会の公式資料に議第40号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「静岡県後期高齢者医療広域連合議会議員選挙」は、令和8年6月定例会の公式資料に選挙として掲載されています。結果は「結果は公式資料に表示なし」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「静岡県後期高齢者医療広域連合議会議員選挙」は、令和8年6月定例会の公式資料に選挙として掲載されています。結果は「結果は公式資料に表示なし」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC99%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%8821%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-02",
+      "bill_id": "shimoda-r8-june-15",
       "level": "normal",
-      "summary": "「袋井市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について」は、令和8年6月定例会の公式資料に議第41号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について」は、令和8年6月定例会の公式資料に議第41号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「常任委員会の閉会中の継続調査について」は、令和8年6月定例会の公式資料にその他として掲載されています。結果は「結果は公式資料に表示なし」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「常任委員会の閉会中の継続調査について」は、令和8年6月定例会の公式資料にその他として掲載されています。結果は「結果は公式資料に表示なし」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC99%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%8821%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-03",
+      "bill_id": "shimoda-r8-july-extra-01",
       "level": "normal",
-      "summary": "「袋井市公告式条例の一部改正について」は、令和8年6月定例会の公式資料に議第42号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市公告式条例の一部改正について」は、令和8年6月定例会の公式資料に議第42号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「専決処分の承認を求めることについて（令和8年度下田市一般会計補正予算（第3号））」は、令和8年7月臨時会の公式資料に報第9号として掲載されています。結果は「承認」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「専決処分の承認を求めることについて（令和8年度下田市一般会計補正予算（第3号））」は、令和8年7月臨時会の公式資料に報第9号として掲載されています。結果は「承認」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-04",
+      "bill_id": "shimoda-r8-july-extra-02",
       "level": "normal",
-      "summary": "「袋井市行政手続条例の一部改正について」は、令和8年6月定例会の公式資料に議第43号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市行政手続条例の一部改正について」は、令和8年6月定例会の公式資料に議第43号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「令和8年度下田市一般会計補正予算（第4号）」は、令和8年7月臨時会の公式資料に議第55号として掲載されています。結果は「原案可決（賛成10・反対1）」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「令和8年度下田市一般会計補正予算（第4号）」は、令和8年7月臨時会の公式資料に議第55号として掲載されています。結果は「原案可決（賛成10・反対1）」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-05",
+      "bill_id": "shimoda-r8-september-01",
       "level": "normal",
-      "summary": "「袋井市消防団員等公務災害補償条例の一部改正について」は、令和8年6月定例会の公式資料に議第44号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市消防団員等公務災害補償条例の一部改正について」は、令和8年6月定例会の公式資料に議第44号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「令和7年度下田市一般会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第1号として掲載されています。結果は「原案認定（賛成8・反対2・欠席1）」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「令和7年度下田市一般会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第1号として掲載されています。結果は「原案認定（賛成8・反対2・欠席1）」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-06",
+      "bill_id": "shimoda-r8-september-02",
       "level": "normal",
-      "summary": "「袋井市病院事業の設置等に関する条例の一部改正について」は、令和8年6月定例会の公式資料に議第45号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市病院事業の設置等に関する条例の一部改正について」は、令和8年6月定例会の公式資料に議第45号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「令和7年度下田市稲梓財産区特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第2号として掲載されています。結果は「原案認定」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「令和7年度下田市稲梓財産区特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第2号として掲載されています。結果は「原案認定」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-07",
+      "bill_id": "shimoda-r8-september-03",
       "level": "normal",
-      "summary": "「袋井市水道事業及び公共下水道事業の設置等に関する条例の一部改正について」は、令和8年6月定例会の公式資料に議第46号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市水道事業及び公共下水道事業の設置等に関する条例の一部改正について」は、令和8年6月定例会の公式資料に議第46号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「令和7年度下田市下田駅前広場整備事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第3号として掲載されています。結果は「原案認定」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「令和7年度下田市下田駅前広場整備事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第3号として掲載されています。結果は「原案認定」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-08",
+      "bill_id": "shimoda-r8-september-04",
       "level": "normal",
-      "summary": "「袋井市水道事業給水条例の一部改正について」は、令和8年6月定例会の公式資料に議第47号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市水道事業給水条例の一部改正について」は、令和8年6月定例会の公式資料に議第47号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「令和7年度下田市公共用地取得特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第4号として掲載されています。結果は「原案認定（賛成9・反対1・欠席1）」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「令和7年度下田市公共用地取得特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第4号として掲載されています。結果は「原案認定（賛成9・反対1・欠席1）」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-09",
+      "bill_id": "shimoda-r8-september-05",
       "level": "normal",
-      "summary": "「袋井市監査委員に関する条例の一部改正について」は、令和8年6月定例会の公式資料に議第48号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市監査委員に関する条例の一部改正について」は、令和8年6月定例会の公式資料に議第48号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「令和7年度下田市国民健康保険事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第5号として掲載されています。結果は「原案認定」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「令和7年度下田市国民健康保険事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第5号として掲載されています。結果は「原案認定」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-10",
+      "bill_id": "shimoda-r8-september-06",
       "level": "normal",
-      "summary": "「袋井市消防団消防ポンプ自動車売買契約の締結について」は、令和8年6月定例会の公式資料に議第49号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市消防団消防ポンプ自動車売買契約の締結について」は、令和8年6月定例会の公式資料に議第49号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「令和7年度下田市介護保険特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第6号として掲載されています。結果は「原案認定」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「令和7年度下田市介護保険特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第6号として掲載されています。結果は「原案認定」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-11",
+      "bill_id": "shimoda-r8-september-07",
       "level": "normal",
-      "summary": "「工事請負契約の締結について」は、令和8年6月定例会の公式資料に議第50号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「工事請負契約の締結について」は、令和8年6月定例会の公式資料に議第50号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「令和7年度下田市後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第7号として掲載されています。結果は「原案認定」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「令和7年度下田市後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第7号として掲載されています。結果は「原案認定」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-12",
+      "bill_id": "shimoda-r8-september-08",
       "level": "normal",
-      "summary": "「建設工事委託に関する協定の締結について」は、令和8年6月定例会の公式資料に議第51号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「建設工事委託に関する協定の締結について」は、令和8年6月定例会の公式資料に議第51号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「令和7年度下田市水道事業会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第8号として掲載されています。結果は「原案認定（賛成9・反対1・欠席1）」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「令和7年度下田市水道事業会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第8号として掲載されています。結果は「原案認定（賛成9・反対1・欠席1）」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-13",
+      "bill_id": "shimoda-r8-september-09",
       "level": "normal",
-      "summary": "「市道の路線認定について」は、令和8年6月定例会の公式資料に議第52号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「市道の路線認定について」は、令和8年6月定例会の公式資料に議第52号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「令和7年度下田市公共下水道事業会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第9号として掲載されています。結果は「原案認定（賛成9・反対1・欠席1）」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「令和7年度下田市公共下水道事業会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第9号として掲載されています。結果は「原案認定（賛成9・反対1・欠席1）」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-14",
+      "bill_id": "shimoda-r8-september-10",
       "level": "normal",
-      "summary": "「市道の路線廃止について」は、令和8年6月定例会の公式資料に議第53号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「市道の路線廃止について」は、令和8年6月定例会の公式資料に議第53号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「令和7年度下田市漁業集落排水事業会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第10号として掲載されています。結果は「原案認定」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「令和7年度下田市漁業集落排水事業会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第10号として掲載されています。結果は「原案認定」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-15",
+      "bill_id": "shimoda-r8-september-11",
       "level": "normal",
-      "summary": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第54号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第54号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「令和7年度南伊豆地域清掃施設組合会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第11号として掲載されています。結果は「原案認定」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「令和7年度南伊豆地域清掃施設組合会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第11号として掲載されています。結果は「原案認定」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-16",
+      "bill_id": "shimoda-r8-september-12",
       "level": "normal",
-      "summary": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第55号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第55号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「令和7年度決算に基づく下田市健全化判断比率の報告について」は、令和8年9月定例会の公式資料に報第10号として掲載されています。結果は「議決不要」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「令和7年度決算に基づく下田市健全化判断比率の報告について」は、令和8年9月定例会の公式資料に報第10号として掲載されています。結果は「議決不要」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-17",
+      "bill_id": "shimoda-r8-september-13",
       "level": "normal",
-      "summary": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第56号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第56号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「令和7年度決算に基づく下田市公営企業の資金不足比率の報告について」は、令和8年9月定例会の公式資料に報第11号として掲載されています。結果は「議決不要」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「令和7年度決算に基づく下田市公営企業の資金不足比率の報告について」は、令和8年9月定例会の公式資料に報第11号として掲載されています。結果は「議決不要」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-18",
+      "bill_id": "shimoda-r8-september-14",
       "level": "normal",
-      "summary": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第57号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第57号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「債権放棄の報告について」は、令和8年9月定例会の公式資料に報第12号として掲載されています。結果は「議決不要」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「債権放棄の報告について」は、令和8年9月定例会の公式資料に報第12号として掲載されています。結果は「議決不要」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-19",
+      "bill_id": "shimoda-r8-september-15",
       "level": "normal",
-      "summary": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第58号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第58号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「人権擁護委員の候補者の推薦につき意見を求めることについて」は、令和8年9月定例会の公式資料に諮第1号として掲載されています。結果は「適任」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「人権擁護委員の候補者の推薦につき意見を求めることについて」は、令和8年9月定例会の公式資料に諮第1号として掲載されています。結果は「適任」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-20",
+      "bill_id": "shimoda-r8-september-16",
       "level": "normal",
-      "summary": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第59号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第59号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「下田市固定資産評価審査委員会委員の選任について」は、令和8年9月定例会の公式資料に議第56号として掲載されています。結果は「同意」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「下田市固定資産評価審査委員会委員の選任について」は、令和8年9月定例会の公式資料に議第56号として掲載されています。結果は「同意」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-21",
+      "bill_id": "shimoda-r8-september-17",
       "level": "normal",
-      "summary": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第60号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第60号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「下田市税賦課徴収条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第57号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「下田市税賦課徴収条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第57号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-22",
+      "bill_id": "shimoda-r8-september-18",
       "level": "normal",
-      "summary": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第61号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第61号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「下田市入湯税基金条例の制定について」は、令和8年9月定例会の公式資料に議第58号として掲載されています。結果は「原案可決（賛成9・反対1・欠席1）」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「下田市入湯税基金条例の制定について」は、令和8年9月定例会の公式資料に議第58号として掲載されています。結果は「原案可決（賛成9・反対1・欠席1）」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-23",
+      "bill_id": "shimoda-r8-september-19",
       "level": "normal",
-      "summary": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第62号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第62号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「下田市民文化会館条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第59号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「下田市民文化会館条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第59号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-24",
+      "bill_id": "shimoda-r8-september-20",
       "level": "normal",
-      "summary": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第63号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第63号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「下田市立公民館設置管理条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第60号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「下田市立公民館設置管理条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第60号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-25",
+      "bill_id": "shimoda-r8-september-21",
       "level": "normal",
-      "summary": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第64号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第64号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「下田市立吉佐美運動公園の設置及び管理に関する条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第61号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「下田市立吉佐美運動公園の設置及び管理に関する条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第61号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-26",
+      "bill_id": "shimoda-r8-september-22",
       "level": "normal",
-      "summary": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第65号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第65号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「下田市民スポーツセンター条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第62号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「下田市民スポーツセンター条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第62号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-27",
+      "bill_id": "shimoda-r8-september-23",
       "level": "normal",
-      "summary": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第66号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第66号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「下田市立学校施設の使用に関する条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第63号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「下田市立学校施設の使用に関する条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第63号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-28",
+      "bill_id": "shimoda-r8-september-24",
       "level": "normal",
-      "summary": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第67号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第67号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「下田市吉田松陰寓寄処設置管理条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第64号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「下田市吉田松陰寓寄処設置管理条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第64号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-29",
+      "bill_id": "shimoda-r8-september-25",
       "level": "normal",
-      "summary": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第68号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第68号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「下田市外ケ岡交流拠点施設条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第65号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「下田市外ケ岡交流拠点施設条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第65号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-30",
+      "bill_id": "shimoda-r8-september-26",
       "level": "normal",
-      "summary": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第69号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第69号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「下田市旧澤村邸条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第66号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「下田市旧澤村邸条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第66号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-31",
+      "bill_id": "shimoda-r8-september-27",
       "level": "normal",
-      "summary": "「令和７年度袋井市一般会計繰越明許費繰越計算書について」は、令和8年6月定例会の公式資料に報第9号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度袋井市一般会計繰越明許費繰越計算書について」は、令和8年6月定例会の公式資料に報第9号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「下田市営温水シャワー施設の設置及び管理に関する条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第67号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「下田市営温水シャワー施設の設置及び管理に関する条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第67号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-32",
+      "bill_id": "shimoda-r8-september-28",
       "level": "normal",
-      "summary": "「令和７年度袋井市水道事業会計予算繰越計算書について」は、令和8年6月定例会の公式資料に報第10号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度袋井市水道事業会計予算繰越計算書について」は、令和8年6月定例会の公式資料に報第10号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「下田市都市公園条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第68号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「下田市都市公園条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第68号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-33",
+      "bill_id": "shimoda-r8-september-29",
       "level": "normal",
-      "summary": "「令和７年度袋井市下水道事業会計予算繰越計算書について」は、令和8年6月定例会の公式資料に報第11号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度袋井市下水道事業会計予算繰越計算書について」は、令和8年6月定例会の公式資料に報第11号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「下田市ペリーロード駐車場条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第69号として掲載されています。結果は「修正可決（修正案は賛成9・反対1・欠席1、修正案を除く部分は全員賛成）」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「下田市ペリーロード駐車場条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第69号として掲載されています。結果は「修正可決（修正案は賛成9・反対1・欠席1、修正案を除く部分は全員賛成）」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-june-34",
+      "bill_id": "shimoda-r8-september-30",
       "level": "normal",
-      "summary": "「静岡県後期高齢者広域医療連合議会議員選挙／議員派遣について（公式PDF抽出では1行に結合し、選挙と議員派遣の2件かどうか目視確認待ち）」は、令和8年6月定例会の公式資料に選挙として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「静岡県後期高齢者広域医療連合議会議員選挙／議員派遣について（公式PDF抽出では1行に結合し、選挙と議員派遣の2件かどうか目視確認待ち）」は、令和8年6月定例会の公式資料に選挙として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+      "summary": "「下田市立基幹集落センターの設置及び管理に関する条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第70号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「下田市立基幹集落センターの設置及び管理に関する条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第70号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-september-01",
+      "bill_id": "shimoda-r8-september-31",
       "level": "normal",
-      "summary": "「令和８年度袋井市一般会計補正予算（第２号）について」は、令和8年9月定例会の公式資料に議第70号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度袋井市一般会計補正予算（第２号）について」は、令和8年9月定例会の公式資料に議第70号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
+      "summary": "「下田市保健休養林爪木崎自然公園設置管理条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第71号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「下田市保健休養林爪木崎自然公園設置管理条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第71号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-september-02",
+      "bill_id": "shimoda-r8-september-32",
       "level": "normal",
-      "summary": "「令和８年度袋井市国民健康保険特別会計補正予算（第１号）について」は、令和8年9月定例会の公式資料に議第71号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度袋井市国民健康保険特別会計補正予算（第１号）について」は、令和8年9月定例会の公式資料に議第71号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
+      "summary": "「下田市総合福祉会館の設置及び管理に関する条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第72号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「下田市総合福祉会館の設置及び管理に関する条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第72号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-september-03",
+      "bill_id": "shimoda-r8-september-33",
       "level": "normal",
-      "summary": "「令和８年度袋井市介護保険特別会計補正予算（第１号）について」は、令和8年9月定例会の公式資料に議第72号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度袋井市介護保険特別会計補正予算（第１号）について」は、令和8年9月定例会の公式資料に議第72号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
+      "summary": "「下田市手数料条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第73号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「下田市手数料条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第73号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-september-04",
+      "bill_id": "shimoda-r8-september-34",
       "level": "normal",
-      "summary": "「令和８年度袋井市水道事業会計補正予算（第１号）について」は、令和8年9月定例会の公式資料に議第73号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度袋井市水道事業会計補正予算（第１号）について」は、令和8年9月定例会の公式資料に議第73号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
+      "summary": "「下田市手数料条例及び下田市印鑑条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第74号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「下田市手数料条例及び下田市印鑑条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第74号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-september-05",
+      "bill_id": "shimoda-r8-september-35",
       "level": "normal",
-      "summary": "「令和７年度袋井市一般会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第74号として掲載されています。結果は「認定（賛成18・反対1）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度袋井市一般会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第74号として掲載されています。結果は「認定（賛成18・反対1）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
+      "summary": "「下田市家庭的保育事業等の設備及び運営に関する基準を定める条例及び下田市乳幼児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第75号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「下田市家庭的保育事業等の設備及び運営に関する基準を定める条例及び下田市乳幼児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第75号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-september-06",
+      "bill_id": "shimoda-r8-september-36",
       "level": "normal",
-      "summary": "「令和７年度袋井市国民健康保険特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第75号として掲載されています。結果は「認定（賛成18・反対1）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度袋井市国民健康保険特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第75号として掲載されています。結果は「認定（賛成18・反対1）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
+      "summary": "「下田市認定こども園条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第76号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「下田市認定こども園条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第76号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-september-07",
+      "bill_id": "shimoda-r8-september-37",
       "level": "normal",
-      "summary": "「令和７年度袋井市後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第76号として掲載されています。結果は「認定（賛成18・反対1）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度袋井市後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第76号として掲載されています。結果は「認定（賛成18・反対1）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
+      "summary": "「下田市営住宅条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第77号として掲載されています。結果は「原案可決（賛成9・反対1・欠席1）」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「下田市営住宅条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第77号として掲載されています。結果は「原案可決（賛成9・反対1・欠席1）」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-september-08",
+      "bill_id": "shimoda-r8-september-38",
       "level": "normal",
-      "summary": "「令和７年度袋井市介護保険特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第77号として掲載されています。結果は「認定（賛成18・反対1）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度袋井市介護保険特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第77号として掲載されています。結果は「認定（賛成18・反対1）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
+      "summary": "「下田市景観まちづくり条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第78号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「下田市景観まちづくり条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第78号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-september-09",
+      "bill_id": "shimoda-r8-september-39",
       "level": "normal",
-      "summary": "「令和７年度袋井市駐車場事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第78号として掲載されています。結果は「認定（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度袋井市駐車場事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第78号として掲載されています。結果は「認定（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
+      "summary": "「令和8年度下田市一般会計補正予算（第5号）」は、令和8年9月定例会の公式資料に議第79号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「令和8年度下田市一般会計補正予算（第5号）」は、令和8年9月定例会の公式資料に議第79号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-september-10",
+      "bill_id": "shimoda-r8-september-40",
       "level": "normal",
-      "summary": "「令和７年度袋井市墓地事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第79号として掲載されています。結果は「認定（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度袋井市墓地事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第79号として掲載されています。結果は「認定（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
+      "summary": "「令和8年度下田市稲梓財産区特別会計補正予算（第1号）」は、令和8年9月定例会の公式資料に議第80号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「令和8年度下田市稲梓財産区特別会計補正予算（第1号）」は、令和8年9月定例会の公式資料に議第80号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-september-11",
+      "bill_id": "shimoda-r8-september-41",
       "level": "normal",
-      "summary": "「令和７年度袋井市水道事業剰余金処分計算書について」は、令和8年9月定例会の公式資料に議第80号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度袋井市水道事業剰余金処分計算書について」は、令和8年9月定例会の公式資料に議第80号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
+      "summary": "「令和8年度下田市下田駅前広場整備事業特別会計補正予算（第1号）」は、令和8年9月定例会の公式資料に議第81号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「令和8年度下田市下田駅前広場整備事業特別会計補正予算（第1号）」は、令和8年9月定例会の公式資料に議第81号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-september-12",
+      "bill_id": "shimoda-r8-september-42",
       "level": "normal",
-      "summary": "「令和７年度袋井市水道事業会計決算認定について」は、令和8年9月定例会の公式資料に議第81号として掲載されています。結果は「認定（賛成18・反対1）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度袋井市水道事業会計決算認定について」は、令和8年9月定例会の公式資料に議第81号として掲載されています。結果は「認定（賛成18・反対1）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
+      "summary": "「令和8年度下田市国民健康保険事業特別会計補正予算（第2号）」は、令和8年9月定例会の公式資料に議第82号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「令和8年度下田市国民健康保険事業特別会計補正予算（第2号）」は、令和8年9月定例会の公式資料に議第82号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-september-13",
+      "bill_id": "shimoda-r8-september-43",
       "level": "normal",
-      "summary": "「令和７年度袋井市下水道事業会計決算認定について」は、令和8年9月定例会の公式資料に議第82号として掲載されています。結果は「認定（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度袋井市下水道事業会計決算認定について」は、令和8年9月定例会の公式資料に議第82号として掲載されています。結果は「認定（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
+      "summary": "「令和8年度下田市介護保険特別会計補正予算（第2号）」は、令和8年9月定例会の公式資料に議第83号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「令和8年度下田市介護保険特別会計補正予算（第2号）」は、令和8年9月定例会の公式資料に議第83号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-september-14",
+      "bill_id": "shimoda-r8-september-44",
       "level": "normal",
-      "summary": "「令和７年度袋井市病院事業会計決算認定について」は、令和8年9月定例会の公式資料に議第83号として掲載されています。結果は「認定（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度袋井市病院事業会計決算認定について」は、令和8年9月定例会の公式資料に議第83号として掲載されています。結果は「認定（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
+      "summary": "「令和8年度下田市後期高齢者医療特別会計補正予算（第1号）」は、令和8年9月定例会の公式資料に議第84号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「令和8年度下田市後期高齢者医療特別会計補正予算（第1号）」は、令和8年9月定例会の公式資料に議第84号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-september-15",
+      "bill_id": "shimoda-r8-september-45",
       "level": "normal",
-      "summary": "「袋井市消防団員の定員、任免、報酬、費用弁償及び服務等に関する条例の一部改正について」は、令和8年9月定例会の公式資料に議第84号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市消防団員の定員、任免、報酬、費用弁償及び服務等に関する条例の一部改正について」は、令和8年9月定例会の公式資料に議第84号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
+      "summary": "「令和8年度下田市水道事業会計補正予算（第1号）」は、令和8年9月定例会の公式資料に議第85号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「令和8年度下田市水道事業会計補正予算（第1号）」は、令和8年9月定例会の公式資料に議第85号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-september-16",
+      "bill_id": "shimoda-r8-september-46",
       "level": "normal",
-      "summary": "「袋井市印鑑条例の一部改正について」は、令和8年9月定例会の公式資料に議第85号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市印鑑条例の一部改正について」は、令和8年9月定例会の公式資料に議第85号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
+      "summary": "「令和8年度下田市公共下水道事業会計補正予算（第1号）」は、令和8年9月定例会の公式資料に議第86号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「令和8年度下田市公共下水道事業会計補正予算（第1号）」は、令和8年9月定例会の公式資料に議第86号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-september-17",
+      "bill_id": "shimoda-r8-september-47",
       "level": "normal",
-      "summary": "「袋井市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年9月定例会の公式資料に議第86号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年9月定例会の公式資料に議第86号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
+      "summary": "「静岡県高等学校遠距離通学費補助制度の拡充を求める意見書の提出について」は、令和8年9月定例会の公式資料に発議第4号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「静岡県高等学校遠距離通学費補助制度の拡充を求める意見書の提出について」は、令和8年9月定例会の公式資料に発議第4号として掲載されています。結果は「原案可決」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     },
     {
-      "bill_id": "fukuroi-r8-september-18",
+      "bill_id": "shimoda-r8-september-48",
       "level": "normal",
-      "summary": "「袋井市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年9月定例会の公式資料に議第87号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年9月定例会の公式資料に議第87号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
-    },
-    {
-      "bill_id": "fukuroi-r8-september-19",
-      "level": "normal",
-      "summary": "「市道の路線認定について」は、令和8年9月定例会の公式資料に議第88号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「市道の路線認定について」は、令和8年9月定例会の公式資料に議第88号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
-    },
-    {
-      "bill_id": "fukuroi-r8-september-20",
-      "level": "normal",
-      "summary": "「市道の路線廃止について」は、令和8年9月定例会の公式資料に議第89号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「市道の路線廃止について」は、令和8年9月定例会の公式資料に議第89号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
-    },
-    {
-      "bill_id": "fukuroi-r8-september-21",
-      "level": "normal",
-      "summary": "「令和７年度決算における健全化判断比率等について」は、令和8年9月定例会の公式資料に報第12号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度決算における健全化判断比率等について」は、令和8年9月定例会の公式資料に報第12号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
-    },
-    {
-      "bill_id": "fukuroi-r8-september-22",
-      "level": "normal",
-      "summary": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年9月定例会の公式資料に報第13号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年9月定例会の公式資料に報第13号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
-    },
-    {
-      "bill_id": "fukuroi-r8-september-23",
-      "level": "normal",
-      "summary": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年9月定例会の公式資料に報第14号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年9月定例会の公式資料に報第14号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
-    },
-    {
-      "bill_id": "fukuroi-r8-september-24",
-      "level": "normal",
-      "summary": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年9月定例会の公式資料に報第15号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年9月定例会の公式資料に報第15号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
-    },
-    {
-      "bill_id": "fukuroi-r8-september-25",
-      "level": "normal",
-      "summary": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年9月定例会の公式資料に報第16号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年9月定例会の公式資料に報第16号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
-    },
-    {
-      "bill_id": "fukuroi-r8-september-26",
-      "level": "normal",
-      "summary": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年9月定例会の公式資料に報第17号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年9月定例会の公式資料に報第17号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
-    },
-    {
-      "bill_id": "fukuroi-r8-september-27",
-      "level": "normal",
-      "summary": "「多文化共生社会実現のための予算措置と法整備を求める意見書の提出について」は、令和8年9月定例会の公式資料に発議第3号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「多文化共生社会実現のための予算措置と法整備を求める意見書の提出について」は、令和8年9月定例会の公式資料に発議第3号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
-    },
-    {
-      "bill_id": "fukuroi-r8-september-28",
-      "level": "normal",
-      "summary": "「自動車運転中の「ながらスマホ」根絶に向けた実効的対策強化を求める意見書の提出について」は、令和8年9月定例会の公式資料に発議第4号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「自動車運転中の「ながらスマホ」根絶に向けた実効的対策強化を求める意見書の提出について」は、令和8年9月定例会の公式資料に発議第4号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
-    },
-    {
-      "bill_id": "fukuroi-r8-september-29",
-      "level": "normal",
-      "summary": "「議員派遣について」は、令和8年9月定例会の公式資料にその他として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議員派遣について」は、令和8年9月定例会の公式資料にその他として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
-    },
-    {
-      "bill_id": "fukuroi-r8-november-01",
-      "level": "normal",
-      "summary": "「令和８年度袋井市一般会計補正予算（第３号）について」は、令和8年11月定例会の公式資料に議第90号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度袋井市一般会計補正予算（第３号）について」は、令和8年11月定例会の公式資料に議第90号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
-    },
-    {
-      "bill_id": "fukuroi-r8-november-02",
-      "level": "normal",
-      "summary": "「令和８年度袋井市国民健康保険特別会計補正予算（第２号）について」は、令和8年11月定例会の公式資料に議第91号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度袋井市国民健康保険特別会計補正予算（第２号）について」は、令和8年11月定例会の公式資料に議第91号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
-    },
-    {
-      "bill_id": "fukuroi-r8-november-03",
-      "level": "normal",
-      "summary": "「令和８年度袋井市介護保険特別会計補正予算（第２号）について」は、令和8年11月定例会の公式資料に議第92号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度袋井市介護保険特別会計補正予算（第２号）について」は、令和8年11月定例会の公式資料に議第92号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
-    },
-    {
-      "bill_id": "fukuroi-r8-november-04",
-      "level": "normal",
-      "summary": "「令和８年度袋井市水道事業会計補正予算（第２号）について」は、令和8年11月定例会の公式資料に議第93号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度袋井市水道事業会計補正予算（第２号）について」は、令和8年11月定例会の公式資料に議第93号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
-    },
-    {
-      "bill_id": "fukuroi-r8-november-05",
-      "level": "normal",
-      "summary": "「令和８年度袋井市下水道事業会計補正予算（第１号）について」は、令和8年11月定例会の公式資料に議第94号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度袋井市下水道事業会計補正予算（第１号）について」は、令和8年11月定例会の公式資料に議第94号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
-    },
-    {
-      "bill_id": "fukuroi-r8-november-06",
-      "level": "normal",
-      "summary": "「袋井市議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について」は、令和8年11月定例会の公式資料に議第95号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について」は、令和8年11月定例会の公式資料に議第95号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
-    },
-    {
-      "bill_id": "fukuroi-r8-november-07",
-      "level": "normal",
-      "summary": "「袋井市特別職の職員で常勤のものの給料等に関する条例の一部改正について」は、令和8年11月定例会の公式資料に議第96号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市特別職の職員で常勤のものの給料等に関する条例の一部改正について」は、令和8年11月定例会の公式資料に議第96号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
-    },
-    {
-      "bill_id": "fukuroi-r8-november-08",
-      "level": "normal",
-      "summary": "「袋井市職員の給与に関する条例の一部改正について」は、令和8年11月定例会の公式資料に議第97号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市職員の給与に関する条例の一部改正について」は、令和8年11月定例会の公式資料に議第97号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
-    },
-    {
-      "bill_id": "fukuroi-r8-november-09",
-      "level": "normal",
-      "summary": "「袋井市認可地縁団体印鑑条例の一部改正について」は、令和8年11月定例会の公式資料に議第98号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市認可地縁団体印鑑条例の一部改正について」は、令和8年11月定例会の公式資料に議第98号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
-    },
-    {
-      "bill_id": "fukuroi-r8-november-10",
-      "level": "normal",
-      "summary": "「袋井市税条例の一部改正について」は、令和8年11月定例会の公式資料に議第99号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市税条例の一部改正について」は、令和8年11月定例会の公式資料に議第99号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
-    },
-    {
-      "bill_id": "fukuroi-r8-november-11",
-      "level": "normal",
-      "summary": "「袋井市都市計画税条例の一部改正について」は、令和8年11月定例会の公式資料に議第100号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市都市計画税条例の一部改正について」は、令和8年11月定例会の公式資料に議第100号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
-    },
-    {
-      "bill_id": "fukuroi-r8-november-12",
-      "level": "normal",
-      "summary": "「袋井市運動施設条例の一部改正について」は、令和8年11月定例会の公式資料に議第101号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市運動施設条例の一部改正について」は、令和8年11月定例会の公式資料に議第101号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
-    },
-    {
-      "bill_id": "fukuroi-r8-november-13",
-      "level": "normal",
-      "summary": "「袋井市水道事業給水条例の一部改正について」は、令和8年11月定例会の公式資料に議第102号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市水道事業給水条例の一部改正について」は、令和8年11月定例会の公式資料に議第102号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
-    },
-    {
-      "bill_id": "fukuroi-r8-november-14",
-      "level": "normal",
-      "summary": "「袋井市立学校設置条例の一部改正について」は、令和8年11月定例会の公式資料に議第103号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市立学校設置条例の一部改正について」は、令和8年11月定例会の公式資料に議第103号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
-    },
-    {
-      "bill_id": "fukuroi-r8-november-15",
-      "level": "normal",
-      "summary": "「財産の譲与について」は、令和8年11月定例会の公式資料に議第104号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「財産の譲与について」は、令和8年11月定例会の公式資料に議第104号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
-    },
-    {
-      "bill_id": "fukuroi-r8-november-16",
-      "level": "normal",
-      "summary": "「緊急防災工事計画の変更について」は、令和8年11月定例会の公式資料に議第105号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「緊急防災工事計画の変更について」は、令和8年11月定例会の公式資料に議第105号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
-    },
-    {
-      "bill_id": "fukuroi-r8-november-17",
-      "level": "normal",
-      "summary": "「袋井市改良住宅及び再開発住宅の指定管理者の指定について」は、令和8年11月定例会の公式資料に議第106号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市改良住宅及び再開発住宅の指定管理者の指定について」は、令和8年11月定例会の公式資料に議第106号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
-    },
-    {
-      "bill_id": "fukuroi-r8-november-18",
-      "level": "normal",
-      "summary": "「静岡地方税滞納整理機構規約の変更について」は、令和8年11月定例会の公式資料に議第107号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「静岡地方税滞納整理機構規約の変更について」は、令和8年11月定例会の公式資料に議第107号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
-    },
-    {
-      "bill_id": "fukuroi-r8-november-19",
-      "level": "normal",
-      "summary": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年11月定例会の公式資料に報第18号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年11月定例会の公式資料に報第18号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
-    },
-    {
-      "bill_id": "fukuroi-r8-november-20",
-      "level": "normal",
-      "summary": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年11月定例会の公式資料に報第19号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年11月定例会の公式資料に報第19号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+      "summary": "「下田市議会議員の定数を定める条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に発議第5号として掲載されています。結果は「原案可決（賛成6・反対4・欠席1）」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "body": "「下田市議会議員の定数を定める条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に発議第5号として掲載されています。結果は「原案可決（賛成6・反対4・欠席1）」です。公式資料（下田市公式ウェブサイト議会ページ・市議会だより）に基づきます。",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-june",
-      "member_name": "山田貴子",
-      "faction": "共創ふくろい",
+      "member_name": "浜岡孝",
+      "faction": "清新会",
       "topics": [
-        "SNSから子どもを守る取組について",
-        "性暴力から子どもを守る取組について",
-        "HPVワクチン「男性も接種可」の認知度と公費助成について",
-        "袋井の民俗芸能維持について"
+        "住民主体の互助的支え合い生活支援システムの構築について",
+        "下田まち遺産と、まちを愛する気持ちの醸成について",
+        "ごみ処理事業の取組検討状況について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/category/ipansitumon/159656.html",
       "sort_order": 1
     },
     {
       "session_id": "r8-june",
-      "member_name": "夏目幸彦",
-      "faction": "共創ふくろい",
+      "member_name": "沢登英信",
+      "faction": "日本共産党",
       "topics": [
-        "夜間オンライン診療導入について",
-        "市民の安全安心を守る樹木管理"
+        "静岡県立下田高校南伊豆分校の存続と充実を求めて",
+        "下田中学校給食無償化について",
+        "ふるさと納税について",
+        "市民の居場所づくりと旧下田保育所の活用について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/category/ipansitumon/159656.html",
       "sort_order": 2
     },
     {
       "session_id": "r8-june",
-      "member_name": "兼子靖基",
-      "faction": "緑風会",
+      "member_name": "天野美香",
+      "faction": "市政会",
       "topics": [
-        "市内観光資源の利活用と市民参加型の可能性について",
-        "放課後児童クラブにおける環境改善と子どもたちの豊かな放課後の居場所づくりについて"
+        "幼保小・中学校をつなぐグローバル英語教育について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/category/ipansitumon/159656.html",
       "sort_order": 3
     },
     {
       "session_id": "r8-june",
-      "member_name": "鈴木賢和",
-      "faction": "共創ふくろい",
+      "member_name": "楠山俊介",
+      "faction": "清新会",
       "topics": [
-        "中学生の通学時における熱中症対策について",
-        "若者の声から考える「袋井をもっと推せる街に」について"
+        "避難路・避難場所・避難所の防災対応について",
+        "防災道の駅の開設と内容について",
+        "小中学校の教育施設・教育内容の充実について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/category/ipansitumon/159656.html",
       "sort_order": 4
     },
     {
       "session_id": "r8-june",
-      "member_name": "鈴木功三",
-      "faction": "緑風会",
+      "member_name": "鈴木孝",
+      "faction": "公明",
       "topics": [
-        "アジャイル手法・OODAループ導入と行政文化改革について",
-        "指定ごみ袋不足を契機としたごみ減量の推進について"
+        "旧下田市役所庁舎跡地の利活用計画と官民連携手法の方向性について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/category/ipansitumon/159656.html",
       "sort_order": 5
     },
     {
       "session_id": "r8-june",
-      "member_name": "金子晃久",
-      "faction": "緑風会",
+      "member_name": "柏谷祐也",
+      "faction": "民希一進",
       "topics": [
-        "農業の持続可能性と荒廃農地対策について",
-        "電動バイクを活用した市内観光から地域産業振興策でまちづくりを"
+        "旧東本郷庁舎の安全対策について",
+        "サーフシティプロジェクトについて"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/category/ipansitumon/159656.html",
       "sort_order": 6
     },
     {
       "session_id": "r8-june",
-      "member_name": "村松孝師",
-      "faction": "共創ふくろい",
+      "member_name": "岡崎大五",
+      "faction": "市民のみかた",
       "topics": [
-        "（都）森町袋井インター通り線を活かした広域防災拠点型道の駅およびトラック中継輸送拠点整備について",
-        "今井地区の将来像と、（都）森町袋井インター通り線を活かした地域づくりについて",
-        "ラーケーション制度導入について"
+        "黒船祭とニューポート市との姉妹都市交流について",
+        "旧下田保育所の利活用について",
+        "公有地、公有施設内におけるキッチンカーの活用",
+        "下田市立小、中学校の給食費無償化について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/category/ipansitumon/159656.html",
       "sort_order": 7
     },
     {
-      "session_id": "r8-june",
-      "member_name": "安間亨",
-      "faction": "緑風会",
-      "topics": [
-        "都市インフラとしてのトイレの在り方について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "大場正昭",
-      "faction": "緑風会",
-      "topics": [
-        "市としての物価高騰対策について",
-        "人口減少社会における子ども・子育て支援政策について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "木下正",
-      "faction": "緑風会",
-      "topics": [
-        "部活動の地域展開と礼儀教育の具体的運用について",
-        "一生涯を通じて「健幸（ウェルビーイング）」を実感できる袋井市の構築について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "髙橋美博",
-      "faction": null,
-      "topics": [
-        "ホルムズ湾閉鎖による地域経済への影響の実態把握と袋井市の支援策（通告表記ママ）",
-        "市職員の早期退職、病気等による休職の実態と対応",
-        "市内小中学校における教職員不足の実態とその対応",
-        "みつかわ夢の丘公園の排水路崩落の要因と改修工事の早期実施",
-        "ため池改修工事の遅れの要因と浚渫実施の必要性についての認識"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "森岡弘記",
-      "faction": "共創ふくろい",
-      "topics": [
-        "「うみてらすDORI」を核とした海のにぎわい創出と官民共創について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
-      "sort_order": 12
-    },
-    {
       "session_id": "r8-september",
-      "member_name": "森岡弘記",
-      "faction": "共創ふくろい",
+      "member_name": "沢登英信",
+      "faction": "日本共産党",
       "topics": [
-        "人口減少時代における袋井市独自の地域経営について―AIと「時間政策」で目指す「心豊かに今を生きる袋井」―"
+        "下田市一般廃棄物基本計画について",
+        "静岡県立下田高校南伊豆分校の存続について",
+        "下田市海水浴場の実態について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-september",
-      "member_name": "八木伸太郎",
-      "faction": "市民クラブ",
+      "member_name": "江田邦明",
+      "faction": "市政会",
       "topics": [
-        "ひきこもり支援施策について",
-        "多文化共生施策について",
-        "認知症施策について"
+        "令和4年度取得の旧下田グランドホテルについて",
+        "新庁舎開庁とDX化の推進について",
+        "職員数の適正化とカムバック制度"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-september",
-      "member_name": "夏目幸彦",
-      "faction": "共創ふくろい",
+      "member_name": "土屋仁",
+      "faction": "清新会",
       "topics": [
-        "大規模地震に備える防災・減災対策",
-        "自助の防犯対策強化支援"
+        "災害対策について",
+        "下田市公共経営改革実行計画の推進について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-september",
-      "member_name": "鈴木功三",
-      "faction": "緑風会",
+      "member_name": "柏谷祐也",
+      "faction": "民希一進",
       "topics": [
-        "高齢者が住み慣れた地域で暮らし続けるための支援について",
-        "地域内経済循環を生み出す公共調達について"
+        "行政手続き等の現状と課題について",
+        "下田市民文化会館の利活用について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-september",
-      "member_name": "村松孝師",
-      "faction": "共創ふくろい",
+      "member_name": "鈴木孝",
+      "faction": "公明",
       "topics": [
-        "東京都の小学校火災を踏まえた学校施設の防火・避難体制の強化について"
+        "災害備蓄品の充実と学校トイレへの生理用品の常備について",
+        "こども・若者の意見を市政に反映する取組について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-september",
-      "member_name": "金子晃久",
-      "faction": "緑風会",
+      "member_name": "岡崎大五",
+      "faction": "市民のみかた",
       "topics": [
-        "「デジタル地域通貨」の可能性について"
+        "いかに下田市民の所得を向上させるか？",
+        "下田市各種基金の状況について",
+        "静岡県のポートパーク計画と下田市の役割について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
+      "source_url": "https://www.city.shimoda.shizuoka.jp/file/%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E3%80%80%E7%AC%AC100%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B412%E6%9C%884%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
       "sort_order": 6
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "安間亨",
-      "faction": "緑風会",
-      "topics": [
-        "子どもの行き渋り・不登校に伴う保護者の就労環境について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "兼子靖基",
-      "faction": "緑風会",
-      "topics": [
-        "日本一の防災先進都市に向けて"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "太田裕介",
-      "faction": "共創ふくろい",
-      "topics": [
-        "「クラウンメロンのまち袋井」を守り育てるシティプロモーション",
-        "ながら運転を許さない地域社会づくり"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "鈴木賢和",
-      "faction": "共創ふくろい",
-      "topics": [
-        "司法書士等による証明書の郵送請求における手続きの負担軽減について",
-        "災害時における応援職員の受け入れ体制について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "髙橋美博",
-      "faction": null,
-      "topics": [
-        "リニア中央新幹線建設をめぐる問題点について",
-        "「いのちのとりで裁判」結審後の袋井市の対応について",
-        "市民の熱中症予防対策について",
-        "市の小中学校統廃合の検討について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "大場正昭",
-      "faction": "緑風会",
-      "topics": [
-        "袋井市総合計画（地域編）について",
-        "人口減少社会におけるコミュニティセンターの役割について",
-        "関係人口と今後のまちづくりについて"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "木下正",
-      "faction": "緑風会",
-      "topics": [
-        "放課後児童クラブにおける安全確保、支援員の確保・離職防止、保護者との共通理解形成について",
-        "75歳以上の健康づくりと人間ドック助成の充実について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-november",
-      "member_name": "木下正",
-      "faction": "緑風会",
-      "topics": [
-        "子ども・若者の健やかな成長を願って",
-        "中学校部活動の地域展開について",
-        "健康・福祉施策の充実と持続可能な体制づくりについて",
-        "やさしく快適に暮らせるまち、持続可能で安全なまちを目指して",
-        "ゼロカーボンシティの推進と「水上太陽光発電」の導入の可能性について",
-        "しず旅コインを活用した広域観光連携とブランド戦略の効果について",
-        "災害に強いまちを目指して"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/daihyousitumontuukokunaiyou2611.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-november",
-      "member_name": "立石泰広",
-      "faction": "市民クラブ",
-      "topics": [
-        "自主防災隊活動の活性化",
-        "業務品質の向上（ミス撲滅）"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/daihyousitumontuukokunaiyou2611.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-november",
-      "member_name": "夏目幸彦",
-      "faction": "共創ふくろい",
-      "topics": [
-        "市政全般・財政健全化について",
-        "政策1「こども家庭」分野について",
-        "政策2「教育」分野について",
-        "政策3「健康・福祉」分野について",
-        "政策4「都市・環境」分野について",
-        "政策5「建設保全」分野について",
-        "政策6「産業経済」分野について",
-        "政策7「文化・観光・スポーツ」分野について",
-        "政策8「市民生活」分野について",
-        "政策9「危機管理」分野について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/daihyousitumontuukokunaiyou2611.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-november",
-      "member_name": "髙橋美博",
-      "faction": null,
-      "topics": [
-        "不正アクセス等による情報漏洩への市の対応について",
-        "交通安全対策について",
-        "豪雨等での車両の浸水事故防止対策について",
-        "現在農業が抱えている問題について",
-        "こども性暴力防止法施行への対応について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumontuukokunaiyou2611.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-november",
-      "member_name": "山田貴子",
-      "faction": "共創ふくろい",
-      "topics": [
-        "袋井市の敬老事業の現状と今後の見直しについて",
-        "児童虐待の未然防止と、子ども・家庭を支える体制について",
-        "不登校児童生徒にも学校検診を受けられる仕組みづくりを"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumontuukokunaiyou2611.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-november",
-      "member_name": "兼子靖基",
-      "faction": "緑風会",
-      "topics": [
-        "市民生活と重要インフラを守る自治体サイバーセキュリティ体制の強化と個人情報の保護について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumontuukokunaiyou2611.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-november",
-      "member_name": "村松和幸",
-      "faction": "緑風会",
-      "topics": [
-        "アンコンシャス・バイアスの解消に向けた取組について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumontuukokunaiyou2611.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-november",
-      "member_name": "大場正昭",
-      "faction": "緑風会",
-      "topics": [
-        "快適な職場環境の構築と職員のモチベーションアップについて",
-        "これまでの他自治体との「交流」や、幅広い市民との「つながり」を活かしたまちづくりについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumontuukokunaiyou2611.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-november",
-      "member_name": "鈴木功三",
-      "faction": "緑風会",
-      "topics": [
-        "農業用水の維持管理について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumontuukokunaiyou2611.pdf",
-      "sort_order": 9
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "村松孝師",
+      "name": "柏谷祐也",
       "role": null,
-      "faction": "共創ふくろい",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
+      "faction": "民希一進",
+      "source_url": "http://www.city.shimoda.shizuoka.jp/file/議員名簿r08.06.10現在 .pdf"
     },
     {
       "seat_number": 2,
-      "name": "森岡弘記",
+      "name": "大西將由",
       "role": null,
-      "faction": "共創ふくろい",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
+      "faction": "清新会",
+      "source_url": "http://www.city.shimoda.shizuoka.jp/file/議員名簿r08.06.10現在 .pdf"
     },
     {
       "seat_number": 3,
-      "name": "夏目幸彦",
+      "name": "浜岡孝",
       "role": null,
-      "faction": "共創ふくろい",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
+      "faction": "清新会",
+      "source_url": "http://www.city.shimoda.shizuoka.jp/file/議員名簿r08.06.10現在 .pdf"
     },
     {
       "seat_number": 4,
-      "name": "兼子靖基",
+      "name": "土屋仁",
       "role": null,
-      "faction": "緑風会",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
-    },
-    {
-      "seat_number": 5,
-      "name": "鈴木功三",
-      "role": null,
-      "faction": "緑風会",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
+      "faction": "清新会",
+      "source_url": "http://www.city.shimoda.shizuoka.jp/file/議員名簿r08.06.10現在 .pdf"
     },
     {
       "seat_number": 6,
-      "name": "金子晃久",
+      "name": "天野美香",
       "role": null,
-      "faction": "緑風会",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
+      "faction": "市政会",
+      "source_url": "http://www.city.shimoda.shizuoka.jp/file/議員名簿r08.06.10現在 .pdf"
     },
     {
       "seat_number": 7,
-      "name": "安間亨",
+      "name": "岡崎大五",
       "role": null,
-      "faction": "緑風会",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
+      "faction": "市民のみかた",
+      "source_url": "http://www.city.shimoda.shizuoka.jp/file/議員名簿r08.06.10現在 .pdf"
     },
     {
       "seat_number": 8,
-      "name": "太田裕介",
+      "name": "楠山俊介",
       "role": null,
-      "faction": "共創ふくろい",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
+      "faction": "清新会",
+      "source_url": "http://www.city.shimoda.shizuoka.jp/file/議員名簿r08.06.10現在 .pdf"
     },
     {
       "seat_number": 9,
-      "name": "鈴木賢和",
-      "role": null,
-      "faction": "共創ふくろい",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
+      "name": "中村敦",
+      "role": "議長",
+      "faction": "清新会",
+      "source_url": "http://www.city.shimoda.shizuoka.jp/file/議員名簿r08.06.10現在 .pdf"
     },
     {
       "seat_number": 10,
-      "name": "村井勝彦",
-      "role": null,
-      "faction": "共創ふくろい",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
+      "name": "渡邉照志",
+      "role": "副議長",
+      "faction": "清新会",
+      "source_url": "http://www.city.shimoda.shizuoka.jp/file/議員名簿r08.06.10現在 .pdf"
     },
     {
       "seat_number": 11,
-      "name": "佐野武次",
-      "role": "議長",
-      "faction": "共創ふくろい",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
+      "name": "鈴木孝",
+      "role": null,
+      "faction": "公明",
+      "source_url": "http://www.city.shimoda.shizuoka.jp/file/議員名簿r08.06.10現在 .pdf"
     },
     {
       "seat_number": 12,
-      "name": "髙木清隆",
+      "name": "沢登英信",
       "role": null,
-      "faction": "共創ふくろい",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
+      "faction": "日本共産党",
+      "source_url": "http://www.city.shimoda.shizuoka.jp/file/議員名簿r08.06.10現在 .pdf"
     },
     {
       "seat_number": 13,
-      "name": "八木伸太郎",
+      "name": "江田邦明",
       "role": null,
-      "faction": "市民クラブ",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
-    },
-    {
-      "seat_number": 14,
-      "name": "立石泰広",
-      "role": null,
-      "faction": "市民クラブ",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
-    },
-    {
-      "seat_number": 15,
-      "name": "村松和幸",
-      "role": null,
-      "faction": "緑風会",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
-    },
-    {
-      "seat_number": 16,
-      "name": "木下正",
-      "role": null,
-      "faction": "緑風会",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
-    },
-    {
-      "seat_number": 17,
-      "name": "近藤正美",
-      "role": "副議長",
-      "faction": "緑風会",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
-    },
-    {
-      "seat_number": 18,
-      "name": "大場正昭",
-      "role": null,
-      "faction": "緑風会",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
-    },
-    {
-      "seat_number": 19,
-      "name": "山田貴子",
-      "role": null,
-      "faction": "共創ふくろい",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
-    },
-    {
-      "seat_number": 20,
-      "name": "髙橋美博",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
+      "faction": "市政会",
+      "source_url": "http://www.city.shimoda.shizuoka.jp/file/議員名簿r08.06.10現在 .pdf"
     }
   ]
 }
