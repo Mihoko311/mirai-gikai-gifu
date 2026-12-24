@@ -1,1461 +1,2153 @@
 {
- "sessions": [
-  {
-   "id": "r8-june",
-   "name": "令和8年第2回（6月）定例会",
-   "kind": "定例会",
-   "starts_on": "2026-06-02",
-   "ends_on": "2026-06-19",
-   "status": "held",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf",
-   "sort_order": 1,
-   "summary": "諮問2件・報告1件・承認2件・議案4件・議員派遣の件1件の計10件を収録。一般質問は8人。議案第31号（三ツ星学園第1体育館空調及び受変電設備設置工事の工事請負契約）は起立多数で可決され、石関華議員が災害時利用の観点からガスヒートポンプ方式を主張して反対討論、中原緑議員が賛成討論を行いました。その他は異議なし又は全員起立でした。請願・陳情は議事日程にありません。"
-  },
-  {
-   "id": "r8-september",
-   "name": "令和8年第3回（9月）定例会",
-   "kind": "定例会",
-   "starts_on": "2026-09-02",
-   "ends_on": "2026-09-29",
-   "status": "held",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/20260929.pdf",
-   "sort_order": 2,
-   "summary": "同意2件・諮問1件・議案3件・認定7件の計13件を収録し、公式議決一覧で全件の結果を確認しました（同意・適任・原案可決・認定）。一般質問は9月29日に5人。会議録の最新掲載はこの9月定例会です。答弁要旨は未転記のため通告のみ収録しています。"
-  },
-  {
-   "id": "r8-december",
-   "name": "令和8年第4回（12月）定例会",
-   "kind": "定例会",
-   "starts_on": "2026-12-01",
-   "ends_on": "2026-12-18",
-   "status": "held",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "sort_order": 3,
-   "summary": "承認1件・同意11件（農業委員会委員の任命）・議案24件の計36件を収録し、公式議決一覧で全件承認・同意・原案可決を確認しました。一般質問は12月17・18日に8人。答弁要旨は未転記のため通告のみ収録しています。"
-  },
-  {
-   "id": "r9-march",
-   "name": "令和9年第1回（3月）定例会",
-   "kind": "定例会",
-   "starts_on": null,
-   "ends_on": null,
-   "status": "scheduled",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/",
-   "sort_order": 4,
-   "summary": "開催予定。日程・議案・一般質問は公式資料で未公表のため、資料は入れていません。"
-  }
- ],
- "bills": [
-  {
-   "id": "kawanehon-r8-june-01",
-   "session_id": "r8-june",
-   "number_label": "諮問第1号",
-   "kind": "諮問",
-   "title": "人権擁護委員候補者の推薦について",
-   "result": "適任",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "kawanehon-r8-june-02",
-   "session_id": "r8-june",
-   "number_label": "諮問第2号",
-   "kind": "諮問",
-   "title": "人権擁護委員候補者の推薦について",
-   "result": "適任",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "kawanehon-r8-june-03",
-   "session_id": "r8-june",
-   "number_label": "報告第1号",
-   "kind": "報告",
-   "title": "繰越明許費繰越計算書について（令和7年度川根本町一般会計予算）",
-   "result": "報告終了",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "kawanehon-r8-june-04",
-   "session_id": "r8-june",
-   "number_label": "承認第2号",
-   "kind": "承認",
-   "title": "専決処分した事件の承認について（川根本町国民健康保険税条例の一部を改正する条例について）",
-   "result": "承認",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "kawanehon-r8-june-05",
-   "session_id": "r8-june",
-   "number_label": "承認第3号",
-   "kind": "承認",
-   "title": "専決処分した事件の承認について（川根本町税条例の一部を改正する条例について）",
-   "result": "承認",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "kawanehon-r8-june-06",
-   "session_id": "r8-june",
-   "number_label": "議案第29号",
-   "kind": "議案",
-   "title": "川根本町消防団員等公務災害補償条例の一部を改正する条例について",
-   "result": "可決",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "kawanehon-r8-june-07",
-   "session_id": "r8-june",
-   "number_label": "議案第30号",
-   "kind": "議案",
-   "title": "工事請負契約の締結について（農山漁村地域整備交付金事業農道八中線改良工事）",
-   "result": "可決",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "kawanehon-r8-june-08",
-   "session_id": "r8-june",
-   "number_label": "議案第31号",
-   "kind": "議案",
-   "title": "工事請負契約の締結について（町単独事業川根本町立三ツ星学園第１体育館空調及び受変電設備設置工事）",
-   "result": "可決",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "kawanehon-r8-june-09",
-   "session_id": "r8-june",
-   "number_label": "議案第32号",
-   "kind": "議案",
-   "title": "令和８年度川根本町一般会計補正予算（第１号）",
-   "result": "可決",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "kawanehon-r8-june-10",
-   "session_id": "r8-june",
-   "number_label": "議員派遣の件",
-   "kind": "その他",
-   "title": "議員派遣の件",
-   "result": "決定",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "kawanehon-r8-september-01",
-   "session_id": "r8-september",
-   "number_label": "同意第1号",
-   "kind": "同意",
-   "title": "固定資産評価審査委員会委員の選任について",
-   "result": "同意",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/20260929.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "kawanehon-r8-september-02",
-   "session_id": "r8-september",
-   "number_label": "同意第2号",
-   "kind": "同意",
-   "title": "教育委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/20260929.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "kawanehon-r8-september-03",
-   "session_id": "r8-september",
-   "number_label": "諮問第3号",
-   "kind": "諮問",
-   "title": "人権擁護委員候補者の推薦について",
-   "result": "適任",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/20260929.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "kawanehon-r8-september-04",
-   "session_id": "r8-september",
-   "number_label": "議案第33号",
-   "kind": "議案",
-   "title": "工事請負契約の締結について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/20260929.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "kawanehon-r8-september-05",
-   "session_id": "r8-september",
-   "number_label": "議案第34号",
-   "kind": "議案",
-   "title": "令和８年度川根本町一般会計補正予算（第２号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/20260929.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "kawanehon-r8-september-06",
-   "session_id": "r8-september",
-   "number_label": "議案第35号",
-   "kind": "議案",
-   "title": "令和８年度川根本町介護保険事業特別会計補正予算（第１号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/20260929.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "kawanehon-r8-september-07",
-   "session_id": "r8-september",
-   "number_label": "認定第1号",
-   "kind": "認定",
-   "title": "令和７年度川根本町一般会計歳入歳出決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/20260929.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "kawanehon-r8-september-08",
-   "session_id": "r8-september",
-   "number_label": "認定第2号",
-   "kind": "認定",
-   "title": "令和７年度川根本町国民健康保険事業特別会計歳入歳出決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/20260929.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "kawanehon-r8-september-09",
-   "session_id": "r8-september",
-   "number_label": "認定第3号",
-   "kind": "認定",
-   "title": "令和７年度川根本町後期高齢者医療事業特別会計歳入歳出決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/20260929.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "kawanehon-r8-september-10",
-   "session_id": "r8-september",
-   "number_label": "認定第4号",
-   "kind": "認定",
-   "title": "令和７年度川根本町介護保険事業特別会計歳入歳出決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/20260929.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "kawanehon-r8-september-11",
-   "session_id": "r8-september",
-   "number_label": "認定第5号",
-   "kind": "認定",
-   "title": "令和７年度川根本町訪問看護事業特別会計歳入歳出決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/20260929.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "kawanehon-r8-september-12",
-   "session_id": "r8-september",
-   "number_label": "認定第6号",
-   "kind": "認定",
-   "title": "令和７年度川根本町いやしの里診療所事業特別会計歳入歳出決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/20260929.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "kawanehon-r8-september-13",
-   "session_id": "r8-september",
-   "number_label": "認定第7号",
-   "kind": "認定",
-   "title": "令和７年度川根本町簡易水道事業会計決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/20260929.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "kawanehon-r8-december-01",
-   "session_id": "r8-december",
-   "number_label": "承認第4号",
-   "kind": "承認",
-   "title": "専決処分した事件の承認について（川根本町国民健康保険税条例の一部を改正する条例について）",
-   "result": "承認",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "kawanehon-r8-december-02",
-   "session_id": "r8-december",
-   "number_label": "同意第3号",
-   "kind": "同意",
-   "title": "川根本町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "kawanehon-r8-december-03",
-   "session_id": "r8-december",
-   "number_label": "同意第4号",
-   "kind": "同意",
-   "title": "川根本町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "kawanehon-r8-december-04",
-   "session_id": "r8-december",
-   "number_label": "同意第5号",
-   "kind": "同意",
-   "title": "川根本町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "kawanehon-r8-december-05",
-   "session_id": "r8-december",
-   "number_label": "同意第6号",
-   "kind": "同意",
-   "title": "川根本町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "kawanehon-r8-december-06",
-   "session_id": "r8-december",
-   "number_label": "同意第7号",
-   "kind": "同意",
-   "title": "川根本町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "kawanehon-r8-december-07",
-   "session_id": "r8-december",
-   "number_label": "同意第8号",
-   "kind": "同意",
-   "title": "川根本町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "kawanehon-r8-december-08",
-   "session_id": "r8-december",
-   "number_label": "同意第9号",
-   "kind": "同意",
-   "title": "川根本町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "kawanehon-r8-december-09",
-   "session_id": "r8-december",
-   "number_label": "同意第10号",
-   "kind": "同意",
-   "title": "川根本町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "kawanehon-r8-december-10",
-   "session_id": "r8-december",
-   "number_label": "同意第11号",
-   "kind": "同意",
-   "title": "川根本町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "kawanehon-r8-december-11",
-   "session_id": "r8-december",
-   "number_label": "同意第12号",
-   "kind": "同意",
-   "title": "川根本町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "kawanehon-r8-december-12",
-   "session_id": "r8-december",
-   "number_label": "同意第13号",
-   "kind": "同意",
-   "title": "川根本町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "kawanehon-r8-december-13",
-   "session_id": "r8-december",
-   "number_label": "議案第36号",
-   "kind": "議案",
-   "title": "川根本町債権管理条例の制定について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "kawanehon-r8-december-14",
-   "session_id": "r8-december",
-   "number_label": "議案第37号",
-   "kind": "議案",
-   "title": "川根本町税条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "kawanehon-r8-december-15",
-   "session_id": "r8-december",
-   "number_label": "議案第38号",
-   "kind": "議案",
-   "title": "川根本町普通河川条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "kawanehon-r8-december-16",
-   "session_id": "r8-december",
-   "number_label": "議案第39号",
-   "kind": "議案",
-   "title": "川根本町流水占用料等徴収条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "kawanehon-r8-december-17",
-   "session_id": "r8-december",
-   "number_label": "議案第40号",
-   "kind": "議案",
-   "title": "川根本町簡易水道事業給水条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "kawanehon-r8-december-18",
-   "session_id": "r8-december",
-   "number_label": "議案第41号",
-   "kind": "議案",
-   "title": "川根本町キャンプ場条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "kawanehon-r8-december-19",
-   "session_id": "r8-december",
-   "number_label": "議案第42号",
-   "kind": "議案",
-   "title": "川根本町奥大井もりのくに条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "kawanehon-r8-december-20",
-   "session_id": "r8-december",
-   "number_label": "議案第43号",
-   "kind": "議案",
-   "title": "川根本町接岨峡温泉休憩施設条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "kawanehon-r8-december-21",
-   "session_id": "r8-december",
-   "number_label": "議案第44号",
-   "kind": "議案",
-   "title": "川根本町寸又峡温泉野天風呂施設条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "kawanehon-r8-december-22",
-   "session_id": "r8-december",
-   "number_label": "議案第45号",
-   "kind": "議案",
-   "title": "川根本町森林交流宿泊施設条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "kawanehon-r8-december-23",
-   "session_id": "r8-december",
-   "number_label": "議案第46号",
-   "kind": "議案",
-   "title": "公の施設の指定管理者の指定について（くのわき親水公園キャンプ場）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "kawanehon-r8-december-24",
-   "session_id": "r8-december",
-   "number_label": "議案第47号",
-   "kind": "議案",
-   "title": "公の施設の指定管理者の指定について（三ツ星オートキャンプ場）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
-  },
-  {
-   "id": "kawanehon-r8-december-25",
-   "session_id": "r8-december",
-   "number_label": "議案第48号",
-   "kind": "議案",
-   "title": "公の施設の指定管理者の指定について（不動の滝自然広場オートキャンプ場）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 25
-  },
-  {
-   "id": "kawanehon-r8-december-26",
-   "session_id": "r8-december",
-   "number_label": "議案第49号",
-   "kind": "議案",
-   "title": "公の施設の指定管理者の指定について（アプトいちしろキャンプ場）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 26
-  },
-  {
-   "id": "kawanehon-r8-december-27",
-   "session_id": "r8-december",
-   "number_label": "議案第50号",
-   "kind": "議案",
-   "title": "公の施設の指定管理者の指定について（池ノ谷キャンプ場）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 27
-  },
-  {
-   "id": "kawanehon-r8-december-28",
-   "session_id": "r8-december",
-   "number_label": "議案第51号",
-   "kind": "議案",
-   "title": "公の施設の指定管理者の指定について（八木キャンプ場）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 28
-  },
-  {
-   "id": "kawanehon-r8-december-29",
-   "session_id": "r8-december",
-   "number_label": "議案第52号",
-   "kind": "議案",
-   "title": "公の施設の指定管理者の指定について（森林交流宿泊施設）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 29
-  },
-  {
-   "id": "kawanehon-r8-december-30",
-   "session_id": "r8-december",
-   "number_label": "議案第53号",
-   "kind": "議案",
-   "title": "財産処分について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 30
-  },
-  {
-   "id": "kawanehon-r8-december-31",
-   "session_id": "r8-december",
-   "number_label": "議案第54号",
-   "kind": "議案",
-   "title": "静岡地方税滞納整理機構規約の変更について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 31
-  },
-  {
-   "id": "kawanehon-r8-december-32",
-   "session_id": "r8-december",
-   "number_label": "議案第55号",
-   "kind": "議案",
-   "title": "令和８年度川根本町一般会計補正予算（第３号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 32
-  },
-  {
-   "id": "kawanehon-r8-december-33",
-   "session_id": "r8-december",
-   "number_label": "議案第56号",
-   "kind": "議案",
-   "title": "令和８年度川根本町国民健康保険事業特別会計補正予算（第１号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 33
-  },
-  {
-   "id": "kawanehon-r8-december-34",
-   "session_id": "r8-december",
-   "number_label": "議案第57号",
-   "kind": "議案",
-   "title": "令和８年度川根本町介護保険事業特別会計補正予算（第２号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 34
-  },
-  {
-   "id": "kawanehon-r8-december-35",
-   "session_id": "r8-december",
-   "number_label": "議案第58号",
-   "kind": "議案",
-   "title": "令和８年度川根本町いやしの里診療所事業特別会計補正予算（第１号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 35
-  },
-  {
-   "id": "kawanehon-r8-december-36",
-   "session_id": "r8-december",
-   "number_label": "議案第59号",
-   "kind": "議案",
-   "title": "令和８年度川根本町簡易水道事業会計補正予算（第１号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf",
-   "source_is_pdf": true,
-   "sort_order": 36
-  }
- ],
- "bill_contents": [
-  {
-   "bill_id": "kawanehon-r8-june-01",
-   "level": "normal",
-   "summary": "「人権擁護委員候補者の推薦について」は、令和8年第2回（6月）定例会の公式資料に諮問第1号として掲載されています。結果は「適任」です。異議なし。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「人権擁護委員候補者の推薦について」は、令和8年第2回（6月）定例会の公式資料に諮問第1号として掲載されています。結果は「適任」です。異議なし。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-june-02",
-   "level": "normal",
-   "summary": "「人権擁護委員候補者の推薦について」は、令和8年第2回（6月）定例会の公式資料に諮問第2号として掲載されています。結果は「適任」です。異議なし。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「人権擁護委員候補者の推薦について」は、令和8年第2回（6月）定例会の公式資料に諮問第2号として掲載されています。結果は「適任」です。異議なし。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-june-03",
-   "level": "normal",
-   "summary": "「繰越明許費繰越計算書について（令和7年度川根本町一般会計予算）」は、令和8年第2回（6月）定例会の公式資料に報告第1号として掲載されています。結果は「報告終了」です。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「繰越明許費繰越計算書について（令和7年度川根本町一般会計予算）」は、令和8年第2回（6月）定例会の公式資料に報告第1号として掲載されています。結果は「報告終了」です。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-june-04",
-   "level": "normal",
-   "summary": "「専決処分した事件の承認について（川根本町国民健康保険税条例の一部を改正する条例について）」は、令和8年第2回（6月）定例会の公式資料に承認第2号として掲載されています。結果は「承認」です。全員起立。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「専決処分した事件の承認について（川根本町国民健康保険税条例の一部を改正する条例について）」は、令和8年第2回（6月）定例会の公式資料に承認第2号として掲載されています。結果は「承認」です。全員起立。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-june-05",
-   "level": "normal",
-   "summary": "「専決処分した事件の承認について（川根本町税条例の一部を改正する条例について）」は、令和8年第2回（6月）定例会の公式資料に承認第3号として掲載されています。結果は「承認」です。全員起立。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「専決処分した事件の承認について（川根本町税条例の一部を改正する条例について）」は、令和8年第2回（6月）定例会の公式資料に承認第3号として掲載されています。結果は「承認」です。全員起立。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-june-06",
-   "level": "normal",
-   "summary": "「川根本町消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第2回（6月）定例会の公式資料に議案第29号として掲載されています。結果は「可決」です。全員起立。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「川根本町消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第2回（6月）定例会の公式資料に議案第29号として掲載されています。結果は「可決」です。全員起立。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-june-07",
-   "level": "normal",
-   "summary": "「工事請負契約の締結について（農山漁村地域整備交付金事業農道八中線改良工事）」は、令和8年第2回（6月）定例会の公式資料に議案第30号として掲載されています。結果は「可決」です。全員起立。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「工事請負契約の締結について（農山漁村地域整備交付金事業農道八中線改良工事）」は、令和8年第2回（6月）定例会の公式資料に議案第30号として掲載されています。結果は「可決」です。全員起立。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-june-08",
-   "level": "normal",
-   "summary": "「工事請負契約の締結について（町単独事業川根本町立三ツ星学園第１体育館空調及び受変電設備設置工事）」は、令和8年第2回（6月）定例会の公式資料に議案第31号として掲載されています。結果は「可決」です。起立多数。石関華議員が反対討論（災害避難所利用を考えガスヒートポンプ方式を主張）、中原緑議員が賛成討論。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「工事請負契約の締結について（町単独事業川根本町立三ツ星学園第１体育館空調及び受変電設備設置工事）」は、令和8年第2回（6月）定例会の公式資料に議案第31号として掲載されています。結果は「可決」です。起立多数。石関華議員が反対討論（災害避難所利用を考えガスヒートポンプ方式を主張）、中原緑議員が賛成討論。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-june-09",
-   "level": "normal",
-   "summary": "「令和８年度川根本町一般会計補正予算（第１号）」は、令和8年第2回（6月）定例会の公式資料に議案第32号として掲載されています。結果は「可決」です。全員起立。中原緑議員が音戯の郷の鑑定料について質疑。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「令和８年度川根本町一般会計補正予算（第１号）」は、令和8年第2回（6月）定例会の公式資料に議案第32号として掲載されています。結果は「可決」です。全員起立。中原緑議員が音戯の郷の鑑定料について質疑。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-june-10",
-   "level": "normal",
-   "summary": "「議員派遣の件」は、令和8年第2回（6月）定例会の公式資料に議員派遣の件として掲載されています。結果は「決定」です。配付のとおり決定、異議なし。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「議員派遣の件」は、令和8年第2回（6月）定例会の公式資料に議員派遣の件として掲載されています。結果は「決定」です。配付のとおり決定、異議なし。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-september-01",
-   "level": "normal",
-   "summary": "「固定資産評価審査委員会委員の選任について」は、令和8年第3回（9月）定例会の公式資料に同意第1号として掲載されています。結果は「同意」です。令和8年9月11日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「固定資産評価審査委員会委員の選任について」は、令和8年第3回（9月）定例会の公式資料に同意第1号として掲載されています。結果は「同意」です。令和8年9月11日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/20260929.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-september-02",
-   "level": "normal",
-   "summary": "「教育委員会委員の任命について」は、令和8年第3回（9月）定例会の公式資料に同意第2号として掲載されています。結果は「同意」です。令和8年9月11日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「教育委員会委員の任命について」は、令和8年第3回（9月）定例会の公式資料に同意第2号として掲載されています。結果は「同意」です。令和8年9月11日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/20260929.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-september-03",
-   "level": "normal",
-   "summary": "「人権擁護委員候補者の推薦について」は、令和8年第3回（9月）定例会の公式資料に諮問第3号として掲載されています。結果は「適任」です。令和8年9月11日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「人権擁護委員候補者の推薦について」は、令和8年第3回（9月）定例会の公式資料に諮問第3号として掲載されています。結果は「適任」です。令和8年9月11日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/20260929.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-september-04",
-   "level": "normal",
-   "summary": "「工事請負契約の締結について」は、令和8年第3回（9月）定例会の公式資料に議案第33号として掲載されています。結果は「原案可決」です。令和8年度町単独事業町道坂京線改良工事。令和8年9月11日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「工事請負契約の締結について」は、令和8年第3回（9月）定例会の公式資料に議案第33号として掲載されています。結果は「原案可決」です。令和8年度町単独事業町道坂京線改良工事。令和8年9月11日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/20260929.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-september-05",
-   "level": "normal",
-   "summary": "「令和８年度川根本町一般会計補正予算（第２号）」は、令和8年第3回（9月）定例会の公式資料に議案第34号として掲載されています。結果は「原案可決」です。令和8年9月11日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「令和８年度川根本町一般会計補正予算（第２号）」は、令和8年第3回（9月）定例会の公式資料に議案第34号として掲載されています。結果は「原案可決」です。令和8年9月11日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/20260929.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-september-06",
-   "level": "normal",
-   "summary": "「令和８年度川根本町介護保険事業特別会計補正予算（第１号）」は、令和8年第3回（9月）定例会の公式資料に議案第35号として掲載されています。結果は「原案可決」です。令和8年9月11日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「令和８年度川根本町介護保険事業特別会計補正予算（第１号）」は、令和8年第3回（9月）定例会の公式資料に議案第35号として掲載されています。結果は「原案可決」です。令和8年9月11日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/20260929.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-september-07",
-   "level": "normal",
-   "summary": "「令和７年度川根本町一般会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式資料に認定第1号として掲載されています。結果は「認定」です。令和8年9月29日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「令和７年度川根本町一般会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式資料に認定第1号として掲載されています。結果は「認定」です。令和8年9月29日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/20260929.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-september-08",
-   "level": "normal",
-   "summary": "「令和７年度川根本町国民健康保険事業特別会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式資料に認定第2号として掲載されています。結果は「認定」です。令和8年9月29日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「令和７年度川根本町国民健康保険事業特別会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式資料に認定第2号として掲載されています。結果は「認定」です。令和8年9月29日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/20260929.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-september-09",
-   "level": "normal",
-   "summary": "「令和７年度川根本町後期高齢者医療事業特別会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式資料に認定第3号として掲載されています。結果は「認定」です。令和8年9月29日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「令和７年度川根本町後期高齢者医療事業特別会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式資料に認定第3号として掲載されています。結果は「認定」です。令和8年9月29日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/20260929.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-september-10",
-   "level": "normal",
-   "summary": "「令和７年度川根本町介護保険事業特別会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式資料に認定第4号として掲載されています。結果は「認定」です。令和8年9月29日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「令和７年度川根本町介護保険事業特別会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式資料に認定第4号として掲載されています。結果は「認定」です。令和8年9月29日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/20260929.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-september-11",
-   "level": "normal",
-   "summary": "「令和７年度川根本町訪問看護事業特別会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式資料に認定第5号として掲載されています。結果は「認定」です。令和8年9月29日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「令和７年度川根本町訪問看護事業特別会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式資料に認定第5号として掲載されています。結果は「認定」です。令和8年9月29日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/20260929.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-september-12",
-   "level": "normal",
-   "summary": "「令和７年度川根本町いやしの里診療所事業特別会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式資料に認定第6号として掲載されています。結果は「認定」です。令和8年9月29日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「令和７年度川根本町いやしの里診療所事業特別会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式資料に認定第6号として掲載されています。結果は「認定」です。令和8年9月29日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/20260929.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-september-13",
-   "level": "normal",
-   "summary": "「令和７年度川根本町簡易水道事業会計決算認定について」は、令和8年第3回（9月）定例会の公式資料に認定第7号として掲載されています。結果は「認定」です。令和8年9月29日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「令和７年度川根本町簡易水道事業会計決算認定について」は、令和8年第3回（9月）定例会の公式資料に認定第7号として掲載されています。結果は「認定」です。令和8年9月29日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/20260929.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-01",
-   "level": "normal",
-   "summary": "「専決処分した事件の承認について（川根本町国民健康保険税条例の一部を改正する条例について）」は、令和8年第4回（12月）定例会の公式資料に承認第4号として掲載されています。結果は「承認」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「専決処分した事件の承認について（川根本町国民健康保険税条例の一部を改正する条例について）」は、令和8年第4回（12月）定例会の公式資料に承認第4号として掲載されています。結果は「承認」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-02",
-   "level": "normal",
-   "summary": "「川根本町農業委員会委員の任命について」は、令和8年第4回（12月）定例会の公式資料に同意第3号として掲載されています。結果は「同意」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「川根本町農業委員会委員の任命について」は、令和8年第4回（12月）定例会の公式資料に同意第3号として掲載されています。結果は「同意」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-03",
-   "level": "normal",
-   "summary": "「川根本町農業委員会委員の任命について」は、令和8年第4回（12月）定例会の公式資料に同意第4号として掲載されています。結果は「同意」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「川根本町農業委員会委員の任命について」は、令和8年第4回（12月）定例会の公式資料に同意第4号として掲載されています。結果は「同意」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-04",
-   "level": "normal",
-   "summary": "「川根本町農業委員会委員の任命について」は、令和8年第4回（12月）定例会の公式資料に同意第5号として掲載されています。結果は「同意」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「川根本町農業委員会委員の任命について」は、令和8年第4回（12月）定例会の公式資料に同意第5号として掲載されています。結果は「同意」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-05",
-   "level": "normal",
-   "summary": "「川根本町農業委員会委員の任命について」は、令和8年第4回（12月）定例会の公式資料に同意第6号として掲載されています。結果は「同意」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「川根本町農業委員会委員の任命について」は、令和8年第4回（12月）定例会の公式資料に同意第6号として掲載されています。結果は「同意」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-06",
-   "level": "normal",
-   "summary": "「川根本町農業委員会委員の任命について」は、令和8年第4回（12月）定例会の公式資料に同意第7号として掲載されています。結果は「同意」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「川根本町農業委員会委員の任命について」は、令和8年第4回（12月）定例会の公式資料に同意第7号として掲載されています。結果は「同意」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-07",
-   "level": "normal",
-   "summary": "「川根本町農業委員会委員の任命について」は、令和8年第4回（12月）定例会の公式資料に同意第8号として掲載されています。結果は「同意」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「川根本町農業委員会委員の任命について」は、令和8年第4回（12月）定例会の公式資料に同意第8号として掲載されています。結果は「同意」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-08",
-   "level": "normal",
-   "summary": "「川根本町農業委員会委員の任命について」は、令和8年第4回（12月）定例会の公式資料に同意第9号として掲載されています。結果は「同意」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「川根本町農業委員会委員の任命について」は、令和8年第4回（12月）定例会の公式資料に同意第9号として掲載されています。結果は「同意」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-09",
-   "level": "normal",
-   "summary": "「川根本町農業委員会委員の任命について」は、令和8年第4回（12月）定例会の公式資料に同意第10号として掲載されています。結果は「同意」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「川根本町農業委員会委員の任命について」は、令和8年第4回（12月）定例会の公式資料に同意第10号として掲載されています。結果は「同意」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-10",
-   "level": "normal",
-   "summary": "「川根本町農業委員会委員の任命について」は、令和8年第4回（12月）定例会の公式資料に同意第11号として掲載されています。結果は「同意」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「川根本町農業委員会委員の任命について」は、令和8年第4回（12月）定例会の公式資料に同意第11号として掲載されています。結果は「同意」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-11",
-   "level": "normal",
-   "summary": "「川根本町農業委員会委員の任命について」は、令和8年第4回（12月）定例会の公式資料に同意第12号として掲載されています。結果は「同意」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「川根本町農業委員会委員の任命について」は、令和8年第4回（12月）定例会の公式資料に同意第12号として掲載されています。結果は「同意」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-12",
-   "level": "normal",
-   "summary": "「川根本町農業委員会委員の任命について」は、令和8年第4回（12月）定例会の公式資料に同意第13号として掲載されています。結果は「同意」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「川根本町農業委員会委員の任命について」は、令和8年第4回（12月）定例会の公式資料に同意第13号として掲載されています。結果は「同意」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-13",
-   "level": "normal",
-   "summary": "「川根本町債権管理条例の制定について」は、令和8年第4回（12月）定例会の公式資料に議案第36号として掲載されています。結果は「原案可決」です。令和8年12月18日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「川根本町債権管理条例の制定について」は、令和8年第4回（12月）定例会の公式資料に議案第36号として掲載されています。結果は「原案可決」です。令和8年12月18日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-14",
-   "level": "normal",
-   "summary": "「川根本町税条例の一部を改正する条例について」は、令和8年第4回（12月）定例会の公式資料に議案第37号として掲載されています。結果は「原案可決」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「川根本町税条例の一部を改正する条例について」は、令和8年第4回（12月）定例会の公式資料に議案第37号として掲載されています。結果は「原案可決」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-15",
-   "level": "normal",
-   "summary": "「川根本町普通河川条例の一部を改正する条例について」は、令和8年第4回（12月）定例会の公式資料に議案第38号として掲載されています。結果は「原案可決」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「川根本町普通河川条例の一部を改正する条例について」は、令和8年第4回（12月）定例会の公式資料に議案第38号として掲載されています。結果は「原案可決」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-16",
-   "level": "normal",
-   "summary": "「川根本町流水占用料等徴収条例の一部を改正する条例について」は、令和8年第4回（12月）定例会の公式資料に議案第39号として掲載されています。結果は「原案可決」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「川根本町流水占用料等徴収条例の一部を改正する条例について」は、令和8年第4回（12月）定例会の公式資料に議案第39号として掲載されています。結果は「原案可決」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-17",
-   "level": "normal",
-   "summary": "「川根本町簡易水道事業給水条例の一部を改正する条例について」は、令和8年第4回（12月）定例会の公式資料に議案第40号として掲載されています。結果は「原案可決」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「川根本町簡易水道事業給水条例の一部を改正する条例について」は、令和8年第4回（12月）定例会の公式資料に議案第40号として掲載されています。結果は「原案可決」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-18",
-   "level": "normal",
-   "summary": "「川根本町キャンプ場条例の一部を改正する条例について」は、令和8年第4回（12月）定例会の公式資料に議案第41号として掲載されています。結果は「原案可決」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「川根本町キャンプ場条例の一部を改正する条例について」は、令和8年第4回（12月）定例会の公式資料に議案第41号として掲載されています。結果は「原案可決」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-19",
-   "level": "normal",
-   "summary": "「川根本町奥大井もりのくに条例の一部を改正する条例について」は、令和8年第4回（12月）定例会の公式資料に議案第42号として掲載されています。結果は「原案可決」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「川根本町奥大井もりのくに条例の一部を改正する条例について」は、令和8年第4回（12月）定例会の公式資料に議案第42号として掲載されています。結果は「原案可決」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-20",
-   "level": "normal",
-   "summary": "「川根本町接岨峡温泉休憩施設条例の一部を改正する条例について」は、令和8年第4回（12月）定例会の公式資料に議案第43号として掲載されています。結果は「原案可決」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「川根本町接岨峡温泉休憩施設条例の一部を改正する条例について」は、令和8年第4回（12月）定例会の公式資料に議案第43号として掲載されています。結果は「原案可決」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-21",
-   "level": "normal",
-   "summary": "「川根本町寸又峡温泉野天風呂施設条例の一部を改正する条例について」は、令和8年第4回（12月）定例会の公式資料に議案第44号として掲載されています。結果は「原案可決」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「川根本町寸又峡温泉野天風呂施設条例の一部を改正する条例について」は、令和8年第4回（12月）定例会の公式資料に議案第44号として掲載されています。結果は「原案可決」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-22",
-   "level": "normal",
-   "summary": "「川根本町森林交流宿泊施設条例の一部を改正する条例について」は、令和8年第4回（12月）定例会の公式資料に議案第45号として掲載されています。結果は「原案可決」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「川根本町森林交流宿泊施設条例の一部を改正する条例について」は、令和8年第4回（12月）定例会の公式資料に議案第45号として掲載されています。結果は「原案可決」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-23",
-   "level": "normal",
-   "summary": "「公の施設の指定管理者の指定について（くのわき親水公園キャンプ場）」は、令和8年第4回（12月）定例会の公式資料に議案第46号として掲載されています。結果は「原案可決」です。令和8年12月18日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「公の施設の指定管理者の指定について（くのわき親水公園キャンプ場）」は、令和8年第4回（12月）定例会の公式資料に議案第46号として掲載されています。結果は「原案可決」です。令和8年12月18日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-24",
-   "level": "normal",
-   "summary": "「公の施設の指定管理者の指定について（三ツ星オートキャンプ場）」は、令和8年第4回（12月）定例会の公式資料に議案第47号として掲載されています。結果は「原案可決」です。令和8年12月18日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「公の施設の指定管理者の指定について（三ツ星オートキャンプ場）」は、令和8年第4回（12月）定例会の公式資料に議案第47号として掲載されています。結果は「原案可決」です。令和8年12月18日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-25",
-   "level": "normal",
-   "summary": "「公の施設の指定管理者の指定について（不動の滝自然広場オートキャンプ場）」は、令和8年第4回（12月）定例会の公式資料に議案第48号として掲載されています。結果は「原案可決」です。令和8年12月18日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「公の施設の指定管理者の指定について（不動の滝自然広場オートキャンプ場）」は、令和8年第4回（12月）定例会の公式資料に議案第48号として掲載されています。結果は「原案可決」です。令和8年12月18日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-26",
-   "level": "normal",
-   "summary": "「公の施設の指定管理者の指定について（アプトいちしろキャンプ場）」は、令和8年第4回（12月）定例会の公式資料に議案第49号として掲載されています。結果は「原案可決」です。令和8年12月18日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「公の施設の指定管理者の指定について（アプトいちしろキャンプ場）」は、令和8年第4回（12月）定例会の公式資料に議案第49号として掲載されています。結果は「原案可決」です。令和8年12月18日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-27",
-   "level": "normal",
-   "summary": "「公の施設の指定管理者の指定について（池ノ谷キャンプ場）」は、令和8年第4回（12月）定例会の公式資料に議案第50号として掲載されています。結果は「原案可決」です。令和8年12月18日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「公の施設の指定管理者の指定について（池ノ谷キャンプ場）」は、令和8年第4回（12月）定例会の公式資料に議案第50号として掲載されています。結果は「原案可決」です。令和8年12月18日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-28",
-   "level": "normal",
-   "summary": "「公の施設の指定管理者の指定について（八木キャンプ場）」は、令和8年第4回（12月）定例会の公式資料に議案第51号として掲載されています。結果は「原案可決」です。令和8年12月18日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「公の施設の指定管理者の指定について（八木キャンプ場）」は、令和8年第4回（12月）定例会の公式資料に議案第51号として掲載されています。結果は「原案可決」です。令和8年12月18日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-29",
-   "level": "normal",
-   "summary": "「公の施設の指定管理者の指定について（森林交流宿泊施設）」は、令和8年第4回（12月）定例会の公式資料に議案第52号として掲載されています。結果は「原案可決」です。令和8年12月18日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「公の施設の指定管理者の指定について（森林交流宿泊施設）」は、令和8年第4回（12月）定例会の公式資料に議案第52号として掲載されています。結果は「原案可決」です。令和8年12月18日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-30",
-   "level": "normal",
-   "summary": "「財産処分について」は、令和8年第4回（12月）定例会の公式資料に議案第53号として掲載されています。結果は「原案可決」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「財産処分について」は、令和8年第4回（12月）定例会の公式資料に議案第53号として掲載されています。結果は「原案可決」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-31",
-   "level": "normal",
-   "summary": "「静岡地方税滞納整理機構規約の変更について」は、令和8年第4回（12月）定例会の公式資料に議案第54号として掲載されています。結果は「原案可決」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「静岡地方税滞納整理機構規約の変更について」は、令和8年第4回（12月）定例会の公式資料に議案第54号として掲載されています。結果は「原案可決」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-32",
-   "level": "normal",
-   "summary": "「令和８年度川根本町一般会計補正予算（第３号）」は、令和8年第4回（12月）定例会の公式資料に議案第55号として掲載されています。結果は「原案可決」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「令和８年度川根本町一般会計補正予算（第３号）」は、令和8年第4回（12月）定例会の公式資料に議案第55号として掲載されています。結果は「原案可決」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-33",
-   "level": "normal",
-   "summary": "「令和８年度川根本町国民健康保険事業特別会計補正予算（第１号）」は、令和8年第4回（12月）定例会の公式資料に議案第56号として掲載されています。結果は「原案可決」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「令和８年度川根本町国民健康保険事業特別会計補正予算（第１号）」は、令和8年第4回（12月）定例会の公式資料に議案第56号として掲載されています。結果は「原案可決」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-34",
-   "level": "normal",
-   "summary": "「令和８年度川根本町介護保険事業特別会計補正予算（第２号）」は、令和8年第4回（12月）定例会の公式資料に議案第57号として掲載されています。結果は「原案可決」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「令和８年度川根本町介護保険事業特別会計補正予算（第２号）」は、令和8年第4回（12月）定例会の公式資料に議案第57号として掲載されています。結果は「原案可決」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-35",
-   "level": "normal",
-   "summary": "「令和８年度川根本町いやしの里診療所事業特別会計補正予算（第１号）」は、令和8年第4回（12月）定例会の公式資料に議案第58号として掲載されています。結果は「原案可決」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「令和８年度川根本町いやしの里診療所事業特別会計補正予算（第１号）」は、令和8年第4回（12月）定例会の公式資料に議案第58号として掲載されています。結果は「原案可決」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  },
-  {
-   "bill_id": "kawanehon-r8-december-36",
-   "level": "normal",
-   "summary": "「令和８年度川根本町簡易水道事業会計補正予算（第１号）」は、令和8年第4回（12月）定例会の公式資料に議案第59号として掲載されています。結果は「原案可決」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "body": "「令和８年度川根本町簡易水道事業会計補正予算（第１号）」は、令和8年第4回（12月）定例会の公式資料に議案第59号として掲載されています。結果は「原案可決」です。令和8年12月10日議決。公式資料（川根本町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612giketu.pdf"
-  }
- ],
- "general_questions": [
-  {
-   "session_id": "r8-june",
-   "member_name": "石関華",
-   "faction": null,
-   "topics": [
-    "義務教育学校におけるスクールバスの活用について（熱中症対策、登下校時の事故・犯罪防止）",
-    "町の治安維持について（駐在所再編後の治安維持、警察への要望・協議）"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "野崎郁徳",
-   "faction": null,
-   "topics": [
-    "茶業振興の方向性・今後の思い（茶商廃業、碾茶移行と銘茶川根茶、茶樹粉砕機ハンマーナイフモア故障）",
-    "行財政改革（令和8年度の取組、行政DXの成果、機構改革・定数管理）"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "中原緑",
-   "faction": null,
-   "topics": [
-    "大井川鐵道と町の観光振興について（井川線料金改定への対応、大鐵サポーターズクラブ、大井川流域協議会の設置）"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "山田貴之",
-   "faction": null,
-   "topics": [
-    "中東情勢による町内各産業への影響について",
-    "創造と生きがいの湯の在り方について",
-    "新スマート物流事業について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "佐々木直也",
-   "faction": null,
-   "topics": [
-    "職員の「心を守り力を引き出す環境づくり」（メンタルヘルス・外部EAP）",
-    "全世代に広がるデジタル空間の孤立とリテラシー教育",
-    "SOSを「人の温もり」へつなぐ支援ネットワーク（孤独・孤立対策地域協議会）"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "野口直次",
-   "faction": null,
-   "topics": [
-    "国勢調査の結果から今後の人口減少対策と第3次総合計画への反映",
-    "町政懇談会から見えてくる「今そして未来」",
-    "物価高対策支援"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "爾見淳芳",
-   "faction": null,
-   "topics": [
-    "本町の交通安全対策について（改正道路交通法・青切符、川根高校〜奥流の街灯）",
-    "新火葬場・霊柩車の利用環境及び利便性向上",
-    "障害のある方の旅行・社会参加における付き添い保護者の負担軽減"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "山下真男",
-   "faction": null,
-   "topics": [
-    "町民の健康増進に関する施策について",
-    "町の公共交通に関して（免許返納、通院・買物利用、大井川鐵道の位置づけ、ライドシェア等ビジョン）"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "山下真男",
-   "faction": null,
-   "topics": [
-    "第３次総合計画について",
-    "今後10年間の観光戦略について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/20260929situmon.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "中原緑",
-   "faction": null,
-   "topics": [
-    "千頭駅周辺の振興について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/20260929situmon.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "爾見淳芳",
-   "faction": null,
-   "topics": [
-    "ガバナンスについて",
-    "米寿の贈呈品について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/20260929situmon.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "佐々木直也",
-   "faction": null,
-   "topics": [
-    "「歳入確保戦略委員会」の機能強化と外部専門人材の活用について",
-    "第３次総合計画における「町民協働の推進」と「未来像・教育方針の翻訳・普及手法」について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/20260929situmon.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "石関華",
-   "faction": null,
-   "topics": [
-    "地域の伝統文化を次世代へ繋ぐための仕組みづくりについて"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/20260929situmon.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "中原緑",
-   "faction": null,
-   "topics": [
-    "南アルプス国立公園のブランド力を生かした観光戦略について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612ippann.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "山田貴之",
-   "faction": null,
-   "topics": [
-    "第３次総合計画の実現に向けて",
-    "管理職制度について",
-    "災害に強いまちづくりについて"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612ippann.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "野口直次",
-   "faction": null,
-   "topics": [
-    "令和９年度予算編成方針にあたり、町の考えを伺う"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612ippann.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "佐々木直也",
-   "faction": null,
-   "topics": [
-    "令和9年度予算編成と第3次総合計画における「予算の循環と選択の基準」について",
-    "指定管理者制度の本来の目的に沿った「公の施設」の役割と納得感のある予算措置について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612ippann.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "石山貴美夫",
-   "faction": null,
-   "topics": [
-    "人口減少時代の町づくり、基本政策ならびに新年度予算編成について",
-    "最低限の生活インフラ（水道料金）の値上げを抑制する水道事業の運営について伺う。",
-    "災害対策としての地区初期消火の重要性の啓発と地区消火設備の状況について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612ippann.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "野崎郁徳",
-   "faction": null,
-   "topics": [
-    "喫緊の課題と言える行財政改革への取り組みについて伺う",
-    "茶樹粉砕機(ハンマーナイフモア)による茶樹粉砕業務の民間事業苦に委ねていくことの課題への対応について伺う",
-    "大井川鐵道の全線復旧の日に向かい、沿線流域全体を巻き込んだ意識醸成への取り組みについて伺う"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612ippann.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "山下真男",
-   "faction": null,
-   "topics": [
-    "宇宙を学びのフィールドに！町の教育ブランド構築と川根高校の存続に向けて"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612ippann.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "爾見淳芳",
-   "faction": null,
-   "topics": [
-    "就労継続支援B型事業所「みどりの丘」及び「みどりの丘えまつ」の現状と課題、今後の運営方針について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202612ippann.pdf",
-   "sort_order": 8
-  }
- ],
- "councilors": [
-  {
-   "seat_number": 1,
-   "name": "石関華",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf"
-  },
-  {
-   "seat_number": 2,
-   "name": "爾見淳芳",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf"
-  },
-  {
-   "seat_number": 3,
-   "name": "山田貴之",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf"
-  },
-  {
-   "seat_number": 4,
-   "name": "野崎郁徳",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf"
-  },
-  {
-   "seat_number": 5,
-   "name": "山下真男",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf"
-  },
-  {
-   "seat_number": 6,
-   "name": "佐々木直也",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf"
-  },
-  {
-   "seat_number": 7,
-   "name": "石山貴美夫",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf"
-  },
-  {
-   "seat_number": 8,
-   "name": "野口直次",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf"
-  },
-  {
-   "seat_number": 9,
-   "name": "中原緑",
-   "role": "副議長",
-   "faction": null,
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf"
-  },
-  {
-   "seat_number": 10,
-   "name": "澤西省司",
-   "role": "議長",
-   "faction": null,
-   "source_url": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202606.pdf"
-  }
- ]
+  "sessions": [
+    {
+      "id": "r8-june",
+      "name": "令和8年6月森町議会定例会",
+      "kind": "定例会",
+      "starts_on": "2026-06-03",
+      "ends_on": "2026-06-25",
+      "status": "held",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "sort_order": 1,
+      "summary": "6月3日から25日までの23日間の会期。公式審議結果PDFと議事日程に基づき報告13件・指名・議案第42号〜第58号・発議第3号・議員派遣・継続調査3件の計36件と一般質問7人を収録。議員派遣は審議結果PDFに掲載がなく結果は公式資料で未確認です。答弁要旨は未転記です。"
+    },
+    {
+      "id": "r8-august-extra",
+      "name": "令和8年森町議会8月臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-08-12",
+      "ends_on": "2026-08-12",
+      "status": "held",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080812singi.pdf",
+      "sort_order": 2,
+      "summary": "8月12日に開催。公式審議結果PDFに基づき議案第59号と議員派遣の2件を収録。いずれも原案可決です。"
+    },
+    {
+      "id": "r8-september",
+      "name": "令和8年9月森町議会定例会",
+      "kind": "定例会",
+      "starts_on": "2026-09-02",
+      "ends_on": "2026-09-30",
+      "status": "held",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "sort_order": 3,
+      "summary": "9月2日に開会し、追加案件のため会期を延長して9月30日まで。公式審議結果PDFに基づき議案第60号〜第79号・認定第1号〜第10号・発議第4号・継続調査3件・指名の計35件と一般質問7人を収録。議案第69号（令和８年度森町一般会計補正予算（第５号））は修正可決です。答弁要旨は未転記です。"
+    },
+    {
+      "id": "r8-november-extra",
+      "name": "令和8年森町議会11月臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-11-26",
+      "ends_on": "2026-11-26",
+      "status": "held",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081126singi.pdf",
+      "sort_order": 4,
+      "summary": "11月26日に会期1日で開催。公式審議結果PDFに基づき議案第80号〜第86号の7件を収録。いずれも原案可決です。"
+    },
+    {
+      "id": "r8-december",
+      "name": "令和8年12月森町議会定例会",
+      "kind": "定例会",
+      "starts_on": "2026-12-03",
+      "ends_on": "2026-12-22",
+      "status": "held",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
+      "sort_order": 5,
+      "summary": "12月3日から22日までの20日間の会期。公式審議結果PDFに基づき議案第87号〜第98号・発議第5号・第6号・議員派遣・継続調査3件の計18件と一般質問4人を収録。答弁要旨は未転記です。"
+    },
+    {
+      "id": "r9-march",
+      "name": "令和9年3月森町議会定例会",
+      "kind": "定例会",
+      "starts_on": null,
+      "ends_on": null,
+      "status": "scheduled",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/gikaikatsudo/1236.html",
+      "sort_order": 6,
+      "summary": "開催予定です。日程・議案・質問者は公式サイトで未公表です。"
+    }
+  ],
+  "bills": [
+    {
+      "id": "mori-r8-june-01",
+      "session_id": "r8-june",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "第二常任委員長の辞任許可について",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "mori-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "議会運営委員の辞任許可について",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "mori-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "議会運営委員の指名について",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "mori-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "議員派遣（専決処分）について",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "mori-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "例月出納検査の結果について",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "mori-r8-june-06",
+      "session_id": "r8-june",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "令和７年度森町一般会計繰越明許費繰越計算書について",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "mori-r8-june-07",
+      "session_id": "r8-june",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "令和７年度森町一般会計事故繰越し繰越計算書について",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "mori-r8-june-08",
+      "session_id": "r8-june",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "令和７年度森町水道事業会計予算繰越計算書について",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "mori-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "令和７年度森町病院事業会計予算繰越計算書について",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "mori-r8-june-10",
+      "session_id": "r8-june",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "森町水道事業会計債権の放棄について",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "mori-r8-june-11",
+      "session_id": "r8-june",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "森町病院事業会計債権の放棄について",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "mori-r8-june-12",
+      "session_id": "r8-june",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "専決処分の報告について",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "mori-r8-june-13",
+      "session_id": "r8-june",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "令和７年度周智郡土地開発公社決算及び令和８年度事業計画・予算について",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "mori-r8-june-14",
+      "session_id": "r8-june",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "第二常任委員長及び副委員長の指名",
+      "result": "指名",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "mori-r8-june-15",
+      "session_id": "r8-june",
+      "number_label": "議案第42号",
+      "kind": "議案",
+      "title": "専決処分の報告承認を求めることについて",
+      "result": "承認",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "mori-r8-june-16",
+      "session_id": "r8-june",
+      "number_label": "議案第43号",
+      "kind": "議案",
+      "title": "専決処分の報告承認を求めることについて",
+      "result": "承認",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "mori-r8-june-17",
+      "session_id": "r8-june",
+      "number_label": "議案第44号",
+      "kind": "議案",
+      "title": "専決処分の報告承認を求めることについて",
+      "result": "承認",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "mori-r8-june-18",
+      "session_id": "r8-june",
+      "number_label": "議案第45号",
+      "kind": "議案",
+      "title": "専決処分の報告承認を求めることについて",
+      "result": "承認",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "mori-r8-june-19",
+      "session_id": "r8-june",
+      "number_label": "議案第46号",
+      "kind": "議案",
+      "title": "森町固定資産評価員の選任について",
+      "result": "同意",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "mori-r8-june-20",
+      "session_id": "r8-june",
+      "number_label": "議案第47号",
+      "kind": "議案",
+      "title": "人権擁護委員候補者の推薦について",
+      "result": "同意",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "mori-r8-june-21",
+      "session_id": "r8-june",
+      "number_label": "議案第48号",
+      "kind": "議案",
+      "title": "人権擁護委員候補者の推薦について",
+      "result": "同意",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "mori-r8-june-22",
+      "session_id": "r8-june",
+      "number_label": "議案第49号",
+      "kind": "議案",
+      "title": "森町消防団員等公務災害補償条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "mori-r8-june-23",
+      "session_id": "r8-june",
+      "number_label": "議案第50号",
+      "kind": "議案",
+      "title": "令和８年度森町一般会計補正予算（第２号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "mori-r8-june-24",
+      "session_id": "r8-june",
+      "number_label": "議案第51号",
+      "kind": "議案",
+      "title": "令和８年度森町一般会計補正予算（第３号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "mori-r8-june-25",
+      "session_id": "r8-june",
+      "number_label": "議案第52号",
+      "kind": "議案",
+      "title": "令和８年度森町介護保険特別会計補正予算（第１号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "mori-r8-june-26",
+      "session_id": "r8-june",
+      "number_label": "議案第53号",
+      "kind": "議案",
+      "title": "第１０次森町総合計画基本構想の策定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "mori-r8-june-27",
+      "session_id": "r8-june",
+      "number_label": "議案第54号",
+      "kind": "議案",
+      "title": "建設工事変更請負契約の締結について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "mori-r8-june-28",
+      "session_id": "r8-june",
+      "number_label": "議案第55号",
+      "kind": "議案",
+      "title": "建設工事請負契約の締結について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
+    },
+    {
+      "id": "mori-r8-june-29",
+      "session_id": "r8-june",
+      "number_label": "議案第56号",
+      "kind": "議案",
+      "title": "建設工事変更請負契約の締結について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 29
+    },
+    {
+      "id": "mori-r8-june-30",
+      "session_id": "r8-june",
+      "number_label": "議案第57号",
+      "kind": "議案",
+      "title": "建設工事請負契約の締結について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 30
+    },
+    {
+      "id": "mori-r8-june-31",
+      "session_id": "r8-june",
+      "number_label": "発議第3号",
+      "kind": "発議",
+      "title": "森町議会会議規則の一部を改正する規則について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 31
+    },
+    {
+      "id": "mori-r8-june-32",
+      "session_id": "r8-june",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "第一常任委員会の閉会中の継続調査について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 32
+    },
+    {
+      "id": "mori-r8-june-33",
+      "session_id": "r8-june",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "第二常任委員会の閉会中の継続調査について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 33
+    },
+    {
+      "id": "mori-r8-june-34",
+      "session_id": "r8-june",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "議会運営委員会の閉会中の継続調査について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 34
+    },
+    {
+      "id": "mori-r8-june-35",
+      "session_id": "r8-june",
+      "number_label": "議案第58号",
+      "kind": "議案",
+      "title": "令和８年度森町一般会計補正予算（第４号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 35
+    },
+    {
+      "id": "mori-r8-june-36",
+      "session_id": "r8-june",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "議員派遣について",
+      "result": "審議結果PDFに掲載なし（公式資料で未確認）",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_4.pdf",
+      "source_is_pdf": true,
+      "sort_order": 36
+    },
+    {
+      "id": "mori-r8-august-extra-01",
+      "session_id": "r8-august-extra",
+      "number_label": "議案第59号",
+      "kind": "議案",
+      "title": "森町語学指導等を行う外国青年の報酬及び費用弁償に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080812singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "mori-r8-august-extra-02",
+      "session_id": "r8-august-extra",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "議員派遣について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080812singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "mori-r8-september-01",
+      "session_id": "r8-september",
+      "number_label": "議案第60号",
+      "kind": "議案",
+      "title": "森町教育委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "mori-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "議案第61号",
+      "kind": "議案",
+      "title": "森町町民生活センターの設置及び管理に関する条例等の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "mori-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "議案第62号",
+      "kind": "議案",
+      "title": "森町手数料条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "mori-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "議案第63号",
+      "kind": "議案",
+      "title": "森町印鑑条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "mori-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "議案第64号",
+      "kind": "議案",
+      "title": "森町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "mori-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "議案第65号",
+      "kind": "議案",
+      "title": "森町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "mori-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "議案第66号",
+      "kind": "議案",
+      "title": "森町景観条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "mori-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "議案第67号",
+      "kind": "議案",
+      "title": "森町水道事業給水条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "mori-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "議案第68号",
+      "kind": "議案",
+      "title": "地方自治法の一部改正に伴う関係条例の整理に関する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "mori-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "議案第69号",
+      "kind": "議案",
+      "title": "令和８年度森町一般会計補正予算（第５号）",
+      "result": "修正可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "mori-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "議案第70号",
+      "kind": "議案",
+      "title": "令和８年度森町病院事業会計補正予算（第２号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "mori-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "議案第71号",
+      "kind": "議案",
+      "title": "物品賃貸借契約の締結について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "mori-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "議案第72号",
+      "kind": "議案",
+      "title": "物品賃貸借契約の締結について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "mori-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "議案第73号",
+      "kind": "議案",
+      "title": "建設工事請負契約の締結について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "mori-r8-september-15",
+      "session_id": "r8-september",
+      "number_label": "議案第74号",
+      "kind": "議案",
+      "title": "公の施設の指定管理者の指定について（森町天方宿泊施設）",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "mori-r8-september-16",
+      "session_id": "r8-september",
+      "number_label": "議案第75号",
+      "kind": "議案",
+      "title": "公の施設の指定管理者の指定について（森町吉川キャンプ場）",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "mori-r8-september-17",
+      "session_id": "r8-september",
+      "number_label": "認定第1号",
+      "kind": "認定",
+      "title": "令和７年度森町一般会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "mori-r8-september-18",
+      "session_id": "r8-september",
+      "number_label": "認定第2号",
+      "kind": "認定",
+      "title": "令和７年度森町国民健康保険特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "mori-r8-september-19",
+      "session_id": "r8-september",
+      "number_label": "認定第3号",
+      "kind": "認定",
+      "title": "令和７年度森町後期高齢者医療特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "mori-r8-september-20",
+      "session_id": "r8-september",
+      "number_label": "認定第4号",
+      "kind": "認定",
+      "title": "令和７年度森町介護保険特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "mori-r8-september-21",
+      "session_id": "r8-september",
+      "number_label": "認定第5号",
+      "kind": "認定",
+      "title": "令和７年度森町大久保簡易水道事業特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "mori-r8-september-22",
+      "session_id": "r8-september",
+      "number_label": "認定第6号",
+      "kind": "認定",
+      "title": "令和７年度森町三倉簡易水道事業特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "mori-r8-september-23",
+      "session_id": "r8-september",
+      "number_label": "認定第7号",
+      "kind": "認定",
+      "title": "令和７年度森町大河内簡易水道事業特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "mori-r8-september-24",
+      "session_id": "r8-september",
+      "number_label": "認定第8号",
+      "kind": "認定",
+      "title": "令和７年度森町水道事業会計決算認定について",
+      "result": "認定",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "mori-r8-september-25",
+      "session_id": "r8-september",
+      "number_label": "認定第9号",
+      "kind": "認定",
+      "title": "令和７年度森町公共下水道事業会計決算認定について",
+      "result": "認定",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "mori-r8-september-26",
+      "session_id": "r8-september",
+      "number_label": "認定第10号",
+      "kind": "認定",
+      "title": "令和７年度森町病院事業会計決算認定について",
+      "result": "認定",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "mori-r8-september-27",
+      "session_id": "r8-september",
+      "number_label": "議案第76号",
+      "kind": "議案",
+      "title": "建設工事請負契約の締結について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "mori-r8-september-28",
+      "session_id": "r8-september",
+      "number_label": "発議第4号",
+      "kind": "発議",
+      "title": "議会基本条例制定特別委員会の設置について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
+    },
+    {
+      "id": "mori-r8-september-29",
+      "session_id": "r8-september",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "第一常任委員会の閉会中の継続調査について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 29
+    },
+    {
+      "id": "mori-r8-september-30",
+      "session_id": "r8-september",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "第二常任委員会の閉会中の継続調査について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 30
+    },
+    {
+      "id": "mori-r8-september-31",
+      "session_id": "r8-september",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "議会運営委員会の閉会中の継続調査について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 31
+    },
+    {
+      "id": "mori-r8-september-32",
+      "session_id": "r8-september",
+      "number_label": "議案第77号",
+      "kind": "議案",
+      "title": "令和８年度森町病院事業会計補正予算（第３号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 32
+    },
+    {
+      "id": "mori-r8-september-33",
+      "session_id": "r8-september",
+      "number_label": "議案第78号",
+      "kind": "議案",
+      "title": "和解について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 33
+    },
+    {
+      "id": "mori-r8-september-34",
+      "session_id": "r8-september",
+      "number_label": "議案第79号",
+      "kind": "議案",
+      "title": "令和８年度森町一般会計補正予算（第６号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 34
+    },
+    {
+      "id": "mori-r8-september-35",
+      "session_id": "r8-september",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "議会基本条例制定特別委員並びに委員長及び副委員長の指名",
+      "result": "指名",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 35
+    },
+    {
+      "id": "mori-r8-november-extra-01",
+      "session_id": "r8-november-extra",
+      "number_label": "議案第80号",
+      "kind": "議案",
+      "title": "森町議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081126singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "mori-r8-november-extra-02",
+      "session_id": "r8-november-extra",
+      "number_label": "議案第81号",
+      "kind": "議案",
+      "title": "森町特別職の職員で常勤のものの給料等に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081126singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "mori-r8-november-extra-03",
+      "session_id": "r8-november-extra",
+      "number_label": "議案第82号",
+      "kind": "議案",
+      "title": "森町教育委員会教育長の給与及び勤務時間等に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081126singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "mori-r8-november-extra-04",
+      "session_id": "r8-november-extra",
+      "number_label": "議案第83号",
+      "kind": "議案",
+      "title": "一般職の職員の給与に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081126singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "mori-r8-november-extra-05",
+      "session_id": "r8-november-extra",
+      "number_label": "議案第84号",
+      "kind": "議案",
+      "title": "令和８年度森町一般会計補正予算（第７号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081126singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "mori-r8-november-extra-06",
+      "session_id": "r8-november-extra",
+      "number_label": "議案第85号",
+      "kind": "議案",
+      "title": "令和８年度森町介護保険特別会計補正予算（第２号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081126singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "mori-r8-november-extra-07",
+      "session_id": "r8-november-extra",
+      "number_label": "議案第86号",
+      "kind": "議案",
+      "title": "令和８年度森町水道事業会計補正予算（第１号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081126singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "mori-r8-december-01",
+      "session_id": "r8-december",
+      "number_label": "議案第87号",
+      "kind": "議案",
+      "title": "人権擁護委員候補者の推薦について",
+      "result": "同意",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "mori-r8-december-02",
+      "session_id": "r8-december",
+      "number_label": "議案第88号",
+      "kind": "議案",
+      "title": "森町組織条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "mori-r8-december-03",
+      "session_id": "r8-december",
+      "number_label": "議案第89号",
+      "kind": "議案",
+      "title": "森町職員定数条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "mori-r8-december-04",
+      "session_id": "r8-december",
+      "number_label": "議案第90号",
+      "kind": "議案",
+      "title": "森町税条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "mori-r8-december-05",
+      "session_id": "r8-december",
+      "number_label": "議案第91号",
+      "kind": "議案",
+      "title": "森町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "mori-r8-december-06",
+      "session_id": "r8-december",
+      "number_label": "議案第92号",
+      "kind": "議案",
+      "title": "森町天方宿泊施設の設置及び管理に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "mori-r8-december-07",
+      "session_id": "r8-december",
+      "number_label": "議案第93号",
+      "kind": "議案",
+      "title": "森町吉川キャンプ場の設置及び管理に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "mori-r8-december-08",
+      "session_id": "r8-december",
+      "number_label": "議案第94号",
+      "kind": "議案",
+      "title": "森町立学校体育施設使用条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "mori-r8-december-09",
+      "session_id": "r8-december",
+      "number_label": "議案第95号",
+      "kind": "議案",
+      "title": "令和８年度森町一般会計補正予算（第８号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "mori-r8-december-10",
+      "session_id": "r8-december",
+      "number_label": "議案第96号",
+      "kind": "議案",
+      "title": "令和８年度森町国民健康保険特別会計補正予算（第１号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "mori-r8-december-11",
+      "session_id": "r8-december",
+      "number_label": "議案第97号",
+      "kind": "議案",
+      "title": "令和８年度森町介護保険特別会計補正予算（第３号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "mori-r8-december-12",
+      "session_id": "r8-december",
+      "number_label": "議案第98号",
+      "kind": "議案",
+      "title": "静岡地方税滞納整理機構規約の変更について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "mori-r8-december-13",
+      "session_id": "r8-december",
+      "number_label": "発議第5号",
+      "kind": "発議",
+      "title": "森町議会個人情報の保護に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "mori-r8-december-14",
+      "session_id": "r8-december",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "議員派遣について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "mori-r8-december-15",
+      "session_id": "r8-december",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "第一常任委員会の閉会中の継続調査について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "mori-r8-december-16",
+      "session_id": "r8-december",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "第二常任委員会の閉会中の継続調査について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "mori-r8-december-17",
+      "session_id": "r8-december",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "議会運営委員会の閉会中の継続調査について",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "mori-r8-december-18",
+      "session_id": "r8-december",
+      "number_label": "発議第6号",
+      "kind": "発議",
+      "title": "議案第９５号令和８年度森町一般会計補正予算（第８号）に対する附帯決議案",
+      "result": "原案可決",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    }
+  ],
+  "bill_contents": [
+    {
+      "bill_id": "mori-r8-june-01",
+      "level": "normal",
+      "summary": "「第二常任委員長の辞任許可について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「第二常任委員長の辞任許可について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-02",
+      "level": "normal",
+      "summary": "「議会運営委員の辞任許可について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「議会運営委員の辞任許可について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-03",
+      "level": "normal",
+      "summary": "「議会運営委員の指名について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「議会運営委員の指名について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-04",
+      "level": "normal",
+      "summary": "「議員派遣（専決処分）について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「議員派遣（専決処分）について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-05",
+      "level": "normal",
+      "summary": "「例月出納検査の結果について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「例月出納検査の結果について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-06",
+      "level": "normal",
+      "summary": "「令和７年度森町一般会計繰越明許費繰越計算書について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「令和７年度森町一般会計繰越明許費繰越計算書について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-07",
+      "level": "normal",
+      "summary": "「令和７年度森町一般会計事故繰越し繰越計算書について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「令和７年度森町一般会計事故繰越し繰越計算書について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-08",
+      "level": "normal",
+      "summary": "「令和７年度森町水道事業会計予算繰越計算書について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「令和７年度森町水道事業会計予算繰越計算書について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-09",
+      "level": "normal",
+      "summary": "「令和７年度森町病院事業会計予算繰越計算書について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「令和７年度森町病院事業会計予算繰越計算書について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-10",
+      "level": "normal",
+      "summary": "「森町水道事業会計債権の放棄について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「森町水道事業会計債権の放棄について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-11",
+      "level": "normal",
+      "summary": "「森町病院事業会計債権の放棄について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「森町病院事業会計債権の放棄について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-12",
+      "level": "normal",
+      "summary": "「専決処分の報告について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「専決処分の報告について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-13",
+      "level": "normal",
+      "summary": "「令和７年度周智郡土地開発公社決算及び令和８年度事業計画・予算について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「令和７年度周智郡土地開発公社決算及び令和８年度事業計画・予算について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-14",
+      "level": "normal",
+      "summary": "「第二常任委員長及び副委員長の指名」は、令和8年6月森町議会定例会の公式資料にその他として掲載されています。結果は「指名」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「第二常任委員長及び副委員長の指名」は、令和8年6月森町議会定例会の公式資料にその他として掲載されています。結果は「指名」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-15",
+      "level": "normal",
+      "summary": "「専決処分の報告承認を求めることについて」は、令和8年6月森町議会定例会の公式資料に議案第42号として掲載されています。結果は「承認」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「専決処分の報告承認を求めることについて」は、令和8年6月森町議会定例会の公式資料に議案第42号として掲載されています。結果は「承認」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-16",
+      "level": "normal",
+      "summary": "「専決処分の報告承認を求めることについて」は、令和8年6月森町議会定例会の公式資料に議案第43号として掲載されています。結果は「承認」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「専決処分の報告承認を求めることについて」は、令和8年6月森町議会定例会の公式資料に議案第43号として掲載されています。結果は「承認」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-17",
+      "level": "normal",
+      "summary": "「専決処分の報告承認を求めることについて」は、令和8年6月森町議会定例会の公式資料に議案第44号として掲載されています。結果は「承認」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「専決処分の報告承認を求めることについて」は、令和8年6月森町議会定例会の公式資料に議案第44号として掲載されています。結果は「承認」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-18",
+      "level": "normal",
+      "summary": "「専決処分の報告承認を求めることについて」は、令和8年6月森町議会定例会の公式資料に議案第45号として掲載されています。結果は「承認」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「専決処分の報告承認を求めることについて」は、令和8年6月森町議会定例会の公式資料に議案第45号として掲載されています。結果は「承認」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-19",
+      "level": "normal",
+      "summary": "「森町固定資産評価員の選任について」は、令和8年6月森町議会定例会の公式資料に議案第46号として掲載されています。結果は「同意」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「森町固定資産評価員の選任について」は、令和8年6月森町議会定例会の公式資料に議案第46号として掲載されています。結果は「同意」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-20",
+      "level": "normal",
+      "summary": "「人権擁護委員候補者の推薦について」は、令和8年6月森町議会定例会の公式資料に議案第47号として掲載されています。結果は「同意」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「人権擁護委員候補者の推薦について」は、令和8年6月森町議会定例会の公式資料に議案第47号として掲載されています。結果は「同意」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-21",
+      "level": "normal",
+      "summary": "「人権擁護委員候補者の推薦について」は、令和8年6月森町議会定例会の公式資料に議案第48号として掲載されています。結果は「同意」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「人権擁護委員候補者の推薦について」は、令和8年6月森町議会定例会の公式資料に議案第48号として掲載されています。結果は「同意」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-22",
+      "level": "normal",
+      "summary": "「森町消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年6月森町議会定例会の公式資料に議案第49号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「森町消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年6月森町議会定例会の公式資料に議案第49号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-23",
+      "level": "normal",
+      "summary": "「令和８年度森町一般会計補正予算（第２号）」は、令和8年6月森町議会定例会の公式資料に議案第50号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「令和８年度森町一般会計補正予算（第２号）」は、令和8年6月森町議会定例会の公式資料に議案第50号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-24",
+      "level": "normal",
+      "summary": "「令和８年度森町一般会計補正予算（第３号）」は、令和8年6月森町議会定例会の公式資料に議案第51号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「令和８年度森町一般会計補正予算（第３号）」は、令和8年6月森町議会定例会の公式資料に議案第51号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-25",
+      "level": "normal",
+      "summary": "「令和８年度森町介護保険特別会計補正予算（第１号）」は、令和8年6月森町議会定例会の公式資料に議案第52号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「令和８年度森町介護保険特別会計補正予算（第１号）」は、令和8年6月森町議会定例会の公式資料に議案第52号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-26",
+      "level": "normal",
+      "summary": "「第１０次森町総合計画基本構想の策定について」は、令和8年6月森町議会定例会の公式資料に議案第53号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「第１０次森町総合計画基本構想の策定について」は、令和8年6月森町議会定例会の公式資料に議案第53号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-27",
+      "level": "normal",
+      "summary": "「建設工事変更請負契約の締結について」は、令和8年6月森町議会定例会の公式資料に議案第54号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「建設工事変更請負契約の締結について」は、令和8年6月森町議会定例会の公式資料に議案第54号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-28",
+      "level": "normal",
+      "summary": "「建設工事請負契約の締結について」は、令和8年6月森町議会定例会の公式資料に議案第55号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「建設工事請負契約の締結について」は、令和8年6月森町議会定例会の公式資料に議案第55号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-29",
+      "level": "normal",
+      "summary": "「建設工事変更請負契約の締結について」は、令和8年6月森町議会定例会の公式資料に議案第56号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「建設工事変更請負契約の締結について」は、令和8年6月森町議会定例会の公式資料に議案第56号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-30",
+      "level": "normal",
+      "summary": "「建設工事請負契約の締結について」は、令和8年6月森町議会定例会の公式資料に議案第57号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「建設工事請負契約の締結について」は、令和8年6月森町議会定例会の公式資料に議案第57号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-31",
+      "level": "normal",
+      "summary": "「森町議会会議規則の一部を改正する規則について」は、令和8年6月森町議会定例会の公式資料に発議第3号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「森町議会会議規則の一部を改正する規則について」は、令和8年6月森町議会定例会の公式資料に発議第3号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-32",
+      "level": "normal",
+      "summary": "「第一常任委員会の閉会中の継続調査について」は、令和8年6月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「第一常任委員会の閉会中の継続調査について」は、令和8年6月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-33",
+      "level": "normal",
+      "summary": "「第二常任委員会の閉会中の継続調査について」は、令和8年6月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「第二常任委員会の閉会中の継続調査について」は、令和8年6月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-34",
+      "level": "normal",
+      "summary": "「議会運営委員会の閉会中の継続調査について」は、令和8年6月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「議会運営委員会の閉会中の継続調査について」は、令和8年6月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-35",
+      "level": "normal",
+      "summary": "「令和８年度森町一般会計補正予算（第４号）」は、令和8年6月森町議会定例会の公式資料に議案第58号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「令和８年度森町一般会計補正予算（第４号）」は、令和8年6月森町議会定例会の公式資料に議案第58号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-june-36",
+      "level": "normal",
+      "summary": "「議員派遣について」は、令和8年6月森町議会定例会の公式資料にその他として掲載されています。結果は「審議結果PDFに掲載なし（公式資料で未確認）」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「議員派遣について」は、令和8年6月森町議会定例会の公式資料にその他として掲載されています。結果は「審議結果PDFに掲載なし（公式資料で未確認）」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_4.pdf"
+    },
+    {
+      "bill_id": "mori-r8-august-extra-01",
+      "level": "normal",
+      "summary": "「森町語学指導等を行う外国青年の報酬及び費用弁償に関する条例の一部を改正する条例について」は、令和8年森町議会8月臨時会の公式資料に議案第59号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「森町語学指導等を行う外国青年の報酬及び費用弁償に関する条例の一部を改正する条例について」は、令和8年森町議会8月臨時会の公式資料に議案第59号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080812singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-august-extra-02",
+      "level": "normal",
+      "summary": "「議員派遣について」は、令和8年森町議会8月臨時会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「議員派遣について」は、令和8年森町議会8月臨時会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080812singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-01",
+      "level": "normal",
+      "summary": "「森町教育委員会委員の任命について」は、令和8年9月森町議会定例会の公式資料に議案第60号として掲載されています。結果は「同意」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「森町教育委員会委員の任命について」は、令和8年9月森町議会定例会の公式資料に議案第60号として掲載されています。結果は「同意」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-02",
+      "level": "normal",
+      "summary": "「森町町民生活センターの設置及び管理に関する条例等の一部を改正する条例について」は、令和8年9月森町議会定例会の公式資料に議案第61号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「森町町民生活センターの設置及び管理に関する条例等の一部を改正する条例について」は、令和8年9月森町議会定例会の公式資料に議案第61号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-03",
+      "level": "normal",
+      "summary": "「森町手数料条例の一部を改正する条例について」は、令和8年9月森町議会定例会の公式資料に議案第62号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「森町手数料条例の一部を改正する条例について」は、令和8年9月森町議会定例会の公式資料に議案第62号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-04",
+      "level": "normal",
+      "summary": "「森町印鑑条例の一部を改正する条例について」は、令和8年9月森町議会定例会の公式資料に議案第63号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「森町印鑑条例の一部を改正する条例について」は、令和8年9月森町議会定例会の公式資料に議案第63号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-05",
+      "level": "normal",
+      "summary": "「森町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年9月森町議会定例会の公式資料に議案第64号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「森町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年9月森町議会定例会の公式資料に議案第64号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-06",
+      "level": "normal",
+      "summary": "「森町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年9月森町議会定例会の公式資料に議案第65号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「森町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年9月森町議会定例会の公式資料に議案第65号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-07",
+      "level": "normal",
+      "summary": "「森町景観条例の一部を改正する条例について」は、令和8年9月森町議会定例会の公式資料に議案第66号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「森町景観条例の一部を改正する条例について」は、令和8年9月森町議会定例会の公式資料に議案第66号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-08",
+      "level": "normal",
+      "summary": "「森町水道事業給水条例の一部を改正する条例について」は、令和8年9月森町議会定例会の公式資料に議案第67号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「森町水道事業給水条例の一部を改正する条例について」は、令和8年9月森町議会定例会の公式資料に議案第67号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-09",
+      "level": "normal",
+      "summary": "「地方自治法の一部改正に伴う関係条例の整理に関する条例について」は、令和8年9月森町議会定例会の公式資料に議案第68号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「地方自治法の一部改正に伴う関係条例の整理に関する条例について」は、令和8年9月森町議会定例会の公式資料に議案第68号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-10",
+      "level": "normal",
+      "summary": "「令和８年度森町一般会計補正予算（第５号）」は、令和8年9月森町議会定例会の公式資料に議案第69号として掲載されています。結果は「修正可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「令和８年度森町一般会計補正予算（第５号）」は、令和8年9月森町議会定例会の公式資料に議案第69号として掲載されています。結果は「修正可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-11",
+      "level": "normal",
+      "summary": "「令和８年度森町病院事業会計補正予算（第２号）」は、令和8年9月森町議会定例会の公式資料に議案第70号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「令和８年度森町病院事業会計補正予算（第２号）」は、令和8年9月森町議会定例会の公式資料に議案第70号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-12",
+      "level": "normal",
+      "summary": "「物品賃貸借契約の締結について」は、令和8年9月森町議会定例会の公式資料に議案第71号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「物品賃貸借契約の締結について」は、令和8年9月森町議会定例会の公式資料に議案第71号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-13",
+      "level": "normal",
+      "summary": "「物品賃貸借契約の締結について」は、令和8年9月森町議会定例会の公式資料に議案第72号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「物品賃貸借契約の締結について」は、令和8年9月森町議会定例会の公式資料に議案第72号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-14",
+      "level": "normal",
+      "summary": "「建設工事請負契約の締結について」は、令和8年9月森町議会定例会の公式資料に議案第73号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「建設工事請負契約の締結について」は、令和8年9月森町議会定例会の公式資料に議案第73号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-15",
+      "level": "normal",
+      "summary": "「公の施設の指定管理者の指定について（森町天方宿泊施設）」は、令和8年9月森町議会定例会の公式資料に議案第74号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「公の施設の指定管理者の指定について（森町天方宿泊施設）」は、令和8年9月森町議会定例会の公式資料に議案第74号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-16",
+      "level": "normal",
+      "summary": "「公の施設の指定管理者の指定について（森町吉川キャンプ場）」は、令和8年9月森町議会定例会の公式資料に議案第75号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「公の施設の指定管理者の指定について（森町吉川キャンプ場）」は、令和8年9月森町議会定例会の公式資料に議案第75号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-17",
+      "level": "normal",
+      "summary": "「令和７年度森町一般会計歳入歳出決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第1号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「令和７年度森町一般会計歳入歳出決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第1号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-18",
+      "level": "normal",
+      "summary": "「令和７年度森町国民健康保険特別会計歳入歳出決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第2号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「令和７年度森町国民健康保険特別会計歳入歳出決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第2号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-19",
+      "level": "normal",
+      "summary": "「令和７年度森町後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第3号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「令和７年度森町後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第3号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-20",
+      "level": "normal",
+      "summary": "「令和７年度森町介護保険特別会計歳入歳出決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第4号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「令和７年度森町介護保険特別会計歳入歳出決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第4号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-21",
+      "level": "normal",
+      "summary": "「令和７年度森町大久保簡易水道事業特別会計歳入歳出決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第5号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「令和７年度森町大久保簡易水道事業特別会計歳入歳出決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第5号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-22",
+      "level": "normal",
+      "summary": "「令和７年度森町三倉簡易水道事業特別会計歳入歳出決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第6号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「令和７年度森町三倉簡易水道事業特別会計歳入歳出決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第6号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-23",
+      "level": "normal",
+      "summary": "「令和７年度森町大河内簡易水道事業特別会計歳入歳出決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第7号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「令和７年度森町大河内簡易水道事業特別会計歳入歳出決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第7号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-24",
+      "level": "normal",
+      "summary": "「令和７年度森町水道事業会計決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第8号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「令和７年度森町水道事業会計決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第8号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-25",
+      "level": "normal",
+      "summary": "「令和７年度森町公共下水道事業会計決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第9号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「令和７年度森町公共下水道事業会計決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第9号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-26",
+      "level": "normal",
+      "summary": "「令和７年度森町病院事業会計決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第10号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「令和７年度森町病院事業会計決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第10号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-27",
+      "level": "normal",
+      "summary": "「建設工事請負契約の締結について」は、令和8年9月森町議会定例会の公式資料に議案第76号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「建設工事請負契約の締結について」は、令和8年9月森町議会定例会の公式資料に議案第76号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-28",
+      "level": "normal",
+      "summary": "「議会基本条例制定特別委員会の設置について」は、令和8年9月森町議会定例会の公式資料に発議第4号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「議会基本条例制定特別委員会の設置について」は、令和8年9月森町議会定例会の公式資料に発議第4号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-29",
+      "level": "normal",
+      "summary": "「第一常任委員会の閉会中の継続調査について」は、令和8年9月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「第一常任委員会の閉会中の継続調査について」は、令和8年9月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-30",
+      "level": "normal",
+      "summary": "「第二常任委員会の閉会中の継続調査について」は、令和8年9月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「第二常任委員会の閉会中の継続調査について」は、令和8年9月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-31",
+      "level": "normal",
+      "summary": "「議会運営委員会の閉会中の継続調査について」は、令和8年9月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「議会運営委員会の閉会中の継続調査について」は、令和8年9月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-32",
+      "level": "normal",
+      "summary": "「令和８年度森町病院事業会計補正予算（第３号）」は、令和8年9月森町議会定例会の公式資料に議案第77号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「令和８年度森町病院事業会計補正予算（第３号）」は、令和8年9月森町議会定例会の公式資料に議案第77号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-33",
+      "level": "normal",
+      "summary": "「和解について」は、令和8年9月森町議会定例会の公式資料に議案第78号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「和解について」は、令和8年9月森町議会定例会の公式資料に議案第78号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-34",
+      "level": "normal",
+      "summary": "「令和８年度森町一般会計補正予算（第６号）」は、令和8年9月森町議会定例会の公式資料に議案第79号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「令和８年度森町一般会計補正予算（第６号）」は、令和8年9月森町議会定例会の公式資料に議案第79号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-september-35",
+      "level": "normal",
+      "summary": "「議会基本条例制定特別委員並びに委員長及び副委員長の指名」は、令和8年9月森町議会定例会の公式資料にその他として掲載されています。結果は「指名」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「議会基本条例制定特別委員並びに委員長及び副委員長の指名」は、令和8年9月森町議会定例会の公式資料にその他として掲載されています。結果は「指名」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-november-extra-01",
+      "level": "normal",
+      "summary": "「森町議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例について」は、令和8年森町議会11月臨時会の公式資料に議案第80号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「森町議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例について」は、令和8年森町議会11月臨時会の公式資料に議案第80号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081126singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-november-extra-02",
+      "level": "normal",
+      "summary": "「森町特別職の職員で常勤のものの給料等に関する条例の一部を改正する条例について」は、令和8年森町議会11月臨時会の公式資料に議案第81号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「森町特別職の職員で常勤のものの給料等に関する条例の一部を改正する条例について」は、令和8年森町議会11月臨時会の公式資料に議案第81号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081126singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-november-extra-03",
+      "level": "normal",
+      "summary": "「森町教育委員会教育長の給与及び勤務時間等に関する条例の一部を改正する条例について」は、令和8年森町議会11月臨時会の公式資料に議案第82号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「森町教育委員会教育長の給与及び勤務時間等に関する条例の一部を改正する条例について」は、令和8年森町議会11月臨時会の公式資料に議案第82号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081126singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-november-extra-04",
+      "level": "normal",
+      "summary": "「一般職の職員の給与に関する条例の一部を改正する条例について」は、令和8年森町議会11月臨時会の公式資料に議案第83号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「一般職の職員の給与に関する条例の一部を改正する条例について」は、令和8年森町議会11月臨時会の公式資料に議案第83号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081126singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-november-extra-05",
+      "level": "normal",
+      "summary": "「令和８年度森町一般会計補正予算（第７号）」は、令和8年森町議会11月臨時会の公式資料に議案第84号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「令和８年度森町一般会計補正予算（第７号）」は、令和8年森町議会11月臨時会の公式資料に議案第84号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081126singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-november-extra-06",
+      "level": "normal",
+      "summary": "「令和８年度森町介護保険特別会計補正予算（第２号）」は、令和8年森町議会11月臨時会の公式資料に議案第85号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「令和８年度森町介護保険特別会計補正予算（第２号）」は、令和8年森町議会11月臨時会の公式資料に議案第85号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081126singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-november-extra-07",
+      "level": "normal",
+      "summary": "「令和８年度森町水道事業会計補正予算（第１号）」は、令和8年森町議会11月臨時会の公式資料に議案第86号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「令和８年度森町水道事業会計補正予算（第１号）」は、令和8年森町議会11月臨時会の公式資料に議案第86号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081126singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-december-01",
+      "level": "normal",
+      "summary": "「人権擁護委員候補者の推薦について」は、令和8年12月森町議会定例会の公式資料に議案第87号として掲載されています。結果は「同意」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「人権擁護委員候補者の推薦について」は、令和8年12月森町議会定例会の公式資料に議案第87号として掲載されています。結果は「同意」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-december-02",
+      "level": "normal",
+      "summary": "「森町組織条例の一部を改正する条例について」は、令和8年12月森町議会定例会の公式資料に議案第88号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「森町組織条例の一部を改正する条例について」は、令和8年12月森町議会定例会の公式資料に議案第88号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-december-03",
+      "level": "normal",
+      "summary": "「森町職員定数条例の一部を改正する条例について」は、令和8年12月森町議会定例会の公式資料に議案第89号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「森町職員定数条例の一部を改正する条例について」は、令和8年12月森町議会定例会の公式資料に議案第89号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-december-04",
+      "level": "normal",
+      "summary": "「森町税条例の一部を改正する条例について」は、令和8年12月森町議会定例会の公式資料に議案第90号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「森町税条例の一部を改正する条例について」は、令和8年12月森町議会定例会の公式資料に議案第90号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-december-05",
+      "level": "normal",
+      "summary": "「森町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年12月森町議会定例会の公式資料に議案第91号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「森町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年12月森町議会定例会の公式資料に議案第91号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-december-06",
+      "level": "normal",
+      "summary": "「森町天方宿泊施設の設置及び管理に関する条例の一部を改正する条例について」は、令和8年12月森町議会定例会の公式資料に議案第92号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「森町天方宿泊施設の設置及び管理に関する条例の一部を改正する条例について」は、令和8年12月森町議会定例会の公式資料に議案第92号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-december-07",
+      "level": "normal",
+      "summary": "「森町吉川キャンプ場の設置及び管理に関する条例の一部を改正する条例について」は、令和8年12月森町議会定例会の公式資料に議案第93号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「森町吉川キャンプ場の設置及び管理に関する条例の一部を改正する条例について」は、令和8年12月森町議会定例会の公式資料に議案第93号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-december-08",
+      "level": "normal",
+      "summary": "「森町立学校体育施設使用条例について」は、令和8年12月森町議会定例会の公式資料に議案第94号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「森町立学校体育施設使用条例について」は、令和8年12月森町議会定例会の公式資料に議案第94号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-december-09",
+      "level": "normal",
+      "summary": "「令和８年度森町一般会計補正予算（第８号）」は、令和8年12月森町議会定例会の公式資料に議案第95号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「令和８年度森町一般会計補正予算（第８号）」は、令和8年12月森町議会定例会の公式資料に議案第95号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-december-10",
+      "level": "normal",
+      "summary": "「令和８年度森町国民健康保険特別会計補正予算（第１号）」は、令和8年12月森町議会定例会の公式資料に議案第96号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「令和８年度森町国民健康保険特別会計補正予算（第１号）」は、令和8年12月森町議会定例会の公式資料に議案第96号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-december-11",
+      "level": "normal",
+      "summary": "「令和８年度森町介護保険特別会計補正予算（第３号）」は、令和8年12月森町議会定例会の公式資料に議案第97号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「令和８年度森町介護保険特別会計補正予算（第３号）」は、令和8年12月森町議会定例会の公式資料に議案第97号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-december-12",
+      "level": "normal",
+      "summary": "「静岡地方税滞納整理機構規約の変更について」は、令和8年12月森町議会定例会の公式資料に議案第98号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「静岡地方税滞納整理機構規約の変更について」は、令和8年12月森町議会定例会の公式資料に議案第98号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-december-13",
+      "level": "normal",
+      "summary": "「森町議会個人情報の保護に関する条例の一部を改正する条例について」は、令和8年12月森町議会定例会の公式資料に発議第5号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「森町議会個人情報の保護に関する条例の一部を改正する条例について」は、令和8年12月森町議会定例会の公式資料に発議第5号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-december-14",
+      "level": "normal",
+      "summary": "「議員派遣について」は、令和8年12月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「議員派遣について」は、令和8年12月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-december-15",
+      "level": "normal",
+      "summary": "「第一常任委員会の閉会中の継続調査について」は、令和8年12月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「第一常任委員会の閉会中の継続調査について」は、令和8年12月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-december-16",
+      "level": "normal",
+      "summary": "「第二常任委員会の閉会中の継続調査について」は、令和8年12月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「第二常任委員会の閉会中の継続調査について」は、令和8年12月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-december-17",
+      "level": "normal",
+      "summary": "「議会運営委員会の閉会中の継続調査について」は、令和8年12月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「議会運営委員会の閉会中の継続調査について」は、令和8年12月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+    },
+    {
+      "bill_id": "mori-r8-december-18",
+      "level": "normal",
+      "summary": "「議案第９５号令和８年度森町一般会計補正予算（第８号）に対する附帯決議案」は、令和8年12月森町議会定例会の公式資料に発議第6号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "body": "「議案第９５号令和８年度森町一般会計補正予算（第８号）に対する附帯決議案」は、令和8年12月森町議会定例会の公式資料に発議第6号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+    }
+  ],
+  "general_questions": [
+    {
+      "session_id": "r8-june",
+      "member_name": "清水健一",
+      "faction": null,
+      "topics": [
+        "太陽光発電設置条例について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_ippanshitumon.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "髙木幸広",
+      "faction": null,
+      "topics": [
+        "小・中学校の熱中症対策に冷凍庫の整備について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_ippanshitumon.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "佐藤明孝",
+      "faction": null,
+      "topics": [
+        "12月25日施行に伴う子ども性暴力防止法日本版ＤＢＳ策定に於ける進捗状況について",
+        "森町の今後の方向性について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_ippanshitumon.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "小澤由彦",
+      "faction": null,
+      "topics": [
+        "民生委員の待遇と今後について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_ippanshitumon.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "榊原雄太",
+      "faction": null,
+      "topics": [
+        "未来の森町を支える学校のあり方について",
+        "児童生徒に対する各種検定の補助制度の創出について",
+        "首長や議員等によるパワーハラスメント等の防止体制について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_ippanshitumon.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "佐藤嘉彦",
+      "faction": null,
+      "topics": [
+        "ジャンボタニシ（スクミリンゴカイ）とモグラによる水田被害の実態と対策について",
+        "太田川親水公園左岸河川敷の有効活用について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_ippanshitumon.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "川岸和花子",
+      "faction": null,
+      "topics": [
+        "森町の森林環境教育について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_ippanshitumon.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "佐藤嘉彦",
+      "faction": null,
+      "topics": [
+        "指定避難所における空調設備整備計画の進捗状況について",
+        "財政状況の見える化と身近なインフラ維持管理への対応強化について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0809teireikai_ippanshitsumon.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "佐藤明孝",
+      "faction": null,
+      "topics": [
+        "窓口業務時間の改善について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0809teireikai_ippanshitsumon.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "清水健一",
+      "faction": null,
+      "topics": [
+        "大規模地震発生後の町内の車中避難について",
+        "町内の擁壁の適正管理と安全管理について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0809teireikai_ippanshitsumon.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "髙木幸広",
+      "faction": null,
+      "topics": [
+        "ＡＥＤの設置・管理と環境整備について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0809teireikai_ippanshitsumon.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "鈴木哲司",
+      "faction": null,
+      "topics": [
+        "災害発生時の受援対応について",
+        "火の見櫓の撤去について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0809teireikai_ippanshitsumon.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "西田彰",
+      "faction": null,
+      "topics": [
+        "避難所である体育館にエアコン設置について",
+        "休園となっている一宮幼稚園について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0809teireikai_ippanshitsumon.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "榊原雄太",
+      "faction": null,
+      "topics": [
+        "二元代表制における住民自治と自治基本条例について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0809teireikai_ippanshitsumon.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "佐藤嘉彦",
+      "faction": null,
+      "topics": [
+        "小・中学校の教室等における照明器具のＬＥＤ化の推進について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0812teireikai_ippanshitsumon.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "西田彰",
+      "faction": null,
+      "topics": [
+        "浜岡原発の廃炉ついて",
+        "令和９年度予算と新たな事業について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0812teireikai_ippanshitsumon.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "佐藤明孝",
+      "faction": null,
+      "topics": [
+        "職員の働き方改革について",
+        "生成ＡＩ技術を活用した教育の推進と今後の授業の在り方について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0812teireikai_ippanshitsumon.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "榊原雄太",
+      "faction": null,
+      "topics": [
+        "部活動の地域展開について",
+        "財政調整基金の適正残高及び今後の財政運営について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0812teireikai_ippanshitsumon.pdf",
+      "sort_order": 4
+    }
+  ],
+  "councilors": [
+    {
+      "seat_number": 1,
+      "name": "榊原雄太",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html"
+    },
+    {
+      "seat_number": 2,
+      "name": "小澤由彦",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html"
+    },
+    {
+      "seat_number": 3,
+      "name": "高木幸広",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html"
+    },
+    {
+      "seat_number": 4,
+      "name": "佐藤嘉彦",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html"
+    },
+    {
+      "seat_number": 5,
+      "name": "鈴木哲司",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html"
+    },
+    {
+      "seat_number": 6,
+      "name": "清水健一",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html"
+    },
+    {
+      "seat_number": 7,
+      "name": "佐藤明孝",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html"
+    },
+    {
+      "seat_number": 8,
+      "name": "川岸和花子",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html"
+    },
+    {
+      "seat_number": 9,
+      "name": "岡戸章夫",
+      "role": "副議長",
+      "faction": null,
+      "source_url": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html"
+    },
+    {
+      "seat_number": 10,
+      "name": "加藤久幸",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html"
+    },
+    {
+      "seat_number": 11,
+      "name": "中根信一郎",
+      "role": "議長",
+      "faction": null,
+      "source_url": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html"
+    },
+    {
+      "seat_number": 12,
+      "name": "西田彰",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html"
+    }
+  ]
 }
