@@ -1,1828 +1,1550 @@
 {
- "sessions": [
-  {
-   "id": "r8-june",
-   "name": "令和8年第2回定例会",
-   "kind": "定例会",
-   "starts_on": "2026-06-02",
-   "ends_on": "2026-06-04",
-   "status": "held",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/06/R8dai2kaiteireikaiketugikekka.pdf",
-   "sort_order": 1,
-   "summary": "6月2日から4日までの会期で開催。承認・報告・同意・議案など15件を収録し、議決件はいずれも承認・同意・原案可決されました。一般質問は6人です。答弁要旨は議会だより第110号（令和8年7月15日発行）からの転記待ちです。"
-  },
-  {
-   "id": "r8-july-extra",
-   "name": "令和8年第2回臨時会",
-   "kind": "臨時会",
-   "starts_on": "2026-07-21",
-   "ends_on": "2026-07-21",
-   "status": "held",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/10/R8.2rinjikaiketugikekka.pdf",
-   "sort_order": 2,
-   "summary": "7月21日に開催。承認1件・議案2件の計3件を収録し、いずれも承認・原案可決されました。"
-  },
-  {
-   "id": "r8-september",
-   "name": "令和8年第3回定例会",
-   "kind": "定例会",
-   "starts_on": "2026-09-01",
-   "ends_on": "2026-09-10",
-   "status": "held",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf",
-   "sort_order": 3,
-   "summary": "9月1日から10日までの会期で開催。報告・同意・議案・決算認定・委員長報告など32件を収録し、令和7年度決算8件は認定されました。一般質問は4人です。答弁要旨は議会だより第111号（令和8年10月21日発行）からの転記待ちです。"
-  },
-  {
-   "id": "r8-october-extra",
-   "name": "令和8年第3回臨時会",
-   "kind": "臨時会",
-   "starts_on": "2026-10-13",
-   "ends_on": "2026-10-13",
-   "status": "held",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/10/R8.3rinjikaiketugikekka.pdf",
-   "sort_order": 4,
-   "summary": "10月13日に開催。議員改選に伴う議長・副議長選挙や委員選任など11件を収録しました。議長に桑原猛議員、副議長に渡邊昌昭議員が選ばれました。"
-  },
-  {
-   "id": "r8-december",
-   "name": "令和8年第4回定例会",
-   "kind": "定例会",
-   "starts_on": "2026-12-08",
-   "ends_on": "2026-12-10",
-   "status": "held",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf",
-   "sort_order": 5,
-   "summary": "12月8日から10日までの会期で開催。諮問・議案・発議など25件を収録し、いずれも適任・原案可決・決定されました。一般質問の質問者・項目は2026年12月24日確認時点で公式サイトに未掲載です（議会だより次号・会議録の公表待ち）。"
-  },
-  {
-   "id": "r9-march",
-   "name": "令和9年第1回定例会",
-   "kind": "定例会",
-   "starts_on": null,
-   "ends_on": null,
-   "status": "scheduled",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/gyousei/gikai/",
-   "sort_order": 6,
-   "summary": "3月開催の予定です。日程・議案・質問者は公式サイトで未公表です。"
-  }
- ],
- "bills": [
-  {
-   "id": "kawazu-r8-june-01",
-   "session_id": "r8-june",
-   "number_label": "承認第3号",
-   "kind": "承認",
-   "title": "専決処分の承認を求めることについて（令和7年度河津町一般会計補正予算（第10号））",
-   "result": "承認",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/06/R8dai2kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "kawazu-r8-june-02",
-   "session_id": "r8-june",
-   "number_label": "報告第1号",
-   "kind": "報告",
-   "title": "令和7年度河津町一般会計予算繰越明許費繰越計算書について",
-   "result": "議決なし",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/06/R8dai2kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "kawazu-r8-june-03",
-   "session_id": "r8-june",
-   "number_label": "報告第2号",
-   "kind": "報告",
-   "title": "令和7年度河津町水道事業会計予算繰越計算書について",
-   "result": "議決なし",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/06/R8dai2kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "kawazu-r8-june-04",
-   "session_id": "r8-june",
-   "number_label": "同意第4号",
-   "kind": "同意",
-   "title": "固定資産評価員の選任について",
-   "result": "同意",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/06/R8dai2kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "kawazu-r8-june-05",
-   "session_id": "r8-june",
-   "number_label": "承認第4号",
-   "kind": "承認",
-   "title": "専決処分の承認を求めることについて（河津町税条例の一部を改正する条例について）",
-   "result": "承認",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/06/R8dai2kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "kawazu-r8-june-06",
-   "session_id": "r8-june",
-   "number_label": "承認第5号",
-   "kind": "承認",
-   "title": "専決処分の承認を求めることについて（河津町国民健康保険税条例の一部を改正する条例について）",
-   "result": "承認",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/06/R8dai2kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "kawazu-r8-june-07",
-   "session_id": "r8-june",
-   "number_label": "議案第50号",
-   "kind": "議案",
-   "title": "河津町水道事業給水条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/06/R8dai2kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "kawazu-r8-june-08",
-   "session_id": "r8-june",
-   "number_label": "議案第51号",
-   "kind": "議案",
-   "title": "令和9年度消防ポンプ自動車（第6分団）購入契約について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/06/R8dai2kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "kawazu-r8-june-09",
-   "session_id": "r8-june",
-   "number_label": "議案第52号",
-   "kind": "議案",
-   "title": "令和8年度河津町一般会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/06/R8dai2kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "kawazu-r8-june-10",
-   "session_id": "r8-june",
-   "number_label": "議案第53号",
-   "kind": "議案",
-   "title": "令和8年度河津町介護保険特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/06/R8dai2kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "kawazu-r8-june-11",
-   "session_id": "r8-june",
-   "number_label": "議案第54号",
-   "kind": "議案",
-   "title": "令和8年度河津町水道事業会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/06/R8dai2kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "kawazu-r8-june-12",
-   "session_id": "r8-june",
-   "number_label": "議案第55号",
-   "kind": "議案",
-   "title": "令和8年度河津町温泉事業会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/06/R8dai2kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "kawazu-r8-june-13",
-   "session_id": "r8-june",
-   "number_label": "議案第56号",
-   "kind": "議案",
-   "title": "令和8年度河津町一般会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/06/R8dai2kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "kawazu-r8-june-14",
-   "session_id": "r8-june",
-   "number_label": "その他",
-   "kind": "その他",
-   "title": "議員派遣の件",
-   "result": "決定",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/06/R8dai2kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "kawazu-r8-june-15",
-   "session_id": "r8-june",
-   "number_label": "その他",
-   "kind": "その他",
-   "title": "委員会の閉会中における所掌事務等の調査の件",
-   "result": "決定",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/06/R8dai2kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "kawazu-r8-july-extra-01",
-   "session_id": "r8-july-extra",
-   "number_label": "承認第6号",
-   "kind": "承認",
-   "title": "専決処分の承認を求めることについて（令和8年度河津町一般会計補正予算（第3号））",
-   "result": "承認",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/10/R8.2rinjikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "kawazu-r8-july-extra-02",
-   "session_id": "r8-july-extra",
-   "number_label": "議案第57号",
-   "kind": "議案",
-   "title": "令和8年度河津町端戸山テニスコート改修工事請負契約について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/10/R8.2rinjikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "kawazu-r8-july-extra-03",
-   "session_id": "r8-july-extra",
-   "number_label": "議案第58号",
-   "kind": "議案",
-   "title": "令和8年度河津町一般会計補正予算（第4号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/10/R8.2rinjikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "kawazu-r8-september-01",
-   "session_id": "r8-september",
-   "number_label": "報告第3号",
-   "kind": "報告",
-   "title": "令和7年度決算に基づく河津町健全化判断比率の報告について",
-   "result": "議決なし",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "kawazu-r8-september-02",
-   "session_id": "r8-september",
-   "number_label": "報告第4号",
-   "kind": "報告",
-   "title": "令和7年度決算に基づく河津町公営企業の資金不足比率の報告について",
-   "result": "議決なし",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "kawazu-r8-september-03",
-   "session_id": "r8-september",
-   "number_label": "同意第5号",
-   "kind": "同意",
-   "title": "教育委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "kawazu-r8-september-04",
-   "session_id": "r8-september",
-   "number_label": "同意第6号",
-   "kind": "同意",
-   "title": "教育委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "kawazu-r8-september-05",
-   "session_id": "r8-september",
-   "number_label": "議案第59号",
-   "kind": "議案",
-   "title": "河津町長等の損害賠償責任の一部免責に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "kawazu-r8-september-06",
-   "session_id": "r8-september",
-   "number_label": "議案第60号",
-   "kind": "議案",
-   "title": "河津町議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "kawazu-r8-september-07",
-   "session_id": "r8-september",
-   "number_label": "議案第61号",
-   "kind": "議案",
-   "title": "河津町特別職の職員で常勤の者の給料等に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "kawazu-r8-september-08",
-   "session_id": "r8-september",
-   "number_label": "議案第62号",
-   "kind": "議案",
-   "title": "河津町国民健康保険税条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "kawazu-r8-september-09",
-   "session_id": "r8-september",
-   "number_label": "議案第63号",
-   "kind": "議案",
-   "title": "河津町災害弔慰金の支給等に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "kawazu-r8-september-10",
-   "session_id": "r8-september",
-   "number_label": "議案第64号",
-   "kind": "議案",
-   "title": "河津町水道事業の設置等に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "kawazu-r8-september-11",
-   "session_id": "r8-september",
-   "number_label": "議案第65号",
-   "kind": "議案",
-   "title": "河津町温泉事業の設置等に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "kawazu-r8-september-12",
-   "session_id": "r8-september",
-   "number_label": "議案第66号",
-   "kind": "議案",
-   "title": "令和8年度河津町一般会計補正予算（第5号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "kawazu-r8-september-13",
-   "session_id": "r8-september",
-   "number_label": "議案第67号",
-   "kind": "議案",
-   "title": "令和8年度河津町国民健康保険特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "kawazu-r8-september-14",
-   "session_id": "r8-september",
-   "number_label": "議案第68号",
-   "kind": "議案",
-   "title": "令和8年度河津町介護保険特別会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "kawazu-r8-september-15",
-   "session_id": "r8-september",
-   "number_label": "議案第69号",
-   "kind": "議案",
-   "title": "令和8年度河津町後期高齢者医療特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "kawazu-r8-september-16",
-   "session_id": "r8-september",
-   "number_label": "議案第70号",
-   "kind": "議案",
-   "title": "令和8年度河津町温泉事業会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "kawazu-r8-september-17",
-   "session_id": "r8-september",
-   "number_label": "議案第71号",
-   "kind": "議案",
-   "title": "令和7年度河津町一般会計歳入歳出決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "kawazu-r8-september-18",
-   "session_id": "r8-september",
-   "number_label": "議案第72号",
-   "kind": "議案",
-   "title": "令和7年度河津駅前広場整備事業特別会計歳入歳出決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "kawazu-r8-september-19",
-   "session_id": "r8-september",
-   "number_label": "議案第73号",
-   "kind": "議案",
-   "title": "令和7年度河津町土地取得特別会計歳入歳出決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "kawazu-r8-september-20",
-   "session_id": "r8-september",
-   "number_label": "議案第74号",
-   "kind": "議案",
-   "title": "令和7年度河津町国民健康保険特別会計歳入歳出決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "kawazu-r8-september-21",
-   "session_id": "r8-september",
-   "number_label": "議案第75号",
-   "kind": "議案",
-   "title": "令和7年度河津町介護保険特別会計歳入歳出決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "kawazu-r8-september-22",
-   "session_id": "r8-september",
-   "number_label": "議案第76号",
-   "kind": "議案",
-   "title": "令和7年度河津町後期高齢者医療特別会計歳入歳出決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "kawazu-r8-september-23",
-   "session_id": "r8-september",
-   "number_label": "議案第77号",
-   "kind": "議案",
-   "title": "令和7年度河津町水道事業会計決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "kawazu-r8-september-24",
-   "session_id": "r8-september",
-   "number_label": "議案第78号",
-   "kind": "議案",
-   "title": "令和7年度河津町温泉事業会計決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
-  },
-  {
-   "id": "kawazu-r8-september-25",
-   "session_id": "r8-september",
-   "number_label": "報告",
-   "kind": "報告",
-   "title": "第1常任委員会委員長報告について",
-   "result": "議決なし",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 25
-  },
-  {
-   "id": "kawazu-r8-september-26",
-   "session_id": "r8-september",
-   "number_label": "報告",
-   "kind": "報告",
-   "title": "第2常任委員会委員長報告について",
-   "result": "議決なし",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 26
-  },
-  {
-   "id": "kawazu-r8-september-27",
-   "session_id": "r8-september",
-   "number_label": "報告",
-   "kind": "報告",
-   "title": "広報常任委員会委員長報告について",
-   "result": "議決なし",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 27
-  },
-  {
-   "id": "kawazu-r8-september-28",
-   "session_id": "r8-september",
-   "number_label": "報告",
-   "kind": "報告",
-   "title": "河津町議会改革特別委員会委員長報告について",
-   "result": "議決なし",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 28
-  },
-  {
-   "id": "kawazu-r8-september-29",
-   "session_id": "r8-september",
-   "number_label": "議案第79号",
-   "kind": "議案",
-   "title": "普通財産の貸付について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 29
-  },
-  {
-   "id": "kawazu-r8-september-30",
-   "session_id": "r8-september",
-   "number_label": "議案第80号",
-   "kind": "議案",
-   "title": "令和8年度河津町一般会計補正予算（第6号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 30
-  },
-  {
-   "id": "kawazu-r8-september-31",
-   "session_id": "r8-september",
-   "number_label": "その他",
-   "kind": "その他",
-   "title": "議員派遣の件",
-   "result": "決定",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 31
-  },
-  {
-   "id": "kawazu-r8-september-32",
-   "session_id": "r8-september",
-   "number_label": "その他",
-   "kind": "その他",
-   "title": "委員会の閉会中における所掌事務等の調査の件",
-   "result": "決定",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 32
-  },
-  {
-   "id": "kawazu-r8-october-extra-01",
-   "session_id": "r8-october-extra",
-   "number_label": "選挙第1号",
-   "kind": "選挙",
-   "title": "議長選挙",
-   "result": "当選",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/10/R8.3rinjikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "kawazu-r8-october-extra-02",
-   "session_id": "r8-october-extra",
-   "number_label": "その他",
-   "kind": "その他",
-   "title": "議席の指定",
-   "result": "決定",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/10/R8.3rinjikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "kawazu-r8-october-extra-03",
-   "session_id": "r8-october-extra",
-   "number_label": "選挙第2号",
-   "kind": "選挙",
-   "title": "副議長選挙",
-   "result": "当選",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/10/R8.3rinjikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "kawazu-r8-october-extra-04",
-   "session_id": "r8-october-extra",
-   "number_label": "その他",
-   "kind": "その他",
-   "title": "常任委員の選任について",
-   "result": "選任",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/10/R8.3rinjikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "kawazu-r8-october-extra-05",
-   "session_id": "r8-october-extra",
-   "number_label": "その他",
-   "kind": "その他",
-   "title": "議会運営委員の選任について",
-   "result": "選任",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/10/R8.3rinjikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "kawazu-r8-october-extra-06",
-   "session_id": "r8-october-extra",
-   "number_label": "選挙第3号",
-   "kind": "選挙",
-   "title": "伊豆斎場組合議会議員選挙",
-   "result": "当選",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/10/R8.3rinjikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "kawazu-r8-october-extra-07",
-   "session_id": "r8-october-extra",
-   "number_label": "選挙第4号",
-   "kind": "選挙",
-   "title": "下田地区消防組合議会議員選挙",
-   "result": "当選",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/10/R8.3rinjikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "kawazu-r8-october-extra-08",
-   "session_id": "r8-october-extra",
-   "number_label": "選挙第5号",
-   "kind": "選挙",
-   "title": "東河環境センター議会議員選挙",
-   "result": "当選",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/10/R8.3rinjikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "kawazu-r8-october-extra-09",
-   "session_id": "r8-october-extra",
-   "number_label": "選挙第6号",
-   "kind": "選挙",
-   "title": "一部事務組合下田メディカルセンター議会議員選挙",
-   "result": "当選",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/10/R8.3rinjikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "kawazu-r8-october-extra-10",
-   "session_id": "r8-october-extra",
-   "number_label": "同意第7号",
-   "kind": "同意",
-   "title": "監査委員の選任について",
-   "result": "同意",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/10/R8.3rinjikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "kawazu-r8-october-extra-11",
-   "session_id": "r8-october-extra",
-   "number_label": "その他",
-   "kind": "その他",
-   "title": "委員会の閉会中における所掌事務等の調査の件",
-   "result": "決定",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/10/R8.3rinjikaiketugikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "kawazu-r8-december-01",
-   "session_id": "r8-december",
-   "number_label": "諮問第2号",
-   "kind": "諮問",
-   "title": "人権擁護委員の推薦につき意見を求めることについて",
-   "result": "適任",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "kawazu-r8-december-02",
-   "session_id": "r8-december",
-   "number_label": "議案第81号",
-   "kind": "議案",
-   "title": "河津七滝駐車場条例の制定について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "kawazu-r8-december-03",
-   "session_id": "r8-december",
-   "number_label": "議案第82号",
-   "kind": "議案",
-   "title": "河津町課設置条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "kawazu-r8-december-04",
-   "session_id": "r8-december",
-   "number_label": "議案第83号",
-   "kind": "議案",
-   "title": "河津町議会委員会条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "kawazu-r8-december-05",
-   "session_id": "r8-december",
-   "number_label": "議案第84号",
-   "kind": "議案",
-   "title": "河津町行政手続条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "kawazu-r8-december-06",
-   "session_id": "r8-december",
-   "number_label": "議案第85号",
-   "kind": "議案",
-   "title": "河津町手数料徴収条例の全部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "kawazu-r8-december-07",
-   "session_id": "r8-december",
-   "number_label": "議案第86号",
-   "kind": "議案",
-   "title": "河津町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "kawazu-r8-december-08",
-   "session_id": "r8-december",
-   "number_label": "議案第87号",
-   "kind": "議案",
-   "title": "河津町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "kawazu-r8-december-09",
-   "session_id": "r8-december",
-   "number_label": "議案第88号",
-   "kind": "議案",
-   "title": "河津町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "kawazu-r8-december-10",
-   "session_id": "r8-december",
-   "number_label": "議案第89号",
-   "kind": "議案",
-   "title": "河津町景観条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "kawazu-r8-december-11",
-   "session_id": "r8-december",
-   "number_label": "議案第90号",
-   "kind": "議案",
-   "title": "河津町消防団条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "kawazu-r8-december-12",
-   "session_id": "r8-december",
-   "number_label": "議案第91号",
-   "kind": "議案",
-   "title": "静岡地方税滞納整理機構規約の一部を変更する規約について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "kawazu-r8-december-13",
-   "session_id": "r8-december",
-   "number_label": "議案第92号",
-   "kind": "議案",
-   "title": "普通財産の貸付について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "kawazu-r8-december-14",
-   "session_id": "r8-december",
-   "number_label": "議案第93号",
-   "kind": "議案",
-   "title": "令和8年度河津町一般会計補正予算（第7号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "kawazu-r8-december-15",
-   "session_id": "r8-december",
-   "number_label": "議案第94号",
-   "kind": "議案",
-   "title": "令和8年度河津町国民健康保険特別会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "kawazu-r8-december-16",
-   "session_id": "r8-december",
-   "number_label": "議案第95号",
-   "kind": "議案",
-   "title": "令和8年度河津町介護保険特別会計補正予算（第3号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "kawazu-r8-december-17",
-   "session_id": "r8-december",
-   "number_label": "発議第1号",
-   "kind": "発議",
-   "title": "河津町議会改革特別委員会の設置に関する決議",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "kawazu-r8-december-18",
-   "session_id": "r8-december",
-   "number_label": "議案第96号",
-   "kind": "議案",
-   "title": "河津町職員の給与に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "kawazu-r8-december-19",
-   "session_id": "r8-december",
-   "number_label": "議案第97号",
-   "kind": "議案",
-   "title": "河津町特別職の職員で常勤の者の給料等に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "kawazu-r8-december-20",
-   "session_id": "r8-december",
-   "number_label": "議案第98号",
-   "kind": "議案",
-   "title": "令和8年度河津町一般会計補正予算（第8号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "kawazu-r8-december-21",
-   "session_id": "r8-december",
-   "number_label": "議案第99号",
-   "kind": "議案",
-   "title": "令和8年度河津町介護保険特別会計補正予算（第4号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "kawazu-r8-december-22",
-   "session_id": "r8-december",
-   "number_label": "議案第100号",
-   "kind": "議案",
-   "title": "令和8年度河津町水道事業会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "kawazu-r8-december-23",
-   "session_id": "r8-december",
-   "number_label": "議案第101号",
-   "kind": "議案",
-   "title": "令和8年度河津町温泉事業会計補正予算（第3号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "kawazu-r8-december-24",
-   "session_id": "r8-december",
-   "number_label": "その他",
-   "kind": "その他",
-   "title": "議員派遣の件",
-   "result": "決定",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
-  },
-  {
-   "id": "kawazu-r8-december-25",
-   "session_id": "r8-december",
-   "number_label": "その他",
-   "kind": "その他",
-   "title": "委員会の閉会中における所掌事務等の調査の件",
-   "result": "決定",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 25
-  }
- ],
- "bill_contents": [
-  {
-   "bill_id": "kawazu-r8-june-01",
-   "level": "normal",
-   "summary": "「専決処分の承認を求めることについて（令和7年度河津町一般会計補正予算（第10号））」は、令和8年第2回定例会の公式資料（決議の結果）に承認第3号として掲載されています。結果は「承認」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分の承認を求めることについて（令和7年度河津町一般会計補正予算（第10号））」は、令和8年第2回定例会の公式資料（決議の結果）に承認第3号として掲載されています。結果は「承認」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/06/R8dai2kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-june-02",
-   "level": "normal",
-   "summary": "「令和7年度河津町一般会計予算繰越明許費繰越計算書について」は、令和8年第2回定例会の公式資料（決議の結果）に報告第1号として掲載されています。結果は「議決なし」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度河津町一般会計予算繰越明許費繰越計算書について」は、令和8年第2回定例会の公式資料（決議の結果）に報告第1号として掲載されています。結果は「議決なし」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/06/R8dai2kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-june-03",
-   "level": "normal",
-   "summary": "「令和7年度河津町水道事業会計予算繰越計算書について」は、令和8年第2回定例会の公式資料（決議の結果）に報告第2号として掲載されています。結果は「議決なし」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度河津町水道事業会計予算繰越計算書について」は、令和8年第2回定例会の公式資料（決議の結果）に報告第2号として掲載されています。結果は「議決なし」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/06/R8dai2kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-june-04",
-   "level": "normal",
-   "summary": "「固定資産評価員の選任について」は、令和8年第2回定例会の公式資料（決議の結果）に同意第4号として掲載されています。結果は「同意」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「固定資産評価員の選任について」は、令和8年第2回定例会の公式資料（決議の結果）に同意第4号として掲載されています。結果は「同意」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/06/R8dai2kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-june-05",
-   "level": "normal",
-   "summary": "「専決処分の承認を求めることについて（河津町税条例の一部を改正する条例について）」は、令和8年第2回定例会の公式資料（決議の結果）に承認第4号として掲載されています。結果は「承認」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分の承認を求めることについて（河津町税条例の一部を改正する条例について）」は、令和8年第2回定例会の公式資料（決議の結果）に承認第4号として掲載されています。結果は「承認」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/06/R8dai2kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-june-06",
-   "level": "normal",
-   "summary": "「専決処分の承認を求めることについて（河津町国民健康保険税条例の一部を改正する条例について）」は、令和8年第2回定例会の公式資料（決議の結果）に承認第5号として掲載されています。結果は「承認」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分の承認を求めることについて（河津町国民健康保険税条例の一部を改正する条例について）」は、令和8年第2回定例会の公式資料（決議の結果）に承認第5号として掲載されています。結果は「承認」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/06/R8dai2kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-june-07",
-   "level": "normal",
-   "summary": "「河津町水道事業給水条例の一部を改正する条例について」は、令和8年第2回定例会の公式資料（決議の結果）に議案第50号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「河津町水道事業給水条例の一部を改正する条例について」は、令和8年第2回定例会の公式資料（決議の結果）に議案第50号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/06/R8dai2kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-june-08",
-   "level": "normal",
-   "summary": "「令和9年度消防ポンプ自動車（第6分団）購入契約について」は、令和8年第2回定例会の公式資料（決議の結果）に議案第51号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和9年度消防ポンプ自動車（第6分団）購入契約について」は、令和8年第2回定例会の公式資料（決議の結果）に議案第51号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/06/R8dai2kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-june-09",
-   "level": "normal",
-   "summary": "「令和8年度河津町一般会計補正予算（第1号）」は、令和8年第2回定例会の公式資料（決議の結果）に議案第52号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度河津町一般会計補正予算（第1号）」は、令和8年第2回定例会の公式資料（決議の結果）に議案第52号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/06/R8dai2kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-june-10",
-   "level": "normal",
-   "summary": "「令和8年度河津町介護保険特別会計補正予算（第1号）」は、令和8年第2回定例会の公式資料（決議の結果）に議案第53号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度河津町介護保険特別会計補正予算（第1号）」は、令和8年第2回定例会の公式資料（決議の結果）に議案第53号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/06/R8dai2kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-june-11",
-   "level": "normal",
-   "summary": "「令和8年度河津町水道事業会計補正予算（第1号）」は、令和8年第2回定例会の公式資料（決議の結果）に議案第54号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度河津町水道事業会計補正予算（第1号）」は、令和8年第2回定例会の公式資料（決議の結果）に議案第54号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/06/R8dai2kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-june-12",
-   "level": "normal",
-   "summary": "「令和8年度河津町温泉事業会計補正予算（第1号）」は、令和8年第2回定例会の公式資料（決議の結果）に議案第55号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度河津町温泉事業会計補正予算（第1号）」は、令和8年第2回定例会の公式資料（決議の結果）に議案第55号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/06/R8dai2kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-june-13",
-   "level": "normal",
-   "summary": "「令和8年度河津町一般会計補正予算（第2号）」は、令和8年第2回定例会の公式資料（決議の結果）に議案第56号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度河津町一般会計補正予算（第2号）」は、令和8年第2回定例会の公式資料（決議の結果）に議案第56号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/06/R8dai2kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-june-14",
-   "level": "normal",
-   "summary": "「議員派遣の件」は、令和8年第2回定例会の公式資料（決議の結果）にその他として掲載されています。結果は「決定」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「議員派遣の件」は、令和8年第2回定例会の公式資料（決議の結果）にその他として掲載されています。結果は「決定」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/06/R8dai2kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-june-15",
-   "level": "normal",
-   "summary": "「委員会の閉会中における所掌事務等の調査の件」は、令和8年第2回定例会の公式資料（決議の結果）にその他として掲載されています。結果は「決定」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「委員会の閉会中における所掌事務等の調査の件」は、令和8年第2回定例会の公式資料（決議の結果）にその他として掲載されています。結果は「決定」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/06/R8dai2kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-july-extra-01",
-   "level": "normal",
-   "summary": "「専決処分の承認を求めることについて（令和8年度河津町一般会計補正予算（第3号））」は、令和8年第2回臨時会の公式資料（決議の結果）に承認第6号として掲載されています。結果は「承認」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分の承認を求めることについて（令和8年度河津町一般会計補正予算（第3号））」は、令和8年第2回臨時会の公式資料（決議の結果）に承認第6号として掲載されています。結果は「承認」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/10/R8.2rinjikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-july-extra-02",
-   "level": "normal",
-   "summary": "「令和8年度河津町端戸山テニスコート改修工事請負契約について」は、令和8年第2回臨時会の公式資料（決議の結果）に議案第57号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度河津町端戸山テニスコート改修工事請負契約について」は、令和8年第2回臨時会の公式資料（決議の結果）に議案第57号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/10/R8.2rinjikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-july-extra-03",
-   "level": "normal",
-   "summary": "「令和8年度河津町一般会計補正予算（第4号）」は、令和8年第2回臨時会の公式資料（決議の結果）に議案第58号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度河津町一般会計補正予算（第4号）」は、令和8年第2回臨時会の公式資料（決議の結果）に議案第58号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/10/R8.2rinjikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-september-01",
-   "level": "normal",
-   "summary": "「令和7年度決算に基づく河津町健全化判断比率の報告について」は、令和8年第3回定例会の公式資料（決議の結果）に報告第3号として掲載されています。結果は「議決なし」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度決算に基づく河津町健全化判断比率の報告について」は、令和8年第3回定例会の公式資料（決議の結果）に報告第3号として掲載されています。結果は「議決なし」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-september-02",
-   "level": "normal",
-   "summary": "「令和7年度決算に基づく河津町公営企業の資金不足比率の報告について」は、令和8年第3回定例会の公式資料（決議の結果）に報告第4号として掲載されています。結果は「議決なし」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度決算に基づく河津町公営企業の資金不足比率の報告について」は、令和8年第3回定例会の公式資料（決議の結果）に報告第4号として掲載されています。結果は「議決なし」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-september-03",
-   "level": "normal",
-   "summary": "「教育委員会委員の任命について」は、令和8年第3回定例会の公式資料（決議の結果）に同意第5号として掲載されています。結果は「同意」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「教育委員会委員の任命について」は、令和8年第3回定例会の公式資料（決議の結果）に同意第5号として掲載されています。結果は「同意」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-september-04",
-   "level": "normal",
-   "summary": "「教育委員会委員の任命について」は、令和8年第3回定例会の公式資料（決議の結果）に同意第6号として掲載されています。結果は「同意」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「教育委員会委員の任命について」は、令和8年第3回定例会の公式資料（決議の結果）に同意第6号として掲載されています。結果は「同意」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-september-05",
-   "level": "normal",
-   "summary": "「河津町長等の損害賠償責任の一部免責に関する条例の一部を改正する条例について」は、令和8年第3回定例会の公式資料（決議の結果）に議案第59号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「河津町長等の損害賠償責任の一部免責に関する条例の一部を改正する条例について」は、令和8年第3回定例会の公式資料（決議の結果）に議案第59号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-september-06",
-   "level": "normal",
-   "summary": "「河津町議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例について」は、令和8年第3回定例会の公式資料（決議の結果）に議案第60号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「河津町議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例について」は、令和8年第3回定例会の公式資料（決議の結果）に議案第60号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-september-07",
-   "level": "normal",
-   "summary": "「河津町特別職の職員で常勤の者の給料等に関する条例の一部を改正する条例について」は、令和8年第3回定例会の公式資料（決議の結果）に議案第61号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「河津町特別職の職員で常勤の者の給料等に関する条例の一部を改正する条例について」は、令和8年第3回定例会の公式資料（決議の結果）に議案第61号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-september-08",
-   "level": "normal",
-   "summary": "「河津町国民健康保険税条例の一部を改正する条例について」は、令和8年第3回定例会の公式資料（決議の結果）に議案第62号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「河津町国民健康保険税条例の一部を改正する条例について」は、令和8年第3回定例会の公式資料（決議の結果）に議案第62号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-september-09",
-   "level": "normal",
-   "summary": "「河津町災害弔慰金の支給等に関する条例の一部を改正する条例について」は、令和8年第3回定例会の公式資料（決議の結果）に議案第63号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「河津町災害弔慰金の支給等に関する条例の一部を改正する条例について」は、令和8年第3回定例会の公式資料（決議の結果）に議案第63号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-september-10",
-   "level": "normal",
-   "summary": "「河津町水道事業の設置等に関する条例の一部を改正する条例について」は、令和8年第3回定例会の公式資料（決議の結果）に議案第64号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「河津町水道事業の設置等に関する条例の一部を改正する条例について」は、令和8年第3回定例会の公式資料（決議の結果）に議案第64号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-september-11",
-   "level": "normal",
-   "summary": "「河津町温泉事業の設置等に関する条例の一部を改正する条例について」は、令和8年第3回定例会の公式資料（決議の結果）に議案第65号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「河津町温泉事業の設置等に関する条例の一部を改正する条例について」は、令和8年第3回定例会の公式資料（決議の結果）に議案第65号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-september-12",
-   "level": "normal",
-   "summary": "「令和8年度河津町一般会計補正予算（第5号）」は、令和8年第3回定例会の公式資料（決議の結果）に議案第66号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度河津町一般会計補正予算（第5号）」は、令和8年第3回定例会の公式資料（決議の結果）に議案第66号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-september-13",
-   "level": "normal",
-   "summary": "「令和8年度河津町国民健康保険特別会計補正予算（第1号）」は、令和8年第3回定例会の公式資料（決議の結果）に議案第67号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度河津町国民健康保険特別会計補正予算（第1号）」は、令和8年第3回定例会の公式資料（決議の結果）に議案第67号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-september-14",
-   "level": "normal",
-   "summary": "「令和8年度河津町介護保険特別会計補正予算（第2号）」は、令和8年第3回定例会の公式資料（決議の結果）に議案第68号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度河津町介護保険特別会計補正予算（第2号）」は、令和8年第3回定例会の公式資料（決議の結果）に議案第68号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-september-15",
-   "level": "normal",
-   "summary": "「令和8年度河津町後期高齢者医療特別会計補正予算（第1号）」は、令和8年第3回定例会の公式資料（決議の結果）に議案第69号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度河津町後期高齢者医療特別会計補正予算（第1号）」は、令和8年第3回定例会の公式資料（決議の結果）に議案第69号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-september-16",
-   "level": "normal",
-   "summary": "「令和8年度河津町温泉事業会計補正予算（第2号）」は、令和8年第3回定例会の公式資料（決議の結果）に議案第70号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度河津町温泉事業会計補正予算（第2号）」は、令和8年第3回定例会の公式資料（決議の結果）に議案第70号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-september-17",
-   "level": "normal",
-   "summary": "「令和7年度河津町一般会計歳入歳出決算認定について」は、令和8年第3回定例会の公式資料（決議の結果）に議案第71号として掲載されています。結果は「認定」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度河津町一般会計歳入歳出決算認定について」は、令和8年第3回定例会の公式資料（決議の結果）に議案第71号として掲載されています。結果は「認定」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-september-18",
-   "level": "normal",
-   "summary": "「令和7年度河津駅前広場整備事業特別会計歳入歳出決算認定について」は、令和8年第3回定例会の公式資料（決議の結果）に議案第72号として掲載されています。結果は「認定」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度河津駅前広場整備事業特別会計歳入歳出決算認定について」は、令和8年第3回定例会の公式資料（決議の結果）に議案第72号として掲載されています。結果は「認定」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-september-19",
-   "level": "normal",
-   "summary": "「令和7年度河津町土地取得特別会計歳入歳出決算認定について」は、令和8年第3回定例会の公式資料（決議の結果）に議案第73号として掲載されています。結果は「認定」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度河津町土地取得特別会計歳入歳出決算認定について」は、令和8年第3回定例会の公式資料（決議の結果）に議案第73号として掲載されています。結果は「認定」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-september-20",
-   "level": "normal",
-   "summary": "「令和7年度河津町国民健康保険特別会計歳入歳出決算認定について」は、令和8年第3回定例会の公式資料（決議の結果）に議案第74号として掲載されています。結果は「認定」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度河津町国民健康保険特別会計歳入歳出決算認定について」は、令和8年第3回定例会の公式資料（決議の結果）に議案第74号として掲載されています。結果は「認定」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-september-21",
-   "level": "normal",
-   "summary": "「令和7年度河津町介護保険特別会計歳入歳出決算認定について」は、令和8年第3回定例会の公式資料（決議の結果）に議案第75号として掲載されています。結果は「認定」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度河津町介護保険特別会計歳入歳出決算認定について」は、令和8年第3回定例会の公式資料（決議の結果）に議案第75号として掲載されています。結果は「認定」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-september-22",
-   "level": "normal",
-   "summary": "「令和7年度河津町後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年第3回定例会の公式資料（決議の結果）に議案第76号として掲載されています。結果は「認定」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度河津町後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年第3回定例会の公式資料（決議の結果）に議案第76号として掲載されています。結果は「認定」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-september-23",
-   "level": "normal",
-   "summary": "「令和7年度河津町水道事業会計決算認定について」は、令和8年第3回定例会の公式資料（決議の結果）に議案第77号として掲載されています。結果は「認定」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度河津町水道事業会計決算認定について」は、令和8年第3回定例会の公式資料（決議の結果）に議案第77号として掲載されています。結果は「認定」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-september-24",
-   "level": "normal",
-   "summary": "「令和7年度河津町温泉事業会計決算認定について」は、令和8年第3回定例会の公式資料（決議の結果）に議案第78号として掲載されています。結果は「認定」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度河津町温泉事業会計決算認定について」は、令和8年第3回定例会の公式資料（決議の結果）に議案第78号として掲載されています。結果は「認定」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-september-25",
-   "level": "normal",
-   "summary": "「第1常任委員会委員長報告について」は、令和8年第3回定例会の公式資料（決議の結果）に報告として掲載されています。結果は「議決なし」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「第1常任委員会委員長報告について」は、令和8年第3回定例会の公式資料（決議の結果）に報告として掲載されています。結果は「議決なし」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-september-26",
-   "level": "normal",
-   "summary": "「第2常任委員会委員長報告について」は、令和8年第3回定例会の公式資料（決議の結果）に報告として掲載されています。結果は「議決なし」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「第2常任委員会委員長報告について」は、令和8年第3回定例会の公式資料（決議の結果）に報告として掲載されています。結果は「議決なし」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-september-27",
-   "level": "normal",
-   "summary": "「広報常任委員会委員長報告について」は、令和8年第3回定例会の公式資料（決議の結果）に報告として掲載されています。結果は「議決なし」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「広報常任委員会委員長報告について」は、令和8年第3回定例会の公式資料（決議の結果）に報告として掲載されています。結果は「議決なし」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-september-28",
-   "level": "normal",
-   "summary": "「河津町議会改革特別委員会委員長報告について」は、令和8年第3回定例会の公式資料（決議の結果）に報告として掲載されています。結果は「議決なし」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「河津町議会改革特別委員会委員長報告について」は、令和8年第3回定例会の公式資料（決議の結果）に報告として掲載されています。結果は「議決なし」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-september-29",
-   "level": "normal",
-   "summary": "「普通財産の貸付について」は、令和8年第3回定例会の公式資料（決議の結果）に議案第79号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「普通財産の貸付について」は、令和8年第3回定例会の公式資料（決議の結果）に議案第79号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-september-30",
-   "level": "normal",
-   "summary": "「令和8年度河津町一般会計補正予算（第6号）」は、令和8年第3回定例会の公式資料（決議の結果）に議案第80号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度河津町一般会計補正予算（第6号）」は、令和8年第3回定例会の公式資料（決議の結果）に議案第80号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-september-31",
-   "level": "normal",
-   "summary": "「議員派遣の件」は、令和8年第3回定例会の公式資料（決議の結果）にその他として掲載されています。結果は「決定」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「議員派遣の件」は、令和8年第3回定例会の公式資料（決議の結果）にその他として掲載されています。結果は「決定」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-september-32",
-   "level": "normal",
-   "summary": "「委員会の閉会中における所掌事務等の調査の件」は、令和8年第3回定例会の公式資料（決議の結果）にその他として掲載されています。結果は「決定」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「委員会の閉会中における所掌事務等の調査の件」は、令和8年第3回定例会の公式資料（決議の結果）にその他として掲載されています。結果は「決定」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/09/R8dai3kaiteireikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-october-extra-01",
-   "level": "normal",
-   "summary": "「議長選挙」は、令和8年第3回臨時会の公式資料（決議の結果）に選挙第1号として掲載されています。結果は「当選」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「議長選挙」は、令和8年第3回臨時会の公式資料（決議の結果）に選挙第1号として掲載されています。結果は「当選」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/10/R8.3rinjikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-october-extra-02",
-   "level": "normal",
-   "summary": "「議席の指定」は、令和8年第3回臨時会の公式資料（決議の結果）にその他として掲載されています。結果は「決定」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「議席の指定」は、令和8年第3回臨時会の公式資料（決議の結果）にその他として掲載されています。結果は「決定」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/10/R8.3rinjikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-october-extra-03",
-   "level": "normal",
-   "summary": "「副議長選挙」は、令和8年第3回臨時会の公式資料（決議の結果）に選挙第2号として掲載されています。結果は「当選」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「副議長選挙」は、令和8年第3回臨時会の公式資料（決議の結果）に選挙第2号として掲載されています。結果は「当選」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/10/R8.3rinjikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-october-extra-04",
-   "level": "normal",
-   "summary": "「常任委員の選任について」は、令和8年第3回臨時会の公式資料（決議の結果）にその他として掲載されています。結果は「選任」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「常任委員の選任について」は、令和8年第3回臨時会の公式資料（決議の結果）にその他として掲載されています。結果は「選任」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/10/R8.3rinjikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-october-extra-05",
-   "level": "normal",
-   "summary": "「議会運営委員の選任について」は、令和8年第3回臨時会の公式資料（決議の結果）にその他として掲載されています。結果は「選任」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「議会運営委員の選任について」は、令和8年第3回臨時会の公式資料（決議の結果）にその他として掲載されています。結果は「選任」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/10/R8.3rinjikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-october-extra-06",
-   "level": "normal",
-   "summary": "「伊豆斎場組合議会議員選挙」は、令和8年第3回臨時会の公式資料（決議の結果）に選挙第3号として掲載されています。結果は「当選」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「伊豆斎場組合議会議員選挙」は、令和8年第3回臨時会の公式資料（決議の結果）に選挙第3号として掲載されています。結果は「当選」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/10/R8.3rinjikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-october-extra-07",
-   "level": "normal",
-   "summary": "「下田地区消防組合議会議員選挙」は、令和8年第3回臨時会の公式資料（決議の結果）に選挙第4号として掲載されています。結果は「当選」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「下田地区消防組合議会議員選挙」は、令和8年第3回臨時会の公式資料（決議の結果）に選挙第4号として掲載されています。結果は「当選」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/10/R8.3rinjikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-october-extra-08",
-   "level": "normal",
-   "summary": "「東河環境センター議会議員選挙」は、令和8年第3回臨時会の公式資料（決議の結果）に選挙第5号として掲載されています。結果は「当選」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「東河環境センター議会議員選挙」は、令和8年第3回臨時会の公式資料（決議の結果）に選挙第5号として掲載されています。結果は「当選」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/10/R8.3rinjikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-october-extra-09",
-   "level": "normal",
-   "summary": "「一部事務組合下田メディカルセンター議会議員選挙」は、令和8年第3回臨時会の公式資料（決議の結果）に選挙第6号として掲載されています。結果は「当選」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「一部事務組合下田メディカルセンター議会議員選挙」は、令和8年第3回臨時会の公式資料（決議の結果）に選挙第6号として掲載されています。結果は「当選」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/10/R8.3rinjikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-october-extra-10",
-   "level": "normal",
-   "summary": "「監査委員の選任について」は、令和8年第3回臨時会の公式資料（決議の結果）に同意第7号として掲載されています。結果は「同意」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「監査委員の選任について」は、令和8年第3回臨時会の公式資料（決議の結果）に同意第7号として掲載されています。結果は「同意」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/10/R8.3rinjikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-october-extra-11",
-   "level": "normal",
-   "summary": "「委員会の閉会中における所掌事務等の調査の件」は、令和8年第3回臨時会の公式資料（決議の結果）にその他として掲載されています。結果は「決定」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「委員会の閉会中における所掌事務等の調査の件」は、令和8年第3回臨時会の公式資料（決議の結果）にその他として掲載されています。結果は「決定」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/10/R8.3rinjikaiketugikekka.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-december-01",
-   "level": "normal",
-   "summary": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第4回定例会の公式資料（決議の結果）に諮問第2号として掲載されています。結果は「適任」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第4回定例会の公式資料（決議の結果）に諮問第2号として掲載されています。結果は「適任」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-december-02",
-   "level": "normal",
-   "summary": "「河津七滝駐車場条例の制定について」は、令和8年第4回定例会の公式資料（決議の結果）に議案第81号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「河津七滝駐車場条例の制定について」は、令和8年第4回定例会の公式資料（決議の結果）に議案第81号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-december-03",
-   "level": "normal",
-   "summary": "「河津町課設置条例の一部を改正する条例について」は、令和8年第4回定例会の公式資料（決議の結果）に議案第82号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「河津町課設置条例の一部を改正する条例について」は、令和8年第4回定例会の公式資料（決議の結果）に議案第82号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-december-04",
-   "level": "normal",
-   "summary": "「河津町議会委員会条例の一部を改正する条例について」は、令和8年第4回定例会の公式資料（決議の結果）に議案第83号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「河津町議会委員会条例の一部を改正する条例について」は、令和8年第4回定例会の公式資料（決議の結果）に議案第83号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-december-05",
-   "level": "normal",
-   "summary": "「河津町行政手続条例の一部を改正する条例について」は、令和8年第4回定例会の公式資料（決議の結果）に議案第84号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「河津町行政手続条例の一部を改正する条例について」は、令和8年第4回定例会の公式資料（決議の結果）に議案第84号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-december-06",
-   "level": "normal",
-   "summary": "「河津町手数料徴収条例の全部を改正する条例について」は、令和8年第4回定例会の公式資料（決議の結果）に議案第85号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「河津町手数料徴収条例の全部を改正する条例について」は、令和8年第4回定例会の公式資料（決議の結果）に議案第85号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-december-07",
-   "level": "normal",
-   "summary": "「河津町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回定例会の公式資料（決議の結果）に議案第86号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「河津町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回定例会の公式資料（決議の結果）に議案第86号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-december-08",
-   "level": "normal",
-   "summary": "「河津町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回定例会の公式資料（決議の結果）に議案第87号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「河津町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回定例会の公式資料（決議の結果）に議案第87号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-december-09",
-   "level": "normal",
-   "summary": "「河津町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回定例会の公式資料（決議の結果）に議案第88号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「河津町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回定例会の公式資料（決議の結果）に議案第88号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-december-10",
-   "level": "normal",
-   "summary": "「河津町景観条例の一部を改正する条例について」は、令和8年第4回定例会の公式資料（決議の結果）に議案第89号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「河津町景観条例の一部を改正する条例について」は、令和8年第4回定例会の公式資料（決議の結果）に議案第89号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-december-11",
-   "level": "normal",
-   "summary": "「河津町消防団条例の一部を改正する条例について」は、令和8年第4回定例会の公式資料（決議の結果）に議案第90号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「河津町消防団条例の一部を改正する条例について」は、令和8年第4回定例会の公式資料（決議の結果）に議案第90号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-december-12",
-   "level": "normal",
-   "summary": "「静岡地方税滞納整理機構規約の一部を変更する規約について」は、令和8年第4回定例会の公式資料（決議の結果）に議案第91号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「静岡地方税滞納整理機構規約の一部を変更する規約について」は、令和8年第4回定例会の公式資料（決議の結果）に議案第91号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-december-13",
-   "level": "normal",
-   "summary": "「普通財産の貸付について」は、令和8年第4回定例会の公式資料（決議の結果）に議案第92号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「普通財産の貸付について」は、令和8年第4回定例会の公式資料（決議の結果）に議案第92号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-december-14",
-   "level": "normal",
-   "summary": "「令和8年度河津町一般会計補正予算（第7号）」は、令和8年第4回定例会の公式資料（決議の結果）に議案第93号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度河津町一般会計補正予算（第7号）」は、令和8年第4回定例会の公式資料（決議の結果）に議案第93号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-december-15",
-   "level": "normal",
-   "summary": "「令和8年度河津町国民健康保険特別会計補正予算（第2号）」は、令和8年第4回定例会の公式資料（決議の結果）に議案第94号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度河津町国民健康保険特別会計補正予算（第2号）」は、令和8年第4回定例会の公式資料（決議の結果）に議案第94号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-december-16",
-   "level": "normal",
-   "summary": "「令和8年度河津町介護保険特別会計補正予算（第3号）」は、令和8年第4回定例会の公式資料（決議の結果）に議案第95号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度河津町介護保険特別会計補正予算（第3号）」は、令和8年第4回定例会の公式資料（決議の結果）に議案第95号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-december-17",
-   "level": "normal",
-   "summary": "「河津町議会改革特別委員会の設置に関する決議」は、令和8年第4回定例会の公式資料（決議の結果）に発議第1号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「河津町議会改革特別委員会の設置に関する決議」は、令和8年第4回定例会の公式資料（決議の結果）に発議第1号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-december-18",
-   "level": "normal",
-   "summary": "「河津町職員の給与に関する条例の一部を改正する条例について」は、令和8年第4回定例会の公式資料（決議の結果）に議案第96号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「河津町職員の給与に関する条例の一部を改正する条例について」は、令和8年第4回定例会の公式資料（決議の結果）に議案第96号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-december-19",
-   "level": "normal",
-   "summary": "「河津町特別職の職員で常勤の者の給料等に関する条例の一部を改正する条例について」は、令和8年第4回定例会の公式資料（決議の結果）に議案第97号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「河津町特別職の職員で常勤の者の給料等に関する条例の一部を改正する条例について」は、令和8年第4回定例会の公式資料（決議の結果）に議案第97号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-december-20",
-   "level": "normal",
-   "summary": "「令和8年度河津町一般会計補正予算（第8号）」は、令和8年第4回定例会の公式資料（決議の結果）に議案第98号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度河津町一般会計補正予算（第8号）」は、令和8年第4回定例会の公式資料（決議の結果）に議案第98号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-december-21",
-   "level": "normal",
-   "summary": "「令和8年度河津町介護保険特別会計補正予算（第4号）」は、令和8年第4回定例会の公式資料（決議の結果）に議案第99号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度河津町介護保険特別会計補正予算（第4号）」は、令和8年第4回定例会の公式資料（決議の結果）に議案第99号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-december-22",
-   "level": "normal",
-   "summary": "「令和8年度河津町水道事業会計補正予算（第2号）」は、令和8年第4回定例会の公式資料（決議の結果）に議案第100号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度河津町水道事業会計補正予算（第2号）」は、令和8年第4回定例会の公式資料（決議の結果）に議案第100号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-december-23",
-   "level": "normal",
-   "summary": "「令和8年度河津町温泉事業会計補正予算（第3号）」は、令和8年第4回定例会の公式資料（決議の結果）に議案第101号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度河津町温泉事業会計補正予算（第3号）」は、令和8年第4回定例会の公式資料（決議の結果）に議案第101号として掲載されています。結果は「原案可決」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-december-24",
-   "level": "normal",
-   "summary": "「議員派遣の件」は、令和8年第4回定例会の公式資料（決議の結果）にその他として掲載されています。結果は「決定」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「議員派遣の件」は、令和8年第4回定例会の公式資料（決議の結果）にその他として掲載されています。結果は「決定」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf"
-  },
-  {
-   "bill_id": "kawazu-r8-december-25",
-   "level": "normal",
-   "summary": "「委員会の閉会中における所掌事務等の調査の件」は、令和8年第4回定例会の公式資料（決議の結果）にその他として掲載されています。結果は「決定」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「委員会の閉会中における所掌事務等の調査の件」は、令和8年第4回定例会の公式資料（決議の結果）にその他として掲載されています。結果は「決定」です。公式資料（河津町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/12/R8dai4kaiteireikaiketugikekka2.pdf"
-  }
- ],
- "general_questions": [
-  {
-   "session_id": "r8-june",
-   "member_name": "遠藤嘉規",
-   "faction": null,
-   "topics": [
-    "ナガミヒナゲシ等の外来植物対策の現状と、今後の対応",
-    "耐震性防火水槽の設置状況と多目的利用"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kawazu.shizuoka.jp/gyousei/gikai/gikaieizohaishin/",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "渡邊昌昭",
-   "faction": null,
-   "topics": [
-    "河津町教育大綱について",
-    "１次産業の活性化協力と６次産業に向けた支援について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kawazu.shizuoka.jp/gyousei/gikai/gikaieizohaishin/",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "桑原猛",
-   "faction": null,
-   "topics": [
-    "人口流出に対する危機感と実効性ある転出抑制策について",
-    "「稼ぐ自治体」の体制構築と、未来を見据えた観光ビジョンの策定について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kawazu.shizuoka.jp/gyousei/gikai/gikaieizohaishin/",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "正木誠司",
-   "faction": null,
-   "topics": [
-    "河津桜まつり期間中の迂回路道路の混雑・渋滞対策について",
-    "移住希望者への就業支援について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kawazu.shizuoka.jp/gyousei/gikai/gikaieizohaishin/",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "北島正男",
-   "faction": null,
-   "topics": [
-    "町の重点施策の進め方",
-    "バガテル公園の行方（町からなくしたり活用しないことの不安）",
-    "障害者施設の存続（地域から、なくしてはいけないことへの対応）"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kawazu.shizuoka.jp/gyousei/gikai/gikaieizohaishin/",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "福沢宏幸",
-   "faction": null,
-   "topics": [
-    "移住・定住・関係人口増加策について",
-    "医療・福祉等の有資格移住者への優遇措置について",
-    "エッセンシャルワーカーと外国人人材の確保と受け入れについて"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kawazu.shizuoka.jp/gyousei/gikai/gikaieizohaishin/",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "北島正男",
-   "faction": null,
-   "topics": [
-    "発達障害児の現状把握と対応",
-    "子育て支援策の現状"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kawazu.shizuoka.jp/gyousei/gikai/gikaieizohaishin/",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "福沢宏幸",
-   "faction": null,
-   "topics": [
-    "地域資源としての空き家活用戦略について",
-    "高齢者等の避難支援体制について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kawazu.shizuoka.jp/gyousei/gikai/gikaieizohaishin/",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "渡邊昌昭",
-   "faction": null,
-   "topics": [
-    "消防河津分署について",
-    "河津の新たな特産品とブランド化について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kawazu.shizuoka.jp/gyousei/gikai/gikaieizohaishin/",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "遠藤嘉規",
-   "faction": null,
-   "topics": [
-    "河津正月桜の位置づけ",
-    "災害時の物資配送"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kawazu.shizuoka.jp/gyousei/gikai/gikaieizohaishin/",
-   "sort_order": 4
-  }
- ],
- "councilors": [
-  {
-   "seat_number": 1,
-   "name": "渡邊昌宏",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.kawazu.shizuoka.jp/gyousei/gikai/giinmeibo/"
-  },
-  {
-   "seat_number": 2,
-   "name": "植松智子",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.kawazu.shizuoka.jp/gyousei/gikai/giinmeibo/"
-  },
-  {
-   "seat_number": 3,
-   "name": "後藤美南子",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.kawazu.shizuoka.jp/gyousei/gikai/giinmeibo/"
-  },
-  {
-   "seat_number": 4,
-   "name": "相馬謙一",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.kawazu.shizuoka.jp/gyousei/gikai/giinmeibo/"
-  },
-  {
-   "seat_number": 5,
-   "name": "正木誠司",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.kawazu.shizuoka.jp/gyousei/gikai/giinmeibo/"
-  },
-  {
-   "seat_number": 6,
-   "name": "北島正男",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.kawazu.shizuoka.jp/gyousei/gikai/giinmeibo/"
-  },
-  {
-   "seat_number": 7,
-   "name": "桑原猛",
-   "role": "議長",
-   "faction": null,
-   "source_url": "https://www.town.kawazu.shizuoka.jp/gyousei/gikai/giinmeibo/"
-  },
-  {
-   "seat_number": 8,
-   "name": "渡邊昌昭",
-   "role": "副議長",
-   "faction": null,
-   "source_url": "https://www.town.kawazu.shizuoka.jp/gyousei/gikai/giinmeibo/"
-  },
-  {
-   "seat_number": 9,
-   "name": "遠藤嘉規",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.kawazu.shizuoka.jp/gyousei/gikai/giinmeibo/"
-  },
-  {
-   "seat_number": 10,
-   "name": "上村和正",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.kawazu.shizuoka.jp/gyousei/gikai/giinmeibo/"
-  }
- ]
+  "sessions": [
+    {
+      "id": "r8-june",
+      "name": "令和8年6月定例会",
+      "kind": "定例会",
+      "starts_on": "2026-06-03",
+      "ends_on": "2026-06-12",
+      "status": "held",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0806.pdf",
+      "sort_order": 1,
+      "summary": "報告5件・議案10件・発議1件の計16件を収録。一般質問は6人。議員定数を11人から10人に改める発議第1号が賛成7・反対3で可決されました（次回選挙から適用）。"
+    },
+    {
+      "id": "r8-september",
+      "name": "令和8年9月定例会",
+      "kind": "定例会",
+      "starts_on": "2026-09-02",
+      "ends_on": "2026-09-29",
+      "status": "held",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf",
+      "sort_order": 2,
+      "summary": "報告2件・議案26件の計28件を収録。一般質問は7人。令和7年度決算12件が認定されました。"
+    },
+    {
+      "id": "r8-october-extra",
+      "name": "令和8年第3回臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-10-14",
+      "ends_on": "2026-10-14",
+      "status": "held",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022012000012/file_contents/R8-R03.pdf",
+      "sort_order": 3,
+      "summary": "議案2件を収録。いずれも原案のとおり可決されました。"
+    },
+    {
+      "id": "r8-december",
+      "name": "令和8年12月定例会",
+      "kind": "定例会",
+      "starts_on": "2026-12-02",
+      "ends_on": "2026-12-09",
+      "status": "held",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf",
+      "sort_order": 4,
+      "summary": "議案18件を収録（議決はいずれも12月3日）。一般質問は6人（通告段階）。答弁要旨は議会だより・会議録が未公表のため未収録です。"
+    },
+    {
+      "id": "r9-march",
+      "name": "令和9年3月定例会",
+      "kind": "定例会",
+      "starts_on": null,
+      "ends_on": null,
+      "status": "scheduled",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/category/bunya/tyougikai/",
+      "sort_order": 5,
+      "summary": "開催予定です。日程・議案・質問者は公式サイトで未公表です。"
+    }
+  ],
+  "bills": [
+    {
+      "id": "minamiizu-r8-june-01",
+      "session_id": "r8-june",
+      "number_label": "報第2号",
+      "kind": "報告",
+      "title": "専決処分の報告について（南伊豆町税賦課徴収条例の一部を改正する条例）",
+      "result": "報告",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0806.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "minamiizu-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "報第3号",
+      "kind": "報告",
+      "title": "専決処分の報告について（南伊豆町国民健康保険税条例の一部を改正する条例）",
+      "result": "報告",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0806.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "minamiizu-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "報第4号",
+      "kind": "報告",
+      "title": "繰越明許費繰越計算書の報告について（令和7年度南伊豆町一般会計）",
+      "result": "報告",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0806.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "minamiizu-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "報第5号",
+      "kind": "報告",
+      "title": "予算繰越計算書の報告について（令和7年度南伊豆町水道事業会計）",
+      "result": "報告",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0806.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "minamiizu-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "報第6号",
+      "kind": "報告",
+      "title": "放棄した債権の報告について",
+      "result": "報告",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0806.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "minamiizu-r8-june-06",
+      "session_id": "r8-june",
+      "number_label": "議第42号",
+      "kind": "議案",
+      "title": "専決処分の報告及び承認を求めることについて（令和7年度南伊豆町一般会計補正予算（第11号））",
+      "result": "原案承認",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0806.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "minamiizu-r8-june-07",
+      "session_id": "r8-june",
+      "number_label": "議第43号",
+      "kind": "議案",
+      "title": "南伊豆町教育長の任命につき同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0806.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "minamiizu-r8-june-08",
+      "session_id": "r8-june",
+      "number_label": "議第44号",
+      "kind": "議案",
+      "title": "南伊豆町附属機関設置条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0806.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "minamiizu-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "議第45号",
+      "kind": "議案",
+      "title": "南伊豆町特別職の職員で非常勤の者の報酬及び費用弁償に関する条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0806.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "minamiizu-r8-june-10",
+      "session_id": "r8-june",
+      "number_label": "議第46号",
+      "kind": "議案",
+      "title": "南伊豆町海水浴場条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0806.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "minamiizu-r8-june-11",
+      "session_id": "r8-june",
+      "number_label": "議第47号",
+      "kind": "議案",
+      "title": "財産の取得について",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0806.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "minamiizu-r8-june-12",
+      "session_id": "r8-june",
+      "number_label": "議第48号",
+      "kind": "議案",
+      "title": "南伊豆町道路線の廃止及び認定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0806.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "minamiizu-r8-june-13",
+      "session_id": "r8-june",
+      "number_label": "議第49号",
+      "kind": "議案",
+      "title": "令和8年度南伊豆町一般会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0806.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "minamiizu-r8-june-14",
+      "session_id": "r8-june",
+      "number_label": "議第50号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（令和8年度普通河川鳥屋川河川災害防除工事）",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0806.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "minamiizu-r8-june-15",
+      "session_id": "r8-june",
+      "number_label": "発議第1号",
+      "kind": "発議",
+      "title": "南伊豆町議会議員定数条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0806.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "minamiizu-r8-june-16",
+      "session_id": "r8-june",
+      "number_label": "議第51号",
+      "kind": "議案",
+      "title": "令和8年度南伊豆町一般会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0806.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "minamiizu-r8-september-01",
+      "session_id": "r8-september",
+      "number_label": "報第7号",
+      "kind": "報告",
+      "title": "令和7年度南伊豆町健全化判断比率について",
+      "result": "報告",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "minamiizu-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "報第8号",
+      "kind": "報告",
+      "title": "令和7年度南伊豆町資金不足比率について",
+      "result": "報告",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "minamiizu-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "議第52号",
+      "kind": "議案",
+      "title": "専決処分の報告及び承認を求めることについて（令和8年度一般会計補正予算（第3号））",
+      "result": "原案承認",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "minamiizu-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "議第53号",
+      "kind": "議案",
+      "title": "南伊豆町監査委員の選任につき同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "minamiizu-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "議第54号",
+      "kind": "議案",
+      "title": "南伊豆町税賦課徴収条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "minamiizu-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "議第55号",
+      "kind": "議案",
+      "title": "南伊豆町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "minamiizu-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "議第56号",
+      "kind": "議案",
+      "title": "地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "minamiizu-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "議第57号",
+      "kind": "議案",
+      "title": "町道路線の廃止及び認定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "minamiizu-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "議第58号",
+      "kind": "議案",
+      "title": "令和8年度南伊豆町一般会計補正予算（第4号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "minamiizu-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "議第59号",
+      "kind": "議案",
+      "title": "令和8年度南伊豆町国民健康保険特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "minamiizu-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "議第60号",
+      "kind": "議案",
+      "title": "令和8年度南伊豆町介護保険特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "minamiizu-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "議第61号",
+      "kind": "議案",
+      "title": "令和8年度南伊豆町後期高齢者医療特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "minamiizu-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "議第62号",
+      "kind": "議案",
+      "title": "令和8年度東伊豆町、河津町、南伊豆町、松崎町及び西伊豆町指導主事共同設置事業特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "minamiizu-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "議第63号",
+      "kind": "議案",
+      "title": "令和8年度南伊豆町公共下水道事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "minamiizu-r8-september-15",
+      "session_id": "r8-september",
+      "number_label": "議第64号",
+      "kind": "議案",
+      "title": "令和8年度南伊豆町漁業集落排水事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "minamiizu-r8-september-16",
+      "session_id": "r8-september",
+      "number_label": "議第65号",
+      "kind": "議案",
+      "title": "令和8年度南伊豆町水道事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "minamiizu-r8-september-17",
+      "session_id": "r8-september",
+      "number_label": "議第66号",
+      "kind": "議案",
+      "title": "令和7年度南伊豆町一般会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "minamiizu-r8-september-18",
+      "session_id": "r8-september",
+      "number_label": "議第67号",
+      "kind": "議案",
+      "title": "令和7年度南伊豆町国民健康保険特別会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "minamiizu-r8-september-19",
+      "session_id": "r8-september",
+      "number_label": "議第68号",
+      "kind": "議案",
+      "title": "令和7年度南伊豆町介護保険特別会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "minamiizu-r8-september-20",
+      "session_id": "r8-september",
+      "number_label": "議第69号",
+      "kind": "議案",
+      "title": "令和7年度南伊豆町後期高齢者医療特別会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "minamiizu-r8-september-21",
+      "session_id": "r8-september",
+      "number_label": "議第70号",
+      "kind": "議案",
+      "title": "令和7年度南伊豆町南上財産区特別会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "minamiizu-r8-september-22",
+      "session_id": "r8-september",
+      "number_label": "議第71号",
+      "kind": "議案",
+      "title": "令和7年度南伊豆町南崎財産区特別会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "minamiizu-r8-september-23",
+      "session_id": "r8-september",
+      "number_label": "議第72号",
+      "kind": "議案",
+      "title": "令和7年度南伊豆町三坂財産区特別会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "minamiizu-r8-september-24",
+      "session_id": "r8-september",
+      "number_label": "議第73号",
+      "kind": "議案",
+      "title": "令和7年度南伊豆町土地取得特別会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "minamiizu-r8-september-25",
+      "session_id": "r8-september",
+      "number_label": "議第74号",
+      "kind": "議案",
+      "title": "令和7年度東伊豆町、河津町、南伊豆町、松崎町及び西伊豆町指導主事共同設置事業特別会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "minamiizu-r8-september-26",
+      "session_id": "r8-september",
+      "number_label": "議第75号",
+      "kind": "議案",
+      "title": "令和7年度南伊豆町公共下水道事業会計決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "minamiizu-r8-september-27",
+      "session_id": "r8-september",
+      "number_label": "議第76号",
+      "kind": "議案",
+      "title": "令和7年度南伊豆町漁業集落排水事業会計決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "minamiizu-r8-september-28",
+      "session_id": "r8-september",
+      "number_label": "議第77号",
+      "kind": "議案",
+      "title": "令和7年度南伊豆町水道事業会計決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
+    },
+    {
+      "id": "minamiizu-r8-october-extra-01",
+      "session_id": "r8-october-extra",
+      "number_label": "議第78号",
+      "kind": "議案",
+      "title": "財産の取得について",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022012000012/file_contents/R8-R03.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "minamiizu-r8-october-extra-02",
+      "session_id": "r8-october-extra",
+      "number_label": "議第79号",
+      "kind": "議案",
+      "title": "令和8年度南伊豆町一般会計補正予算（第5号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022012000012/file_contents/R8-R03.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "minamiizu-r8-december-01",
+      "session_id": "r8-december",
+      "number_label": "議第80号",
+      "kind": "議案",
+      "title": "専決処分の報告及び承認を求めることについて（令和8年度南伊豆町一般会計補正予算（第6号））",
+      "result": "原案承認",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "minamiizu-r8-december-02",
+      "session_id": "r8-december",
+      "number_label": "議第81号",
+      "kind": "議案",
+      "title": "南伊豆町固定資産評価審査委員会委員の選任につき同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "minamiizu-r8-december-03",
+      "session_id": "r8-december",
+      "number_label": "議第82号",
+      "kind": "議案",
+      "title": "南伊豆町農業委員会委員の選任につき同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "minamiizu-r8-december-04",
+      "session_id": "r8-december",
+      "number_label": "議第83号",
+      "kind": "議案",
+      "title": "南伊豆町議会議員及び南伊豆町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "minamiizu-r8-december-05",
+      "session_id": "r8-december",
+      "number_label": "議第84号",
+      "kind": "議案",
+      "title": "南伊豆町社会体育施設使用料徴収条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "minamiizu-r8-december-06",
+      "session_id": "r8-december",
+      "number_label": "議第85号",
+      "kind": "議案",
+      "title": "南伊豆町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "minamiizu-r8-december-07",
+      "session_id": "r8-december",
+      "number_label": "議第86号",
+      "kind": "議案",
+      "title": "南伊豆町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "minamiizu-r8-december-08",
+      "session_id": "r8-december",
+      "number_label": "議第87号",
+      "kind": "議案",
+      "title": "南伊豆町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "minamiizu-r8-december-09",
+      "session_id": "r8-december",
+      "number_label": "議第88号",
+      "kind": "議案",
+      "title": "南伊豆町営住宅条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "minamiizu-r8-december-10",
+      "session_id": "r8-december",
+      "number_label": "議第89号",
+      "kind": "議案",
+      "title": "南伊豆町学校給食条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "minamiizu-r8-december-11",
+      "session_id": "r8-december",
+      "number_label": "議第90号",
+      "kind": "議案",
+      "title": "南豆衛生プラント組合規約の一部を変更する規約制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "minamiizu-r8-december-12",
+      "session_id": "r8-december",
+      "number_label": "議第91号",
+      "kind": "議案",
+      "title": "静岡地方税滞納整理機構規約の一部を変更する規約制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "minamiizu-r8-december-13",
+      "session_id": "r8-december",
+      "number_label": "議第92号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（令和8年度旧南崎認定こども園減築工事）",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "minamiizu-r8-december-14",
+      "session_id": "r8-december",
+      "number_label": "議第93号",
+      "kind": "議案",
+      "title": "指定管理者の指定について（湯の花観光交流館）",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "minamiizu-r8-december-15",
+      "session_id": "r8-december",
+      "number_label": "議第94号",
+      "kind": "議案",
+      "title": "令和8年度南伊豆町一般会計補正予算（第7号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "minamiizu-r8-december-16",
+      "session_id": "r8-december",
+      "number_label": "議第95号",
+      "kind": "議案",
+      "title": "令和8年度南伊豆町介護保険特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "minamiizu-r8-december-17",
+      "session_id": "r8-december",
+      "number_label": "議第96号",
+      "kind": "議案",
+      "title": "令和8年度南伊豆町三坂財産区特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "minamiizu-r8-december-18",
+      "session_id": "r8-december",
+      "number_label": "議第97号",
+      "kind": "議案",
+      "title": "令和8年度南伊豆町水道事業会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    }
+  ],
+  "bill_contents": [
+    {
+      "bill_id": "minamiizu-r8-june-01",
+      "level": "normal",
+      "summary": "「専決処分の報告について（南伊豆町税賦課徴収条例の一部を改正する条例）」は、令和8年6月定例会の公式資料に報第2号として掲載されています。結果は「報告」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について（南伊豆町税賦課徴収条例の一部を改正する条例）」は、令和8年6月定例会の公式資料に報第2号として掲載されています。結果は「報告」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0806.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-june-02",
+      "level": "normal",
+      "summary": "「専決処分の報告について（南伊豆町国民健康保険税条例の一部を改正する条例）」は、令和8年6月定例会の公式資料に報第3号として掲載されています。結果は「報告」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について（南伊豆町国民健康保険税条例の一部を改正する条例）」は、令和8年6月定例会の公式資料に報第3号として掲載されています。結果は「報告」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0806.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-june-03",
+      "level": "normal",
+      "summary": "「繰越明許費繰越計算書の報告について（令和7年度南伊豆町一般会計）」は、令和8年6月定例会の公式資料に報第4号として掲載されています。結果は「報告」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「繰越明許費繰越計算書の報告について（令和7年度南伊豆町一般会計）」は、令和8年6月定例会の公式資料に報第4号として掲載されています。結果は「報告」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0806.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-june-04",
+      "level": "normal",
+      "summary": "「予算繰越計算書の報告について（令和7年度南伊豆町水道事業会計）」は、令和8年6月定例会の公式資料に報第5号として掲載されています。結果は「報告」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「予算繰越計算書の報告について（令和7年度南伊豆町水道事業会計）」は、令和8年6月定例会の公式資料に報第5号として掲載されています。結果は「報告」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0806.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-june-05",
+      "level": "normal",
+      "summary": "「放棄した債権の報告について」は、令和8年6月定例会の公式資料に報第6号として掲載されています。結果は「報告」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「放棄した債権の報告について」は、令和8年6月定例会の公式資料に報第6号として掲載されています。結果は「報告」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0806.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-june-06",
+      "level": "normal",
+      "summary": "「専決処分の報告及び承認を求めることについて（令和7年度南伊豆町一般会計補正予算（第11号））」は、令和8年6月定例会の公式資料に議第42号として掲載されています。結果は「原案承認」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告及び承認を求めることについて（令和7年度南伊豆町一般会計補正予算（第11号））」は、令和8年6月定例会の公式資料に議第42号として掲載されています。結果は「原案承認」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0806.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-june-07",
+      "level": "normal",
+      "summary": "「南伊豆町教育長の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第43号として掲載されています。結果は「原案同意」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「南伊豆町教育長の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第43号として掲載されています。結果は「原案同意」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0806.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-june-08",
+      "level": "normal",
+      "summary": "「南伊豆町附属機関設置条例の一部を改正する条例制定について」は、令和8年6月定例会の公式資料に議第44号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「南伊豆町附属機関設置条例の一部を改正する条例制定について」は、令和8年6月定例会の公式資料に議第44号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0806.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-june-09",
+      "level": "normal",
+      "summary": "「南伊豆町特別職の職員で非常勤の者の報酬及び費用弁償に関する条例の一部を改正する条例制定について」は、令和8年6月定例会の公式資料に議第45号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「南伊豆町特別職の職員で非常勤の者の報酬及び費用弁償に関する条例の一部を改正する条例制定について」は、令和8年6月定例会の公式資料に議第45号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0806.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-june-10",
+      "level": "normal",
+      "summary": "「南伊豆町海水浴場条例の一部を改正する条例制定について」は、令和8年6月定例会の公式資料に議第46号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「南伊豆町海水浴場条例の一部を改正する条例制定について」は、令和8年6月定例会の公式資料に議第46号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0806.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-june-11",
+      "level": "normal",
+      "summary": "「財産の取得について」は、令和8年6月定例会の公式資料に議第47号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「財産の取得について」は、令和8年6月定例会の公式資料に議第47号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0806.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-june-12",
+      "level": "normal",
+      "summary": "「南伊豆町道路線の廃止及び認定について」は、令和8年6月定例会の公式資料に議第48号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「南伊豆町道路線の廃止及び認定について」は、令和8年6月定例会の公式資料に議第48号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0806.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-june-13",
+      "level": "normal",
+      "summary": "「令和8年度南伊豆町一般会計補正予算（第1号）」は、令和8年6月定例会の公式資料に議第49号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度南伊豆町一般会計補正予算（第1号）」は、令和8年6月定例会の公式資料に議第49号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0806.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-june-14",
+      "level": "normal",
+      "summary": "「工事請負契約の締結について（令和8年度普通河川鳥屋川河川災害防除工事）」は、令和8年6月定例会の公式資料に議第50号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「工事請負契約の締結について（令和8年度普通河川鳥屋川河川災害防除工事）」は、令和8年6月定例会の公式資料に議第50号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0806.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-june-15",
+      "level": "normal",
+      "summary": "「南伊豆町議会議員定数条例の一部を改正する条例制定について」は、令和8年6月定例会の公式資料に発議第1号として掲載されています。結果は「原案可決」でした。議会だよりNo.106の採決表では賛成7・反対3（議長は採決に加わっていません）。議員定数は次回選挙から11人から10人となります。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「南伊豆町議会議員定数条例の一部を改正する条例制定について」は、令和8年6月定例会の公式資料に発議第1号として掲載されています。結果は「原案可決」でした。議会だよりNo.106の採決表では賛成7・反対3（議長は採決に加わっていません）。議員定数は次回選挙から11人から10人となります。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0806.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-june-16",
+      "level": "normal",
+      "summary": "「令和8年度南伊豆町一般会計補正予算（第2号）」は、令和8年6月定例会の公式資料に議第51号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度南伊豆町一般会計補正予算（第2号）」は、令和8年6月定例会の公式資料に議第51号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0806.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-september-01",
+      "level": "normal",
+      "summary": "「令和7年度南伊豆町健全化判断比率について」は、令和8年9月定例会の公式資料に報第7号として掲載されています。結果は「報告」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度南伊豆町健全化判断比率について」は、令和8年9月定例会の公式資料に報第7号として掲載されています。結果は「報告」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-september-02",
+      "level": "normal",
+      "summary": "「令和7年度南伊豆町資金不足比率について」は、令和8年9月定例会の公式資料に報第8号として掲載されています。結果は「報告」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度南伊豆町資金不足比率について」は、令和8年9月定例会の公式資料に報第8号として掲載されています。結果は「報告」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-september-03",
+      "level": "normal",
+      "summary": "「専決処分の報告及び承認を求めることについて（令和8年度一般会計補正予算（第3号））」は、令和8年9月定例会の公式資料に議第52号として掲載されています。結果は「原案承認」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告及び承認を求めることについて（令和8年度一般会計補正予算（第3号））」は、令和8年9月定例会の公式資料に議第52号として掲載されています。結果は「原案承認」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-september-04",
+      "level": "normal",
+      "summary": "「南伊豆町監査委員の選任につき同意を求めることについて」は、令和8年9月定例会の公式資料に議第53号として掲載されています。結果は「原案同意」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「南伊豆町監査委員の選任につき同意を求めることについて」は、令和8年9月定例会の公式資料に議第53号として掲載されています。結果は「原案同意」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-september-05",
+      "level": "normal",
+      "summary": "「南伊豆町税賦課徴収条例の一部を改正する条例制定について」は、令和8年9月定例会の公式資料に議第54号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「南伊豆町税賦課徴収条例の一部を改正する条例制定について」は、令和8年9月定例会の公式資料に議第54号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-september-06",
+      "level": "normal",
+      "summary": "「南伊豆町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例制定について」は、令和8年9月定例会の公式資料に議第55号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「南伊豆町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例制定について」は、令和8年9月定例会の公式資料に議第55号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-september-07",
+      "level": "normal",
+      "summary": "「地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例制定について」は、令和8年9月定例会の公式資料に議第56号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例制定について」は、令和8年9月定例会の公式資料に議第56号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-september-08",
+      "level": "normal",
+      "summary": "「町道路線の廃止及び認定について」は、令和8年9月定例会の公式資料に議第57号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「町道路線の廃止及び認定について」は、令和8年9月定例会の公式資料に議第57号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-september-09",
+      "level": "normal",
+      "summary": "「令和8年度南伊豆町一般会計補正予算（第4号）」は、令和8年9月定例会の公式資料に議第58号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度南伊豆町一般会計補正予算（第4号）」は、令和8年9月定例会の公式資料に議第58号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-september-10",
+      "level": "normal",
+      "summary": "「令和8年度南伊豆町国民健康保険特別会計補正予算（第1号）」は、令和8年9月定例会の公式資料に議第59号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度南伊豆町国民健康保険特別会計補正予算（第1号）」は、令和8年9月定例会の公式資料に議第59号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-september-11",
+      "level": "normal",
+      "summary": "「令和8年度南伊豆町介護保険特別会計補正予算（第1号）」は、令和8年9月定例会の公式資料に議第60号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度南伊豆町介護保険特別会計補正予算（第1号）」は、令和8年9月定例会の公式資料に議第60号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-september-12",
+      "level": "normal",
+      "summary": "「令和8年度南伊豆町後期高齢者医療特別会計補正予算（第1号）」は、令和8年9月定例会の公式資料に議第61号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度南伊豆町後期高齢者医療特別会計補正予算（第1号）」は、令和8年9月定例会の公式資料に議第61号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-september-13",
+      "level": "normal",
+      "summary": "「令和8年度東伊豆町、河津町、南伊豆町、松崎町及び西伊豆町指導主事共同設置事業特別会計補正予算（第1号）」は、令和8年9月定例会の公式資料に議第62号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度東伊豆町、河津町、南伊豆町、松崎町及び西伊豆町指導主事共同設置事業特別会計補正予算（第1号）」は、令和8年9月定例会の公式資料に議第62号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-september-14",
+      "level": "normal",
+      "summary": "「令和8年度南伊豆町公共下水道事業会計補正予算（第1号）」は、令和8年9月定例会の公式資料に議第63号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度南伊豆町公共下水道事業会計補正予算（第1号）」は、令和8年9月定例会の公式資料に議第63号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-september-15",
+      "level": "normal",
+      "summary": "「令和8年度南伊豆町漁業集落排水事業会計補正予算（第1号）」は、令和8年9月定例会の公式資料に議第64号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度南伊豆町漁業集落排水事業会計補正予算（第1号）」は、令和8年9月定例会の公式資料に議第64号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-september-16",
+      "level": "normal",
+      "summary": "「令和8年度南伊豆町水道事業会計補正予算（第1号）」は、令和8年9月定例会の公式資料に議第65号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度南伊豆町水道事業会計補正予算（第1号）」は、令和8年9月定例会の公式資料に議第65号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-september-17",
+      "level": "normal",
+      "summary": "「令和7年度南伊豆町一般会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第66号として掲載されています。結果は「原案認定」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度南伊豆町一般会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第66号として掲載されています。結果は「原案認定」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-september-18",
+      "level": "normal",
+      "summary": "「令和7年度南伊豆町国民健康保険特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第67号として掲載されています。結果は「原案認定」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度南伊豆町国民健康保険特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第67号として掲載されています。結果は「原案認定」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-september-19",
+      "level": "normal",
+      "summary": "「令和7年度南伊豆町介護保険特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第68号として掲載されています。結果は「原案認定」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度南伊豆町介護保険特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第68号として掲載されています。結果は「原案認定」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-september-20",
+      "level": "normal",
+      "summary": "「令和7年度南伊豆町後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第69号として掲載されています。結果は「原案認定」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度南伊豆町後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第69号として掲載されています。結果は「原案認定」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-september-21",
+      "level": "normal",
+      "summary": "「令和7年度南伊豆町南上財産区特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第70号として掲載されています。結果は「原案認定」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度南伊豆町南上財産区特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第70号として掲載されています。結果は「原案認定」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-september-22",
+      "level": "normal",
+      "summary": "「令和7年度南伊豆町南崎財産区特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第71号として掲載されています。結果は「原案認定」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度南伊豆町南崎財産区特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第71号として掲載されています。結果は「原案認定」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-september-23",
+      "level": "normal",
+      "summary": "「令和7年度南伊豆町三坂財産区特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第72号として掲載されています。結果は「原案認定」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度南伊豆町三坂財産区特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第72号として掲載されています。結果は「原案認定」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-september-24",
+      "level": "normal",
+      "summary": "「令和7年度南伊豆町土地取得特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第73号として掲載されています。結果は「原案認定」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度南伊豆町土地取得特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第73号として掲載されています。結果は「原案認定」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-september-25",
+      "level": "normal",
+      "summary": "「令和7年度東伊豆町、河津町、南伊豆町、松崎町及び西伊豆町指導主事共同設置事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第74号として掲載されています。結果は「原案認定」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度東伊豆町、河津町、南伊豆町、松崎町及び西伊豆町指導主事共同設置事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第74号として掲載されています。結果は「原案認定」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-september-26",
+      "level": "normal",
+      "summary": "「令和7年度南伊豆町公共下水道事業会計決算認定について」は、令和8年9月定例会の公式資料に議第75号として掲載されています。結果は「原案認定」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度南伊豆町公共下水道事業会計決算認定について」は、令和8年9月定例会の公式資料に議第75号として掲載されています。結果は「原案認定」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-september-27",
+      "level": "normal",
+      "summary": "「令和7年度南伊豆町漁業集落排水事業会計決算認定について」は、令和8年9月定例会の公式資料に議第76号として掲載されています。結果は「原案認定」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度南伊豆町漁業集落排水事業会計決算認定について」は、令和8年9月定例会の公式資料に議第76号として掲載されています。結果は「原案認定」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-september-28",
+      "level": "normal",
+      "summary": "「令和7年度南伊豆町水道事業会計決算認定について」は、令和8年9月定例会の公式資料に議第77号として掲載されています。結果は「原案認定」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度南伊豆町水道事業会計決算認定について」は、令和8年9月定例会の公式資料に議第77号として掲載されています。結果は「原案認定」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0809.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-october-extra-01",
+      "level": "normal",
+      "summary": "「財産の取得について」は、令和8年第3回臨時会の公式資料に議第78号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「財産の取得について」は、令和8年第3回臨時会の公式資料に議第78号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022012000012/file_contents/R8-R03.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-october-extra-02",
+      "level": "normal",
+      "summary": "「令和8年度南伊豆町一般会計補正予算（第5号）」は、令和8年第3回臨時会の公式資料に議第79号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度南伊豆町一般会計補正予算（第5号）」は、令和8年第3回臨時会の公式資料に議第79号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022012000012/file_contents/R8-R03.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-december-01",
+      "level": "normal",
+      "summary": "「専決処分の報告及び承認を求めることについて（令和8年度南伊豆町一般会計補正予算（第6号））」は、令和8年12月定例会の公式資料に議第80号として掲載されています。結果は「原案承認」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告及び承認を求めることについて（令和8年度南伊豆町一般会計補正予算（第6号））」は、令和8年12月定例会の公式資料に議第80号として掲載されています。結果は「原案承認」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-december-02",
+      "level": "normal",
+      "summary": "「南伊豆町固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年12月定例会の公式資料に議第81号として掲載されています。結果は「原案同意」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「南伊豆町固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年12月定例会の公式資料に議第81号として掲載されています。結果は「原案同意」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-december-03",
+      "level": "normal",
+      "summary": "「南伊豆町農業委員会委員の選任につき同意を求めることについて」は、令和8年12月定例会の公式資料に議第82号として掲載されています。結果は「原案同意」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「南伊豆町農業委員会委員の選任につき同意を求めることについて」は、令和8年12月定例会の公式資料に議第82号として掲載されています。結果は「原案同意」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-december-04",
+      "level": "normal",
+      "summary": "「南伊豆町議会議員及び南伊豆町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に議第83号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「南伊豆町議会議員及び南伊豆町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に議第83号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-december-05",
+      "level": "normal",
+      "summary": "「南伊豆町社会体育施設使用料徴収条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に議第84号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「南伊豆町社会体育施設使用料徴収条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に議第84号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-december-06",
+      "level": "normal",
+      "summary": "「南伊豆町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に議第85号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「南伊豆町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に議第85号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-december-07",
+      "level": "normal",
+      "summary": "「南伊豆町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に議第86号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「南伊豆町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に議第86号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-december-08",
+      "level": "normal",
+      "summary": "「南伊豆町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に議第87号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「南伊豆町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に議第87号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-december-09",
+      "level": "normal",
+      "summary": "「南伊豆町営住宅条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に議第88号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「南伊豆町営住宅条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に議第88号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-december-10",
+      "level": "normal",
+      "summary": "「南伊豆町学校給食条例制定について」は、令和8年12月定例会の公式資料に議第89号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「南伊豆町学校給食条例制定について」は、令和8年12月定例会の公式資料に議第89号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-december-11",
+      "level": "normal",
+      "summary": "「南豆衛生プラント組合規約の一部を変更する規約制定について」は、令和8年12月定例会の公式資料に議第90号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「南豆衛生プラント組合規約の一部を変更する規約制定について」は、令和8年12月定例会の公式資料に議第90号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-december-12",
+      "level": "normal",
+      "summary": "「静岡地方税滞納整理機構規約の一部を変更する規約制定について」は、令和8年12月定例会の公式資料に議第91号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「静岡地方税滞納整理機構規約の一部を変更する規約制定について」は、令和8年12月定例会の公式資料に議第91号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-december-13",
+      "level": "normal",
+      "summary": "「工事請負契約の締結について（令和8年度旧南崎認定こども園減築工事）」は、令和8年12月定例会の公式資料に議第92号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「工事請負契約の締結について（令和8年度旧南崎認定こども園減築工事）」は、令和8年12月定例会の公式資料に議第92号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-december-14",
+      "level": "normal",
+      "summary": "「指定管理者の指定について（湯の花観光交流館）」は、令和8年12月定例会の公式資料に議第93号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「指定管理者の指定について（湯の花観光交流館）」は、令和8年12月定例会の公式資料に議第93号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-december-15",
+      "level": "normal",
+      "summary": "「令和8年度南伊豆町一般会計補正予算（第7号）」は、令和8年12月定例会の公式資料に議第94号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度南伊豆町一般会計補正予算（第7号）」は、令和8年12月定例会の公式資料に議第94号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-december-16",
+      "level": "normal",
+      "summary": "「令和8年度南伊豆町介護保険特別会計補正予算（第2号）」は、令和8年12月定例会の公式資料に議第95号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度南伊豆町介護保険特別会計補正予算（第2号）」は、令和8年12月定例会の公式資料に議第95号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-december-17",
+      "level": "normal",
+      "summary": "「令和8年度南伊豆町三坂財産区特別会計補正予算（第1号）」は、令和8年12月定例会の公式資料に議第96号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度南伊豆町三坂財産区特別会計補正予算（第1号）」は、令和8年12月定例会の公式資料に議第96号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf"
+    },
+    {
+      "bill_id": "minamiizu-r8-december-18",
+      "level": "normal",
+      "summary": "「令和8年度南伊豆町水道事業会計補正予算（第2号）」は、令和8年12月定例会の公式資料に議第97号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度南伊豆町水道事業会計補正予算（第2号）」は、令和8年12月定例会の公式資料に議第97号として掲載されています。結果は「原案可決」でした。公式資料（南伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikextukaR0812.pdf"
+    }
+  ],
+  "general_questions": [
+    {
+      "session_id": "r8-june",
+      "member_name": "宮田和彦",
+      "faction": null,
+      "topics": [
+        "空き家対策",
+        "避難所のトイレ環境",
+        "ごみの減量と資源化",
+        "RSウイルス感染症について",
+        "夜桜☆流れ星"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022051800017/",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "黒田利貴男",
+      "faction": null,
+      "topics": [
+        "地域内交通の確保について",
+        "中学校統合後の通学実態検証と、今後の小学校統合を見据えたスクールバス・通学支援改善について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022051800017/",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "大年美文",
+      "faction": null,
+      "topics": [
+        "環境整備事業について（森林整備）",
+        "個人情報の閲覧について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022051800017/",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "安藤広和",
+      "faction": null,
+      "topics": [
+        "第28回みなみの桜と菜の花まつり",
+        "野良猫問題の現状と今後について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022051800017/",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "渡邉哲",
+      "faction": null,
+      "topics": [
+        "重度知的障害児受け入れの廃止について",
+        "部活動における遠征について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022051800017/",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "清水清一",
+      "faction": null,
+      "topics": [
+        "石油高騰による影響対策について",
+        "教育行政の取り組みについて",
+        "町内における鳥獣被害対策"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022051800017/",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "黒田利貴男",
+      "faction": null,
+      "topics": [
+        "令和8年熊本地震の教訓から見る南伊豆町の防災対策について",
+        "農業振興政策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2026081700019/",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "大年美文",
+      "faction": null,
+      "topics": [
+        "令和8年度入札執行状況について",
+        "環境整備（漁港）について",
+        "令和8年熊本地震からの教訓と南伊豆町に於ける課題について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2026081700019/",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "宮田和彦",
+      "faction": null,
+      "topics": [
+        "人口減少における汚水処理体制への転換",
+        "災害時の交通確保と平常時の道路管理",
+        "鳥獣害対策",
+        "町営漁港管理"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2026081700019/",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "岩田稔",
+      "faction": null,
+      "topics": [
+        "放課後児童クラブについて",
+        "夜桜流れ星について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2026081700019/",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "稲葉勝男",
+      "faction": null,
+      "topics": [
+        "清掃センター残存施設の処遇について",
+        "（旧）共立湊病院跡地の利活用について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2026081700019/",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "渡邉哲",
+      "faction": null,
+      "topics": [
+        "災害時の避難所対策と運営等について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2026081700019/",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "清水清一",
+      "faction": null,
+      "topics": [
+        "産業振興の取り組みについて",
+        "鳥獣被害対策について",
+        "教育行政の取り組みについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2026081700019/",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "黒田利貴男",
+      "faction": null,
+      "topics": [
+        "鳥獣被害対策の拡充と農地を守る地域ぐるみの体制づくりについて",
+        "部活動の地域クラブ活動への移行と賀茂地域における広域連携の課題について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022111400010/",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "宮田和彦",
+      "faction": null,
+      "topics": [
+        "オーシャンパークの活性化による地域振興と交流人口の拡大",
+        "高齢者の移動手段"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022111400010/",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "大年美文",
+      "faction": null,
+      "topics": [
+        "防災対策について",
+        "危機管理（情報）について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022111400010/",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "岩田稔",
+      "faction": null,
+      "topics": [
+        "生活保護制度について",
+        "湊区のイノシシ対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022111400010/",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "安藤広和",
+      "faction": null,
+      "topics": [
+        "二地域居住の推進と関係人口の拡大について",
+        "特定外来生物「ナガエツルノゲイトウ」の生育状況と防除対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022111400010/",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "清水清一",
+      "faction": null,
+      "topics": [
+        "産業振興の取り組み",
+        "地域医療の取り組み"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2022111400010/",
+      "sort_order": 6
+    }
+  ],
+  "councilors": [
+    {
+      "seat_number": 1,
+      "name": "安藤広和",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2023090100038/"
+    },
+    {
+      "seat_number": 2,
+      "name": "岩田稔",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2023090100038/"
+    },
+    {
+      "seat_number": 3,
+      "name": "大年美文",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2023090100038/"
+    },
+    {
+      "seat_number": 4,
+      "name": "黒田利貴男",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2023090100038/"
+    },
+    {
+      "seat_number": 5,
+      "name": "渡邉哲",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2023090100038/"
+    },
+    {
+      "seat_number": 6,
+      "name": "宮田和彦",
+      "role": "副議長",
+      "faction": null,
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2023090100038/"
+    },
+    {
+      "seat_number": 7,
+      "name": "比野下文男",
+      "role": "議長",
+      "faction": null,
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2023090100038/"
+    },
+    {
+      "seat_number": 8,
+      "name": "長田美喜彦",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2023090100038/"
+    },
+    {
+      "seat_number": 9,
+      "name": "稲葉勝男",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2023090100038/"
+    },
+    {
+      "seat_number": 10,
+      "name": "清水清一",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2023090100038/"
+    },
+    {
+      "seat_number": 11,
+      "name": "齋藤要",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2023090100038/"
+    }
+  ]
 }
