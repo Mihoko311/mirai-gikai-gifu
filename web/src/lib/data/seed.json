@@ -1,1305 +1,1454 @@
 {
-  "sessions": [
-    {
-      "id": "r8-june",
-      "name": "令和8年第2回定例会",
-      "kind": "定例会",
-      "starts_on": "2026-05-29",
-      "ends_on": null,
-      "status": "held",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf",
-      "sort_order": 1,
-      "summary": "議会だより212号の審議結果表に基づき14件を収録。全件、議長を除く全員賛成でした。一般質問は11人。閉会日は公式資料で未確認です。"
-    },
-    {
-      "id": "r8-september",
-      "name": "令和8年第3回定例会",
-      "kind": "定例会",
-      "starts_on": "2026-09-01",
-      "ends_on": "2026-09-24",
-      "status": "held",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf",
-      "sort_order": 2,
-      "summary": "議会だより213号の審議結果表に基づき19件を収録。令和7年度決算認定5件は森野夏歩・吉川清里両議員が反対し賛成10・反対2で認定、その他は全員賛成でした。一般質問は9人。"
-    },
-    {
-      "id": "r8-december",
-      "name": "令和8年第4回定例会",
-      "kind": "定例会",
-      "starts_on": "2026-11-27",
-      "ends_on": "2026-12-17",
-      "status": "held",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00011.html",
-      "sort_order": 3,
-      "summary": "公式サイトの提出議案・審議結果一覧に基づき議案8件・発議2件の計10件を収録。発議第8号「民意を適切に反映する選挙制度への抜本的改革を求める意見書」は否決、その他は原案可決。一般質問は10人で、答弁要旨は議会だより未発行のため未公表です。"
-    },
-    {
-      "id": "r9-march",
-      "name": "令和9年第1回定例会",
-      "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
-      "status": "scheduled",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00001.html",
-      "sort_order": 4,
-      "summary": "定例会は3月・6月・9月・11月に開かれると公式案内にあります。日程・議案・質問者は公式未公表です。"
-    }
-  ],
-  "bills": [
-    {
-      "id": "shimizu-r8-june-01",
-      "session_id": "r8-june",
-      "number_label": "同意",
-      "kind": "同意",
-      "title": "人権擁護委員の推薦につき意見を求めること",
-      "result": "同意",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "shimizu-r8-june-02",
-      "session_id": "r8-june",
-      "number_label": "承認",
-      "kind": "承認",
-      "title": "専決処分の承認（税条例の一部を改正する条例）",
-      "result": "承認",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "shimizu-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "承認",
-      "kind": "承認",
-      "title": "専決処分の承認（都市計画税条例の一部を改正する条例）",
-      "result": "承認",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "shimizu-r8-june-04",
-      "session_id": "r8-june",
-      "number_label": "承認",
-      "kind": "承認",
-      "title": "専決処分の承認（国民健康保険税条例の一部を改正する条例）",
-      "result": "承認",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "shimizu-r8-june-05",
-      "session_id": "r8-june",
-      "number_label": "同意",
-      "kind": "同意",
-      "title": "農業委員会委員の任命",
-      "result": "同意",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "shimizu-r8-june-06",
-      "session_id": "r8-june",
-      "number_label": "議案第30号",
-      "kind": "議案",
-      "title": "行政手続条例の一部を改正する条例",
-      "result": "可決",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "shimizu-r8-june-07",
-      "session_id": "r8-june",
-      "number_label": "議案第31号",
-      "kind": "議案",
-      "title": "手数料条例の一部を改正する条例",
-      "result": "可決",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "shimizu-r8-june-08",
-      "session_id": "r8-june",
-      "number_label": "議案第32号",
-      "kind": "議案",
-      "title": "地方活力向上地域における固定資産税の特例に関する条例の一部を改正する条例",
-      "result": "可決",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "shimizu-r8-june-09",
-      "session_id": "r8-june",
-      "number_label": "議案第33号",
-      "kind": "議案",
-      "title": "消防団員等公務災害補償条例の一部を改正する条例",
-      "result": "可決",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "shimizu-r8-june-10",
-      "session_id": "r8-june",
-      "number_label": "議案第34号",
-      "kind": "議案",
-      "title": "令和８年度一般会計補正予算（第１回）",
-      "result": "可決",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "shimizu-r8-june-11",
-      "session_id": "r8-june",
-      "number_label": "議案第35号",
-      "kind": "議案",
-      "title": "令和８年度国民健康保険事業特別会計補正予算（第１回）",
-      "result": "可決",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "shimizu-r8-june-12",
-      "session_id": "r8-june",
-      "number_label": "議案第36号",
-      "kind": "議案",
-      "title": "令和８年度ＧＩＧＡネットワーク機器更新契約の締結",
-      "result": "可決",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "shimizu-r8-june-13",
-      "session_id": "r8-june",
-      "number_label": "議案第37号",
-      "kind": "議案",
-      "title": "令和８年度静岡県学習者用コンピュータ等の調達契約の締結",
-      "result": "可決",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "shimizu-r8-june-14",
-      "session_id": "r8-june",
-      "number_label": "議案第38号",
-      "kind": "議案",
-      "title": "都市公園を設置すべき区域の決定",
-      "result": "可決",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "shimizu-r8-september-01",
-      "session_id": "r8-september",
-      "number_label": "同意",
-      "kind": "同意",
-      "title": "固定資産評価審査委員会委員の選任",
-      "result": "同意",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "shimizu-r8-september-02",
-      "session_id": "r8-september",
-      "number_label": "同意",
-      "kind": "同意",
-      "title": "教育委員会委員の任命",
-      "result": "同意",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "shimizu-r8-september-03",
-      "session_id": "r8-september",
-      "number_label": "承認",
-      "kind": "承認",
-      "title": "印鑑条例の一部を改正する条例",
-      "result": "承認",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "shimizu-r8-september-04",
-      "session_id": "r8-september",
-      "number_label": "承認",
-      "kind": "承認",
-      "title": "清水町議会議員及び清水町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例",
-      "result": "承認",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "shimizu-r8-september-05",
-      "session_id": "r8-september",
-      "number_label": "承認",
-      "kind": "承認",
-      "title": "監査委員に関する条例及び下水道事業の設置等に関する条例の一部を改正する条例",
-      "result": "承認",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "shimizu-r8-september-06",
-      "session_id": "r8-september",
-      "number_label": "承認",
-      "kind": "承認",
-      "title": "景観条例の一部を改正する条例",
-      "result": "承認",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "shimizu-r8-september-07",
-      "session_id": "r8-september",
-      "number_label": "承認",
-      "kind": "承認",
-      "title": "道路占用料等徴収条例の一部を改正する条例",
-      "result": "承認",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "shimizu-r8-september-08",
-      "session_id": "r8-september",
-      "number_label": "承認",
-      "kind": "承認",
-      "title": "都市公園条例の一部を改正する条例",
-      "result": "承認",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "shimizu-r8-september-09",
-      "session_id": "r8-september",
-      "number_label": "承認",
-      "kind": "承認",
-      "title": "普通河川条例の一部を改正する条例",
-      "result": "承認",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "shimizu-r8-september-10",
-      "session_id": "r8-september",
-      "number_label": "議案",
-      "kind": "議案",
-      "title": "令和８年度一般会計補正予算（第２回）",
-      "result": "可決",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "shimizu-r8-september-11",
-      "session_id": "r8-september",
-      "number_label": "議案",
-      "kind": "議案",
-      "title": "令和８年度国民健康保険事業特別会計補正予算（第２回）",
-      "result": "可決",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "shimizu-r8-september-12",
-      "session_id": "r8-september",
-      "number_label": "議案",
-      "kind": "議案",
-      "title": "令和８年度介護保険事業特別会計補正予算（第１回）",
-      "result": "可決",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "shimizu-r8-september-13",
-      "session_id": "r8-september",
-      "number_label": "議案",
-      "kind": "議案",
-      "title": "令和８年度後期高齢者医療特別会計補正予算（第１回）",
-      "result": "可決",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "shimizu-r8-september-14",
-      "session_id": "r8-september",
-      "number_label": "認定",
-      "kind": "認定",
-      "title": "令和７年度一般会計歳入歳出決算の認定",
-      "result": "認定",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "shimizu-r8-september-15",
-      "session_id": "r8-september",
-      "number_label": "認定",
-      "kind": "認定",
-      "title": "令和７年度土地取得特別会計歳入歳出決算の認定",
-      "result": "認定",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "shimizu-r8-september-16",
-      "session_id": "r8-september",
-      "number_label": "認定",
-      "kind": "認定",
-      "title": "令和７年度国民健康保険事業特別会計歳入歳出決算の認定",
-      "result": "認定",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "shimizu-r8-september-17",
-      "session_id": "r8-september",
-      "number_label": "認定",
-      "kind": "認定",
-      "title": "令和7年度介護保険事業特別会計歳入歳出決算の認定",
-      "result": "認定",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "shimizu-r8-september-18",
-      "session_id": "r8-september",
-      "number_label": "認定",
-      "kind": "認定",
-      "title": "令和7年度後期高齢者医療特別会計歳入歳出決算の認定",
-      "result": "認定",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "shimizu-r8-september-19",
-      "session_id": "r8-september",
-      "number_label": "認定",
-      "kind": "認定",
-      "title": "令和7年度下水道事業会計決算の認定",
-      "result": "認定",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "shimizu-r8-december-01",
-      "session_id": "r8-december",
-      "number_label": "議案第58号",
-      "kind": "議案",
-      "title": "静岡地方税滞納整理機構規約の一部を変更する規約について",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00011.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "shimizu-r8-december-02",
-      "session_id": "r8-december",
-      "number_label": "議案第59号",
-      "kind": "議案",
-      "title": "清水町職員の給与に関する条例等の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00011.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "shimizu-r8-december-03",
-      "session_id": "r8-december",
-      "number_label": "議案第60号",
-      "kind": "議案",
-      "title": "清水町下水道条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00011.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "shimizu-r8-december-04",
-      "session_id": "r8-december",
-      "number_label": "議案第61号",
-      "kind": "議案",
-      "title": "令和８年度清水町一般会計補正予算（第３回）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00011.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "shimizu-r8-december-05",
-      "session_id": "r8-december",
-      "number_label": "議案第62号",
-      "kind": "議案",
-      "title": "令和８年度清水町国民健康保険事業特別会計補正予算（第３回）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00011.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "shimizu-r8-december-06",
-      "session_id": "r8-december",
-      "number_label": "議案第63号",
-      "kind": "議案",
-      "title": "令和８年度清水町介護保険事業特別会計補正予算（第２回）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00011.html",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "shimizu-r8-december-07",
-      "session_id": "r8-december",
-      "number_label": "議案第64号",
-      "kind": "議案",
-      "title": "令和８年度清水町下水道事業会計補正予算（第１回）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00011.html",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "shimizu-r8-december-08",
-      "session_id": "r8-december",
-      "number_label": "議案第65号",
-      "kind": "議案",
-      "title": "令和８年度清水町一般会計補正予算（第４回）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00011.html",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "shimizu-r8-december-09",
-      "session_id": "r8-december",
-      "number_label": "発議第7号",
-      "kind": "発議",
-      "title": "清水町議会の個人情報の保護に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00011.html",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "shimizu-r8-december-10",
-      "session_id": "r8-december",
-      "number_label": "発議第8号",
-      "kind": "発議",
-      "title": "民意を適切に反映する選挙制度への抜本的改革を求める意見書",
-      "result": "否決",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00011.html",
-      "source_is_pdf": false,
-      "sort_order": 10
-    }
-  ],
-  "bill_contents": [
-    {
-      "bill_id": "shimizu-r8-june-01",
-      "level": "normal",
-      "summary": "「人権擁護委員の推薦につき意見を求めること」は、令和8年第2回定例会の公式資料に同意として掲載されています。結果は「同意」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「人権擁護委員の推薦につき意見を求めること」は、令和8年第2回定例会の公式資料に同意として掲載されています。結果は「同意」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf"
-    },
-    {
-      "bill_id": "shimizu-r8-june-02",
-      "level": "normal",
-      "summary": "「専決処分の承認（税条例の一部を改正する条例）」は、令和8年第2回定例会の公式資料に承認として掲載されています。結果は「承認」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認（税条例の一部を改正する条例）」は、令和8年第2回定例会の公式資料に承認として掲載されています。結果は「承認」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf"
-    },
-    {
-      "bill_id": "shimizu-r8-june-03",
-      "level": "normal",
-      "summary": "「専決処分の承認（都市計画税条例の一部を改正する条例）」は、令和8年第2回定例会の公式資料に承認として掲載されています。結果は「承認」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認（都市計画税条例の一部を改正する条例）」は、令和8年第2回定例会の公式資料に承認として掲載されています。結果は「承認」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf"
-    },
-    {
-      "bill_id": "shimizu-r8-june-04",
-      "level": "normal",
-      "summary": "「専決処分の承認（国民健康保険税条例の一部を改正する条例）」は、令和8年第2回定例会の公式資料に承認として掲載されています。結果は「承認」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認（国民健康保険税条例の一部を改正する条例）」は、令和8年第2回定例会の公式資料に承認として掲載されています。結果は「承認」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf"
-    },
-    {
-      "bill_id": "shimizu-r8-june-05",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命」は、令和8年第2回定例会の公式資料に同意として掲載されています。結果は「同意」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会委員の任命」は、令和8年第2回定例会の公式資料に同意として掲載されています。結果は「同意」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf"
-    },
-    {
-      "bill_id": "shimizu-r8-june-06",
-      "level": "normal",
-      "summary": "「行政手続条例の一部を改正する条例」は、令和8年第2回定例会の公式資料に議案第30号として掲載されています。結果は「可決」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「行政手続条例の一部を改正する条例」は、令和8年第2回定例会の公式資料に議案第30号として掲載されています。結果は「可決」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf"
-    },
-    {
-      "bill_id": "shimizu-r8-june-07",
-      "level": "normal",
-      "summary": "「手数料条例の一部を改正する条例」は、令和8年第2回定例会の公式資料に議案第31号として掲載されています。結果は「可決」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「手数料条例の一部を改正する条例」は、令和8年第2回定例会の公式資料に議案第31号として掲載されています。結果は「可決」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf"
-    },
-    {
-      "bill_id": "shimizu-r8-june-08",
-      "level": "normal",
-      "summary": "「地方活力向上地域における固定資産税の特例に関する条例の一部を改正する条例」は、令和8年第2回定例会の公式資料に議案第32号として掲載されています。結果は「可決」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「地方活力向上地域における固定資産税の特例に関する条例の一部を改正する条例」は、令和8年第2回定例会の公式資料に議案第32号として掲載されています。結果は「可決」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf"
-    },
-    {
-      "bill_id": "shimizu-r8-june-09",
-      "level": "normal",
-      "summary": "「消防団員等公務災害補償条例の一部を改正する条例」は、令和8年第2回定例会の公式資料に議案第33号として掲載されています。結果は「可決」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「消防団員等公務災害補償条例の一部を改正する条例」は、令和8年第2回定例会の公式資料に議案第33号として掲載されています。結果は「可決」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf"
-    },
-    {
-      "bill_id": "shimizu-r8-june-10",
-      "level": "normal",
-      "summary": "「令和８年度一般会計補正予算（第１回）」は、令和8年第2回定例会の公式資料に議案第34号として掲載されています。結果は「可決」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度一般会計補正予算（第１回）」は、令和8年第2回定例会の公式資料に議案第34号として掲載されています。結果は「可決」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf"
-    },
-    {
-      "bill_id": "shimizu-r8-june-11",
-      "level": "normal",
-      "summary": "「令和８年度国民健康保険事業特別会計補正予算（第１回）」は、令和8年第2回定例会の公式資料に議案第35号として掲載されています。結果は「可決」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度国民健康保険事業特別会計補正予算（第１回）」は、令和8年第2回定例会の公式資料に議案第35号として掲載されています。結果は「可決」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf"
-    },
-    {
-      "bill_id": "shimizu-r8-june-12",
-      "level": "normal",
-      "summary": "「令和８年度ＧＩＧＡネットワーク機器更新契約の締結」は、令和8年第2回定例会の公式資料に議案第36号として掲載されています。結果は「可決」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度ＧＩＧＡネットワーク機器更新契約の締結」は、令和8年第2回定例会の公式資料に議案第36号として掲載されています。結果は「可決」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf"
-    },
-    {
-      "bill_id": "shimizu-r8-june-13",
-      "level": "normal",
-      "summary": "「令和８年度静岡県学習者用コンピュータ等の調達契約の締結」は、令和8年第2回定例会の公式資料に議案第37号として掲載されています。結果は「可決」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度静岡県学習者用コンピュータ等の調達契約の締結」は、令和8年第2回定例会の公式資料に議案第37号として掲載されています。結果は「可決」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf"
-    },
-    {
-      "bill_id": "shimizu-r8-june-14",
-      "level": "normal",
-      "summary": "「都市公園を設置すべき区域の決定」は、令和8年第2回定例会の公式資料に議案第38号として掲載されています。結果は「可決」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「都市公園を設置すべき区域の決定」は、令和8年第2回定例会の公式資料に議案第38号として掲載されています。結果は「可決」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf"
-    },
-    {
-      "bill_id": "shimizu-r8-september-01",
-      "level": "normal",
-      "summary": "「固定資産評価審査委員会委員の選任」は、令和8年第3回定例会の公式資料に同意として掲載されています。結果は「同意」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「固定資産評価審査委員会委員の選任」は、令和8年第3回定例会の公式資料に同意として掲載されています。結果は「同意」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf"
-    },
-    {
-      "bill_id": "shimizu-r8-september-02",
-      "level": "normal",
-      "summary": "「教育委員会委員の任命」は、令和8年第3回定例会の公式資料に同意として掲載されています。結果は「同意」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「教育委員会委員の任命」は、令和8年第3回定例会の公式資料に同意として掲載されています。結果は「同意」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf"
-    },
-    {
-      "bill_id": "shimizu-r8-september-03",
-      "level": "normal",
-      "summary": "「印鑑条例の一部を改正する条例」は、令和8年第3回定例会の公式資料に承認として掲載されています。結果は「承認」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「印鑑条例の一部を改正する条例」は、令和8年第3回定例会の公式資料に承認として掲載されています。結果は「承認」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf"
-    },
-    {
-      "bill_id": "shimizu-r8-september-04",
-      "level": "normal",
-      "summary": "「清水町議会議員及び清水町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例」は、令和8年第3回定例会の公式資料に承認として掲載されています。結果は「承認」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「清水町議会議員及び清水町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例」は、令和8年第3回定例会の公式資料に承認として掲載されています。結果は「承認」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf"
-    },
-    {
-      "bill_id": "shimizu-r8-september-05",
-      "level": "normal",
-      "summary": "「監査委員に関する条例及び下水道事業の設置等に関する条例の一部を改正する条例」は、令和8年第3回定例会の公式資料に承認として掲載されています。結果は「承認」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「監査委員に関する条例及び下水道事業の設置等に関する条例の一部を改正する条例」は、令和8年第3回定例会の公式資料に承認として掲載されています。結果は「承認」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf"
-    },
-    {
-      "bill_id": "shimizu-r8-september-06",
-      "level": "normal",
-      "summary": "「景観条例の一部を改正する条例」は、令和8年第3回定例会の公式資料に承認として掲載されています。結果は「承認」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「景観条例の一部を改正する条例」は、令和8年第3回定例会の公式資料に承認として掲載されています。結果は「承認」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf"
-    },
-    {
-      "bill_id": "shimizu-r8-september-07",
-      "level": "normal",
-      "summary": "「道路占用料等徴収条例の一部を改正する条例」は、令和8年第3回定例会の公式資料に承認として掲載されています。結果は「承認」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「道路占用料等徴収条例の一部を改正する条例」は、令和8年第3回定例会の公式資料に承認として掲載されています。結果は「承認」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf"
-    },
-    {
-      "bill_id": "shimizu-r8-september-08",
-      "level": "normal",
-      "summary": "「都市公園条例の一部を改正する条例」は、令和8年第3回定例会の公式資料に承認として掲載されています。結果は「承認」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「都市公園条例の一部を改正する条例」は、令和8年第3回定例会の公式資料に承認として掲載されています。結果は「承認」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf"
-    },
-    {
-      "bill_id": "shimizu-r8-september-09",
-      "level": "normal",
-      "summary": "「普通河川条例の一部を改正する条例」は、令和8年第3回定例会の公式資料に承認として掲載されています。結果は「承認」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「普通河川条例の一部を改正する条例」は、令和8年第3回定例会の公式資料に承認として掲載されています。結果は「承認」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf"
-    },
-    {
-      "bill_id": "shimizu-r8-september-10",
-      "level": "normal",
-      "summary": "「令和８年度一般会計補正予算（第２回）」は、令和8年第3回定例会の公式資料に議案として掲載されています。結果は「可決」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度一般会計補正予算（第２回）」は、令和8年第3回定例会の公式資料に議案として掲載されています。結果は「可決」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf"
-    },
-    {
-      "bill_id": "shimizu-r8-september-11",
-      "level": "normal",
-      "summary": "「令和８年度国民健康保険事業特別会計補正予算（第２回）」は、令和8年第3回定例会の公式資料に議案として掲載されています。結果は「可決」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度国民健康保険事業特別会計補正予算（第２回）」は、令和8年第3回定例会の公式資料に議案として掲載されています。結果は「可決」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf"
-    },
-    {
-      "bill_id": "shimizu-r8-september-12",
-      "level": "normal",
-      "summary": "「令和８年度介護保険事業特別会計補正予算（第１回）」は、令和8年第3回定例会の公式資料に議案として掲載されています。結果は「可決」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度介護保険事業特別会計補正予算（第１回）」は、令和8年第3回定例会の公式資料に議案として掲載されています。結果は「可決」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf"
-    },
-    {
-      "bill_id": "shimizu-r8-september-13",
-      "level": "normal",
-      "summary": "「令和８年度後期高齢者医療特別会計補正予算（第１回）」は、令和8年第3回定例会の公式資料に議案として掲載されています。結果は「可決」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度後期高齢者医療特別会計補正予算（第１回）」は、令和8年第3回定例会の公式資料に議案として掲載されています。結果は「可決」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf"
-    },
-    {
-      "bill_id": "shimizu-r8-september-14",
-      "level": "normal",
-      "summary": "「令和７年度一般会計歳入歳出決算の認定」は、令和8年第3回定例会の公式資料に認定として掲載されています。結果は「認定」で、賛成10・反対2（反対は森野夏歩・吉川清里）でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度一般会計歳入歳出決算の認定」は、令和8年第3回定例会の公式資料に認定として掲載されています。結果は「認定」で、賛成10・反対2（反対は森野夏歩・吉川清里）でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf"
-    },
-    {
-      "bill_id": "shimizu-r8-september-15",
-      "level": "normal",
-      "summary": "「令和７年度土地取得特別会計歳入歳出決算の認定」は、令和8年第3回定例会の公式資料に認定として掲載されています。結果は「認定」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度土地取得特別会計歳入歳出決算の認定」は、令和8年第3回定例会の公式資料に認定として掲載されています。結果は「認定」で、全員賛成でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf"
-    },
-    {
-      "bill_id": "shimizu-r8-september-16",
-      "level": "normal",
-      "summary": "「令和７年度国民健康保険事業特別会計歳入歳出決算の認定」は、令和8年第3回定例会の公式資料に認定として掲載されています。結果は「認定」で、賛成10・反対2（反対は森野夏歩・吉川清里）でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度国民健康保険事業特別会計歳入歳出決算の認定」は、令和8年第3回定例会の公式資料に認定として掲載されています。結果は「認定」で、賛成10・反対2（反対は森野夏歩・吉川清里）でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf"
-    },
-    {
-      "bill_id": "shimizu-r8-september-17",
-      "level": "normal",
-      "summary": "「令和7年度介護保険事業特別会計歳入歳出決算の認定」は、令和8年第3回定例会の公式資料に認定として掲載されています。結果は「認定」で、賛成10・反対2（反対は森野夏歩・吉川清里）でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度介護保険事業特別会計歳入歳出決算の認定」は、令和8年第3回定例会の公式資料に認定として掲載されています。結果は「認定」で、賛成10・反対2（反対は森野夏歩・吉川清里）でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf"
-    },
-    {
-      "bill_id": "shimizu-r8-september-18",
-      "level": "normal",
-      "summary": "「令和7年度後期高齢者医療特別会計歳入歳出決算の認定」は、令和8年第3回定例会の公式資料に認定として掲載されています。結果は「認定」で、賛成10・反対2（反対は森野夏歩・吉川清里）でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度後期高齢者医療特別会計歳入歳出決算の認定」は、令和8年第3回定例会の公式資料に認定として掲載されています。結果は「認定」で、賛成10・反対2（反対は森野夏歩・吉川清里）でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf"
-    },
-    {
-      "bill_id": "shimizu-r8-september-19",
-      "level": "normal",
-      "summary": "「令和7年度下水道事業会計決算の認定」は、令和8年第3回定例会の公式資料に認定として掲載されています。結果は「認定」で、賛成10・反対2（反対は森野夏歩・吉川清里）でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度下水道事業会計決算の認定」は、令和8年第3回定例会の公式資料に認定として掲載されています。結果は「認定」で、賛成10・反対2（反対は森野夏歩・吉川清里）でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf"
-    },
-    {
-      "bill_id": "shimizu-r8-december-01",
-      "level": "normal",
-      "summary": "「静岡地方税滞納整理機構規約の一部を変更する規約について」は、令和8年第4回定例会の公式資料に議案第58号として掲載されています。結果は「原案可決」で、令和8年11月27日議決でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「静岡地方税滞納整理機構規約の一部を変更する規約について」は、令和8年第4回定例会の公式資料に議案第58号として掲載されています。結果は「原案可決」で、令和8年11月27日議決でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00011.html"
-    },
-    {
-      "bill_id": "shimizu-r8-december-02",
-      "level": "normal",
-      "summary": "「清水町職員の給与に関する条例等の一部を改正する条例について」は、令和8年第4回定例会の公式資料に議案第59号として掲載されています。結果は「原案可決」で、令和8年11月27日議決でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「清水町職員の給与に関する条例等の一部を改正する条例について」は、令和8年第4回定例会の公式資料に議案第59号として掲載されています。結果は「原案可決」で、令和8年11月27日議決でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00011.html"
-    },
-    {
-      "bill_id": "shimizu-r8-december-03",
-      "level": "normal",
-      "summary": "「清水町下水道条例の一部を改正する条例について」は、令和8年第4回定例会の公式資料に議案第60号として掲載されています。結果は「原案可決」で、令和8年12月17日議決でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「清水町下水道条例の一部を改正する条例について」は、令和8年第4回定例会の公式資料に議案第60号として掲載されています。結果は「原案可決」で、令和8年12月17日議決でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00011.html"
-    },
-    {
-      "bill_id": "shimizu-r8-december-04",
-      "level": "normal",
-      "summary": "「令和８年度清水町一般会計補正予算（第３回）について」は、令和8年第4回定例会の公式資料に議案第61号として掲載されています。結果は「原案可決」で、令和8年12月17日議決でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度清水町一般会計補正予算（第３回）について」は、令和8年第4回定例会の公式資料に議案第61号として掲載されています。結果は「原案可決」で、令和8年12月17日議決でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00011.html"
-    },
-    {
-      "bill_id": "shimizu-r8-december-05",
-      "level": "normal",
-      "summary": "「令和８年度清水町国民健康保険事業特別会計補正予算（第３回）について」は、令和8年第4回定例会の公式資料に議案第62号として掲載されています。結果は「原案可決」で、令和8年12月17日議決でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度清水町国民健康保険事業特別会計補正予算（第３回）について」は、令和8年第4回定例会の公式資料に議案第62号として掲載されています。結果は「原案可決」で、令和8年12月17日議決でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00011.html"
-    },
-    {
-      "bill_id": "shimizu-r8-december-06",
-      "level": "normal",
-      "summary": "「令和８年度清水町介護保険事業特別会計補正予算（第２回）について」は、令和8年第4回定例会の公式資料に議案第63号として掲載されています。結果は「原案可決」で、令和8年12月17日議決でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度清水町介護保険事業特別会計補正予算（第２回）について」は、令和8年第4回定例会の公式資料に議案第63号として掲載されています。結果は「原案可決」で、令和8年12月17日議決でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00011.html"
-    },
-    {
-      "bill_id": "shimizu-r8-december-07",
-      "level": "normal",
-      "summary": "「令和８年度清水町下水道事業会計補正予算（第１回）について」は、令和8年第4回定例会の公式資料に議案第64号として掲載されています。結果は「原案可決」で、令和8年12月17日議決でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度清水町下水道事業会計補正予算（第１回）について」は、令和8年第4回定例会の公式資料に議案第64号として掲載されています。結果は「原案可決」で、令和8年12月17日議決でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00011.html"
-    },
-    {
-      "bill_id": "shimizu-r8-december-08",
-      "level": "normal",
-      "summary": "「令和８年度清水町一般会計補正予算（第４回）について」は、令和8年第4回定例会の公式資料に議案第65号として掲載されています。結果は「原案可決」で、令和8年12月17日議決でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度清水町一般会計補正予算（第４回）について」は、令和8年第4回定例会の公式資料に議案第65号として掲載されています。結果は「原案可決」で、令和8年12月17日議決でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00011.html"
-    },
-    {
-      "bill_id": "shimizu-r8-december-09",
-      "level": "normal",
-      "summary": "「清水町議会の個人情報の保護に関する条例の一部を改正する条例について」は、令和8年第4回定例会の公式資料に発議第7号として掲載されています。結果は「原案可決」で、令和8年12月17日議決でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「清水町議会の個人情報の保護に関する条例の一部を改正する条例について」は、令和8年第4回定例会の公式資料に発議第7号として掲載されています。結果は「原案可決」で、令和8年12月17日議決でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00011.html"
-    },
-    {
-      "bill_id": "shimizu-r8-december-10",
-      "level": "normal",
-      "summary": "「民意を適切に反映する選挙制度への抜本的改革を求める意見書」は、令和8年第4回定例会の公式資料に発議第8号として掲載されています。結果は「否決」で、令和8年12月17日議決でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「民意を適切に反映する選挙制度への抜本的改革を求める意見書」は、令和8年第4回定例会の公式資料に発議第8号として掲載されています。結果は「否決」で、令和8年12月17日議決でした。公式資料（清水町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00011.html"
-    }
-  ],
-  "general_questions": [
-    {
-      "session_id": "r8-june",
-      "member_name": "花堂晴美",
-      "faction": null,
-      "topics": [
-        "「健幸食の駅」の創設を",
-        "人口減少が加速する中、町民が幸せを感じる「笑街健幸」のまちの実現に向けた持続可能なまちづくりについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "森野夏歩",
-      "faction": null,
-      "topics": [
-        "学習できる環境づくりを",
-        "配食サービスの負担軽減を"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "吉川清里",
-      "faction": null,
-      "topics": [
-        "養育費の立替払い制度の導入を",
-        "補助金は受領委任払いで",
-        "子ども議会・女性議会の復活を"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "野田敏彦",
-      "faction": null,
-      "topics": [
-        "公共施設等のLED化を計画的に",
-        "特殊詐欺の現状と対策を"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "大濱博史",
-      "faction": null,
-      "topics": [
-        "小学校教育の質の更なる向上を",
-        "「笑街健幸」の推進と町の体育施設及び文化施設の適正な管理を"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "松下尚美",
-      "faction": null,
-      "topics": [
-        "安心して参加できる地域活動に向けた体制を",
-        "回収拠点拡充の考えは"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "田代稔",
-      "faction": null,
-      "topics": [
-        "こうじプロジェクトの今後の展開は",
-        "産業振興支援の現状は"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "向笠達也",
-      "faction": null,
-      "topics": [
-        "地区でのびん類回収は続けるのか"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "海野豊彦",
-      "faction": null,
-      "topics": [
-        "死亡・相続ワンストップサービスの導入を",
-        "下水道官民連携の進め方は"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "寺島俊郎",
-      "faction": null,
-      "topics": [
-        "町公式LINEの機能の拡充を",
-        "特定健診の受診率向上は"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "松浦俊介",
-      "faction": null,
-      "topics": [
-        "町西部の市街化調整区域の検討状況は",
-        "総合計画の改善点は"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358104.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "飯田安雄",
-      "faction": null,
-      "topics": [
-        "引き続き町政を担う考えは"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "海野豊彦",
-      "faction": null,
-      "topics": [
-        "指定避難所を含む全ての体育館LED化を",
-        "災害時における応援職員の受け入れ体制は"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "寺島俊郎",
-      "faction": null,
-      "topics": [
-        "こどもの権利条例の制定を",
-        "常設回収ボックス設置の考えは"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "松下尚美",
-      "faction": null,
-      "topics": [
-        "指定避難所の環境の充実は",
-        "ラーケーションの導入は"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "森野夏歩",
-      "faction": null,
-      "topics": [
-        "望ましい柿田川の河畔林は",
-        "健康増進計画の新しい視点"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "吉川清里",
-      "faction": null,
-      "topics": [
-        "ごみ焼却場環境アセスメントの要否は",
-        "自衛隊への名簿提供は"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "大濱博史",
-      "faction": null,
-      "topics": [
-        "持続可能な部活動を支える体制構築を",
-        "教科担任制の推進を"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "松浦俊介",
-      "faction": null,
-      "topics": [
-        "町行政資料の納本を",
-        "新型インフルエンザ等対策行動計画の改定と今後の感染症対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "花堂晴美",
-      "faction": null,
-      "topics": [
-        "AIオンデマンド交通の実証実験の先行実施を",
-        "職員の給与適正化を"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/content/300358750.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "飯田安雄",
-      "faction": null,
-      "topics": [
-        "町税・国民健康保険税の更なる収納率向上を目指して"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00010.html",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "大濱博史",
-      "faction": null,
-      "topics": [
-        "第５次清水町総合計画後期基本計画に基づく持続可能なまちづくりの推進と今後の展望は"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00010.html",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "花堂晴美",
-      "faction": null,
-      "topics": [
-        "町立小中学校のトイレ環境改善について",
-        "第５次清水町総合計画後期基本計画における人口の将来展望と少子化対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00010.html",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "吉川清里",
-      "faction": null,
-      "topics": [
-        "災害時の避難対策等について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00010.html",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "野田敏彦",
-      "faction": null,
-      "topics": [
-        "小中学校体育館のエアコンの整備について問う"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00010.html",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "海野豊彦",
-      "faction": null,
-      "topics": [
-        "役場庁舎窓口の受付時間短縮の試行に伴う課題と今後の対応について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00010.html",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "森野夏歩",
-      "faction": null,
-      "topics": [
-        "生活保護世帯の健康づくりと福祉・保健の連携について",
-        "中学校における生徒のエネルギー補給のあり方について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00010.html",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "寺島俊郎",
-      "faction": null,
-      "topics": [
-        "認知症対策と予防、安心して暮らせる地域づくりについて",
-        "第５次清水町総合計画における「子どもが健やかに育つ環境の充実」について",
-        "第５次清水町総合計画における「情報戦略の推進」について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00010.html",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "松下尚美",
-      "faction": null,
-      "topics": [
-        "公共施設を活用した中高生の学習環境と居場所づくりについて",
-        "不登校児童生徒への支援と切れ目のない相談体制について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00010.html",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "松浦俊介",
-      "faction": null,
-      "topics": [
-        "清水町幼稚園・保育所再編計画に基づく公私連携認定こども園及び児童発達支援センターの選定状況、開設・運営体制、並びに今後の町立幼保のあり方について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00010.html",
-      "sort_order": 10
-    }
-  ],
-  "councilors": [
-    {
-      "seat_number": 1,
-      "name": "森野夏歩",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00002.html"
-    },
-    {
-      "seat_number": 2,
-      "name": "海野豊彦",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00002.html"
-    },
-    {
-      "seat_number": 3,
-      "name": "田代稔",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00002.html"
-    },
-    {
-      "seat_number": 4,
-      "name": "寺島俊郎",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00002.html"
-    },
-    {
-      "seat_number": 5,
-      "name": "野田敏彦",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00002.html"
-    },
-    {
-      "seat_number": 6,
-      "name": "向笠達也",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00002.html"
-    },
-    {
-      "seat_number": 7,
-      "name": "飯田安雄",
-      "role": "副議長",
-      "faction": null,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00002.html"
-    },
-    {
-      "seat_number": 8,
-      "name": "花堂晴美",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00002.html"
-    },
-    {
-      "seat_number": 9,
-      "name": "松下尚美",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00002.html"
-    },
-    {
-      "seat_number": 10,
-      "name": "大濱博史",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00002.html"
-    },
-    {
-      "seat_number": 12,
-      "name": "佐野俊光",
-      "role": "議長",
-      "faction": null,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00002.html"
-    },
-    {
-      "seat_number": 13,
-      "name": "松浦俊介",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00002.html"
-    },
-    {
-      "seat_number": 14,
-      "name": "吉川清里",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.shimizu.shizuoka.jp/gikai/gikai00002.html"
-    }
-  ]
+ "sessions": [
+  {
+   "id": "r8-june",
+   "name": "令和8年第2回長泉町議会定例会（6月）",
+   "kind": "定例会",
+   "starts_on": "2026-06-01",
+   "ends_on": "2026-06-16",
+   "status": "held",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf",
+   "sort_order": 1,
+   "summary": "6月1日から16日までの会期で開催。同意1件・議案7件・承認3件・報告3件・意見書1件の計15件を収録し、議決事項はいずれも可決・同意・承認されました。一般質問は8人が通告しています。答弁要旨は議会だより第219号（2026年8月1日発行）に掲載されていますが未転記です。"
+  },
+  {
+   "id": "r8-august-extra",
+   "name": "令和8年第1回長泉町議会臨時会",
+   "kind": "臨時会",
+   "starts_on": "2026-08-07",
+   "ends_on": "2026-08-07",
+   "status": "held",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-1rinjikekka.pdf",
+   "sort_order": 2,
+   "summary": "8月7日に1日限りの日程で開催。議第63号 長泉町文化センター大規模改修工事請負契約の締結1件が可決されました。"
+  },
+  {
+   "id": "r8-september",
+   "name": "令和8年第3回長泉町議会定例会（9月）",
+   "kind": "定例会",
+   "starts_on": "2026-08-31",
+   "ends_on": "2026-09-18",
+   "status": "held",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
+   "sort_order": 3,
+   "summary": "8月31日から9月18日までの会期で開催。同意2件・議案12件・認定7件・報告2件の計23件を収録し、議決事項はいずれも可決・同意・認定されました。一般質問は6人が行っています。答弁要旨は議会だより第220号（2026年10月31日発行）に掲載されていますが未転記です。"
+  },
+  {
+   "id": "r8-november",
+   "name": "令和8年第4回長泉町議会定例会（11月）",
+   "kind": "定例会",
+   "starts_on": "2026-11-24",
+   "ends_on": "2026-12-09",
+   "status": "held",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
+   "sort_order": 4,
+   "summary": "11月24日から12月9日までの会期で開催。議第76〜90号15件と発議第3・4号の計17件を収録し、いずれも可決されました。一般質問は7人が行っています。答弁要旨は議会だより第221号が未発行のため公式未公表です。"
+  },
+  {
+   "id": "r9-march",
+   "name": "令和9年第1回長泉町議会定例会（3月）",
+   "kind": "定例会",
+   "starts_on": null,
+   "ends_on": null,
+   "status": "scheduled",
+   "source_url": "https://www.town.nagaizumi.lg.jp/soshiki/infostrategy/jyouhou/diary/11945.html",
+   "sort_order": 5,
+   "summary": "開催予定です。日程・議案・質問者は公式サイトで未公表です。"
+  }
+ ],
+ "bills": [
+  {
+   "id": "nagaizumi-r8-june-01",
+   "session_id": "r8-june",
+   "number_label": "同意第5号",
+   "kind": "同意",
+   "title": "長泉町農業委員会委員の任命",
+   "result": "同意",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "nagaizumi-r8-june-02",
+   "session_id": "r8-june",
+   "number_label": "議第56号",
+   "kind": "議案",
+   "title": "長泉町印鑑条例の一部を改正する条例",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "nagaizumi-r8-june-03",
+   "session_id": "r8-june",
+   "number_label": "議第57号",
+   "kind": "議案",
+   "title": "長泉町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "nagaizumi-r8-june-04",
+   "session_id": "r8-june",
+   "number_label": "議第58号",
+   "kind": "議案",
+   "title": "長泉町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "nagaizumi-r8-june-05",
+   "session_id": "r8-june",
+   "number_label": "議第59号",
+   "kind": "議案",
+   "title": "長泉町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "nagaizumi-r8-june-06",
+   "session_id": "r8-june",
+   "number_label": "議第60号",
+   "kind": "議案",
+   "title": "長泉町消防団員等公務災害補償条例の一部を改正する条例",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "nagaizumi-r8-june-07",
+   "session_id": "r8-june",
+   "number_label": "議第61号",
+   "kind": "議案",
+   "title": "令和8年度長泉町一般会計補正予算（第1回）",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "nagaizumi-r8-june-08",
+   "session_id": "r8-june",
+   "number_label": "議第62号",
+   "kind": "議案",
+   "title": "令和8年度長泉町介護保険事業特別会計補正予算（第1回）",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "nagaizumi-r8-june-09",
+   "session_id": "r8-june",
+   "number_label": "承第2号",
+   "kind": "承認",
+   "title": "専決処分の報告及びその承認（長泉町税条例の一部を改正する条例）",
+   "result": "承認",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "nagaizumi-r8-june-10",
+   "session_id": "r8-june",
+   "number_label": "承第3号",
+   "kind": "承認",
+   "title": "専決処分の報告及びその承認（長泉町都市計画税条例の一部を改正する条例）",
+   "result": "承認",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "nagaizumi-r8-june-11",
+   "session_id": "r8-june",
+   "number_label": "承第4号",
+   "kind": "承認",
+   "title": "専決処分の報告及びその承認（長泉町国民健康保険税条例の一部を改正する条例）",
+   "result": "承認",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "nagaizumi-r8-june-12",
+   "session_id": "r8-june",
+   "number_label": "報第3号",
+   "kind": "報告",
+   "title": "令和7年度長泉町一般会計繰越明許費繰越計算書の報告",
+   "result": "報告（議決なし）",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "nagaizumi-r8-june-13",
+   "session_id": "r8-june",
+   "number_label": "報第4号",
+   "kind": "報告",
+   "title": "令和7年度長泉町水道事業会計予算繰越計算書の報告",
+   "result": "報告（議決なし）",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "nagaizumi-r8-june-14",
+   "session_id": "r8-june",
+   "number_label": "報第5号",
+   "kind": "報告",
+   "title": "令和7年度長泉町下水道事業会計予算繰越計算書の報告",
+   "result": "報告（議決なし）",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "nagaizumi-r8-june-15",
+   "session_id": "r8-june",
+   "number_label": "意見書第1号",
+   "kind": "意見書",
+   "title": "普通交付税不交付団体における財源充実に関する意見書",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "nagaizumi-r8-august-extra-01",
+   "session_id": "r8-august-extra",
+   "number_label": "議第63号",
+   "kind": "議案",
+   "title": "長泉町文化センター大規模改修工事請負契約の締結",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-1rinjikekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "nagaizumi-r8-september-01",
+   "session_id": "r8-september",
+   "number_label": "同意第6号",
+   "kind": "同意",
+   "title": "長泉町教育委員会教育長の任命",
+   "result": "同意",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "nagaizumi-r8-september-02",
+   "session_id": "r8-september",
+   "number_label": "同意第7号",
+   "kind": "同意",
+   "title": "長泉町教育委員会委員の任命",
+   "result": "同意",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "nagaizumi-r8-september-03",
+   "session_id": "r8-september",
+   "number_label": "議第64号",
+   "kind": "議案",
+   "title": "地方自治法の一部を改正する法律等の施行に伴う関係条例の整理に関する条例",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "nagaizumi-r8-september-04",
+   "session_id": "r8-september",
+   "number_label": "議第65号",
+   "kind": "議案",
+   "title": "長泉町景観条例の一部を改正する条例",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "nagaizumi-r8-september-05",
+   "session_id": "r8-september",
+   "number_label": "議第66号",
+   "kind": "議案",
+   "title": "長泉町給水条例の一部を改正する条例",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "nagaizumi-r8-september-06",
+   "session_id": "r8-september",
+   "number_label": "議第67号",
+   "kind": "議案",
+   "title": "長泉町下水道条例の一部を改正する条例",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "nagaizumi-r8-september-07",
+   "session_id": "r8-september",
+   "number_label": "議第68号",
+   "kind": "議案",
+   "title": "旧不二精機製造所跡地解体工事請負契約の締結",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "nagaizumi-r8-september-08",
+   "session_id": "r8-september",
+   "number_label": "議第69号",
+   "kind": "議案",
+   "title": "令和7年度長泉町水道事業会計未処分利益剰余金の処分",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "nagaizumi-r8-september-09",
+   "session_id": "r8-september",
+   "number_label": "議第70号",
+   "kind": "議案",
+   "title": "令和7年度長泉町下水道事業会計未処分利益剰余金の処分",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "nagaizumi-r8-september-10",
+   "session_id": "r8-september",
+   "number_label": "議第71号",
+   "kind": "議案",
+   "title": "令和8年度長泉町一般会計補正予算（第2回）",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "nagaizumi-r8-september-11",
+   "session_id": "r8-september",
+   "number_label": "議第72号",
+   "kind": "議案",
+   "title": "令和8年度長泉町国民健康保険事業特別会計補正予算（第1回）",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "nagaizumi-r8-september-12",
+   "session_id": "r8-september",
+   "number_label": "議第73号",
+   "kind": "議案",
+   "title": "令和8年度長泉町後期高齢者医療特別会計補正予算（第1回）",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "nagaizumi-r8-september-13",
+   "session_id": "r8-september",
+   "number_label": "議第74号",
+   "kind": "議案",
+   "title": "令和8年度長泉町介護保険事業特別会計補正予算（第2回）",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "nagaizumi-r8-september-14",
+   "session_id": "r8-september",
+   "number_label": "議第75号",
+   "kind": "議案",
+   "title": "令和8年度長泉町水道事業会計補正予算（第1回）",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "nagaizumi-r8-september-15",
+   "session_id": "r8-september",
+   "number_label": "認第8号",
+   "kind": "認定",
+   "title": "令和7年度長泉町一般会計歳入歳出決算の認定",
+   "result": "認定",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "nagaizumi-r8-september-16",
+   "session_id": "r8-september",
+   "number_label": "認第9号",
+   "kind": "認定",
+   "title": "令和7年度長泉町国民健康保険事業特別会計歳入歳出決算の認定",
+   "result": "認定",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "nagaizumi-r8-september-17",
+   "session_id": "r8-september",
+   "number_label": "認第10号",
+   "kind": "認定",
+   "title": "令和7年度長泉町後期高齢者医療特別会計歳入歳出決算の認定",
+   "result": "認定",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "nagaizumi-r8-september-18",
+   "session_id": "r8-september",
+   "number_label": "認第11号",
+   "kind": "認定",
+   "title": "令和7年度長泉町介護保険事業特別会計歳入歳出決算の認定",
+   "result": "認定",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 18
+  },
+  {
+   "id": "nagaizumi-r8-september-19",
+   "session_id": "r8-september",
+   "number_label": "認第12号",
+   "kind": "認定",
+   "title": "令和7年度長泉町土地取得事業特別会計歳入歳出決算の認定",
+   "result": "認定",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 19
+  },
+  {
+   "id": "nagaizumi-r8-september-20",
+   "session_id": "r8-september",
+   "number_label": "認第13号",
+   "kind": "認定",
+   "title": "令和7年度長泉町水道事業会計決算の認定",
+   "result": "認定",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 20
+  },
+  {
+   "id": "nagaizumi-r8-september-21",
+   "session_id": "r8-september",
+   "number_label": "認第14号",
+   "kind": "認定",
+   "title": "令和7年度長泉町下水道事業会計決算の認定",
+   "result": "認定",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 21
+  },
+  {
+   "id": "nagaizumi-r8-september-22",
+   "session_id": "r8-september",
+   "number_label": "報第6号",
+   "kind": "報告",
+   "title": "令和7年度長泉町健全化判断比率の報告",
+   "result": "報告（議決なし）",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9gian.pdf",
+   "source_is_pdf": true,
+   "sort_order": 22
+  },
+  {
+   "id": "nagaizumi-r8-september-23",
+   "session_id": "r8-september",
+   "number_label": "報第7号",
+   "kind": "報告",
+   "title": "令和7年度長泉町資金不足比率の報告",
+   "result": "報告（議決なし）",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9gian.pdf",
+   "source_is_pdf": true,
+   "sort_order": 23
+  },
+  {
+   "id": "nagaizumi-r8-november-01",
+   "session_id": "r8-november",
+   "number_label": "議第76号",
+   "kind": "議案",
+   "title": "長泉町工場立地法第4条の2第1項に規定する準則を定める条例",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "nagaizumi-r8-november-02",
+   "session_id": "r8-november",
+   "number_label": "議第77号",
+   "kind": "議案",
+   "title": "長泉町職員の給与に関する条例の一部を改正する条例",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "nagaizumi-r8-november-03",
+   "session_id": "r8-november",
+   "number_label": "議第78号",
+   "kind": "議案",
+   "title": "長泉町税条例の一部を改正する条例",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "nagaizumi-r8-november-04",
+   "session_id": "r8-november",
+   "number_label": "議第79号",
+   "kind": "議案",
+   "title": "長泉町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "nagaizumi-r8-november-05",
+   "session_id": "r8-november",
+   "number_label": "議第80号",
+   "kind": "議案",
+   "title": "長泉町廃棄物の処理及び清掃に関する条例の一部を改正する条例",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "nagaizumi-r8-november-06",
+   "session_id": "r8-november",
+   "number_label": "議第81号",
+   "kind": "議案",
+   "title": "長泉町障害者就労支援施設の設置及び管理に関する条例を廃止する条例",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "nagaizumi-r8-november-07",
+   "session_id": "r8-november",
+   "number_label": "議第82号",
+   "kind": "議案",
+   "title": "財産の無償譲渡について",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "nagaizumi-r8-november-08",
+   "session_id": "r8-november",
+   "number_label": "議第83号",
+   "kind": "議案",
+   "title": "令和8年度長泉町一般会計補正予算（第3回）",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "nagaizumi-r8-november-09",
+   "session_id": "r8-november",
+   "number_label": "議第84号",
+   "kind": "議案",
+   "title": "令和8年度長泉町国民健康保険事業特別会計補正予算（第2回）",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "nagaizumi-r8-november-10",
+   "session_id": "r8-november",
+   "number_label": "議第85号",
+   "kind": "議案",
+   "title": "令和8年度長泉町後期高齢者医療特別会計補正予算（第2回）",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "nagaizumi-r8-november-11",
+   "session_id": "r8-november",
+   "number_label": "議第86号",
+   "kind": "議案",
+   "title": "令和8年度長泉町介護保険事業特別会計補正予算（第3回）",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "nagaizumi-r8-november-12",
+   "session_id": "r8-november",
+   "number_label": "議第87号",
+   "kind": "議案",
+   "title": "令和8年度長泉町水道事業会計補正予算（第2回）",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "nagaizumi-r8-november-13",
+   "session_id": "r8-november",
+   "number_label": "議第88号",
+   "kind": "議案",
+   "title": "令和8年度長泉町下水道事業会計補正予算（第1回）",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "nagaizumi-r8-november-14",
+   "session_id": "r8-november",
+   "number_label": "議第89号",
+   "kind": "議案",
+   "title": "静岡地方税滞納整理機構規約の変更",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "nagaizumi-r8-november-15",
+   "session_id": "r8-november",
+   "number_label": "議第90号",
+   "kind": "議案",
+   "title": "北部地域幹線道路整備工事請負契約の締結",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "nagaizumi-r8-november-16",
+   "session_id": "r8-november",
+   "number_label": "発議第3号",
+   "kind": "発議",
+   "title": "長泉町議会の個人情報の保護に関する条例の一部を改正する条例",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "nagaizumi-r8-november-17",
+   "session_id": "r8-november",
+   "number_label": "発議第4号",
+   "kind": "発議",
+   "title": "長泉町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例",
+   "result": "可決",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  }
+ ],
+ "bill_contents": [
+  {
+   "bill_id": "nagaizumi-r8-june-01",
+   "level": "normal",
+   "summary": "「長泉町農業委員会委員の任命」は、令和8年第2回長泉町議会定例会（6月）の公式資料に同意第5号として掲載されています。結果は「同意」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「長泉町農業委員会委員の任命」は、令和8年第2回長泉町議会定例会（6月）の公式資料に同意第5号として掲載されています。結果は「同意」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-june-02",
+   "level": "normal",
+   "summary": "「長泉町印鑑条例の一部を改正する条例」は、令和8年第2回長泉町議会定例会（6月）の公式資料に議第56号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「長泉町印鑑条例の一部を改正する条例」は、令和8年第2回長泉町議会定例会（6月）の公式資料に議第56号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-june-03",
+   "level": "normal",
+   "summary": "「長泉町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例」は、令和8年第2回長泉町議会定例会（6月）の公式資料に議第57号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「長泉町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例」は、令和8年第2回長泉町議会定例会（6月）の公式資料に議第57号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-june-04",
+   "level": "normal",
+   "summary": "「長泉町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例」は、令和8年第2回長泉町議会定例会（6月）の公式資料に議第58号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「長泉町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例」は、令和8年第2回長泉町議会定例会（6月）の公式資料に議第58号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-june-05",
+   "level": "normal",
+   "summary": "「長泉町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」は、令和8年第2回長泉町議会定例会（6月）の公式資料に議第59号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「長泉町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」は、令和8年第2回長泉町議会定例会（6月）の公式資料に議第59号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-june-06",
+   "level": "normal",
+   "summary": "「長泉町消防団員等公務災害補償条例の一部を改正する条例」は、令和8年第2回長泉町議会定例会（6月）の公式資料に議第60号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「長泉町消防団員等公務災害補償条例の一部を改正する条例」は、令和8年第2回長泉町議会定例会（6月）の公式資料に議第60号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-june-07",
+   "level": "normal",
+   "summary": "「令和8年度長泉町一般会計補正予算（第1回）」は、令和8年第2回長泉町議会定例会（6月）の公式資料に議第61号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「令和8年度長泉町一般会計補正予算（第1回）」は、令和8年第2回長泉町議会定例会（6月）の公式資料に議第61号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-june-08",
+   "level": "normal",
+   "summary": "「令和8年度長泉町介護保険事業特別会計補正予算（第1回）」は、令和8年第2回長泉町議会定例会（6月）の公式資料に議第62号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「令和8年度長泉町介護保険事業特別会計補正予算（第1回）」は、令和8年第2回長泉町議会定例会（6月）の公式資料に議第62号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-june-09",
+   "level": "normal",
+   "summary": "「専決処分の報告及びその承認（長泉町税条例の一部を改正する条例）」は、令和8年第2回長泉町議会定例会（6月）の公式資料に承第2号として掲載されています。結果は「承認」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「専決処分の報告及びその承認（長泉町税条例の一部を改正する条例）」は、令和8年第2回長泉町議会定例会（6月）の公式資料に承第2号として掲載されています。結果は「承認」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-june-10",
+   "level": "normal",
+   "summary": "「専決処分の報告及びその承認（長泉町都市計画税条例の一部を改正する条例）」は、令和8年第2回長泉町議会定例会（6月）の公式資料に承第3号として掲載されています。結果は「承認」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「専決処分の報告及びその承認（長泉町都市計画税条例の一部を改正する条例）」は、令和8年第2回長泉町議会定例会（6月）の公式資料に承第3号として掲載されています。結果は「承認」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-june-11",
+   "level": "normal",
+   "summary": "「専決処分の報告及びその承認（長泉町国民健康保険税条例の一部を改正する条例）」は、令和8年第2回長泉町議会定例会（6月）の公式資料に承第4号として掲載されています。結果は「承認」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「専決処分の報告及びその承認（長泉町国民健康保険税条例の一部を改正する条例）」は、令和8年第2回長泉町議会定例会（6月）の公式資料に承第4号として掲載されています。結果は「承認」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-june-12",
+   "level": "normal",
+   "summary": "「令和7年度長泉町一般会計繰越明許費繰越計算書の報告」は、令和8年第2回長泉町議会定例会（6月）の公式資料に報第3号として掲載されています。結果は「報告（議決なし）」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「令和7年度長泉町一般会計繰越明許費繰越計算書の報告」は、令和8年第2回長泉町議会定例会（6月）の公式資料に報第3号として掲載されています。結果は「報告（議決なし）」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-june-13",
+   "level": "normal",
+   "summary": "「令和7年度長泉町水道事業会計予算繰越計算書の報告」は、令和8年第2回長泉町議会定例会（6月）の公式資料に報第4号として掲載されています。結果は「報告（議決なし）」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「令和7年度長泉町水道事業会計予算繰越計算書の報告」は、令和8年第2回長泉町議会定例会（6月）の公式資料に報第4号として掲載されています。結果は「報告（議決なし）」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-june-14",
+   "level": "normal",
+   "summary": "「令和7年度長泉町下水道事業会計予算繰越計算書の報告」は、令和8年第2回長泉町議会定例会（6月）の公式資料に報第5号として掲載されています。結果は「報告（議決なし）」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「令和7年度長泉町下水道事業会計予算繰越計算書の報告」は、令和8年第2回長泉町議会定例会（6月）の公式資料に報第5号として掲載されています。結果は「報告（議決なし）」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-june-15",
+   "level": "normal",
+   "summary": "「普通交付税不交付団体における財源充実に関する意見書」は、令和8年第2回長泉町議会定例会（6月）の公式資料に意見書第1号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「普通交付税不交付団体における財源充実に関する意見書」は、令和8年第2回長泉町議会定例会（6月）の公式資料に意見書第1号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-august-extra-01",
+   "level": "normal",
+   "summary": "「長泉町文化センター大規模改修工事請負契約の締結」は、令和8年第1回長泉町議会臨時会の公式資料に議第63号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「長泉町文化センター大規模改修工事請負契約の締結」は、令和8年第1回長泉町議会臨時会の公式資料に議第63号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-1rinjikekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-september-01",
+   "level": "normal",
+   "summary": "「長泉町教育委員会教育長の任命」は、令和8年第3回長泉町議会定例会（9月）の公式資料に同意第6号として掲載されています。結果は「同意」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「長泉町教育委員会教育長の任命」は、令和8年第3回長泉町議会定例会（9月）の公式資料に同意第6号として掲載されています。結果は「同意」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-september-02",
+   "level": "normal",
+   "summary": "「長泉町教育委員会委員の任命」は、令和8年第3回長泉町議会定例会（9月）の公式資料に同意第7号として掲載されています。結果は「同意」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「長泉町教育委員会委員の任命」は、令和8年第3回長泉町議会定例会（9月）の公式資料に同意第7号として掲載されています。結果は「同意」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-september-03",
+   "level": "normal",
+   "summary": "「地方自治法の一部を改正する法律等の施行に伴う関係条例の整理に関する条例」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第64号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「地方自治法の一部を改正する法律等の施行に伴う関係条例の整理に関する条例」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第64号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-september-04",
+   "level": "normal",
+   "summary": "「長泉町景観条例の一部を改正する条例」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第65号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「長泉町景観条例の一部を改正する条例」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第65号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-september-05",
+   "level": "normal",
+   "summary": "「長泉町給水条例の一部を改正する条例」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第66号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「長泉町給水条例の一部を改正する条例」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第66号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-september-06",
+   "level": "normal",
+   "summary": "「長泉町下水道条例の一部を改正する条例」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第67号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「長泉町下水道条例の一部を改正する条例」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第67号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-september-07",
+   "level": "normal",
+   "summary": "「旧不二精機製造所跡地解体工事請負契約の締結」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第68号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「旧不二精機製造所跡地解体工事請負契約の締結」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第68号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-september-08",
+   "level": "normal",
+   "summary": "「令和7年度長泉町水道事業会計未処分利益剰余金の処分」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第69号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「令和7年度長泉町水道事業会計未処分利益剰余金の処分」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第69号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-september-09",
+   "level": "normal",
+   "summary": "「令和7年度長泉町下水道事業会計未処分利益剰余金の処分」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第70号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「令和7年度長泉町下水道事業会計未処分利益剰余金の処分」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第70号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-september-10",
+   "level": "normal",
+   "summary": "「令和8年度長泉町一般会計補正予算（第2回）」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第71号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「令和8年度長泉町一般会計補正予算（第2回）」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第71号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-september-11",
+   "level": "normal",
+   "summary": "「令和8年度長泉町国民健康保険事業特別会計補正予算（第1回）」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第72号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「令和8年度長泉町国民健康保険事業特別会計補正予算（第1回）」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第72号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-september-12",
+   "level": "normal",
+   "summary": "「令和8年度長泉町後期高齢者医療特別会計補正予算（第1回）」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第73号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「令和8年度長泉町後期高齢者医療特別会計補正予算（第1回）」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第73号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-september-13",
+   "level": "normal",
+   "summary": "「令和8年度長泉町介護保険事業特別会計補正予算（第2回）」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第74号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「令和8年度長泉町介護保険事業特別会計補正予算（第2回）」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第74号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-september-14",
+   "level": "normal",
+   "summary": "「令和8年度長泉町水道事業会計補正予算（第1回）」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第75号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「令和8年度長泉町水道事業会計補正予算（第1回）」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第75号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-september-15",
+   "level": "normal",
+   "summary": "「令和7年度長泉町一般会計歳入歳出決算の認定」は、令和8年第3回長泉町議会定例会（9月）の公式資料に認第8号として掲載されています。結果は「認定」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「令和7年度長泉町一般会計歳入歳出決算の認定」は、令和8年第3回長泉町議会定例会（9月）の公式資料に認第8号として掲載されています。結果は「認定」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-september-16",
+   "level": "normal",
+   "summary": "「令和7年度長泉町国民健康保険事業特別会計歳入歳出決算の認定」は、令和8年第3回長泉町議会定例会（9月）の公式資料に認第9号として掲載されています。結果は「認定」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「令和7年度長泉町国民健康保険事業特別会計歳入歳出決算の認定」は、令和8年第3回長泉町議会定例会（9月）の公式資料に認第9号として掲載されています。結果は「認定」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-september-17",
+   "level": "normal",
+   "summary": "「令和7年度長泉町後期高齢者医療特別会計歳入歳出決算の認定」は、令和8年第3回長泉町議会定例会（9月）の公式資料に認第10号として掲載されています。結果は「認定」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「令和7年度長泉町後期高齢者医療特別会計歳入歳出決算の認定」は、令和8年第3回長泉町議会定例会（9月）の公式資料に認第10号として掲載されています。結果は「認定」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-september-18",
+   "level": "normal",
+   "summary": "「令和7年度長泉町介護保険事業特別会計歳入歳出決算の認定」は、令和8年第3回長泉町議会定例会（9月）の公式資料に認第11号として掲載されています。結果は「認定」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「令和7年度長泉町介護保険事業特別会計歳入歳出決算の認定」は、令和8年第3回長泉町議会定例会（9月）の公式資料に認第11号として掲載されています。結果は「認定」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-september-19",
+   "level": "normal",
+   "summary": "「令和7年度長泉町土地取得事業特別会計歳入歳出決算の認定」は、令和8年第3回長泉町議会定例会（9月）の公式資料に認第12号として掲載されています。結果は「認定」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「令和7年度長泉町土地取得事業特別会計歳入歳出決算の認定」は、令和8年第3回長泉町議会定例会（9月）の公式資料に認第12号として掲載されています。結果は「認定」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-september-20",
+   "level": "normal",
+   "summary": "「令和7年度長泉町水道事業会計決算の認定」は、令和8年第3回長泉町議会定例会（9月）の公式資料に認第13号として掲載されています。結果は「認定」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「令和7年度長泉町水道事業会計決算の認定」は、令和8年第3回長泉町議会定例会（9月）の公式資料に認第13号として掲載されています。結果は「認定」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-september-21",
+   "level": "normal",
+   "summary": "「令和7年度長泉町下水道事業会計決算の認定」は、令和8年第3回長泉町議会定例会（9月）の公式資料に認第14号として掲載されています。結果は「認定」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「令和7年度長泉町下水道事業会計決算の認定」は、令和8年第3回長泉町議会定例会（9月）の公式資料に認第14号として掲載されています。結果は「認定」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-september-22",
+   "level": "normal",
+   "summary": "「令和7年度長泉町健全化判断比率の報告」は、令和8年第3回長泉町議会定例会（9月）の公式資料に報第6号として掲載されています。結果は「報告（議決なし）」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「令和7年度長泉町健全化判断比率の報告」は、令和8年第3回長泉町議会定例会（9月）の公式資料に報第6号として掲載されています。結果は「報告（議決なし）」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9gian.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-september-23",
+   "level": "normal",
+   "summary": "「令和7年度長泉町資金不足比率の報告」は、令和8年第3回長泉町議会定例会（9月）の公式資料に報第7号として掲載されています。結果は「報告（議決なし）」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「令和7年度長泉町資金不足比率の報告」は、令和8年第3回長泉町議会定例会（9月）の公式資料に報第7号として掲載されています。結果は「報告（議決なし）」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9gian.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-november-01",
+   "level": "normal",
+   "summary": "「長泉町工場立地法第4条の2第1項に規定する準則を定める条例」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第76号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「長泉町工場立地法第4条の2第1項に規定する準則を定める条例」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第76号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-november-02",
+   "level": "normal",
+   "summary": "「長泉町職員の給与に関する条例の一部を改正する条例」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第77号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「長泉町職員の給与に関する条例の一部を改正する条例」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第77号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-november-03",
+   "level": "normal",
+   "summary": "「長泉町税条例の一部を改正する条例」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第78号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「長泉町税条例の一部を改正する条例」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第78号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-november-04",
+   "level": "normal",
+   "summary": "「長泉町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第79号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「長泉町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第79号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-november-05",
+   "level": "normal",
+   "summary": "「長泉町廃棄物の処理及び清掃に関する条例の一部を改正する条例」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第80号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「長泉町廃棄物の処理及び清掃に関する条例の一部を改正する条例」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第80号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-november-06",
+   "level": "normal",
+   "summary": "「長泉町障害者就労支援施設の設置及び管理に関する条例を廃止する条例」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第81号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「長泉町障害者就労支援施設の設置及び管理に関する条例を廃止する条例」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第81号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-november-07",
+   "level": "normal",
+   "summary": "「財産の無償譲渡について」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第82号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「財産の無償譲渡について」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第82号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-november-08",
+   "level": "normal",
+   "summary": "「令和8年度長泉町一般会計補正予算（第3回）」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第83号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「令和8年度長泉町一般会計補正予算（第3回）」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第83号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-november-09",
+   "level": "normal",
+   "summary": "「令和8年度長泉町国民健康保険事業特別会計補正予算（第2回）」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第84号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「令和8年度長泉町国民健康保険事業特別会計補正予算（第2回）」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第84号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-november-10",
+   "level": "normal",
+   "summary": "「令和8年度長泉町後期高齢者医療特別会計補正予算（第2回）」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第85号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「令和8年度長泉町後期高齢者医療特別会計補正予算（第2回）」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第85号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-november-11",
+   "level": "normal",
+   "summary": "「令和8年度長泉町介護保険事業特別会計補正予算（第3回）」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第86号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「令和8年度長泉町介護保険事業特別会計補正予算（第3回）」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第86号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-november-12",
+   "level": "normal",
+   "summary": "「令和8年度長泉町水道事業会計補正予算（第2回）」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第87号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「令和8年度長泉町水道事業会計補正予算（第2回）」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第87号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-november-13",
+   "level": "normal",
+   "summary": "「令和8年度長泉町下水道事業会計補正予算（第1回）」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第88号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「令和8年度長泉町下水道事業会計補正予算（第1回）」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第88号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-november-14",
+   "level": "normal",
+   "summary": "「静岡地方税滞納整理機構規約の変更」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第89号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「静岡地方税滞納整理機構規約の変更」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第89号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-november-15",
+   "level": "normal",
+   "summary": "「北部地域幹線道路整備工事請負契約の締結」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第90号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「北部地域幹線道路整備工事請負契約の締結」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第90号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-november-16",
+   "level": "normal",
+   "summary": "「長泉町議会の個人情報の保護に関する条例の一部を改正する条例」は、令和8年第4回長泉町議会定例会（11月）の公式資料に発議第3号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「長泉町議会の個人情報の保護に関する条例の一部を改正する条例」は、令和8年第4回長泉町議会定例会（11月）の公式資料に発議第3号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
+  },
+  {
+   "bill_id": "nagaizumi-r8-november-17",
+   "level": "normal",
+   "summary": "「長泉町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例」は、令和8年第4回長泉町議会定例会（11月）の公式資料に発議第4号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "body": "「長泉町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例」は、令和8年第4回長泉町議会定例会（11月）の公式資料に発議第4号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
+  }
+ ],
+ "general_questions": [
+  {
+   "session_id": "r8-june",
+   "member_name": "廣末美香",
+   "faction": null,
+   "topics": [
+    "小学校の生活支援員削減後の現状について",
+    "パークゴルフ場の在り方について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8_6ippan.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "安田三津子",
+   "faction": null,
+   "topics": [
+    "投資する効率化する分野を明確にし、移住者転入者を増やす施策を",
+    "更なる住民生活向上のためには"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8_6ippan.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "若林徹",
+   "faction": null,
+   "topics": [
+    "未来につながる子どもたちの教育について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8_6ippan.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "堀内浩",
+   "faction": null,
+   "topics": [
+    "関係人口創出への取り組みを",
+    "市民後見人制度の活用促進と手続きのワンストップ化を",
+    "RSウイルスワクチンを高齢者にも公費助成で実施を",
+    "ドナーミルクの利用拡大を"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8_6ippan.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "杉森賢二",
+   "faction": null,
+   "topics": [
+    "次世代につなぐ環境にやさしい持続可能なまちづくりを"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8_6ippan.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "下山和則",
+   "faction": null,
+   "topics": [
+    "桃沢地先のスポーツ及びレクリエーション施設の現状と今後の方向性について",
+    "下水道の現状及び三島駅北口周辺の進捗状況について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8_6ippan.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "井出春彦",
+   "faction": null,
+   "topics": [
+    "自転車罰則強化について",
+    "指定ゴミ袋について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8_6ippan.pdf",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "福田明",
+   "faction": null,
+   "topics": [
+    "平和と共生、子どもを守るために"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8_6ippan.pdf",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "安田三津子",
+   "faction": null,
+   "topics": [
+    "町の活性化とふるさと納税",
+    "住民生活環境について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9ippan.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "石川美穂",
+   "faction": null,
+   "topics": [
+    "試行期間中の開庁時間短縮の本格実施は",
+    "介護に頼らない高齢者の自立に向けたリエイブルメント事業の取組と高齢者の居場所づくりの構築を"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9ippan.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "髙田昌直",
+   "faction": null,
+   "topics": [
+    "将来のごみ処理施設の方針は"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9ippan.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "堀内浩",
+   "faction": null,
+   "topics": [
+    "交流型オンデマンド交通の充実に向けて",
+    "証明書の郵送交付請求に伴う手数料のキャッシュレス化を",
+    "教員志望者への奨学金返還支援を",
+    "災害時の人的受援体制の強化を",
+    "ごみ処理施設広域化の今後は"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9ippan.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "杉森賢二",
+   "faction": null,
+   "topics": [
+    "こどもの未来を地域で支える「子育て・教育モデル」の構築を"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9ippan.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "福田明",
+   "faction": null,
+   "topics": [
+    "いつまでも心配なく過ごすために"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9ippan.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-november",
+   "member_name": "廣末美香",
+   "faction": null,
+   "topics": [
+    "中学校のリニューアルした制服について",
+    "児童・生徒の放課後の居場所づくりについて"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-11ippan.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-november",
+   "member_name": "安田三津子",
+   "faction": null,
+   "topics": [
+    "住民生活に関わる環境と住民サービス"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-11ippan.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-november",
+   "member_name": "長野晋治",
+   "faction": null,
+   "topics": [
+    "入札制度について",
+    "行政評価について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-11ippan.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-november",
+   "member_name": "杉森賢二",
+   "faction": null,
+   "topics": [
+    "誰もが安心して暮らし続けられる地域づくりを"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-11ippan.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-november",
+   "member_name": "石川美穂",
+   "faction": null,
+   "topics": [
+    "保育サービスの質のさらなる向上を"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-11ippan.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-november",
+   "member_name": "土山純",
+   "faction": null,
+   "topics": [
+    "災害発生時における初動対応の強化について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-11ippan.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-november",
+   "member_name": "福田明",
+   "faction": null,
+   "topics": [
+    "安心して暮らすために"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-11ippan.pdf",
+   "sort_order": 7
+  }
+ ],
+ "councilors": [
+  {
+   "seat_number": 1,
+   "name": "石川美穂",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/miraizumi216gou.pdf"
+  },
+  {
+   "seat_number": 2,
+   "name": "土山純",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/miraizumi216gou.pdf"
+  },
+  {
+   "seat_number": 3,
+   "name": "髙田昌直",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/miraizumi216gou.pdf"
+  },
+  {
+   "seat_number": 4,
+   "name": "廣末美香",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/miraizumi216gou.pdf"
+  },
+  {
+   "seat_number": 5,
+   "name": "小永井康一",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/miraizumi216gou.pdf"
+  },
+  {
+   "seat_number": 6,
+   "name": "安田三津子",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/miraizumi216gou.pdf"
+  },
+  {
+   "seat_number": 7,
+   "name": "若林徹",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/miraizumi216gou.pdf"
+  },
+  {
+   "seat_number": 8,
+   "name": "福田明",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/miraizumi216gou.pdf"
+  },
+  {
+   "seat_number": 9,
+   "name": "長野晋治",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/miraizumi216gou.pdf"
+  },
+  {
+   "seat_number": 10,
+   "name": "堀内浩",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/miraizumi216gou.pdf"
+  },
+  {
+   "seat_number": 11,
+   "name": "下山和則",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/miraizumi216gou.pdf"
+  },
+  {
+   "seat_number": 12,
+   "name": "大沼正明",
+   "role": "副議長",
+   "faction": null,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/miraizumi216gou.pdf"
+  },
+  {
+   "seat_number": 13,
+   "name": "杉森賢二",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/miraizumi216gou.pdf"
+  },
+  {
+   "seat_number": 14,
+   "name": "宮口嘉隆",
+   "role": "議長",
+   "faction": null,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/miraizumi216gou.pdf"
+  },
+  {
+   "seat_number": 15,
+   "name": "井出春彦",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/miraizumi216gou.pdf"
+  },
+  {
+   "seat_number": 16,
+   "name": "植松英樹",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/miraizumi216gou.pdf"
+  }
+ ]
 }
