@@ -1,891 +1,1331 @@
 {
   "sessions": [
     {
-      "id": "r8-june",
-      "name": "令和8年第2回定例会（6月）",
-      "kind": "定例会",
-      "starts_on": "2026-06-04",
-      "ends_on": "2026-06-10",
+      "id": "r8-may-extra",
+      "name": "令和8年第2回臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-05-07",
+      "ends_on": "2026-05-07",
       "status": "held",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A152.pdf",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260507_02ringi.pdf",
       "sort_order": 1,
-      "summary": "令和8年6月4日と10日の2日間で開催され、議案8件（議案第30号〜第37号）を収録しています。いずれも全員一致で承認・可決されました。一般質問は7人の議員が行いました。答弁要旨は議会だより152号に掲載されていますが、縦書きPDFの目視転記が済んでいないため、質問項目のみを掲載しています。"
+      "summary": "専決処分の承認2件と一般会計補正予算（第1号）の計3件を収録。いずれも全員賛成でした（議会だより第85号）。"
+    },
+    {
+      "id": "r8-june",
+      "name": "令和8年第2回定例会",
+      "kind": "定例会",
+      "starts_on": "2026-06-02",
+      "ends_on": "2026-06-04",
+      "status": "held",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf",
+      "sort_order": 2,
+      "summary": "報告1件・議案10件・諮問1件・同意15件・議員派遣と継続調査3件の計30件と、一般質問8人を収録。農業委員会委員の任命1件は反対1名の挙手多数で同意、その他は全員賛成でした。"
+    },
+    {
+      "id": "r8-june-extra",
+      "name": "令和8年第3回臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-06-23",
+      "ends_on": "2026-06-23",
+      "status": "held",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260623_03ringi.pdf",
+      "sort_order": 3,
+      "summary": "議案第42〜44号の3件を収録。いずれも挙手全員で可決されました。"
+    },
+    {
+      "id": "r8-july-extra",
+      "name": "令和8年第4回臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-07-21",
+      "ends_on": "2026-07-21",
+      "status": "held",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260721_04ringi.pdf",
+      "sort_order": 4,
+      "summary": "議案第45号・一般会計補正予算（第4号）1件を収録。挙手全員で可決されました。"
     },
     {
       "id": "r8-september",
-      "name": "令和8年第3回定例会（9月）",
+      "name": "令和8年第3回定例会",
       "kind": "定例会",
       "starts_on": "2026-09-02",
-      "ends_on": "2026-09-09",
+      "ends_on": "2026-09-11",
       "status": "held",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf",
-      "sort_order": 2,
-      "summary": "令和8年9月2日から9日まで開催され、議案24件（議案第38号〜第61号）と請願1件の計25件を収録しています。令和7年度決算の認定、補正予算、公の施設の指定管理者の指定などが審議され、いずれも全員一致で認定・可決・同意・採択されました。一般質問は7人の議員が行いました。答弁要旨は議会だより153号に掲載されていますが、縦書きPDFの目視転記が済んでいないため、質問項目のみを掲載しています。"
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf",
+      "sort_order": 5,
+      "summary": "議会だより第86号に基づき、町長提出議案5件・報告4件・認定7件・諮問2件の計18件と一般質問6人を収録。議案・認定・諮問は全員賛成でした。報告4件の件名と各議案の番号は公式資料で未確認です。会議録は公式サイトに未掲載です。"
     },
     {
       "id": "r8-december",
-      "name": "令和8年第4回定例会（12月）",
+      "name": "令和8年第4回定例会",
       "kind": "定例会",
-      "starts_on": "2026-12-02",
+      "starts_on": null,
       "ends_on": null,
       "status": "held",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/",
-      "sort_order": 3,
-      "summary": "令和8年12月2日から開催される予定であることが議会だより153号に掲載されています。議案一覧・審議結果・一般質問は、2026年12月24日時点で公式サイトに未公表です（議会だより最新号は9月定例会を扱う153号）。公式資料が公表され次第、追加します。"
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/kakuka/gikai/gijiroku/index.html",
+      "sort_order": 6,
+      "summary": "2026-12-24時点で、公式サイトの会議録・議会映像・議会だより（最新第86号は9月定例会号）に12月定例会の議案・審議結果・一般質問は未掲載のため、収録していません。"
     },
     {
       "id": "r9-march",
-      "name": "令和9年第1回定例会（3月）",
+      "name": "令和9年第1回定例会",
       "kind": "定例会",
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/",
-      "sort_order": 4,
-      "summary": "令和9年3月に開催が予定される定例会です。日程・議案・一般質問は公式サイトで未公表です。"
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/kakuka/gikai/gijiroku/index.html",
+      "sort_order": 7,
+      "summary": "開催予定のみで、日程・議案・一般質問は公式サイトで未公表です。"
     }
   ],
   "bills": [
     {
-      "id": "matsuzaki-r8-june-01",
-      "session_id": "r8-june",
-      "number_label": "議案第30号",
-      "kind": "議案",
-      "title": "専決処分の承認を求めることについて（松崎町税条例の一部を改正する条例）",
+      "id": "nishiizu-r8-may-extra-01",
+      "session_id": "r8-may-extra",
+      "number_label": "承認第3号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（西伊豆町税条例等の一部を改正する条例）",
       "result": "承認",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A152.pdf",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260507_02ringi.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "matsuzaki-r8-june-02",
-      "session_id": "r8-june",
-      "number_label": "議案第31号",
-      "kind": "議案",
-      "title": "専決処分の承認を求めることについて（松崎町国民健康保険税条例の一部を改正する条例）",
+      "id": "nishiizu-r8-may-extra-02",
+      "session_id": "r8-may-extra",
+      "number_label": "承認第4号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（西伊豆町国民健康保険税条例の一部を改正する条例）",
       "result": "承認",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A152.pdf",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260507_02ringi.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "matsuzaki-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "議案第32号",
+      "id": "nishiizu-r8-may-extra-03",
+      "session_id": "r8-may-extra",
+      "number_label": "議案第31号",
       "kind": "議案",
-      "title": "松崎町国民健康保険税条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A152.pdf",
+      "title": "令和8年度西伊豆町一般会計補正予算（第1号）",
+      "result": "可決",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260507_02ringi.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "matsuzaki-r8-june-04",
+      "id": "nishiizu-r8-june-01",
+      "session_id": "r8-june",
+      "number_label": "報告第1号",
+      "kind": "報告",
+      "title": "令和7年度西伊豆町一般会計繰越明許費繰越計算書の報告について",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "nishiizu-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "議案第32号",
+      "kind": "議案",
+      "title": "令和7年度社会資本整備総合交付金事業（町）月の浦井田子線拡幅工事変更請負契約の締結について",
+      "result": "可決",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "nishiizu-r8-june-03",
       "session_id": "r8-june",
       "number_label": "議案第33号",
       "kind": "議案",
-      "title": "松崎町消防団員等公務災害補償条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A152.pdf",
+      "title": "令和7年度仁科地内町道整備工事変更請負契約の締結について",
+      "result": "可決",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "nishiizu-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "議案第34号",
+      "kind": "議案",
+      "title": "西伊豆町防災会議条例の一部を改正する条例案について",
+      "result": "可決",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "matsuzaki-r8-june-05",
+      "id": "nishiizu-r8-june-05",
       "session_id": "r8-june",
-      "number_label": "議案第34号",
+      "number_label": "議案第35号",
       "kind": "議案",
-      "title": "松崎町消防組合施設整備基金条例の廃止について",
-      "result": "原案可決",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A152.pdf",
+      "title": "西伊豆町国民健康保険税条例の一部を改正する条例案について",
+      "result": "可決",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "matsuzaki-r8-june-06",
+      "id": "nishiizu-r8-june-06",
       "session_id": "r8-june",
-      "number_label": "議案第35号",
+      "number_label": "議案第36号",
       "kind": "議案",
-      "title": "令和8年度松崎町一般会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A152.pdf",
+      "title": "令和8年度西伊豆町一般会計補正予算（第2号）",
+      "result": "可決",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "matsuzaki-r8-june-07",
+      "id": "nishiizu-r8-june-07",
       "session_id": "r8-june",
-      "number_label": "議案第36号",
+      "number_label": "議案第37号",
       "kind": "議案",
-      "title": "令和8年度岩地漁業集落排水事業会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A152.pdf",
+      "title": "令和8年度西伊豆町国民健康保険特別会計補正予算（第1号）",
+      "result": "可決",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "matsuzaki-r8-june-08",
+      "id": "nishiizu-r8-june-08",
       "session_id": "r8-june",
-      "number_label": "議案第37号",
+      "number_label": "議案第38号",
       "kind": "議案",
-      "title": "令和8年度雲見漁業集落排水事業会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A152.pdf",
+      "title": "令和8年度西伊豆町介護保険事業特別会計補正予算（第1号）",
+      "result": "可決",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "matsuzaki-r8-september-09",
-      "session_id": "r8-september",
-      "number_label": "議案第38号",
-      "kind": "議案",
-      "title": "松崎町手数料徴収条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf",
+      "id": "nishiizu-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "諮問第1号",
+      "kind": "諮問",
+      "title": "人権擁護委員候補者の推薦について",
+      "result": "適任",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "matsuzaki-r8-september-10",
-      "session_id": "r8-september",
-      "number_label": "議案第39号",
-      "kind": "議案",
-      "title": "令和8年度松崎町一般会計補正予算（第2号）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf",
+      "id": "nishiizu-r8-june-10",
+      "session_id": "r8-june",
+      "number_label": "同意第2号",
+      "kind": "同意",
+      "title": "西伊豆町固定資産評価審査委員会委員の選任について",
+      "result": "同意",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "matsuzaki-r8-september-11",
-      "session_id": "r8-september",
-      "number_label": "議案第40号",
-      "kind": "議案",
-      "title": "令和8年度松崎町国民健康保険特別会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf",
+      "id": "nishiizu-r8-june-11",
+      "session_id": "r8-june",
+      "number_label": "同意第3号",
+      "kind": "同意",
+      "title": "西伊豆町固定資産評価審査委員会委員の選任について",
+      "result": "同意",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "matsuzaki-r8-september-12",
-      "session_id": "r8-september",
-      "number_label": "議案第41号",
-      "kind": "議案",
-      "title": "令和8年度松崎町後期高齢者医療特別会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf",
+      "id": "nishiizu-r8-june-12",
+      "session_id": "r8-june",
+      "number_label": "同意第4号",
+      "kind": "同意",
+      "title": "西伊豆町固定資産評価審査委員会委員の選任について",
+      "result": "同意",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "matsuzaki-r8-september-13",
-      "session_id": "r8-september",
-      "number_label": "議案第42号",
-      "kind": "議案",
-      "title": "令和8年度松崎町介護保険特別会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf",
+      "id": "nishiizu-r8-june-13",
+      "session_id": "r8-june",
+      "number_label": "同意第5号",
+      "kind": "同意",
+      "title": "西伊豆町教育委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "matsuzaki-r8-september-14",
-      "session_id": "r8-september",
-      "number_label": "議案第43号",
-      "kind": "議案",
-      "title": "令和7年度松崎町一般会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf",
+      "id": "nishiizu-r8-june-14",
+      "session_id": "r8-june",
+      "number_label": "同意第6号",
+      "kind": "同意",
+      "title": "西伊豆町農業委員会委員に占める認定農業者等又はこれらに準ずる者の割合について",
+      "result": "同意",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "matsuzaki-r8-september-15",
-      "session_id": "r8-september",
-      "number_label": "議案第44号",
-      "kind": "議案",
-      "title": "令和7年度松崎町国民健康保険特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf",
+      "id": "nishiizu-r8-june-15",
+      "session_id": "r8-june",
+      "number_label": "同意第7号",
+      "kind": "同意",
+      "title": "西伊豆町農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "matsuzaki-r8-september-16",
-      "session_id": "r8-september",
-      "number_label": "議案第45号",
-      "kind": "議案",
-      "title": "令和7年度松崎町後期高齢者医療特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf",
+      "id": "nishiizu-r8-june-16",
+      "session_id": "r8-june",
+      "number_label": "同意第8号",
+      "kind": "同意",
+      "title": "西伊豆町農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "matsuzaki-r8-september-17",
-      "session_id": "r8-september",
-      "number_label": "議案第46号",
-      "kind": "議案",
-      "title": "令和7年度松崎町介護保険特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf",
+      "id": "nishiizu-r8-june-17",
+      "session_id": "r8-june",
+      "number_label": "同意第9号",
+      "kind": "同意",
+      "title": "西伊豆町農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "matsuzaki-r8-september-18",
-      "session_id": "r8-september",
-      "number_label": "議案第47号",
-      "kind": "議案",
-      "title": "令和7年度松崎町水道事業会計収入支出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf",
+      "id": "nishiizu-r8-june-18",
+      "session_id": "r8-june",
+      "number_label": "同意第10号",
+      "kind": "同意",
+      "title": "西伊豆町農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "matsuzaki-r8-september-19",
-      "session_id": "r8-september",
-      "number_label": "議案第48号",
-      "kind": "議案",
-      "title": "令和7年度松崎町水道事業会計未処分利益剰余金の処分について",
-      "result": "認定",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf",
+      "id": "nishiizu-r8-june-19",
+      "session_id": "r8-june",
+      "number_label": "同意第11号",
+      "kind": "同意",
+      "title": "西伊豆町農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "matsuzaki-r8-september-20",
-      "session_id": "r8-september",
-      "number_label": "議案第49号",
-      "kind": "議案",
-      "title": "令和7年度松崎町温泉事業会計収入支出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf",
+      "id": "nishiizu-r8-june-20",
+      "session_id": "r8-june",
+      "number_label": "同意第12号",
+      "kind": "同意",
+      "title": "西伊豆町農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf",
       "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "matsuzaki-r8-september-21",
-      "session_id": "r8-september",
-      "number_label": "議案第50号",
-      "kind": "議案",
-      "title": "令和7年度松崎町温泉事業会計未処分利益剰余金の処分について",
-      "result": "認定",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf",
+      "id": "nishiizu-r8-june-21",
+      "session_id": "r8-june",
+      "number_label": "同意第13号",
+      "kind": "同意",
+      "title": "西伊豆町農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf",
       "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "matsuzaki-r8-september-22",
-      "session_id": "r8-september",
-      "number_label": "議案第51号",
-      "kind": "議案",
-      "title": "令和7年度松崎町営宿泊施設「伊豆まつざき荘」事業会計収入支出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf",
+      "id": "nishiizu-r8-june-22",
+      "session_id": "r8-june",
+      "number_label": "同意第14号",
+      "kind": "同意",
+      "title": "西伊豆町農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf",
       "source_is_pdf": true,
       "sort_order": 22
     },
     {
-      "id": "matsuzaki-r8-september-23",
-      "session_id": "r8-september",
-      "number_label": "議案第52号",
-      "kind": "議案",
-      "title": "令和7年度松崎町岩地漁業集落排水事業会計収入支出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf",
+      "id": "nishiizu-r8-june-23",
+      "session_id": "r8-june",
+      "number_label": "同意第15号",
+      "kind": "同意",
+      "title": "西伊豆町農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf",
       "source_is_pdf": true,
       "sort_order": 23
     },
     {
-      "id": "matsuzaki-r8-september-24",
-      "session_id": "r8-september",
-      "number_label": "議案第53号",
-      "kind": "議案",
-      "title": "令和7年度松崎町石部農業集落排水事業会計収入支出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf",
+      "id": "nishiizu-r8-june-24",
+      "session_id": "r8-june",
+      "number_label": "同意第16号",
+      "kind": "同意",
+      "title": "西伊豆町農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf",
       "source_is_pdf": true,
       "sort_order": 24
     },
     {
-      "id": "matsuzaki-r8-september-25",
-      "session_id": "r8-september",
-      "number_label": "議案第54号",
+      "id": "nishiizu-r8-june-25",
+      "session_id": "r8-june",
+      "number_label": "議案第39号",
       "kind": "議案",
-      "title": "令和7年度松崎町雲見漁業集落排水事業会計収入支出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf",
+      "title": "令和8年度社会資本整備総合交付金事業（町）月の浦井田子線拡幅工事請負契約の締結について",
+      "result": "可決",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf",
       "source_is_pdf": true,
       "sort_order": 25
     },
     {
-      "id": "matsuzaki-r8-september-26",
-      "session_id": "r8-september",
-      "number_label": "議案第55号",
+      "id": "nishiizu-r8-june-26",
+      "session_id": "r8-june",
+      "number_label": "議案第40号",
       "kind": "議案",
-      "title": "公の施設の指定管理者の指定について（農村環境改善センター）",
-      "result": "原案可決",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf",
+      "title": "令和8年度仁科漁港公衆トイレ新築工事請負契約の締結について",
+      "result": "可決",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf",
       "source_is_pdf": true,
       "sort_order": 26
     },
     {
-      "id": "matsuzaki-r8-september-27",
-      "session_id": "r8-september",
-      "number_label": "議案第56号",
+      "id": "nishiizu-r8-june-27",
+      "session_id": "r8-june",
+      "number_label": "議案第41号",
       "kind": "議案",
-      "title": "公の施設の指定管理者の指定について（重要文化財岩科学校）",
-      "result": "原案可決",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf",
+      "title": "令和8年度西伊豆中学校校舎トイレ改修工事請負契約の締結について",
+      "result": "可決",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf",
       "source_is_pdf": true,
       "sort_order": 27
     },
     {
-      "id": "matsuzaki-r8-september-28",
-      "session_id": "r8-september",
-      "number_label": "議案第57号",
-      "kind": "議案",
-      "title": "公の施設の指定管理者の指定について（伊豆の長八美術館）",
-      "result": "原案可決",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf",
+      "id": "nishiizu-r8-june-28",
+      "session_id": "r8-june",
+      "number_label": "議員派遣",
+      "kind": "その他",
+      "title": "議員の派遣について",
+      "result": "決定",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf",
       "source_is_pdf": true,
       "sort_order": 28
     },
     {
-      "id": "matsuzaki-r8-september-29",
-      "session_id": "r8-september",
-      "number_label": "議案第58号",
-      "kind": "議案",
-      "title": "公の施設の指定管理者の指定について（道の駅花の三聖苑伊豆松崎）",
-      "result": "原案可決",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf",
+      "id": "nishiizu-r8-june-29",
+      "session_id": "r8-june",
+      "number_label": "継続調査",
+      "kind": "その他",
+      "title": "常任委員会の閉会中の継続調査について",
+      "result": "決定",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf",
       "source_is_pdf": true,
       "sort_order": 29
     },
     {
-      "id": "matsuzaki-r8-september-30",
-      "session_id": "r8-september",
-      "number_label": "議案第59号",
-      "kind": "議案",
-      "title": "公の施設の指定管理者の指定について（旧依田邸）",
-      "result": "原案可決",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf",
+      "id": "nishiizu-r8-june-30",
+      "session_id": "r8-june",
+      "number_label": "継続調査",
+      "kind": "その他",
+      "title": "議会運営委員会の閉会中の継続調査について",
+      "result": "決定",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf",
       "source_is_pdf": true,
       "sort_order": 30
     },
     {
-      "id": "matsuzaki-r8-september-31",
-      "session_id": "r8-september",
-      "number_label": "議案第60号",
+      "id": "nishiizu-r8-june-extra-01",
+      "session_id": "r8-june-extra",
+      "number_label": "議案第42号",
       "kind": "議案",
-      "title": "公の施設の指定管理者の指定について（伊豆まつざき荘）",
-      "result": "原案可決",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf",
+      "title": "令和8年度西伊豆町税条例の一部を改正する条例案について",
+      "result": "可決",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260623_03ringi.pdf",
       "source_is_pdf": true,
-      "sort_order": 31
+      "sort_order": 1
     },
     {
-      "id": "matsuzaki-r8-september-32",
-      "session_id": "r8-september",
-      "number_label": "議案第61号",
+      "id": "nishiizu-r8-june-extra-02",
+      "session_id": "r8-june-extra",
+      "number_label": "議案第43号",
       "kind": "議案",
-      "title": "教育委員会委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf",
+      "title": "西伊豆町消防団員等公務災害補償条例の一部を改正する条例案について",
+      "result": "可決",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260623_03ringi.pdf",
       "source_is_pdf": true,
-      "sort_order": 32
+      "sort_order": 2
     },
     {
-      "id": "matsuzaki-r8-september-33",
-      "session_id": "r8-september",
-      "number_label": "請願第1号",
-      "kind": "請願",
-      "title": "高校生等の通学費負担軽減および通学環境の整備に関する請願について",
-      "result": "採択",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf",
+      "id": "nishiizu-r8-june-extra-03",
+      "session_id": "r8-june-extra",
+      "number_label": "議案第44号",
+      "kind": "議案",
+      "title": "令和8年度西伊豆町一般会計補正予算（第3号）",
+      "result": "可決",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260623_03ringi.pdf",
       "source_is_pdf": true,
-      "sort_order": 33
+      "sort_order": 3
+    },
+    {
+      "id": "nishiizu-r8-july-extra-01",
+      "session_id": "r8-july-extra",
+      "number_label": "議案第45号",
+      "kind": "議案",
+      "title": "令和8年度西伊豆町一般会計補正予算（第4号）",
+      "result": "可決",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260721_04ringi.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "nishiizu-r8-september-01",
+      "session_id": "r8-september",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "報告（件名は公式資料で未確認）",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "nishiizu-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "報告（件名は公式資料で未確認）",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "nishiizu-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "報告（件名は公式資料で未確認）",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "nishiizu-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "報告（件名は公式資料で未確認）",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "nishiizu-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "西伊豆町手数料徴収条例の一部を改正する条例案について",
+      "result": "可決",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "nishiizu-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "西伊豆町温泉管理条例の一部を改正する条例案について",
+      "result": "可決",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "nishiizu-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "西伊豆町一般会計補正予算（第5号）",
+      "result": "可決",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "nishiizu-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "西伊豆町国民健康保険特別会計補正予算（第2号）",
+      "result": "可決",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "nishiizu-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "認定",
+      "kind": "認定",
+      "title": "令和7年度一般会計決算認定",
+      "result": "認定",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "nishiizu-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "認定",
+      "kind": "認定",
+      "title": "令和7年度国民健康保険特別会計決算認定",
+      "result": "認定",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "nishiizu-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "認定",
+      "kind": "認定",
+      "title": "令和7年度後期高齢者医療特別会計決算認定",
+      "result": "認定",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "nishiizu-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "認定",
+      "kind": "認定",
+      "title": "令和7年度介護保険事業特別会計決算認定",
+      "result": "認定",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "nishiizu-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "認定",
+      "kind": "認定",
+      "title": "令和7年度サンセットコイン事業特別会計決算認定",
+      "result": "認定",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "nishiizu-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "認定",
+      "kind": "認定",
+      "title": "令和7年度水道事業会計決算認定",
+      "result": "認定",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "nishiizu-r8-september-15",
+      "session_id": "r8-september",
+      "number_label": "認定",
+      "kind": "認定",
+      "title": "令和7年度温泉事業会計決算認定",
+      "result": "認定",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "nishiizu-r8-september-16",
+      "session_id": "r8-september",
+      "number_label": "諮問",
+      "kind": "諮問",
+      "title": "人権擁護委員候補者の推薦について",
+      "result": "適任",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "nishiizu-r8-september-17",
+      "session_id": "r8-september",
+      "number_label": "諮問",
+      "kind": "諮問",
+      "title": "人権擁護委員候補者の推薦について",
+      "result": "適任",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "nishiizu-r8-september-18",
+      "session_id": "r8-september",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "西伊豆町一般会計補正予算（第6号）",
+      "result": "可決",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "matsuzaki-r8-june-01",
+      "bill_id": "nishiizu-r8-may-extra-01",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（松崎町税条例の一部を改正する条例）」は、令和8年第2回定例会（6月）の議会だより152号「賛否状況一覧」に議案第30号として掲載されています。結果は「承認」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより152号）に基づきます。",
-      "body": "「専決処分の承認を求めることについて（松崎町税条例の一部を改正する条例）」は、令和8年第2回定例会（6月）の議会だより152号「賛否状況一覧」に議案第30号として掲載されています。結果は「承認」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより152号）に基づきます。",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A152.pdf"
+      "summary": "「専決処分の承認を求めることについて（西伊豆町税条例等の一部を改正する条例）」は、令和8年第2回臨時会の公式資料に承認第3号として掲載されています。結果は「承認」です。全員賛成でした（議会だより第85号）。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の承認を求めることについて（西伊豆町税条例等の一部を改正する条例）」は、令和8年第2回臨時会の公式資料に承認第3号として掲載されています。結果は「承認」です。全員賛成でした（議会だより第85号）。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260507_02ringi.pdf"
     },
     {
-      "bill_id": "matsuzaki-r8-june-02",
+      "bill_id": "nishiizu-r8-may-extra-02",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（松崎町国民健康保険税条例の一部を改正する条例）」は、令和8年第2回定例会（6月）の議会だより152号「賛否状況一覧」に議案第31号として掲載されています。結果は「承認」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより152号）に基づきます。",
-      "body": "「専決処分の承認を求めることについて（松崎町国民健康保険税条例の一部を改正する条例）」は、令和8年第2回定例会（6月）の議会だより152号「賛否状況一覧」に議案第31号として掲載されています。結果は「承認」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより152号）に基づきます。",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A152.pdf"
+      "summary": "「専決処分の承認を求めることについて（西伊豆町国民健康保険税条例の一部を改正する条例）」は、令和8年第2回臨時会の公式資料に承認第4号として掲載されています。結果は「承認」です。全員賛成でした（議会だより第85号）。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の承認を求めることについて（西伊豆町国民健康保険税条例の一部を改正する条例）」は、令和8年第2回臨時会の公式資料に承認第4号として掲載されています。結果は「承認」です。全員賛成でした（議会だより第85号）。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260507_02ringi.pdf"
     },
     {
-      "bill_id": "matsuzaki-r8-june-03",
+      "bill_id": "nishiizu-r8-may-extra-03",
       "level": "normal",
-      "summary": "「松崎町国民健康保険税条例の一部を改正する条例について」は、令和8年第2回定例会（6月）の議会だより152号「賛否状況一覧」に議案第32号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより152号）に基づきます。",
-      "body": "「松崎町国民健康保険税条例の一部を改正する条例について」は、令和8年第2回定例会（6月）の議会だより152号「賛否状況一覧」に議案第32号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより152号）に基づきます。",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A152.pdf"
+      "summary": "「令和8年度西伊豆町一般会計補正予算（第1号）」は、令和8年第2回臨時会の公式資料に議案第31号として掲載されています。結果は「可決」です。全員賛成でした（議会だより第85号）。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度西伊豆町一般会計補正予算（第1号）」は、令和8年第2回臨時会の公式資料に議案第31号として掲載されています。結果は「可決」です。全員賛成でした（議会だより第85号）。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260507_02ringi.pdf"
     },
     {
-      "bill_id": "matsuzaki-r8-june-04",
+      "bill_id": "nishiizu-r8-june-01",
       "level": "normal",
-      "summary": "「松崎町消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第2回定例会（6月）の議会だより152号「賛否状況一覧」に議案第33号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより152号）に基づきます。",
-      "body": "「松崎町消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第2回定例会（6月）の議会だより152号「賛否状況一覧」に議案第33号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより152号）に基づきます。",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A152.pdf"
+      "summary": "「令和7年度西伊豆町一般会計繰越明許費繰越計算書の報告について」は、令和8年第2回定例会の公式資料に報告第1号として掲載されています。結果は「報告（議決なし）」です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度西伊豆町一般会計繰越明許費繰越計算書の報告について」は、令和8年第2回定例会の公式資料に報告第1号として掲載されています。結果は「報告（議決なし）」です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf"
     },
     {
-      "bill_id": "matsuzaki-r8-june-05",
+      "bill_id": "nishiizu-r8-june-02",
       "level": "normal",
-      "summary": "「松崎町消防組合施設整備基金条例の廃止について」は、令和8年第2回定例会（6月）の議会だより152号「賛否状況一覧」に議案第34号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより152号）に基づきます。",
-      "body": "「松崎町消防組合施設整備基金条例の廃止について」は、令和8年第2回定例会（6月）の議会だより152号「賛否状況一覧」に議案第34号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより152号）に基づきます。",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A152.pdf"
+      "summary": "「令和7年度社会資本整備総合交付金事業（町）月の浦井田子線拡幅工事変更請負契約の締結について」は、令和8年第2回定例会の公式資料に議案第32号として掲載されています。結果は「可決」です。挙手全員で可決されました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度社会資本整備総合交付金事業（町）月の浦井田子線拡幅工事変更請負契約の締結について」は、令和8年第2回定例会の公式資料に議案第32号として掲載されています。結果は「可決」です。挙手全員で可決されました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf"
     },
     {
-      "bill_id": "matsuzaki-r8-june-06",
+      "bill_id": "nishiizu-r8-june-03",
       "level": "normal",
-      "summary": "「令和8年度松崎町一般会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の議会だより152号「賛否状況一覧」に議案第35号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより152号）に基づきます。",
-      "body": "「令和8年度松崎町一般会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の議会だより152号「賛否状況一覧」に議案第35号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより152号）に基づきます。",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A152.pdf"
+      "summary": "「令和7年度仁科地内町道整備工事変更請負契約の締結について」は、令和8年第2回定例会の公式資料に議案第33号として掲載されています。結果は「可決」です。挙手全員で可決されました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度仁科地内町道整備工事変更請負契約の締結について」は、令和8年第2回定例会の公式資料に議案第33号として掲載されています。結果は「可決」です。挙手全員で可決されました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf"
     },
     {
-      "bill_id": "matsuzaki-r8-june-07",
+      "bill_id": "nishiizu-r8-june-04",
       "level": "normal",
-      "summary": "「令和8年度岩地漁業集落排水事業会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の議会だより152号「賛否状況一覧」に議案第36号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより152号）に基づきます。",
-      "body": "「令和8年度岩地漁業集落排水事業会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の議会だより152号「賛否状況一覧」に議案第36号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより152号）に基づきます。",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A152.pdf"
+      "summary": "「西伊豆町防災会議条例の一部を改正する条例案について」は、令和8年第2回定例会の公式資料に議案第34号として掲載されています。結果は「可決」です。挙手全員で可決されました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「西伊豆町防災会議条例の一部を改正する条例案について」は、令和8年第2回定例会の公式資料に議案第34号として掲載されています。結果は「可決」です。挙手全員で可決されました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf"
     },
     {
-      "bill_id": "matsuzaki-r8-june-08",
+      "bill_id": "nishiizu-r8-june-05",
       "level": "normal",
-      "summary": "「令和8年度雲見漁業集落排水事業会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の議会だより152号「賛否状況一覧」に議案第37号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより152号）に基づきます。",
-      "body": "「令和8年度雲見漁業集落排水事業会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の議会だより152号「賛否状況一覧」に議案第37号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより152号）に基づきます。",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A152.pdf"
+      "summary": "「西伊豆町国民健康保険税条例の一部を改正する条例案について」は、令和8年第2回定例会の公式資料に議案第35号として掲載されています。結果は「可決」です。挙手全員で可決されました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「西伊豆町国民健康保険税条例の一部を改正する条例案について」は、令和8年第2回定例会の公式資料に議案第35号として掲載されています。結果は「可決」です。挙手全員で可決されました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf"
     },
     {
-      "bill_id": "matsuzaki-r8-september-09",
+      "bill_id": "nishiizu-r8-june-06",
       "level": "normal",
-      "summary": "「松崎町手数料徴収条例の一部を改正する条例について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第38号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "body": "「松崎町手数料徴収条例の一部を改正する条例について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第38号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf"
+      "summary": "「令和8年度西伊豆町一般会計補正予算（第2号）」は、令和8年第2回定例会の公式資料に議案第36号として掲載されています。結果は「可決」です。挙手全員で可決されました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度西伊豆町一般会計補正予算（第2号）」は、令和8年第2回定例会の公式資料に議案第36号として掲載されています。結果は「可決」です。挙手全員で可決されました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf"
     },
     {
-      "bill_id": "matsuzaki-r8-september-10",
+      "bill_id": "nishiizu-r8-june-07",
       "level": "normal",
-      "summary": "「令和8年度松崎町一般会計補正予算（第2号）について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第39号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "body": "「令和8年度松崎町一般会計補正予算（第2号）について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第39号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf"
+      "summary": "「令和8年度西伊豆町国民健康保険特別会計補正予算（第1号）」は、令和8年第2回定例会の公式資料に議案第37号として掲載されています。結果は「可決」です。挙手全員で可決されました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度西伊豆町国民健康保険特別会計補正予算（第1号）」は、令和8年第2回定例会の公式資料に議案第37号として掲載されています。結果は「可決」です。挙手全員で可決されました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf"
     },
     {
-      "bill_id": "matsuzaki-r8-september-11",
+      "bill_id": "nishiizu-r8-june-08",
       "level": "normal",
-      "summary": "「令和8年度松崎町国民健康保険特別会計補正予算（第1号）について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第40号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "body": "「令和8年度松崎町国民健康保険特別会計補正予算（第1号）について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第40号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf"
+      "summary": "「令和8年度西伊豆町介護保険事業特別会計補正予算（第1号）」は、令和8年第2回定例会の公式資料に議案第38号として掲載されています。結果は「可決」です。挙手全員で可決されました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度西伊豆町介護保険事業特別会計補正予算（第1号）」は、令和8年第2回定例会の公式資料に議案第38号として掲載されています。結果は「可決」です。挙手全員で可決されました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf"
     },
     {
-      "bill_id": "matsuzaki-r8-september-12",
+      "bill_id": "nishiizu-r8-june-09",
       "level": "normal",
-      "summary": "「令和8年度松崎町後期高齢者医療特別会計補正予算（第1号）について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第41号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "body": "「令和8年度松崎町後期高齢者医療特別会計補正予算（第1号）について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第41号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf"
+      "summary": "「人権擁護委員候補者の推薦について」は、令和8年第2回定例会の公式資料に諮問第1号として掲載されています。結果は「適任」です。挙手全員で適任と認めることを決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「人権擁護委員候補者の推薦について」は、令和8年第2回定例会の公式資料に諮問第1号として掲載されています。結果は「適任」です。挙手全員で適任と認めることを決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf"
     },
     {
-      "bill_id": "matsuzaki-r8-september-13",
+      "bill_id": "nishiizu-r8-june-10",
       "level": "normal",
-      "summary": "「令和8年度松崎町介護保険特別会計補正予算（第1号）について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第42号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "body": "「令和8年度松崎町介護保険特別会計補正予算（第1号）について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第42号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf"
+      "summary": "「西伊豆町固定資産評価審査委員会委員の選任について」は、令和8年第2回定例会の公式資料に同意第2号として掲載されています。結果は「同意」です。挙手全員で同意することに決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「西伊豆町固定資産評価審査委員会委員の選任について」は、令和8年第2回定例会の公式資料に同意第2号として掲載されています。結果は「同意」です。挙手全員で同意することに決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf"
     },
     {
-      "bill_id": "matsuzaki-r8-september-14",
+      "bill_id": "nishiizu-r8-june-11",
       "level": "normal",
-      "summary": "「令和7年度松崎町一般会計歳入歳出決算の認定について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第43号として掲載されています。結果は「認定」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "body": "「令和7年度松崎町一般会計歳入歳出決算の認定について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第43号として掲載されています。結果は「認定」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf"
+      "summary": "「西伊豆町固定資産評価審査委員会委員の選任について」は、令和8年第2回定例会の公式資料に同意第3号として掲載されています。結果は「同意」です。挙手全員で同意することに決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「西伊豆町固定資産評価審査委員会委員の選任について」は、令和8年第2回定例会の公式資料に同意第3号として掲載されています。結果は「同意」です。挙手全員で同意することに決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf"
     },
     {
-      "bill_id": "matsuzaki-r8-september-15",
+      "bill_id": "nishiizu-r8-june-12",
       "level": "normal",
-      "summary": "「令和7年度松崎町国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第44号として掲載されています。結果は「認定」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "body": "「令和7年度松崎町国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第44号として掲載されています。結果は「認定」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf"
+      "summary": "「西伊豆町固定資産評価審査委員会委員の選任について」は、令和8年第2回定例会の公式資料に同意第4号として掲載されています。結果は「同意」です。挙手全員で同意することに決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「西伊豆町固定資産評価審査委員会委員の選任について」は、令和8年第2回定例会の公式資料に同意第4号として掲載されています。結果は「同意」です。挙手全員で同意することに決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf"
     },
     {
-      "bill_id": "matsuzaki-r8-september-16",
+      "bill_id": "nishiizu-r8-june-13",
       "level": "normal",
-      "summary": "「令和7年度松崎町後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第45号として掲載されています。結果は「認定」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "body": "「令和7年度松崎町後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第45号として掲載されています。結果は「認定」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf"
+      "summary": "「西伊豆町教育委員会委員の任命について」は、令和8年第2回定例会の公式資料に同意第5号として掲載されています。結果は「同意」です。挙手全員で同意することに決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「西伊豆町教育委員会委員の任命について」は、令和8年第2回定例会の公式資料に同意第5号として掲載されています。結果は「同意」です。挙手全員で同意することに決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf"
     },
     {
-      "bill_id": "matsuzaki-r8-september-17",
+      "bill_id": "nishiizu-r8-june-14",
       "level": "normal",
-      "summary": "「令和7年度松崎町介護保険特別会計歳入歳出決算の認定について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第46号として掲載されています。結果は「認定」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "body": "「令和7年度松崎町介護保険特別会計歳入歳出決算の認定について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第46号として掲載されています。結果は「認定」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf"
+      "summary": "「西伊豆町農業委員会委員に占める認定農業者等又はこれらに準ずる者の割合について」は、令和8年第2回定例会の公式資料に同意第6号として掲載されています。結果は「同意」です。挙手全員で同意することに決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「西伊豆町農業委員会委員に占める認定農業者等又はこれらに準ずる者の割合について」は、令和8年第2回定例会の公式資料に同意第6号として掲載されています。結果は「同意」です。挙手全員で同意することに決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf"
     },
     {
-      "bill_id": "matsuzaki-r8-september-18",
+      "bill_id": "nishiizu-r8-june-15",
       "level": "normal",
-      "summary": "「令和7年度松崎町水道事業会計収入支出決算の認定について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第47号として掲載されています。結果は「認定」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "body": "「令和7年度松崎町水道事業会計収入支出決算の認定について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第47号として掲載されています。結果は「認定」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf"
+      "summary": "「西伊豆町農業委員会委員の任命について」は、令和8年第2回定例会の公式資料に同意第7号として掲載されています。結果は「同意」です。挙手全員で同意することに決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「西伊豆町農業委員会委員の任命について」は、令和8年第2回定例会の公式資料に同意第7号として掲載されています。結果は「同意」です。挙手全員で同意することに決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf"
     },
     {
-      "bill_id": "matsuzaki-r8-september-19",
+      "bill_id": "nishiizu-r8-june-16",
       "level": "normal",
-      "summary": "「令和7年度松崎町水道事業会計未処分利益剰余金の処分について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第48号として掲載されています。結果は「認定」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "body": "「令和7年度松崎町水道事業会計未処分利益剰余金の処分について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第48号として掲載されています。結果は「認定」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf"
+      "summary": "「西伊豆町農業委員会委員の任命について」は、令和8年第2回定例会の公式資料に同意第8号として掲載されています。結果は「同意」です。挙手全員で同意することに決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「西伊豆町農業委員会委員の任命について」は、令和8年第2回定例会の公式資料に同意第8号として掲載されています。結果は「同意」です。挙手全員で同意することに決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf"
     },
     {
-      "bill_id": "matsuzaki-r8-september-20",
+      "bill_id": "nishiizu-r8-june-17",
       "level": "normal",
-      "summary": "「令和7年度松崎町温泉事業会計収入支出決算の認定について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第49号として掲載されています。結果は「認定」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "body": "「令和7年度松崎町温泉事業会計収入支出決算の認定について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第49号として掲載されています。結果は「認定」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf"
+      "summary": "「西伊豆町農業委員会委員の任命について」は、令和8年第2回定例会の公式資料に同意第9号として掲載されています。結果は「同意」です。挙手多数で同意することに決定しました。議会だより第85号では反対1名（山本豊議員）とされています。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「西伊豆町農業委員会委員の任命について」は、令和8年第2回定例会の公式資料に同意第9号として掲載されています。結果は「同意」です。挙手多数で同意することに決定しました。議会だより第85号では反対1名（山本豊議員）とされています。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf"
     },
     {
-      "bill_id": "matsuzaki-r8-september-21",
+      "bill_id": "nishiizu-r8-june-18",
       "level": "normal",
-      "summary": "「令和7年度松崎町温泉事業会計未処分利益剰余金の処分について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第50号として掲載されています。結果は「認定」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "body": "「令和7年度松崎町温泉事業会計未処分利益剰余金の処分について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第50号として掲載されています。結果は「認定」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf"
+      "summary": "「西伊豆町農業委員会委員の任命について」は、令和8年第2回定例会の公式資料に同意第10号として掲載されています。結果は「同意」です。挙手全員で同意することに決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「西伊豆町農業委員会委員の任命について」は、令和8年第2回定例会の公式資料に同意第10号として掲載されています。結果は「同意」です。挙手全員で同意することに決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf"
     },
     {
-      "bill_id": "matsuzaki-r8-september-22",
+      "bill_id": "nishiizu-r8-june-19",
       "level": "normal",
-      "summary": "「令和7年度松崎町営宿泊施設「伊豆まつざき荘」事業会計収入支出決算の認定について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第51号として掲載されています。結果は「認定」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "body": "「令和7年度松崎町営宿泊施設「伊豆まつざき荘」事業会計収入支出決算の認定について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第51号として掲載されています。結果は「認定」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf"
+      "summary": "「西伊豆町農業委員会委員の任命について」は、令和8年第2回定例会の公式資料に同意第11号として掲載されています。結果は「同意」です。挙手全員で同意することに決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「西伊豆町農業委員会委員の任命について」は、令和8年第2回定例会の公式資料に同意第11号として掲載されています。結果は「同意」です。挙手全員で同意することに決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf"
     },
     {
-      "bill_id": "matsuzaki-r8-september-23",
+      "bill_id": "nishiizu-r8-june-20",
       "level": "normal",
-      "summary": "「令和7年度松崎町岩地漁業集落排水事業会計収入支出決算の認定について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第52号として掲載されています。結果は「認定」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "body": "「令和7年度松崎町岩地漁業集落排水事業会計収入支出決算の認定について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第52号として掲載されています。結果は「認定」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf"
+      "summary": "「西伊豆町農業委員会委員の任命について」は、令和8年第2回定例会の公式資料に同意第12号として掲載されています。結果は「同意」です。挙手全員で同意することに決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「西伊豆町農業委員会委員の任命について」は、令和8年第2回定例会の公式資料に同意第12号として掲載されています。結果は「同意」です。挙手全員で同意することに決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf"
     },
     {
-      "bill_id": "matsuzaki-r8-september-24",
+      "bill_id": "nishiizu-r8-june-21",
       "level": "normal",
-      "summary": "「令和7年度松崎町石部農業集落排水事業会計収入支出決算の認定について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第53号として掲載されています。結果は「認定」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "body": "「令和7年度松崎町石部農業集落排水事業会計収入支出決算の認定について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第53号として掲載されています。結果は「認定」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf"
+      "summary": "「西伊豆町農業委員会委員の任命について」は、令和8年第2回定例会の公式資料に同意第13号として掲載されています。結果は「同意」です。挙手全員で同意することに決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「西伊豆町農業委員会委員の任命について」は、令和8年第2回定例会の公式資料に同意第13号として掲載されています。結果は「同意」です。挙手全員で同意することに決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf"
     },
     {
-      "bill_id": "matsuzaki-r8-september-25",
+      "bill_id": "nishiizu-r8-june-22",
       "level": "normal",
-      "summary": "「令和7年度松崎町雲見漁業集落排水事業会計収入支出決算の認定について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第54号として掲載されています。結果は「認定」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "body": "「令和7年度松崎町雲見漁業集落排水事業会計収入支出決算の認定について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第54号として掲載されています。結果は「認定」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf"
+      "summary": "「西伊豆町農業委員会委員の任命について」は、令和8年第2回定例会の公式資料に同意第14号として掲載されています。結果は「同意」です。挙手全員で同意することに決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「西伊豆町農業委員会委員の任命について」は、令和8年第2回定例会の公式資料に同意第14号として掲載されています。結果は「同意」です。挙手全員で同意することに決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf"
     },
     {
-      "bill_id": "matsuzaki-r8-september-26",
+      "bill_id": "nishiizu-r8-june-23",
       "level": "normal",
-      "summary": "「公の施設の指定管理者の指定について（農村環境改善センター）」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第55号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "body": "「公の施設の指定管理者の指定について（農村環境改善センター）」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第55号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf"
+      "summary": "「西伊豆町農業委員会委員の任命について」は、令和8年第2回定例会の公式資料に同意第15号として掲載されています。結果は「同意」です。挙手全員で同意することに決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「西伊豆町農業委員会委員の任命について」は、令和8年第2回定例会の公式資料に同意第15号として掲載されています。結果は「同意」です。挙手全員で同意することに決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf"
     },
     {
-      "bill_id": "matsuzaki-r8-september-27",
+      "bill_id": "nishiizu-r8-june-24",
       "level": "normal",
-      "summary": "「公の施設の指定管理者の指定について（重要文化財岩科学校）」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第56号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "body": "「公の施設の指定管理者の指定について（重要文化財岩科学校）」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第56号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf"
+      "summary": "「西伊豆町農業委員会委員の任命について」は、令和8年第2回定例会の公式資料に同意第16号として掲載されています。結果は「同意」です。挙手全員で同意することに決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「西伊豆町農業委員会委員の任命について」は、令和8年第2回定例会の公式資料に同意第16号として掲載されています。結果は「同意」です。挙手全員で同意することに決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf"
     },
     {
-      "bill_id": "matsuzaki-r8-september-28",
+      "bill_id": "nishiizu-r8-june-25",
       "level": "normal",
-      "summary": "「公の施設の指定管理者の指定について（伊豆の長八美術館）」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第57号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "body": "「公の施設の指定管理者の指定について（伊豆の長八美術館）」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第57号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf"
+      "summary": "「令和8年度社会資本整備総合交付金事業（町）月の浦井田子線拡幅工事請負契約の締結について」は、令和8年第2回定例会の公式資料に議案第39号として掲載されています。結果は「可決」です。挙手全員で可決されました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度社会資本整備総合交付金事業（町）月の浦井田子線拡幅工事請負契約の締結について」は、令和8年第2回定例会の公式資料に議案第39号として掲載されています。結果は「可決」です。挙手全員で可決されました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf"
     },
     {
-      "bill_id": "matsuzaki-r8-september-29",
+      "bill_id": "nishiizu-r8-june-26",
       "level": "normal",
-      "summary": "「公の施設の指定管理者の指定について（道の駅花の三聖苑伊豆松崎）」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第58号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "body": "「公の施設の指定管理者の指定について（道の駅花の三聖苑伊豆松崎）」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第58号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf"
+      "summary": "「令和8年度仁科漁港公衆トイレ新築工事請負契約の締結について」は、令和8年第2回定例会の公式資料に議案第40号として掲載されています。結果は「可決」です。挙手全員で可決されました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度仁科漁港公衆トイレ新築工事請負契約の締結について」は、令和8年第2回定例会の公式資料に議案第40号として掲載されています。結果は「可決」です。挙手全員で可決されました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf"
     },
     {
-      "bill_id": "matsuzaki-r8-september-30",
+      "bill_id": "nishiizu-r8-june-27",
       "level": "normal",
-      "summary": "「公の施設の指定管理者の指定について（旧依田邸）」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第59号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "body": "「公の施設の指定管理者の指定について（旧依田邸）」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第59号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf"
+      "summary": "「令和8年度西伊豆中学校校舎トイレ改修工事請負契約の締結について」は、令和8年第2回定例会の公式資料に議案第41号として掲載されています。結果は「可決」です。挙手全員で可決されました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度西伊豆中学校校舎トイレ改修工事請負契約の締結について」は、令和8年第2回定例会の公式資料に議案第41号として掲載されています。結果は「可決」です。挙手全員で可決されました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf"
     },
     {
-      "bill_id": "matsuzaki-r8-september-31",
+      "bill_id": "nishiizu-r8-june-28",
       "level": "normal",
-      "summary": "「公の施設の指定管理者の指定について（伊豆まつざき荘）」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第60号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "body": "「公の施設の指定管理者の指定について（伊豆まつざき荘）」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第60号として掲載されています。結果は「原案可決」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf"
+      "summary": "「議員の派遣について」は、令和8年第2回定例会の公式資料に議員派遣として掲載されています。結果は「決定」です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「議員の派遣について」は、令和8年第2回定例会の公式資料に議員派遣として掲載されています。結果は「決定」です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf"
     },
     {
-      "bill_id": "matsuzaki-r8-september-32",
+      "bill_id": "nishiizu-r8-june-29",
       "level": "normal",
-      "summary": "「教育委員会委員の任命について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第61号として掲載されています。結果は「同意」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "body": "「教育委員会委員の任命について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に議案第61号として掲載されています。結果は「同意」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf"
+      "summary": "「常任委員会の閉会中の継続調査について」は、令和8年第2回定例会の公式資料に継続調査として掲載されています。結果は「決定」です。閉会中の継続調査とすることに決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「常任委員会の閉会中の継続調査について」は、令和8年第2回定例会の公式資料に継続調査として掲載されています。結果は「決定」です。閉会中の継続調査とすることに決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf"
     },
     {
-      "bill_id": "matsuzaki-r8-september-33",
+      "bill_id": "nishiizu-r8-june-30",
       "level": "normal",
-      "summary": "「高校生等の通学費負担軽減および通学環境の整備に関する請願について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に請願第1号として掲載されています。結果は「採択」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "body": "「高校生等の通学費負担軽減および通学環境の整備に関する請願について」は、令和8年第3回定例会（9月）の議会だより153号「賛否状況一覧」に請願第1号として掲載されています。結果は「採択」で、議長を除く7人全員が賛成でした。公式資料（松崎町公式ウェブサイト掲載の議会だより153号）に基づきます。",
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf"
+      "summary": "「議会運営委員会の閉会中の継続調査について」は、令和8年第2回定例会の公式資料に継続調査として掲載されています。結果は「決定」です。閉会中の継続調査とすることに決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「議会運営委員会の閉会中の継続調査について」は、令和8年第2回定例会の公式資料に継続調査として掲載されています。結果は「決定」です。閉会中の継続調査とすることに決定しました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260604.pdf"
+    },
+    {
+      "bill_id": "nishiizu-r8-june-extra-01",
+      "level": "normal",
+      "summary": "「令和8年度西伊豆町税条例の一部を改正する条例案について」は、令和8年第3回臨時会の公式資料に議案第42号として掲載されています。結果は「可決」です。挙手全員で可決されました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度西伊豆町税条例の一部を改正する条例案について」は、令和8年第3回臨時会の公式資料に議案第42号として掲載されています。結果は「可決」です。挙手全員で可決されました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260623_03ringi.pdf"
+    },
+    {
+      "bill_id": "nishiizu-r8-june-extra-02",
+      "level": "normal",
+      "summary": "「西伊豆町消防団員等公務災害補償条例の一部を改正する条例案について」は、令和8年第3回臨時会の公式資料に議案第43号として掲載されています。結果は「可決」です。挙手全員で可決されました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「西伊豆町消防団員等公務災害補償条例の一部を改正する条例案について」は、令和8年第3回臨時会の公式資料に議案第43号として掲載されています。結果は「可決」です。挙手全員で可決されました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260623_03ringi.pdf"
+    },
+    {
+      "bill_id": "nishiizu-r8-june-extra-03",
+      "level": "normal",
+      "summary": "「令和8年度西伊豆町一般会計補正予算（第3号）」は、令和8年第3回臨時会の公式資料に議案第44号として掲載されています。結果は「可決」です。挙手全員で可決されました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度西伊豆町一般会計補正予算（第3号）」は、令和8年第3回臨時会の公式資料に議案第44号として掲載されています。結果は「可決」です。挙手全員で可決されました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260623_03ringi.pdf"
+    },
+    {
+      "bill_id": "nishiizu-r8-july-extra-01",
+      "level": "normal",
+      "summary": "「令和8年度西伊豆町一般会計補正予算（第4号）」は、令和8年第4回臨時会の公式資料に議案第45号として掲載されています。結果は「可決」です。挙手全員で可決されました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度西伊豆町一般会計補正予算（第4号）」は、令和8年第4回臨時会の公式資料に議案第45号として掲載されています。結果は「可決」です。挙手全員で可決されました。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260721_04ringi.pdf"
+    },
+    {
+      "bill_id": "nishiizu-r8-september-01",
+      "level": "normal",
+      "summary": "「報告（件名は公式資料で未確認）」は、令和8年第3回定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。議会だより第86号では9月定例会の審議案件として報告4件とされていますが、件名は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「報告（件名は公式資料で未確認）」は、令和8年第3回定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。議会だより第86号では9月定例会の審議案件として報告4件とされていますが、件名は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf"
+    },
+    {
+      "bill_id": "nishiizu-r8-september-02",
+      "level": "normal",
+      "summary": "「報告（件名は公式資料で未確認）」は、令和8年第3回定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。議会だより第86号では9月定例会の審議案件として報告4件とされていますが、件名は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「報告（件名は公式資料で未確認）」は、令和8年第3回定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。議会だより第86号では9月定例会の審議案件として報告4件とされていますが、件名は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf"
+    },
+    {
+      "bill_id": "nishiizu-r8-september-03",
+      "level": "normal",
+      "summary": "「報告（件名は公式資料で未確認）」は、令和8年第3回定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。議会だより第86号では9月定例会の審議案件として報告4件とされていますが、件名は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「報告（件名は公式資料で未確認）」は、令和8年第3回定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。議会だより第86号では9月定例会の審議案件として報告4件とされていますが、件名は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf"
+    },
+    {
+      "bill_id": "nishiizu-r8-september-04",
+      "level": "normal",
+      "summary": "「報告（件名は公式資料で未確認）」は、令和8年第3回定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。議会だより第86号では9月定例会の審議案件として報告4件とされていますが、件名は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「報告（件名は公式資料で未確認）」は、令和8年第3回定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。議会だより第86号では9月定例会の審議案件として報告4件とされていますが、件名は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf"
+    },
+    {
+      "bill_id": "nishiizu-r8-september-05",
+      "level": "normal",
+      "summary": "「西伊豆町手数料徴収条例の一部を改正する条例案について」は、令和8年第3回定例会の公式資料に議案として掲載されています。結果は「可決」です。全員賛成でした（議会だより第86号）。議案番号は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「西伊豆町手数料徴収条例の一部を改正する条例案について」は、令和8年第3回定例会の公式資料に議案として掲載されています。結果は「可決」です。全員賛成でした（議会だより第86号）。議案番号は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf"
+    },
+    {
+      "bill_id": "nishiizu-r8-september-06",
+      "level": "normal",
+      "summary": "「西伊豆町温泉管理条例の一部を改正する条例案について」は、令和8年第3回定例会の公式資料に議案として掲載されています。結果は「可決」です。全員賛成でした（議会だより第86号）。議案番号は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「西伊豆町温泉管理条例の一部を改正する条例案について」は、令和8年第3回定例会の公式資料に議案として掲載されています。結果は「可決」です。全員賛成でした（議会だより第86号）。議案番号は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf"
+    },
+    {
+      "bill_id": "nishiizu-r8-september-07",
+      "level": "normal",
+      "summary": "「西伊豆町一般会計補正予算（第5号）」は、令和8年第3回定例会の公式資料に議案として掲載されています。結果は「可決」です。全員賛成でした（議会だより第86号）。議案番号は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「西伊豆町一般会計補正予算（第5号）」は、令和8年第3回定例会の公式資料に議案として掲載されています。結果は「可決」です。全員賛成でした（議会だより第86号）。議案番号は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf"
+    },
+    {
+      "bill_id": "nishiizu-r8-september-08",
+      "level": "normal",
+      "summary": "「西伊豆町国民健康保険特別会計補正予算（第2号）」は、令和8年第3回定例会の公式資料に議案として掲載されています。結果は「可決」です。全員賛成でした（議会だより第86号）。議案番号は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「西伊豆町国民健康保険特別会計補正予算（第2号）」は、令和8年第3回定例会の公式資料に議案として掲載されています。結果は「可決」です。全員賛成でした（議会だより第86号）。議案番号は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf"
+    },
+    {
+      "bill_id": "nishiizu-r8-september-09",
+      "level": "normal",
+      "summary": "「令和7年度一般会計決算認定」は、令和8年第3回定例会の公式資料に認定として掲載されています。結果は「認定」です。全員賛成で認定されました（議会だより第86号）。認定番号は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度一般会計決算認定」は、令和8年第3回定例会の公式資料に認定として掲載されています。結果は「認定」です。全員賛成で認定されました（議会だより第86号）。認定番号は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf"
+    },
+    {
+      "bill_id": "nishiizu-r8-september-10",
+      "level": "normal",
+      "summary": "「令和7年度国民健康保険特別会計決算認定」は、令和8年第3回定例会の公式資料に認定として掲載されています。結果は「認定」です。全員賛成で認定されました（議会だより第86号）。認定番号は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度国民健康保険特別会計決算認定」は、令和8年第3回定例会の公式資料に認定として掲載されています。結果は「認定」です。全員賛成で認定されました（議会だより第86号）。認定番号は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf"
+    },
+    {
+      "bill_id": "nishiizu-r8-september-11",
+      "level": "normal",
+      "summary": "「令和7年度後期高齢者医療特別会計決算認定」は、令和8年第3回定例会の公式資料に認定として掲載されています。結果は「認定」です。全員賛成で認定されました（議会だより第86号）。認定番号は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度後期高齢者医療特別会計決算認定」は、令和8年第3回定例会の公式資料に認定として掲載されています。結果は「認定」です。全員賛成で認定されました（議会だより第86号）。認定番号は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf"
+    },
+    {
+      "bill_id": "nishiizu-r8-september-12",
+      "level": "normal",
+      "summary": "「令和7年度介護保険事業特別会計決算認定」は、令和8年第3回定例会の公式資料に認定として掲載されています。結果は「認定」です。全員賛成で認定されました（議会だより第86号）。認定番号は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度介護保険事業特別会計決算認定」は、令和8年第3回定例会の公式資料に認定として掲載されています。結果は「認定」です。全員賛成で認定されました（議会だより第86号）。認定番号は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf"
+    },
+    {
+      "bill_id": "nishiizu-r8-september-13",
+      "level": "normal",
+      "summary": "「令和7年度サンセットコイン事業特別会計決算認定」は、令和8年第3回定例会の公式資料に認定として掲載されています。結果は「認定」です。全員賛成で認定されました（議会だより第86号）。認定番号は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度サンセットコイン事業特別会計決算認定」は、令和8年第3回定例会の公式資料に認定として掲載されています。結果は「認定」です。全員賛成で認定されました（議会だより第86号）。認定番号は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf"
+    },
+    {
+      "bill_id": "nishiizu-r8-september-14",
+      "level": "normal",
+      "summary": "「令和7年度水道事業会計決算認定」は、令和8年第3回定例会の公式資料に認定として掲載されています。結果は「認定」です。全員賛成で認定されました（議会だより第86号）。認定番号は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度水道事業会計決算認定」は、令和8年第3回定例会の公式資料に認定として掲載されています。結果は「認定」です。全員賛成で認定されました（議会だより第86号）。認定番号は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf"
+    },
+    {
+      "bill_id": "nishiizu-r8-september-15",
+      "level": "normal",
+      "summary": "「令和7年度温泉事業会計決算認定」は、令和8年第3回定例会の公式資料に認定として掲載されています。結果は「認定」です。全員賛成で認定されました（議会だより第86号）。認定番号は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度温泉事業会計決算認定」は、令和8年第3回定例会の公式資料に認定として掲載されています。結果は「認定」です。全員賛成で認定されました（議会だより第86号）。認定番号は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf"
+    },
+    {
+      "bill_id": "nishiizu-r8-september-16",
+      "level": "normal",
+      "summary": "「人権擁護委員候補者の推薦について」は、令和8年第3回定例会の公式資料に諮問として掲載されています。結果は「適任」です。全員賛成で適任と認められました（議会だより第86号）。諮問番号は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「人権擁護委員候補者の推薦について」は、令和8年第3回定例会の公式資料に諮問として掲載されています。結果は「適任」です。全員賛成で適任と認められました（議会だより第86号）。諮問番号は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf"
+    },
+    {
+      "bill_id": "nishiizu-r8-september-17",
+      "level": "normal",
+      "summary": "「人権擁護委員候補者の推薦について」は、令和8年第3回定例会の公式資料に諮問として掲載されています。結果は「適任」です。全員賛成で適任と認められました（議会だより第86号）。諮問番号は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「人権擁護委員候補者の推薦について」は、令和8年第3回定例会の公式資料に諮問として掲載されています。結果は「適任」です。全員賛成で適任と認められました（議会だより第86号）。諮問番号は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf"
+    },
+    {
+      "bill_id": "nishiizu-r8-september-18",
+      "level": "normal",
+      "summary": "「西伊豆町一般会計補正予算（第6号）」は、令和8年第3回定例会の公式資料に議案として掲載されています。結果は「可決」です。全員賛成でした（議会だより第86号）。議案番号は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「西伊豆町一般会計補正予算（第6号）」は、令和8年第3回定例会の公式資料に議案として掲載されています。結果は「可決」です。全員賛成でした（議会だより第86号）。議案番号は公式資料で未確認です。公式資料（西伊豆町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi202610_86.pdf"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-june",
-      "member_name": "藤井要",
+      "member_name": "中島健",
       "faction": null,
       "topics": [
-        "ごみ処理について",
-        "松崎高校の存続について"
+        "これからの西伊豆町について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A152.pdf",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/kakuka/gikai/eizou/79_78.html",
       "sort_order": 1
     },
     {
       "session_id": "r8-june",
-      "member_name": "小林克己",
+      "member_name": "堤圭祐",
       "faction": null,
       "topics": [
-        "集落排水事業・使用料の見直しについて",
-        "B&Gプールの夏季無料開放について"
+        "西伊豆町の保育・教育環境の整備について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A152.pdf",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/kakuka/gikai/eizou/79_78.html",
       "sort_order": 2
     },
     {
       "session_id": "r8-june",
-      "member_name": "髙橋良延",
+      "member_name": "土本直矢",
       "faction": null,
       "topics": [
-        "松崎のごみ処理事業の操業延長について",
-        "松崎高校の存続について",
-        "職員の人材育成について"
+        "債券運用について",
+        "財政見通しと財源確保について",
+        "町の将来ビジョンについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A152.pdf",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/kakuka/gikai/eizou/79_78.html",
       "sort_order": 3
     },
     {
       "session_id": "r8-june",
-      "member_name": "髙栁孝博",
+      "member_name": "加藤タヅ子",
       "faction": null,
       "topics": [
-        "医療・介護サービスの今後の方針について",
-        "DX・デジタル化の推進について"
+        "観光シーズンにおける道路について",
+        "町を伊豆半島の通過点にしないためには"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A152.pdf",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/kakuka/gikai/eizou/79_78.html",
       "sort_order": 4
     },
     {
       "session_id": "r8-june",
-      "member_name": "菜野良枝",
+      "member_name": "山本豊",
       "faction": null,
       "topics": [
-        "防災公園整備の目標について",
-        "女性防災リーダーの育成について"
+        "認定こども園の用地選定について",
+        "職員不足と議会対応について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A152.pdf",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/kakuka/gikai/eizou/79_78.html",
       "sort_order": 5
     },
     {
       "session_id": "r8-june",
-      "member_name": "藤井昭一",
+      "member_name": "仲田慶枝",
       "faction": null,
       "topics": [
-        "松崎高校の存続問題について",
-        "子育て支援・幼児教育について"
+        "町内観光地におけるごみ問題について",
+        "災害に備えた備蓄品について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A152.pdf",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/kakuka/gikai/eizou/79_78.html",
       "sort_order": 6
     },
     {
       "session_id": "r8-june",
-      "member_name": "深澤守",
+      "member_name": "河内ひとみ",
       "faction": null,
       "topics": [
-        "学び合い講座への町民参加について",
-        "中学校の統合について"
+        "第10期介護保険事業への対応について",
+        "外国人の受け入れ体制について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A152.pdf",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/kakuka/gikai/eizou/79_78.html",
       "sort_order": 7
     },
     {
-      "session_id": "r8-september",
-      "member_name": "藤井要",
+      "session_id": "r8-june",
+      "member_name": "浅賀元希",
       "faction": null,
       "topics": [
-        "ごみ処理事業の進捗状況について",
-        "中学校の統合について"
+        "高齢者生活支援について",
+        "西伊豆町景観計画について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf",
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/kakuka/gikai/eizou/79_78.html",
       "sort_order": 8
     },
     {
       "session_id": "r8-september",
-      "member_name": "髙栁孝博",
+      "member_name": "中島健",
       "faction": null,
       "topics": [
-        "伊豆まつざき荘の収益管理について",
-        "生成AIの活用について",
-        "事前復興計画について"
+        "障害者の就労について",
+        "避難路について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf",
-      "sort_order": 9
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/kakuka/gikai/eizou/79_81.html",
+      "sort_order": 1
     },
     {
       "session_id": "r8-september",
-      "member_name": "菜野良枝",
+      "member_name": "仲田慶枝",
       "faction": null,
       "topics": [
-        "文化財の保護と活用について",
-        "ふるさと納税について"
+        "小学校におけるフッ化物洗口について",
+        "堂ヶ島観光地エリア景観計画策定業務について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf",
-      "sort_order": 10
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/kakuka/gikai/eizou/79_81.html",
+      "sort_order": 2
     },
     {
       "session_id": "r8-september",
-      "member_name": "藤井昭一",
+      "member_name": "河内ひとみ",
       "faction": null,
       "topics": [
-        "中学校の雨漏り対策について",
-        "農業の発展と法人の誘致について",
-        "津波避難タワーの整備について"
+        "指定避難所の整備について",
+        "介護予防について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf",
-      "sort_order": 11
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/kakuka/gikai/eizou/79_81.html",
+      "sort_order": 3
     },
     {
       "session_id": "r8-september",
-      "member_name": "小林克己",
+      "member_name": "土本直矢",
       "faction": null,
       "topics": [
-        "津波避難タワーと消防団詰所の併設について",
-        "空き家対策について"
+        "財政シミュレーションと大型事業について",
+        "こども園・小学校施設の規模と事業費について",
+        "国の防災方針に照らした津波浸水想定区域内への新設について",
+        "候補地選定と住民理解について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf",
-      "sort_order": 12
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/kakuka/gikai/eizou/79_81.html",
+      "sort_order": 4
     },
     {
       "session_id": "r8-september",
-      "member_name": "髙橋良延",
+      "member_name": "浅賀元希",
       "faction": null,
       "topics": [
-        "孤立想定地区の防災備蓄について",
-        "町営観光施設の経営について"
+        "令和7年度決算評価と令和9年度予算編成に向けての取組について",
+        "歯と口の健康づくりについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf",
-      "sort_order": 13
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/kakuka/gikai/eizou/79_81.html",
+      "sort_order": 5
     },
     {
       "session_id": "r8-september",
-      "member_name": "深澤守",
+      "member_name": "加藤タヅ子",
       "faction": null,
       "topics": [
-        "町民の幸福度指数について",
-        "避難所運営マニュアルについて"
+        "定額小為替を利用した郵送請求のキャッシュレス化について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012700027/file_contents/gikai2153.pdf",
-      "sort_order": 14
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/kakuka/gikai/eizou/79_81.html",
+      "sort_order": 6
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "藤井昭一",
+      "name": "堤圭祐",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2022020400026/file_contents/HP%E6%9D%BE%E5%B4%8E%E7%94%BA%E8%AD%B0%E4%BC%9A%E8%AD%B0%E5%93%A1%E5%90%8D%E7%B0%BF.pdf"
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/kakuka/gikai/meibo.html"
     },
     {
       "seat_number": 2,
-      "name": "菜野良枝",
+      "name": "土本直矢",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2022020400026/file_contents/HP%E6%9D%BE%E5%B4%8E%E7%94%BA%E8%AD%B0%E4%BC%9A%E8%AD%B0%E5%93%A1%E5%90%8D%E7%B0%BF.pdf"
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/kakuka/gikai/meibo.html"
     },
     {
       "seat_number": 3,
-      "name": "髙橋良延",
+      "name": "中島健",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2022020400026/file_contents/HP%E6%9D%BE%E5%B4%8E%E7%94%BA%E8%AD%B0%E4%BC%9A%E8%AD%B0%E5%93%A1%E5%90%8D%E7%B0%BF.pdf"
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/kakuka/gikai/meibo.html"
+    },
+    {
+      "seat_number": 4,
+      "name": "磯清彦",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/kakuka/gikai/meibo.html"
     },
     {
       "seat_number": 5,
-      "name": "小林克己",
+      "name": "河内ひとみ",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2022020400026/file_contents/HP%E6%9D%BE%E5%B4%8E%E7%94%BA%E8%AD%B0%E4%BC%9A%E8%AD%B0%E5%93%A1%E5%90%8D%E7%B0%BF.pdf"
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/kakuka/gikai/meibo.html"
     },
     {
       "seat_number": 6,
-      "name": "深澤守",
+      "name": "山本豊",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2022020400026/file_contents/HP%E6%9D%BE%E5%B4%8E%E7%94%BA%E8%AD%B0%E4%BC%9A%E8%AD%B0%E5%93%A1%E5%90%8D%E7%B0%BF.pdf"
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/kakuka/gikai/meibo.html"
     },
     {
       "seat_number": 7,
-      "name": "髙栁孝博",
-      "role": "副議長",
+      "name": "加藤タヅ子",
+      "role": null,
       "faction": null,
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2022020400026/file_contents/HP%E6%9D%BE%E5%B4%8E%E7%94%BA%E8%AD%B0%E4%BC%9A%E8%AD%B0%E5%93%A1%E5%90%8D%E7%B0%BF.pdf"
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/kakuka/gikai/meibo.html"
     },
     {
       "seat_number": 8,
-      "name": "藤井要",
-      "role": null,
+      "name": "浅賀元希",
+      "role": "副議長",
       "faction": null,
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2022020400026/file_contents/HP%E6%9D%BE%E5%B4%8E%E7%94%BA%E8%AD%B0%E4%BC%9A%E8%AD%B0%E5%93%A1%E5%90%8D%E7%B0%BF.pdf"
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/kakuka/gikai/meibo.html"
     },
     {
       "seat_number": 9,
-      "name": "田中道源",
+      "name": "仲田慶枝",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/kakuka/gikai/meibo.html"
+    },
+    {
+      "seat_number": 10,
+      "name": "高橋敬治",
       "role": "議長",
       "faction": null,
-      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2022020400026/file_contents/HP%E6%9D%BE%E5%B4%8E%E7%94%BA%E8%AD%B0%E4%BC%9A%E8%AD%B0%E5%93%A1%E5%90%8D%E7%B0%BF.pdf"
+      "source_url": "https://www.town.nishiizu.shizuoka.jp/kakuka/gikai/meibo.html"
     }
   ]
 }
