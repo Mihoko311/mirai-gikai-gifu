@@ -2,1873 +2,1146 @@
  "sessions": [
   {
    "id": "r8-june",
-   "name": "令和8年6月定例会",
+   "name": "令和8年第2回（6月）定例会",
    "kind": "定例会",
-   "starts_on": "2026-06-01",
-   "ends_on": "2026-06-26",
+   "starts_on": "2026-06-09",
+   "ends_on": "2026-06-10",
    "status": "held",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50497.pdf",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf",
    "sort_order": 1,
-   "summary": "6月1日から26日間の会期で開催し、6月26日に閉会。報告4件・承認2件・議案6件・発議1件の計13件を収録し、議決件はいずれも全員賛成でした。一般質問は12人が通告しています。答弁要旨は議会だより第83号から未転記です。"
+   "summary": "6月9日から10日まで開催。専決承認4件・議案3件・報告1件・同意案2件・諮問2件ほか計17件を収録し、議決件はいずれも起立多数で承認・可決されました。一般質問は5人が行いました。答弁要旨は未転記です。"
   },
   {
    "id": "r8-july-extra",
-   "name": "令和8年7月臨時会",
+   "name": "令和8年第2回臨時会（7月）",
    "kind": "臨時会",
-   "starts_on": "2026-07-14",
-   "ends_on": "2026-07-14",
+   "starts_on": "2026-07-06",
+   "ends_on": "2026-07-06",
    "status": "held",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50697.pdf",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/Rdainikairinnji.pdf",
    "sort_order": 2,
-   "summary": "7月14日に開催。議案2件を収録し、いずれも全員賛成で原案可決されました。"
+   "summary": "7月6日に開催。議案第33号（一般会計補正予算（第3号））が起立多数で可決されました。"
   },
   {
    "id": "r8-september",
-   "name": "令和8年9月定例会",
+   "name": "令和8年第3回（9月）定例会",
    "kind": "定例会",
-   "starts_on": "2026-09-01",
-   "ends_on": "2026-10-05",
+   "starts_on": "2026-09-09",
+   "ends_on": "2026-09-29",
    "status": "held",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
    "sort_order": 3,
-   "summary": "9月1日から35日間の会期で開催し、10月5日に閉会。諮問3件・議案31件・認定7件の計41件を収録し、諮問は適任、議決件はいずれも全員賛成でした。一般質問は12人が通告しています。答弁要旨は議会だより第84号（令和8年11月15日発行）から未転記です。"
+   "summary": "9月9日から29日まで開催。緊急質問2件はいずれも否決、議案第34号（一般会計補正予算（第4号））は否決、議案第37号は取下げ、請願第1号・陳情第1号は採択、決算認定7件は認定されました。一般質問は5人が行いました。答弁要旨は未転記です。"
   },
   {
-   "id": "r8-november",
-   "name": "令和8年11月定例会",
+   "id": "r8-december",
+   "name": "令和8年第4回（12月）定例会",
    "kind": "定例会",
-   "starts_on": "2026-11-26",
-   "ends_on": "2026-12-22",
+   "starts_on": "2026-12-01",
+   "ends_on": null,
    "status": "held",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51674.pdf",
+   "source_url": "https://www.town.higashiizu.lg.jp/gikai/gikainituite/1123.html",
    "sort_order": 4,
-   "summary": "11月26日から開催し、12月22日が本会議最終日。提出議案13件を収録しています。2026年12月24日確認時点で審議結果は公式サイトで未公表です。一般質問は13人が通告しています。"
+   "summary": "12月1日開会。閉会日・議案一覧・審議結果は2026年12月24日時点で公式サイトに未掲載です。一般質問者は公式動画ページの表示で4人を確認していますが、質問項目は文字で未公表です。"
   },
   {
-   "id": "r9-february",
-   "name": "令和9年2月定例会",
+   "id": "r9-march",
+   "name": "令和9年第1回（3月）定例会",
    "kind": "定例会",
    "starts_on": null,
    "ends_on": null,
    "status": "scheduled",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/site/gikai/",
+   "source_url": "https://www.town.higashiizu.lg.jp/",
    "sort_order": 5,
    "summary": "開催予定です。日程・議案・質問者は公式サイトで未公表です。"
   }
  ],
  "bills": [
   {
-   "id": "makinohara-r8-june-01",
+   "id": "higashiizu-r8-june-01",
    "session_id": "r8-june",
-   "number_label": "報告第4号",
-   "kind": "報告",
-   "title": "令和7年度牧之原市一般会計繰越明許費繰越計算書の報告について",
-   "result": "報告",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50497.pdf",
+   "number_label": "専決承認第2号",
+   "kind": "承認",
+   "title": "専決処分の承認を求めることについて（東伊豆町立学校給食センター設置及び管理に関する条例の一部を改正する条例）",
+   "result": "承認",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf",
    "source_is_pdf": true,
    "sort_order": 1
   },
   {
-   "id": "makinohara-r8-june-02",
+   "id": "higashiizu-r8-june-02",
    "session_id": "r8-june",
-   "number_label": "報告第5号",
-   "kind": "報告",
-   "title": "令和7年度牧之原市土地取得特別会計繰越明許費繰越計算書の報告について",
-   "result": "報告",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50497.pdf",
+   "number_label": "専決承認第3号",
+   "kind": "承認",
+   "title": "専決処分の承認を求めることについて（令和8年度東伊豆町一般会計補正予算（第1号））",
+   "result": "承認",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf",
    "source_is_pdf": true,
    "sort_order": 2
   },
   {
-   "id": "makinohara-r8-june-03",
+   "id": "higashiizu-r8-june-03",
    "session_id": "r8-june",
-   "number_label": "承認第1号",
+   "number_label": "専決承認第4号",
    "kind": "承認",
-   "title": "専決処分の承認を求めることについて（牧之原市税条例の一部を改正する条例）",
-   "result": "原案承認（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50497.pdf",
+   "title": "専決処分の承認を求めることについて（東伊豆町税賦課徴収条例の一部を改正する条例）",
+   "result": "承認",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf",
    "source_is_pdf": true,
    "sort_order": 3
   },
   {
-   "id": "makinohara-r8-june-04",
+   "id": "higashiizu-r8-june-04",
    "session_id": "r8-june",
-   "number_label": "承認第2号",
+   "number_label": "専決承認第5号",
    "kind": "承認",
-   "title": "専決処分の承認を求めることについて（牧之原市税条例の一部を改正する条例）",
-   "result": "原案承認（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50497.pdf",
+   "title": "専決処分の承認を求めることについて（東伊豆町国民健康保険税条例の一部を改正する条例）",
+   "result": "承認",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf",
    "source_is_pdf": true,
    "sort_order": 4
   },
   {
-   "id": "makinohara-r8-june-05",
+   "id": "higashiizu-r8-june-05",
+   "session_id": "r8-june",
+   "number_label": "議案第30号",
+   "kind": "議案",
+   "title": "東伊豆町水道事業の設置に関する条例の一部を改正する条例について",
+   "result": "可決",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "higashiizu-r8-june-06",
+   "session_id": "r8-june",
+   "number_label": "議案第31号",
+   "kind": "議案",
+   "title": "令和8年度東伊豆町一般会計補正予算（第2号）",
+   "result": "可決",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "higashiizu-r8-june-07",
    "session_id": "r8-june",
    "number_label": "議案第32号",
    "kind": "議案",
-   "title": "固定資産評価員の選任について",
-   "result": "原案可決（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50497.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "makinohara-r8-june-06",
-   "session_id": "r8-june",
-   "number_label": "議案第33号",
-   "kind": "議案",
-   "title": "牧之原市消防団員等公務災害補償条例の一部を改正する条例",
-   "result": "原案可決（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50497.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "makinohara-r8-june-07",
-   "session_id": "r8-june",
-   "number_label": "議案第34号",
-   "kind": "議案",
-   "title": "牧之原市火入れに関する条例の一部を改正する条例",
-   "result": "原案可決（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50497.pdf",
+   "title": "令和8年度東伊豆町介護保険特別会計補正予算（第1号）",
+   "result": "可決",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf",
    "source_is_pdf": true,
    "sort_order": 7
   },
   {
-   "id": "makinohara-r8-june-08",
+   "id": "higashiizu-r8-june-08",
    "session_id": "r8-june",
-   "number_label": "議案第35号",
-   "kind": "議案",
-   "title": "令和8年度牧之原市一般会計補正予算（第1号）",
-   "result": "原案可決（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50497.pdf",
+   "number_label": "報告第2号",
+   "kind": "報告",
+   "title": "令和7年度東伊豆町一般会計繰越明許費繰越計算書の報告について",
+   "result": "報告終了",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf",
    "source_is_pdf": true,
    "sort_order": 8
   },
   {
-   "id": "makinohara-r8-june-09",
+   "id": "higashiizu-r8-june-09",
    "session_id": "r8-june",
-   "number_label": "議案第36号",
-   "kind": "議案",
-   "title": "令和8年度牧之原市土地取得特別会計補正予算（第1号）",
-   "result": "原案可決（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50497.pdf",
+   "number_label": "同意案第1号",
+   "kind": "同意",
+   "title": "東伊豆町固定資産評価員の選任について",
+   "result": "同意",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf",
    "source_is_pdf": true,
    "sort_order": 9
   },
   {
-   "id": "makinohara-r8-june-10",
+   "id": "higashiizu-r8-june-10",
    "session_id": "r8-june",
-   "number_label": "議案第37号",
-   "kind": "議案",
-   "title": "令和8年度牧之原市一般会計補正予算（第2号）",
-   "result": "原案可決（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50497.pdf",
+   "number_label": "同意案第2号",
+   "kind": "同意",
+   "title": "東伊豆町固定資産評価審査委員会委員の選任について",
+   "result": "同意",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf",
    "source_is_pdf": true,
    "sort_order": 10
   },
   {
-   "id": "makinohara-r8-june-11",
+   "id": "higashiizu-r8-june-11",
    "session_id": "r8-june",
-   "number_label": "報告第6号",
-   "kind": "報告",
-   "title": "専決処分の報告について",
-   "result": "報告",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50497.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "makinohara-r8-june-12",
-   "session_id": "r8-june",
-   "number_label": "報告第7号",
-   "kind": "報告",
-   "title": "専決処分の報告について",
-   "result": "報告",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50497.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "makinohara-r8-june-13",
-   "session_id": "r8-june",
-   "number_label": "発議第2号",
-   "kind": "発議",
-   "title": "牧之原市議会委員会条例の一部を改正する条例",
-   "result": "原案可決（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50497.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "makinohara-r8-july-extra-01",
-   "session_id": "r8-july-extra",
-   "number_label": "議案第38号",
-   "kind": "議案",
-   "title": "損害賠償の額の決定について",
-   "result": "原案可決（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50697.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "makinohara-r8-july-extra-02",
-   "session_id": "r8-july-extra",
-   "number_label": "議案第39号",
-   "kind": "議案",
-   "title": "令和8年度牧之原市一般会計補正予算（第3号）",
-   "result": "原案可決（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50697.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "makinohara-r8-september-01",
-   "session_id": "r8-september",
    "number_label": "諮問第1号",
    "kind": "諮問",
-   "title": "人権擁護委員の候補者の推薦について",
+   "title": "人権擁護委員候補者の推薦について",
    "result": "適任",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "makinohara-r8-september-02",
-   "session_id": "r8-september",
-   "number_label": "諮問第2号",
-   "kind": "諮問",
-   "title": "人権擁護委員の候補者の推薦について",
-   "result": "適任",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "makinohara-r8-september-03",
-   "session_id": "r8-september",
-   "number_label": "諮問第3号",
-   "kind": "諮問",
-   "title": "人権擁護委員の候補者の推薦について",
-   "result": "適任",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "makinohara-r8-september-04",
-   "session_id": "r8-september",
-   "number_label": "議案第40号",
-   "kind": "議案",
-   "title": "公平委員会委員の選任について",
-   "result": "原案同意（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "makinohara-r8-september-05",
-   "session_id": "r8-september",
-   "number_label": "議案第41号",
-   "kind": "議案",
-   "title": "固定資産評価審査委員会委員の選任について",
-   "result": "原案同意（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "makinohara-r8-september-06",
-   "session_id": "r8-september",
-   "number_label": "議案第42号",
-   "kind": "議案",
-   "title": "固定資産評価審査委員会委員の選任について",
-   "result": "原案同意（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "makinohara-r8-september-07",
-   "session_id": "r8-september",
-   "number_label": "議案第43号",
-   "kind": "議案",
-   "title": "固定資産評価審査委員会委員の選任について",
-   "result": "原案同意（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "makinohara-r8-september-08",
-   "session_id": "r8-september",
-   "number_label": "議案第44号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命について",
-   "result": "原案同意（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "makinohara-r8-september-09",
-   "session_id": "r8-september",
-   "number_label": "議案第45号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命について",
-   "result": "原案同意（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "makinohara-r8-september-10",
-   "session_id": "r8-september",
-   "number_label": "議案第46号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命について",
-   "result": "原案同意（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "makinohara-r8-september-11",
-   "session_id": "r8-september",
-   "number_label": "議案第47号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命について",
-   "result": "原案同意（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf",
    "source_is_pdf": true,
    "sort_order": 11
   },
   {
-   "id": "makinohara-r8-september-12",
-   "session_id": "r8-september",
-   "number_label": "議案第48号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命について",
-   "result": "原案同意（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
+   "id": "higashiizu-r8-june-12",
+   "session_id": "r8-june",
+   "number_label": "諮問第2号",
+   "kind": "諮問",
+   "title": "人権擁護委員候補者の推薦について",
+   "result": "適任",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf",
    "source_is_pdf": true,
    "sort_order": 12
   },
   {
-   "id": "makinohara-r8-september-13",
-   "session_id": "r8-september",
-   "number_label": "議案第49号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命について",
-   "result": "原案同意（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
+   "id": "higashiizu-r8-june-13",
+   "session_id": "r8-june",
+   "number_label": "その他",
+   "kind": "その他",
+   "title": "議員派遣について",
+   "result": "議決なし",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf",
    "source_is_pdf": true,
    "sort_order": 13
   },
   {
-   "id": "makinohara-r8-september-14",
-   "session_id": "r8-september",
-   "number_label": "議案第50号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命について",
-   "result": "原案同意（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
+   "id": "higashiizu-r8-june-14",
+   "session_id": "r8-june",
+   "number_label": "報告",
+   "kind": "報告",
+   "title": "常任委員会所管事務調査の報告について",
+   "result": "報告終了",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf",
    "source_is_pdf": true,
    "sort_order": 14
   },
   {
-   "id": "makinohara-r8-september-15",
-   "session_id": "r8-september",
-   "number_label": "議案第51号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命について",
-   "result": "原案同意（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
+   "id": "higashiizu-r8-june-15",
+   "session_id": "r8-june",
+   "number_label": "その他",
+   "kind": "その他",
+   "title": "常任委員会の閉会中の所管事務調査について",
+   "result": "議決なし",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf",
    "source_is_pdf": true,
    "sort_order": 15
   },
   {
-   "id": "makinohara-r8-september-16",
-   "session_id": "r8-september",
-   "number_label": "議案第52号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命について",
-   "result": "原案同意（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
+   "id": "higashiizu-r8-june-16",
+   "session_id": "r8-june",
+   "number_label": "報告",
+   "kind": "報告",
+   "title": "議会改革特別委員会の報告について",
+   "result": "報告終了",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf",
    "source_is_pdf": true,
    "sort_order": 16
   },
   {
-   "id": "makinohara-r8-september-17",
-   "session_id": "r8-september",
-   "number_label": "議案第53号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命について",
-   "result": "原案同意（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
+   "id": "higashiizu-r8-june-17",
+   "session_id": "r8-june",
+   "number_label": "その他",
+   "kind": "その他",
+   "title": "議会運営委員会の閉会中の所掌事務調査について",
+   "result": "議決なし",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf",
    "source_is_pdf": true,
    "sort_order": 17
   },
   {
-   "id": "makinohara-r8-september-18",
-   "session_id": "r8-september",
-   "number_label": "議案第54号",
+   "id": "higashiizu-r8-july-extra-01",
+   "session_id": "r8-july-extra",
+   "number_label": "議案第33号",
    "kind": "議案",
-   "title": "農業委員会委員の任命について",
-   "result": "原案同意（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "makinohara-r8-september-19",
-   "session_id": "r8-september",
-   "number_label": "議案第55号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命について",
-   "result": "原案同意（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "makinohara-r8-september-20",
-   "session_id": "r8-september",
-   "number_label": "議案第56号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命について",
-   "result": "原案同意（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "makinohara-r8-september-21",
-   "session_id": "r8-september",
-   "number_label": "議案第57号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命について",
-   "result": "原案同意（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "makinohara-r8-september-22",
-   "session_id": "r8-september",
-   "number_label": "議案第58号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命について",
-   "result": "原案同意（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "makinohara-r8-september-23",
-   "session_id": "r8-september",
-   "number_label": "議案第59号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命について",
-   "result": "原案同意（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "makinohara-r8-september-24",
-   "session_id": "r8-september",
-   "number_label": "議案第60号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命について",
-   "result": "原案同意（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
-  },
-  {
-   "id": "makinohara-r8-september-25",
-   "session_id": "r8-september",
-   "number_label": "議案第61号",
-   "kind": "議案",
-   "title": "教育委員会委員の任命について",
-   "result": "原案同意（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 25
-  },
-  {
-   "id": "makinohara-r8-september-26",
-   "session_id": "r8-september",
-   "number_label": "認定第1号",
-   "kind": "認定",
-   "title": "令和7年度牧之原市一般会計歳入歳出決算の認定について",
-   "result": "原案認定（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 26
-  },
-  {
-   "id": "makinohara-r8-september-27",
-   "session_id": "r8-september",
-   "number_label": "認定第2号",
-   "kind": "認定",
-   "title": "令和7年度牧之原市国民健康保険特別会計歳入歳出決算の認定について",
-   "result": "原案認定（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 27
-  },
-  {
-   "id": "makinohara-r8-september-28",
-   "session_id": "r8-september",
-   "number_label": "認定第3号",
-   "kind": "認定",
-   "title": "令和7年度牧之原市後期高齢者医療特別会計歳入歳出決算の認定について",
-   "result": "原案認定（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 28
-  },
-  {
-   "id": "makinohara-r8-september-29",
-   "session_id": "r8-september",
-   "number_label": "認定第4号",
-   "kind": "認定",
-   "title": "令和7年度牧之原市介護保険特別会計歳入歳出決算の認定について",
-   "result": "原案認定（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 29
-  },
-  {
-   "id": "makinohara-r8-september-30",
-   "session_id": "r8-september",
-   "number_label": "認定第5号",
-   "kind": "認定",
-   "title": "令和7年度牧之原市土地取得特別会計歳入歳出決算の認定について",
-   "result": "原案認定（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 30
-  },
-  {
-   "id": "makinohara-r8-september-31",
-   "session_id": "r8-september",
-   "number_label": "認定第6号",
-   "kind": "認定",
-   "title": "令和7年度牧之原市農業集落排水事業特別会計歳入歳出決算の認定について",
-   "result": "原案認定（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 31
-  },
-  {
-   "id": "makinohara-r8-september-32",
-   "session_id": "r8-september",
-   "number_label": "認定第7号",
-   "kind": "認定",
-   "title": "令和7年度牧之原市水道事業会計決算の認定について",
-   "result": "原案認定（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 32
-  },
-  {
-   "id": "makinohara-r8-september-33",
-   "session_id": "r8-september",
-   "number_label": "議案第62号",
-   "kind": "議案",
-   "title": "牧之原市監査委員条例及び牧之原市水道事業の設置等に関する条例の一部を改正する条例",
-   "result": "原案可決（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 33
-  },
-  {
-   "id": "makinohara-r8-september-34",
-   "session_id": "r8-september",
-   "number_label": "議案第63号",
-   "kind": "議案",
-   "title": "牧之原市家庭的保育事業等の設備及び運営の基準に関する条例の全部を改正する条例",
-   "result": "原案可決（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 34
-  },
-  {
-   "id": "makinohara-r8-september-35",
-   "session_id": "r8-september",
-   "number_label": "議案第64号",
-   "kind": "議案",
-   "title": "牧之原市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の全部を改正する条例",
-   "result": "原案可決（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 35
-  },
-  {
-   "id": "makinohara-r8-september-36",
-   "session_id": "r8-september",
-   "number_label": "議案第65号",
-   "kind": "議案",
-   "title": "牧之原市竜巻等災害復旧復興支援基金条例の制定について",
-   "result": "原案可決（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 36
-  },
-  {
-   "id": "makinohara-r8-september-37",
-   "session_id": "r8-september",
-   "number_label": "議案第66号",
-   "kind": "議案",
-   "title": "牧之原中小企業金融支援基金条例を廃止する条例の制定について",
-   "result": "原案可決（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 37
-  },
-  {
-   "id": "makinohara-r8-september-38",
-   "session_id": "r8-september",
-   "number_label": "議案第67号",
-   "kind": "議案",
-   "title": "令和8年度牧之原市一般会計補正予算（第4号）",
-   "result": "原案可決（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 38
-  },
-  {
-   "id": "makinohara-r8-september-39",
-   "session_id": "r8-september",
-   "number_label": "議案第68号",
-   "kind": "議案",
-   "title": "令和8年度牧之原市後期高齢者医療特別会計補正予算（第1号）",
-   "result": "原案可決（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 39
-  },
-  {
-   "id": "makinohara-r8-september-40",
-   "session_id": "r8-september",
-   "number_label": "議案第69号",
-   "kind": "議案",
-   "title": "令和8年度牧之原市介護保険特別会計補正予算（第1号）",
-   "result": "原案可決（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 40
-  },
-  {
-   "id": "makinohara-r8-september-41",
-   "session_id": "r8-september",
-   "number_label": "議案第70号",
-   "kind": "議案",
-   "title": "牧之原市消防団第4分団1部消防ポンプ自動車の売買契約について",
-   "result": "原案可決（全員賛成）",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf",
-   "source_is_pdf": true,
-   "sort_order": 41
-  },
-  {
-   "id": "makinohara-r8-november-01",
-   "session_id": "r8-november",
-   "number_label": "議案第71号",
-   "kind": "議案",
-   "title": "牧之原市原子力防災センター条例の一部を改正する条例",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51674.pdf",
+   "title": "令和8年度東伊豆町一般会計補正予算（第3号）",
+   "result": "可決",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/Rdainikairinnji.pdf",
    "source_is_pdf": true,
    "sort_order": 1
   },
   {
-   "id": "makinohara-r8-november-02",
-   "session_id": "r8-november",
-   "number_label": "議案第72号",
-   "kind": "議案",
-   "title": "牧之原市水道事業給水条例の一部を改正する条例",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51674.pdf",
+   "id": "higashiizu-r8-september-01",
+   "session_id": "r8-september",
+   "number_label": "緊急質問",
+   "kind": "その他",
+   "title": "令和8年度東伊豆町第5回入札会において入札中止になった3件についての件について（笠井政明議員）",
+   "result": "否決",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "higashiizu-r8-september-02",
+   "session_id": "r8-september",
+   "number_label": "緊急質問",
+   "kind": "その他",
+   "title": "よりみち135会計年度任用職員募集についての件について（稲葉義仁議員）",
+   "result": "否決",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
    "source_is_pdf": true,
    "sort_order": 2
   },
   {
-   "id": "makinohara-r8-november-03",
-   "session_id": "r8-november",
-   "number_label": "議案第73号",
+   "id": "higashiizu-r8-september-03",
+   "session_id": "r8-september",
+   "number_label": "議案第34号",
    "kind": "議案",
-   "title": "吉田町牧之原市広域施設組合の共同処理する事務の変更及び吉田町牧之原市広域施設組合規約の一部を変更する規約について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51674.pdf",
+   "title": "令和8年度東伊豆町一般会計補正予算（第4号）",
+   "result": "否決",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
    "source_is_pdf": true,
    "sort_order": 3
   },
   {
-   "id": "makinohara-r8-november-04",
-   "session_id": "r8-november",
-   "number_label": "議案第74号",
+   "id": "higashiizu-r8-september-04",
+   "session_id": "r8-september",
+   "number_label": "議案第35号",
    "kind": "議案",
-   "title": "静岡地方税滞納整理機構規約の一部を変更する規約について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51674.pdf",
+   "title": "令和8年度東伊豆町国民健康保険特別会計補正予算（第1号）",
+   "result": "可決",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
    "source_is_pdf": true,
    "sort_order": 4
   },
   {
-   "id": "makinohara-r8-november-05",
-   "session_id": "r8-november",
-   "number_label": "議案第75号",
+   "id": "higashiizu-r8-september-05",
+   "session_id": "r8-september",
+   "number_label": "議案第36号",
    "kind": "議案",
-   "title": "令和8年度牧之原市一般会計補正予算（第5号）",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51674.pdf",
+   "title": "令和8年度東伊豆町後期高齢者医療特別会計補正予算（第1号）",
+   "result": "可決",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
    "source_is_pdf": true,
    "sort_order": 5
   },
   {
-   "id": "makinohara-r8-november-06",
-   "session_id": "r8-november",
-   "number_label": "議案第76号",
+   "id": "higashiizu-r8-september-06",
+   "session_id": "r8-september",
+   "number_label": "議案第37号",
    "kind": "議案",
-   "title": "令和8年度牧之原市国民健康保険特別会計補正予算（第1号）",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51674.pdf",
+   "title": "令和8年度東伊豆町介護保険特別会計補正予算（第2号）",
+   "result": "取下げ",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
    "source_is_pdf": true,
    "sort_order": 6
   },
   {
-   "id": "makinohara-r8-november-07",
-   "session_id": "r8-november",
-   "number_label": "議案第77号",
+   "id": "higashiizu-r8-september-07",
+   "session_id": "r8-september",
+   "number_label": "議案第38号",
    "kind": "議案",
-   "title": "令和8年度牧之原市介護保険特別会計補正予算（第2号）",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51674.pdf",
+   "title": "令和8年度東伊豆町水道事業会計補正予算（第1号）",
+   "result": "可決",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
    "source_is_pdf": true,
    "sort_order": 7
   },
   {
-   "id": "makinohara-r8-november-08",
-   "session_id": "r8-november",
-   "number_label": "議案第78号",
-   "kind": "議案",
-   "title": "令和8年度牧之原市土地取得特別会計補正予算（第2号）",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51674.pdf",
+   "id": "higashiizu-r8-september-08",
+   "session_id": "r8-september",
+   "number_label": "報告第3号",
+   "kind": "報告",
+   "title": "令和7年度東伊豆町健全化判断比率の報告について",
+   "result": "報告終了",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
    "source_is_pdf": true,
    "sort_order": 8
   },
   {
-   "id": "makinohara-r8-november-09",
-   "session_id": "r8-november",
-   "number_label": "議案第79号",
-   "kind": "議案",
-   "title": "吉田町牧之原市広域施設組合規約の変更に伴う財産処分について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51674.pdf",
+   "id": "higashiizu-r8-september-09",
+   "session_id": "r8-september",
+   "number_label": "報告第4号",
+   "kind": "報告",
+   "title": "令和7年度東伊豆町資金不足比率の報告について",
+   "result": "報告終了",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
    "source_is_pdf": true,
    "sort_order": 9
   },
   {
-   "id": "makinohara-r8-november-10",
-   "session_id": "r8-november",
-   "number_label": "議案第80号",
-   "kind": "議案",
-   "title": "財産の取得について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51674.pdf",
+   "id": "higashiizu-r8-september-10",
+   "session_id": "r8-september",
+   "number_label": "報告第5号",
+   "kind": "報告",
+   "title": "債権放棄の報告について（水道料金に係る債権）",
+   "result": "報告終了",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
    "source_is_pdf": true,
    "sort_order": 10
   },
   {
-   "id": "makinohara-r8-november-11",
-   "session_id": "r8-november",
-   "number_label": "議案第81号",
-   "kind": "議案",
-   "title": "指定管理者の指定について（養護老人ホーム相寿園）",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51674.pdf",
+   "id": "higashiizu-r8-september-11",
+   "session_id": "r8-september",
+   "number_label": "請願第1号",
+   "kind": "請願",
+   "title": "東伊豆町情報公開条例の厳格な運用及び適正な公文書公開手続きの徹底に関する請願について",
+   "result": "採択",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
    "source_is_pdf": true,
    "sort_order": 11
   },
   {
-   "id": "makinohara-r8-november-12",
-   "session_id": "r8-november",
-   "number_label": "議案第82号",
-   "kind": "議案",
-   "title": "字の区域の変更について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51674.pdf",
+   "id": "higashiizu-r8-september-12",
+   "session_id": "r8-september",
+   "number_label": "陳情第1号",
+   "kind": "陳情",
+   "title": "東伊豆町情報公開条例の厳格な運用及び適正な公文書開示手続きの徹底についての陳情書について",
+   "result": "採択",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
    "source_is_pdf": true,
    "sort_order": 12
   },
   {
-   "id": "makinohara-r8-november-13",
-   "session_id": "r8-november",
-   "number_label": "議案第83号",
+   "id": "higashiizu-r8-september-13",
+   "session_id": "r8-september",
+   "number_label": "議案第39号",
    "kind": "議案",
-   "title": "牧之原市営土地改良事業（ため池群勝間田川水系牧之原地区）の施行について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51674.pdf",
+   "title": "令和7年度東伊豆町一般会計歳入歳出決算認定について",
+   "result": "認定",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
    "source_is_pdf": true,
    "sort_order": 13
+  },
+  {
+   "id": "higashiizu-r8-september-14",
+   "session_id": "r8-september",
+   "number_label": "議案第40号",
+   "kind": "議案",
+   "title": "令和7年度東伊豆町国民健康保険特別会計歳入歳出決算認定について",
+   "result": "認定",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "higashiizu-r8-september-15",
+   "session_id": "r8-september",
+   "number_label": "議案第41号",
+   "kind": "議案",
+   "title": "令和7年度東伊豆町後期高齢者医療特別会計歳入歳出決算認定について",
+   "result": "認定",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "higashiizu-r8-september-16",
+   "session_id": "r8-september",
+   "number_label": "議案第42号",
+   "kind": "議案",
+   "title": "令和7年度東伊豆町介護保険特別会計歳入歳出決算認定について",
+   "result": "認定",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "higashiizu-r8-september-17",
+   "session_id": "r8-september",
+   "number_label": "議案第43号",
+   "kind": "議案",
+   "title": "令和7年度東伊豆町稲取財産区特別会計歳入歳出決算認定について",
+   "result": "認定",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "higashiizu-r8-september-18",
+   "session_id": "r8-september",
+   "number_label": "議案第44号",
+   "kind": "議案",
+   "title": "令和7年度下田市、東伊豆町、河津町、南伊豆町、松崎町及び西伊豆町幼児教育アドバイザー共同設置事業特別会計歳入歳出決算認定について",
+   "result": "認定",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
+   "source_is_pdf": true,
+   "sort_order": 18
+  },
+  {
+   "id": "higashiizu-r8-september-19",
+   "session_id": "r8-september",
+   "number_label": "議案第45号",
+   "kind": "議案",
+   "title": "令和7年度東伊豆町水道事業会計決算認定について",
+   "result": "認定",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
+   "source_is_pdf": true,
+   "sort_order": 19
+  },
+  {
+   "id": "higashiizu-r8-september-20",
+   "session_id": "r8-september",
+   "number_label": "議案第46号",
+   "kind": "議案",
+   "title": "財産の取得について",
+   "result": "可決",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
+   "source_is_pdf": true,
+   "sort_order": 20
+  },
+  {
+   "id": "higashiizu-r8-september-21",
+   "session_id": "r8-september",
+   "number_label": "議案第47号",
+   "kind": "議案",
+   "title": "令和8年度東伊豆町一般会計補正予算（第5号）",
+   "result": "可決",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
+   "source_is_pdf": true,
+   "sort_order": 21
+  },
+  {
+   "id": "higashiizu-r8-september-22",
+   "session_id": "r8-september",
+   "number_label": "議案第48号",
+   "kind": "議案",
+   "title": "令和8年度東伊豆町介護保険特別会計補正予算（第2号）",
+   "result": "可決",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
+   "source_is_pdf": true,
+   "sort_order": 22
+  },
+  {
+   "id": "higashiizu-r8-september-23",
+   "session_id": "r8-september",
+   "number_label": "意見書案第1号",
+   "kind": "意見書",
+   "title": "「資本単価」などの条件なしに水道施設の耐震化への財政支援を求める意見書について",
+   "result": "可決",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
+   "source_is_pdf": true,
+   "sort_order": 23
+  },
+  {
+   "id": "higashiizu-r8-september-24",
+   "session_id": "r8-september",
+   "number_label": "その他",
+   "kind": "その他",
+   "title": "議員派遣について",
+   "result": "可決",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
+   "source_is_pdf": true,
+   "sort_order": 24
+  },
+  {
+   "id": "higashiizu-r8-september-25",
+   "session_id": "r8-september",
+   "number_label": "報告",
+   "kind": "報告",
+   "title": "ごみ堆肥化事業に関する特別委員会の報告について",
+   "result": "報告終了",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
+   "source_is_pdf": true,
+   "sort_order": 25
+  },
+  {
+   "id": "higashiizu-r8-september-26",
+   "session_id": "r8-september",
+   "number_label": "報告",
+   "kind": "報告",
+   "title": "常任委員会所管事務調査の中間報告について",
+   "result": "報告終了",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
+   "source_is_pdf": true,
+   "sort_order": 26
+  },
+  {
+   "id": "higashiizu-r8-september-27",
+   "session_id": "r8-september",
+   "number_label": "発議第4号",
+   "kind": "発議",
+   "title": "情報公開に関する特別委員会の設置について",
+   "result": "可決",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
+   "source_is_pdf": true,
+   "sort_order": 27
+  },
+  {
+   "id": "higashiizu-r8-september-28",
+   "session_id": "r8-september",
+   "number_label": "その他",
+   "kind": "その他",
+   "title": "議会運営委員会の閉会中の所掌事務調査について",
+   "result": "議決なし",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
+   "source_is_pdf": true,
+   "sort_order": 28
   }
  ],
  "bill_contents": [
   {
-   "bill_id": "makinohara-r8-june-01",
+   "bill_id": "higashiizu-r8-june-01",
    "level": "normal",
-   "summary": "「令和7年度牧之原市一般会計繰越明許費繰越計算書の報告について」は、令和8年6月定例会の公式資料に報告第4号として掲載されています。結果は「報告」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度牧之原市一般会計繰越明許費繰越計算書の報告について」は、令和8年6月定例会の公式資料に報告第4号として掲載されています。結果は「報告」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50497.pdf"
+   "summary": "「専決処分の承認を求めることについて（東伊豆町立学校給食センター設置及び管理に関する条例の一部を改正する条例）」は、令和8年第2回（6月）定例会の公式資料に専決承認第2号として掲載されています。結果は「承認」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「専決処分の承認を求めることについて（東伊豆町立学校給食センター設置及び管理に関する条例の一部を改正する条例）」は、令和8年第2回（6月）定例会の公式資料に専決承認第2号として掲載されています。結果は「承認」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf"
   },
   {
-   "bill_id": "makinohara-r8-june-02",
+   "bill_id": "higashiizu-r8-june-02",
    "level": "normal",
-   "summary": "「令和7年度牧之原市土地取得特別会計繰越明許費繰越計算書の報告について」は、令和8年6月定例会の公式資料に報告第5号として掲載されています。結果は「報告」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度牧之原市土地取得特別会計繰越明許費繰越計算書の報告について」は、令和8年6月定例会の公式資料に報告第5号として掲載されています。結果は「報告」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50497.pdf"
+   "summary": "「専決処分の承認を求めることについて（令和8年度東伊豆町一般会計補正予算（第1号））」は、令和8年第2回（6月）定例会の公式資料に専決承認第3号として掲載されています。結果は「承認」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「専決処分の承認を求めることについて（令和8年度東伊豆町一般会計補正予算（第1号））」は、令和8年第2回（6月）定例会の公式資料に専決承認第3号として掲載されています。結果は「承認」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf"
   },
   {
-   "bill_id": "makinohara-r8-june-03",
+   "bill_id": "higashiizu-r8-june-03",
    "level": "normal",
-   "summary": "「専決処分の承認を求めることについて（牧之原市税条例の一部を改正する条例）」は、令和8年6月定例会の公式資料に承認第1号として掲載されています。結果は「原案承認（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分の承認を求めることについて（牧之原市税条例の一部を改正する条例）」は、令和8年6月定例会の公式資料に承認第1号として掲載されています。結果は「原案承認（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50497.pdf"
+   "summary": "「専決処分の承認を求めることについて（東伊豆町税賦課徴収条例の一部を改正する条例）」は、令和8年第2回（6月）定例会の公式資料に専決承認第4号として掲載されています。結果は「承認」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「専決処分の承認を求めることについて（東伊豆町税賦課徴収条例の一部を改正する条例）」は、令和8年第2回（6月）定例会の公式資料に専決承認第4号として掲載されています。結果は「承認」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf"
   },
   {
-   "bill_id": "makinohara-r8-june-04",
+   "bill_id": "higashiizu-r8-june-04",
    "level": "normal",
-   "summary": "「専決処分の承認を求めることについて（牧之原市税条例の一部を改正する条例）」は、令和8年6月定例会の公式資料に承認第2号として掲載されています。結果は「原案承認（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分の承認を求めることについて（牧之原市税条例の一部を改正する条例）」は、令和8年6月定例会の公式資料に承認第2号として掲載されています。結果は「原案承認（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50497.pdf"
+   "summary": "「専決処分の承認を求めることについて（東伊豆町国民健康保険税条例の一部を改正する条例）」は、令和8年第2回（6月）定例会の公式資料に専決承認第5号として掲載されています。結果は「承認」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「専決処分の承認を求めることについて（東伊豆町国民健康保険税条例の一部を改正する条例）」は、令和8年第2回（6月）定例会の公式資料に専決承認第5号として掲載されています。結果は「承認」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf"
   },
   {
-   "bill_id": "makinohara-r8-june-05",
+   "bill_id": "higashiizu-r8-june-05",
    "level": "normal",
-   "summary": "「固定資産評価員の選任について」は、令和8年6月定例会の公式資料に議案第32号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「固定資産評価員の選任について」は、令和8年6月定例会の公式資料に議案第32号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50497.pdf"
+   "summary": "「東伊豆町水道事業の設置に関する条例の一部を改正する条例について」は、令和8年第2回（6月）定例会の公式資料に議案第30号として掲載されています。結果は「可決」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「東伊豆町水道事業の設置に関する条例の一部を改正する条例について」は、令和8年第2回（6月）定例会の公式資料に議案第30号として掲載されています。結果は「可決」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf"
   },
   {
-   "bill_id": "makinohara-r8-june-06",
+   "bill_id": "higashiizu-r8-june-06",
    "level": "normal",
-   "summary": "「牧之原市消防団員等公務災害補償条例の一部を改正する条例」は、令和8年6月定例会の公式資料に議案第33号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「牧之原市消防団員等公務災害補償条例の一部を改正する条例」は、令和8年6月定例会の公式資料に議案第33号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50497.pdf"
+   "summary": "「令和8年度東伊豆町一般会計補正予算（第2号）」は、令和8年第2回（6月）定例会の公式資料に議案第31号として掲載されています。結果は「可決」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「令和8年度東伊豆町一般会計補正予算（第2号）」は、令和8年第2回（6月）定例会の公式資料に議案第31号として掲載されています。結果は「可決」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf"
   },
   {
-   "bill_id": "makinohara-r8-june-07",
+   "bill_id": "higashiizu-r8-june-07",
    "level": "normal",
-   "summary": "「牧之原市火入れに関する条例の一部を改正する条例」は、令和8年6月定例会の公式資料に議案第34号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「牧之原市火入れに関する条例の一部を改正する条例」は、令和8年6月定例会の公式資料に議案第34号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50497.pdf"
+   "summary": "「令和8年度東伊豆町介護保険特別会計補正予算（第1号）」は、令和8年第2回（6月）定例会の公式資料に議案第32号として掲載されています。結果は「可決」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「令和8年度東伊豆町介護保険特別会計補正予算（第1号）」は、令和8年第2回（6月）定例会の公式資料に議案第32号として掲載されています。結果は「可決」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf"
   },
   {
-   "bill_id": "makinohara-r8-june-08",
+   "bill_id": "higashiizu-r8-june-08",
    "level": "normal",
-   "summary": "「令和8年度牧之原市一般会計補正予算（第1号）」は、令和8年6月定例会の公式資料に議案第35号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度牧之原市一般会計補正予算（第1号）」は、令和8年6月定例会の公式資料に議案第35号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50497.pdf"
+   "summary": "「令和7年度東伊豆町一般会計繰越明許費繰越計算書の報告について」は、令和8年第2回（6月）定例会の公式資料に報告第2号として掲載されています。結果は「報告終了」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「令和7年度東伊豆町一般会計繰越明許費繰越計算書の報告について」は、令和8年第2回（6月）定例会の公式資料に報告第2号として掲載されています。結果は「報告終了」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf"
   },
   {
-   "bill_id": "makinohara-r8-june-09",
+   "bill_id": "higashiizu-r8-june-09",
    "level": "normal",
-   "summary": "「令和8年度牧之原市土地取得特別会計補正予算（第1号）」は、令和8年6月定例会の公式資料に議案第36号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度牧之原市土地取得特別会計補正予算（第1号）」は、令和8年6月定例会の公式資料に議案第36号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50497.pdf"
+   "summary": "「東伊豆町固定資産評価員の選任について」は、令和8年第2回（6月）定例会の公式資料に同意案第1号として掲載されています。結果は「同意」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「東伊豆町固定資産評価員の選任について」は、令和8年第2回（6月）定例会の公式資料に同意案第1号として掲載されています。結果は「同意」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf"
   },
   {
-   "bill_id": "makinohara-r8-june-10",
+   "bill_id": "higashiizu-r8-june-10",
    "level": "normal",
-   "summary": "「令和8年度牧之原市一般会計補正予算（第2号）」は、令和8年6月定例会の公式資料に議案第37号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度牧之原市一般会計補正予算（第2号）」は、令和8年6月定例会の公式資料に議案第37号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50497.pdf"
+   "summary": "「東伊豆町固定資産評価審査委員会委員の選任について」は、令和8年第2回（6月）定例会の公式資料に同意案第2号として掲載されています。結果は「同意」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「東伊豆町固定資産評価審査委員会委員の選任について」は、令和8年第2回（6月）定例会の公式資料に同意案第2号として掲載されています。結果は「同意」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf"
   },
   {
-   "bill_id": "makinohara-r8-june-11",
+   "bill_id": "higashiizu-r8-june-11",
    "level": "normal",
-   "summary": "「専決処分の報告について」は、令和8年6月定例会の公式資料に報告第6号として掲載されています。結果は「報告」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分の報告について」は、令和8年6月定例会の公式資料に報告第6号として掲載されています。結果は「報告」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50497.pdf"
+   "summary": "「人権擁護委員候補者の推薦について」は、令和8年第2回（6月）定例会の公式資料に諮問第1号として掲載されています。結果は「適任」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「人権擁護委員候補者の推薦について」は、令和8年第2回（6月）定例会の公式資料に諮問第1号として掲載されています。結果は「適任」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf"
   },
   {
-   "bill_id": "makinohara-r8-june-12",
+   "bill_id": "higashiizu-r8-june-12",
    "level": "normal",
-   "summary": "「専決処分の報告について」は、令和8年6月定例会の公式資料に報告第7号として掲載されています。結果は「報告」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分の報告について」は、令和8年6月定例会の公式資料に報告第7号として掲載されています。結果は「報告」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50497.pdf"
+   "summary": "「人権擁護委員候補者の推薦について」は、令和8年第2回（6月）定例会の公式資料に諮問第2号として掲載されています。結果は「適任」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「人権擁護委員候補者の推薦について」は、令和8年第2回（6月）定例会の公式資料に諮問第2号として掲載されています。結果は「適任」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf"
   },
   {
-   "bill_id": "makinohara-r8-june-13",
+   "bill_id": "higashiizu-r8-june-13",
    "level": "normal",
-   "summary": "「牧之原市議会委員会条例の一部を改正する条例」は、令和8年6月定例会の公式資料に発議第2号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「牧之原市議会委員会条例の一部を改正する条例」は、令和8年6月定例会の公式資料に発議第2号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50497.pdf"
+   "summary": "「議員派遣について」は、令和8年第2回（6月）定例会の公式資料にその他として掲載されています。結果は「議決なし」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「議員派遣について」は、令和8年第2回（6月）定例会の公式資料にその他として掲載されています。結果は「議決なし」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf"
   },
   {
-   "bill_id": "makinohara-r8-july-extra-01",
+   "bill_id": "higashiizu-r8-june-14",
    "level": "normal",
-   "summary": "「損害賠償の額の決定について」は、令和8年7月臨時会の公式資料に議案第38号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「損害賠償の額の決定について」は、令和8年7月臨時会の公式資料に議案第38号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50697.pdf"
+   "summary": "「常任委員会所管事務調査の報告について」は、令和8年第2回（6月）定例会の公式資料に報告として掲載されています。結果は「報告終了」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「常任委員会所管事務調査の報告について」は、令和8年第2回（6月）定例会の公式資料に報告として掲載されています。結果は「報告終了」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf"
   },
   {
-   "bill_id": "makinohara-r8-july-extra-02",
+   "bill_id": "higashiizu-r8-june-15",
    "level": "normal",
-   "summary": "「令和8年度牧之原市一般会計補正予算（第3号）」は、令和8年7月臨時会の公式資料に議案第39号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度牧之原市一般会計補正予算（第3号）」は、令和8年7月臨時会の公式資料に議案第39号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50697.pdf"
+   "summary": "「常任委員会の閉会中の所管事務調査について」は、令和8年第2回（6月）定例会の公式資料にその他として掲載されています。結果は「議決なし」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「常任委員会の閉会中の所管事務調査について」は、令和8年第2回（6月）定例会の公式資料にその他として掲載されています。結果は「議決なし」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf"
   },
   {
-   "bill_id": "makinohara-r8-september-01",
+   "bill_id": "higashiizu-r8-june-16",
    "level": "normal",
-   "summary": "「人権擁護委員の候補者の推薦について」は、令和8年9月定例会の公式資料に諮問第1号として掲載されています。結果は「適任」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「人権擁護委員の候補者の推薦について」は、令和8年9月定例会の公式資料に諮問第1号として掲載されています。結果は「適任」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
+   "summary": "「議会改革特別委員会の報告について」は、令和8年第2回（6月）定例会の公式資料に報告として掲載されています。結果は「報告終了」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「議会改革特別委員会の報告について」は、令和8年第2回（6月）定例会の公式資料に報告として掲載されています。結果は「報告終了」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf"
   },
   {
-   "bill_id": "makinohara-r8-september-02",
+   "bill_id": "higashiizu-r8-june-17",
    "level": "normal",
-   "summary": "「人権擁護委員の候補者の推薦について」は、令和8年9月定例会の公式資料に諮問第2号として掲載されています。結果は「適任」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「人権擁護委員の候補者の推薦について」は、令和8年9月定例会の公式資料に諮問第2号として掲載されています。結果は「適任」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
+   "summary": "「議会運営委員会の閉会中の所掌事務調査について」は、令和8年第2回（6月）定例会の公式資料にその他として掲載されています。結果は「議決なし」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「議会運営委員会の閉会中の所掌事務調査について」は、令和8年第2回（6月）定例会の公式資料にその他として掲載されています。結果は「議決なし」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf"
   },
   {
-   "bill_id": "makinohara-r8-september-03",
+   "bill_id": "higashiizu-r8-july-extra-01",
    "level": "normal",
-   "summary": "「人権擁護委員の候補者の推薦について」は、令和8年9月定例会の公式資料に諮問第3号として掲載されています。結果は「適任」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「人権擁護委員の候補者の推薦について」は、令和8年9月定例会の公式資料に諮問第3号として掲載されています。結果は「適任」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
+   "summary": "「令和8年度東伊豆町一般会計補正予算（第3号）」は、令和8年第2回臨時会（7月）の公式資料に議案第33号として掲載されています。結果は「可決」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「令和8年度東伊豆町一般会計補正予算（第3号）」は、令和8年第2回臨時会（7月）の公式資料に議案第33号として掲載されています。結果は「可決」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/Rdainikairinnji.pdf"
   },
   {
-   "bill_id": "makinohara-r8-september-04",
+   "bill_id": "higashiizu-r8-september-01",
    "level": "normal",
-   "summary": "「公平委員会委員の選任について」は、令和8年9月定例会の公式資料に議案第40号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「公平委員会委員の選任について」は、令和8年9月定例会の公式資料に議案第40号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
+   "summary": "「令和8年度東伊豆町第5回入札会において入札中止になった3件についての件について（笠井政明議員）」は、令和8年第3回（9月）定例会の公式資料に緊急質問として掲載されています。結果は「否決」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「令和8年度東伊豆町第5回入札会において入札中止になった3件についての件について（笠井政明議員）」は、令和8年第3回（9月）定例会の公式資料に緊急質問として掲載されています。結果は「否決」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf"
   },
   {
-   "bill_id": "makinohara-r8-september-05",
+   "bill_id": "higashiizu-r8-september-02",
    "level": "normal",
-   "summary": "「固定資産評価審査委員会委員の選任について」は、令和8年9月定例会の公式資料に議案第41号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「固定資産評価審査委員会委員の選任について」は、令和8年9月定例会の公式資料に議案第41号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
+   "summary": "「よりみち135会計年度任用職員募集についての件について（稲葉義仁議員）」は、令和8年第3回（9月）定例会の公式資料に緊急質問として掲載されています。結果は「否決」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「よりみち135会計年度任用職員募集についての件について（稲葉義仁議員）」は、令和8年第3回（9月）定例会の公式資料に緊急質問として掲載されています。結果は「否決」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf"
   },
   {
-   "bill_id": "makinohara-r8-september-06",
+   "bill_id": "higashiizu-r8-september-03",
    "level": "normal",
-   "summary": "「固定資産評価審査委員会委員の選任について」は、令和8年9月定例会の公式資料に議案第42号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「固定資産評価審査委員会委員の選任について」は、令和8年9月定例会の公式資料に議案第42号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
+   "summary": "「令和8年度東伊豆町一般会計補正予算（第4号）」は、令和8年第3回（9月）定例会の公式資料に議案第34号として掲載されています。結果は「否決」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「令和8年度東伊豆町一般会計補正予算（第4号）」は、令和8年第3回（9月）定例会の公式資料に議案第34号として掲載されています。結果は「否決」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf"
   },
   {
-   "bill_id": "makinohara-r8-september-07",
+   "bill_id": "higashiizu-r8-september-04",
    "level": "normal",
-   "summary": "「固定資産評価審査委員会委員の選任について」は、令和8年9月定例会の公式資料に議案第43号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「固定資産評価審査委員会委員の選任について」は、令和8年9月定例会の公式資料に議案第43号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
+   "summary": "「令和8年度東伊豆町国民健康保険特別会計補正予算（第1号）」は、令和8年第3回（9月）定例会の公式資料に議案第35号として掲載されています。結果は「可決」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「令和8年度東伊豆町国民健康保険特別会計補正予算（第1号）」は、令和8年第3回（9月）定例会の公式資料に議案第35号として掲載されています。結果は「可決」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf"
   },
   {
-   "bill_id": "makinohara-r8-september-08",
+   "bill_id": "higashiizu-r8-september-05",
    "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第44号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第44号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
+   "summary": "「令和8年度東伊豆町後期高齢者医療特別会計補正予算（第1号）」は、令和8年第3回（9月）定例会の公式資料に議案第36号として掲載されています。結果は「可決」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「令和8年度東伊豆町後期高齢者医療特別会計補正予算（第1号）」は、令和8年第3回（9月）定例会の公式資料に議案第36号として掲載されています。結果は「可決」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf"
   },
   {
-   "bill_id": "makinohara-r8-september-09",
+   "bill_id": "higashiizu-r8-september-06",
    "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第45号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第45号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
+   "summary": "「令和8年度東伊豆町介護保険特別会計補正予算（第2号）」は、令和8年第3回（9月）定例会の公式資料に議案第37号として掲載されています。結果は「取下げ」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「令和8年度東伊豆町介護保険特別会計補正予算（第2号）」は、令和8年第3回（9月）定例会の公式資料に議案第37号として掲載されています。結果は「取下げ」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf"
   },
   {
-   "bill_id": "makinohara-r8-september-10",
+   "bill_id": "higashiizu-r8-september-07",
    "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第46号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第46号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
+   "summary": "「令和8年度東伊豆町水道事業会計補正予算（第1号）」は、令和8年第3回（9月）定例会の公式資料に議案第38号として掲載されています。結果は「可決」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「令和8年度東伊豆町水道事業会計補正予算（第1号）」は、令和8年第3回（9月）定例会の公式資料に議案第38号として掲載されています。結果は「可決」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf"
   },
   {
-   "bill_id": "makinohara-r8-september-11",
+   "bill_id": "higashiizu-r8-september-08",
    "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第47号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第47号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
+   "summary": "「令和7年度東伊豆町健全化判断比率の報告について」は、令和8年第3回（9月）定例会の公式資料に報告第3号として掲載されています。結果は「報告終了」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「令和7年度東伊豆町健全化判断比率の報告について」は、令和8年第3回（9月）定例会の公式資料に報告第3号として掲載されています。結果は「報告終了」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf"
   },
   {
-   "bill_id": "makinohara-r8-september-12",
+   "bill_id": "higashiizu-r8-september-09",
    "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第48号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第48号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
+   "summary": "「令和7年度東伊豆町資金不足比率の報告について」は、令和8年第3回（9月）定例会の公式資料に報告第4号として掲載されています。結果は「報告終了」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「令和7年度東伊豆町資金不足比率の報告について」は、令和8年第3回（9月）定例会の公式資料に報告第4号として掲載されています。結果は「報告終了」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf"
   },
   {
-   "bill_id": "makinohara-r8-september-13",
+   "bill_id": "higashiizu-r8-september-10",
    "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第49号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第49号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
+   "summary": "「債権放棄の報告について（水道料金に係る債権）」は、令和8年第3回（9月）定例会の公式資料に報告第5号として掲載されています。結果は「報告終了」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「債権放棄の報告について（水道料金に係る債権）」は、令和8年第3回（9月）定例会の公式資料に報告第5号として掲載されています。結果は「報告終了」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf"
   },
   {
-   "bill_id": "makinohara-r8-september-14",
+   "bill_id": "higashiizu-r8-september-11",
    "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第50号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第50号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
+   "summary": "「東伊豆町情報公開条例の厳格な運用及び適正な公文書公開手続きの徹底に関する請願について」は、令和8年第3回（9月）定例会の公式資料に請願第1号として掲載されています。結果は「採択」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「東伊豆町情報公開条例の厳格な運用及び適正な公文書公開手続きの徹底に関する請願について」は、令和8年第3回（9月）定例会の公式資料に請願第1号として掲載されています。結果は「採択」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf"
   },
   {
-   "bill_id": "makinohara-r8-september-15",
+   "bill_id": "higashiizu-r8-september-12",
    "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第51号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第51号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
+   "summary": "「東伊豆町情報公開条例の厳格な運用及び適正な公文書開示手続きの徹底についての陳情書について」は、令和8年第3回（9月）定例会の公式資料に陳情第1号として掲載されています。結果は「採択」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「東伊豆町情報公開条例の厳格な運用及び適正な公文書開示手続きの徹底についての陳情書について」は、令和8年第3回（9月）定例会の公式資料に陳情第1号として掲載されています。結果は「採択」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf"
   },
   {
-   "bill_id": "makinohara-r8-september-16",
+   "bill_id": "higashiizu-r8-september-13",
    "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第52号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第52号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
+   "summary": "「令和7年度東伊豆町一般会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式資料に議案第39号として掲載されています。結果は「認定」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「令和7年度東伊豆町一般会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式資料に議案第39号として掲載されています。結果は「認定」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf"
   },
   {
-   "bill_id": "makinohara-r8-september-17",
+   "bill_id": "higashiizu-r8-september-14",
    "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第53号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第53号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
+   "summary": "「令和7年度東伊豆町国民健康保険特別会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式資料に議案第40号として掲載されています。結果は「認定」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「令和7年度東伊豆町国民健康保険特別会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式資料に議案第40号として掲載されています。結果は「認定」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf"
   },
   {
-   "bill_id": "makinohara-r8-september-18",
+   "bill_id": "higashiizu-r8-september-15",
    "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第54号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第54号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
+   "summary": "「令和7年度東伊豆町後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式資料に議案第41号として掲載されています。結果は「認定」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「令和7年度東伊豆町後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式資料に議案第41号として掲載されています。結果は「認定」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf"
   },
   {
-   "bill_id": "makinohara-r8-september-19",
+   "bill_id": "higashiizu-r8-september-16",
    "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第55号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第55号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
+   "summary": "「令和7年度東伊豆町介護保険特別会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式資料に議案第42号として掲載されています。結果は「認定」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「令和7年度東伊豆町介護保険特別会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式資料に議案第42号として掲載されています。結果は「認定」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf"
   },
   {
-   "bill_id": "makinohara-r8-september-20",
+   "bill_id": "higashiizu-r8-september-17",
    "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第56号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第56号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
+   "summary": "「令和7年度東伊豆町稲取財産区特別会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式資料に議案第43号として掲載されています。結果は「認定」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「令和7年度東伊豆町稲取財産区特別会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式資料に議案第43号として掲載されています。結果は「認定」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf"
   },
   {
-   "bill_id": "makinohara-r8-september-21",
+   "bill_id": "higashiizu-r8-september-18",
    "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第57号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第57号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
+   "summary": "「令和7年度下田市、東伊豆町、河津町、南伊豆町、松崎町及び西伊豆町幼児教育アドバイザー共同設置事業特別会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式資料に議案第44号として掲載されています。結果は「認定」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「令和7年度下田市、東伊豆町、河津町、南伊豆町、松崎町及び西伊豆町幼児教育アドバイザー共同設置事業特別会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式資料に議案第44号として掲載されています。結果は「認定」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf"
   },
   {
-   "bill_id": "makinohara-r8-september-22",
+   "bill_id": "higashiizu-r8-september-19",
    "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第58号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第58号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
+   "summary": "「令和7年度東伊豆町水道事業会計決算認定について」は、令和8年第3回（9月）定例会の公式資料に議案第45号として掲載されています。結果は「認定」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「令和7年度東伊豆町水道事業会計決算認定について」は、令和8年第3回（9月）定例会の公式資料に議案第45号として掲載されています。結果は「認定」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf"
   },
   {
-   "bill_id": "makinohara-r8-september-23",
+   "bill_id": "higashiizu-r8-september-20",
    "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第59号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第59号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
+   "summary": "「財産の取得について」は、令和8年第3回（9月）定例会の公式資料に議案第46号として掲載されています。結果は「可決」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「財産の取得について」は、令和8年第3回（9月）定例会の公式資料に議案第46号として掲載されています。結果は「可決」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf"
   },
   {
-   "bill_id": "makinohara-r8-september-24",
+   "bill_id": "higashiizu-r8-september-21",
    "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第60号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「農業委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第60号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
+   "summary": "「令和8年度東伊豆町一般会計補正予算（第5号）」は、令和8年第3回（9月）定例会の公式資料に議案第47号として掲載されています。結果は「可決」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「令和8年度東伊豆町一般会計補正予算（第5号）」は、令和8年第3回（9月）定例会の公式資料に議案第47号として掲載されています。結果は「可決」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf"
   },
   {
-   "bill_id": "makinohara-r8-september-25",
+   "bill_id": "higashiizu-r8-september-22",
    "level": "normal",
-   "summary": "「教育委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第61号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「教育委員会委員の任命について」は、令和8年9月定例会の公式資料に議案第61号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
+   "summary": "「令和8年度東伊豆町介護保険特別会計補正予算（第2号）」は、令和8年第3回（9月）定例会の公式資料に議案第48号として掲載されています。結果は「可決」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「令和8年度東伊豆町介護保険特別会計補正予算（第2号）」は、令和8年第3回（9月）定例会の公式資料に議案第48号として掲載されています。結果は「可決」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf"
   },
   {
-   "bill_id": "makinohara-r8-september-26",
+   "bill_id": "higashiizu-r8-september-23",
    "level": "normal",
-   "summary": "「令和7年度牧之原市一般会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に認定第1号として掲載されています。結果は「原案認定（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度牧之原市一般会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に認定第1号として掲載されています。結果は「原案認定（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
+   "summary": "「「資本単価」などの条件なしに水道施設の耐震化への財政支援を求める意見書について」は、令和8年第3回（9月）定例会の公式資料に意見書案第1号として掲載されています。結果は「可決」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「「資本単価」などの条件なしに水道施設の耐震化への財政支援を求める意見書について」は、令和8年第3回（9月）定例会の公式資料に意見書案第1号として掲載されています。結果は「可決」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf"
   },
   {
-   "bill_id": "makinohara-r8-september-27",
+   "bill_id": "higashiizu-r8-september-24",
    "level": "normal",
-   "summary": "「令和7年度牧之原市国民健康保険特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に認定第2号として掲載されています。結果は「原案認定（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度牧之原市国民健康保険特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に認定第2号として掲載されています。結果は「原案認定（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
+   "summary": "「議員派遣について」は、令和8年第3回（9月）定例会の公式資料にその他として掲載されています。結果は「可決」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「議員派遣について」は、令和8年第3回（9月）定例会の公式資料にその他として掲載されています。結果は「可決」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf"
   },
   {
-   "bill_id": "makinohara-r8-september-28",
+   "bill_id": "higashiizu-r8-september-25",
    "level": "normal",
-   "summary": "「令和7年度牧之原市後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に認定第3号として掲載されています。結果は「原案認定（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度牧之原市後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に認定第3号として掲載されています。結果は「原案認定（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
+   "summary": "「ごみ堆肥化事業に関する特別委員会の報告について」は、令和8年第3回（9月）定例会の公式資料に報告として掲載されています。結果は「報告終了」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「ごみ堆肥化事業に関する特別委員会の報告について」は、令和8年第3回（9月）定例会の公式資料に報告として掲載されています。結果は「報告終了」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf"
   },
   {
-   "bill_id": "makinohara-r8-september-29",
+   "bill_id": "higashiizu-r8-september-26",
    "level": "normal",
-   "summary": "「令和7年度牧之原市介護保険特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に認定第4号として掲載されています。結果は「原案認定（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度牧之原市介護保険特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に認定第4号として掲載されています。結果は「原案認定（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
+   "summary": "「常任委員会所管事務調査の中間報告について」は、令和8年第3回（9月）定例会の公式資料に報告として掲載されています。結果は「報告終了」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「常任委員会所管事務調査の中間報告について」は、令和8年第3回（9月）定例会の公式資料に報告として掲載されています。結果は「報告終了」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf"
   },
   {
-   "bill_id": "makinohara-r8-september-30",
+   "bill_id": "higashiizu-r8-september-27",
    "level": "normal",
-   "summary": "「令和7年度牧之原市土地取得特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に認定第5号として掲載されています。結果は「原案認定（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度牧之原市土地取得特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に認定第5号として掲載されています。結果は「原案認定（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
+   "summary": "「情報公開に関する特別委員会の設置について」は、令和8年第3回（9月）定例会の公式資料に発議第4号として掲載されています。結果は「可決」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「情報公開に関する特別委員会の設置について」は、令和8年第3回（9月）定例会の公式資料に発議第4号として掲載されています。結果は「可決」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf"
   },
   {
-   "bill_id": "makinohara-r8-september-31",
+   "bill_id": "higashiizu-r8-september-28",
    "level": "normal",
-   "summary": "「令和7年度牧之原市農業集落排水事業特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に認定第6号として掲載されています。結果は「原案認定（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度牧之原市農業集落排水事業特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に認定第6号として掲載されています。結果は「原案認定（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
-  },
-  {
-   "bill_id": "makinohara-r8-september-32",
-   "level": "normal",
-   "summary": "「令和7年度牧之原市水道事業会計決算の認定について」は、令和8年9月定例会の公式資料に認定第7号として掲載されています。結果は「原案認定（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度牧之原市水道事業会計決算の認定について」は、令和8年9月定例会の公式資料に認定第7号として掲載されています。結果は「原案認定（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
-  },
-  {
-   "bill_id": "makinohara-r8-september-33",
-   "level": "normal",
-   "summary": "「牧之原市監査委員条例及び牧之原市水道事業の設置等に関する条例の一部を改正する条例」は、令和8年9月定例会の公式資料に議案第62号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「牧之原市監査委員条例及び牧之原市水道事業の設置等に関する条例の一部を改正する条例」は、令和8年9月定例会の公式資料に議案第62号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
-  },
-  {
-   "bill_id": "makinohara-r8-september-34",
-   "level": "normal",
-   "summary": "「牧之原市家庭的保育事業等の設備及び運営の基準に関する条例の全部を改正する条例」は、令和8年9月定例会の公式資料に議案第63号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「牧之原市家庭的保育事業等の設備及び運営の基準に関する条例の全部を改正する条例」は、令和8年9月定例会の公式資料に議案第63号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
-  },
-  {
-   "bill_id": "makinohara-r8-september-35",
-   "level": "normal",
-   "summary": "「牧之原市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の全部を改正する条例」は、令和8年9月定例会の公式資料に議案第64号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「牧之原市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の全部を改正する条例」は、令和8年9月定例会の公式資料に議案第64号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
-  },
-  {
-   "bill_id": "makinohara-r8-september-36",
-   "level": "normal",
-   "summary": "「牧之原市竜巻等災害復旧復興支援基金条例の制定について」は、令和8年9月定例会の公式資料に議案第65号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「牧之原市竜巻等災害復旧復興支援基金条例の制定について」は、令和8年9月定例会の公式資料に議案第65号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
-  },
-  {
-   "bill_id": "makinohara-r8-september-37",
-   "level": "normal",
-   "summary": "「牧之原中小企業金融支援基金条例を廃止する条例の制定について」は、令和8年9月定例会の公式資料に議案第66号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「牧之原中小企業金融支援基金条例を廃止する条例の制定について」は、令和8年9月定例会の公式資料に議案第66号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
-  },
-  {
-   "bill_id": "makinohara-r8-september-38",
-   "level": "normal",
-   "summary": "「令和8年度牧之原市一般会計補正予算（第4号）」は、令和8年9月定例会の公式資料に議案第67号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度牧之原市一般会計補正予算（第4号）」は、令和8年9月定例会の公式資料に議案第67号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
-  },
-  {
-   "bill_id": "makinohara-r8-september-39",
-   "level": "normal",
-   "summary": "「令和8年度牧之原市後期高齢者医療特別会計補正予算（第1号）」は、令和8年9月定例会の公式資料に議案第68号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度牧之原市後期高齢者医療特別会計補正予算（第1号）」は、令和8年9月定例会の公式資料に議案第68号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
-  },
-  {
-   "bill_id": "makinohara-r8-september-40",
-   "level": "normal",
-   "summary": "「令和8年度牧之原市介護保険特別会計補正予算（第1号）」は、令和8年9月定例会の公式資料に議案第69号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度牧之原市介護保険特別会計補正予算（第1号）」は、令和8年9月定例会の公式資料に議案第69号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
-  },
-  {
-   "bill_id": "makinohara-r8-september-41",
-   "level": "normal",
-   "summary": "「牧之原市消防団第4分団1部消防ポンプ自動車の売買契約について」は、令和8年9月定例会の公式資料に議案第70号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「牧之原市消防団第4分団1部消防ポンプ自動車の売買契約について」は、令和8年9月定例会の公式資料に議案第70号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51255.pdf"
-  },
-  {
-   "bill_id": "makinohara-r8-november-01",
-   "level": "normal",
-   "summary": "「牧之原市原子力防災センター条例の一部を改正する条例」は、令和8年11月定例会の公式資料に議案第71号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「牧之原市原子力防災センター条例の一部を改正する条例」は、令和8年11月定例会の公式資料に議案第71号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51674.pdf"
-  },
-  {
-   "bill_id": "makinohara-r8-november-02",
-   "level": "normal",
-   "summary": "「牧之原市水道事業給水条例の一部を改正する条例」は、令和8年11月定例会の公式資料に議案第72号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「牧之原市水道事業給水条例の一部を改正する条例」は、令和8年11月定例会の公式資料に議案第72号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51674.pdf"
-  },
-  {
-   "bill_id": "makinohara-r8-november-03",
-   "level": "normal",
-   "summary": "「吉田町牧之原市広域施設組合の共同処理する事務の変更及び吉田町牧之原市広域施設組合規約の一部を変更する規約について」は、令和8年11月定例会の公式資料に議案第73号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「吉田町牧之原市広域施設組合の共同処理する事務の変更及び吉田町牧之原市広域施設組合規約の一部を変更する規約について」は、令和8年11月定例会の公式資料に議案第73号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51674.pdf"
-  },
-  {
-   "bill_id": "makinohara-r8-november-04",
-   "level": "normal",
-   "summary": "「静岡地方税滞納整理機構規約の一部を変更する規約について」は、令和8年11月定例会の公式資料に議案第74号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「静岡地方税滞納整理機構規約の一部を変更する規約について」は、令和8年11月定例会の公式資料に議案第74号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51674.pdf"
-  },
-  {
-   "bill_id": "makinohara-r8-november-05",
-   "level": "normal",
-   "summary": "「令和8年度牧之原市一般会計補正予算（第5号）」は、令和8年11月定例会の公式資料に議案第75号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度牧之原市一般会計補正予算（第5号）」は、令和8年11月定例会の公式資料に議案第75号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51674.pdf"
-  },
-  {
-   "bill_id": "makinohara-r8-november-06",
-   "level": "normal",
-   "summary": "「令和8年度牧之原市国民健康保険特別会計補正予算（第1号）」は、令和8年11月定例会の公式資料に議案第76号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度牧之原市国民健康保険特別会計補正予算（第1号）」は、令和8年11月定例会の公式資料に議案第76号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51674.pdf"
-  },
-  {
-   "bill_id": "makinohara-r8-november-07",
-   "level": "normal",
-   "summary": "「令和8年度牧之原市介護保険特別会計補正予算（第2号）」は、令和8年11月定例会の公式資料に議案第77号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度牧之原市介護保険特別会計補正予算（第2号）」は、令和8年11月定例会の公式資料に議案第77号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51674.pdf"
-  },
-  {
-   "bill_id": "makinohara-r8-november-08",
-   "level": "normal",
-   "summary": "「令和8年度牧之原市土地取得特別会計補正予算（第2号）」は、令和8年11月定例会の公式資料に議案第78号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度牧之原市土地取得特別会計補正予算（第2号）」は、令和8年11月定例会の公式資料に議案第78号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51674.pdf"
-  },
-  {
-   "bill_id": "makinohara-r8-november-09",
-   "level": "normal",
-   "summary": "「吉田町牧之原市広域施設組合規約の変更に伴う財産処分について」は、令和8年11月定例会の公式資料に議案第79号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「吉田町牧之原市広域施設組合規約の変更に伴う財産処分について」は、令和8年11月定例会の公式資料に議案第79号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51674.pdf"
-  },
-  {
-   "bill_id": "makinohara-r8-november-10",
-   "level": "normal",
-   "summary": "「財産の取得について」は、令和8年11月定例会の公式資料に議案第80号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「財産の取得について」は、令和8年11月定例会の公式資料に議案第80号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51674.pdf"
-  },
-  {
-   "bill_id": "makinohara-r8-november-11",
-   "level": "normal",
-   "summary": "「指定管理者の指定について（養護老人ホーム相寿園）」は、令和8年11月定例会の公式資料に議案第81号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「指定管理者の指定について（養護老人ホーム相寿園）」は、令和8年11月定例会の公式資料に議案第81号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51674.pdf"
-  },
-  {
-   "bill_id": "makinohara-r8-november-12",
-   "level": "normal",
-   "summary": "「字の区域の変更について」は、令和8年11月定例会の公式資料に議案第82号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「字の区域の変更について」は、令和8年11月定例会の公式資料に議案第82号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51674.pdf"
-  },
-  {
-   "bill_id": "makinohara-r8-november-13",
-   "level": "normal",
-   "summary": "「牧之原市営土地改良事業（ため池群勝間田川水系牧之原地区）の施行について」は、令和8年11月定例会の公式資料に議案第83号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「牧之原市営土地改良事業（ため池群勝間田川水系牧之原地区）の施行について」は、令和8年11月定例会の公式資料に議案第83号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（牧之原市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51674.pdf"
+   "summary": "「議会運営委員会の閉会中の所掌事務調査について」は、令和8年第3回（9月）定例会の公式資料にその他として掲載されています。結果は「議決なし」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "body": "「議会運営委員会の閉会中の所掌事務調査について」は、令和8年第3回（9月）定例会の公式資料にその他として掲載されています。結果は「議決なし」でした。公式資料（東伊豆町公式ウェブサイト）に基づきます。",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf"
   }
  ],
  "general_questions": [
   {
    "session_id": "r8-june",
-   "member_name": "谷口恵世",
+   "member_name": "楠山節雄",
    "faction": null,
    "topics": [
-    "学校跡地の戦略的活用と資産経営課の役割について"
+    "町長の政治姿勢について",
+    "物価高騰対策給付金について",
+    "ゴミステーションについて"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50264.pdf",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf",
    "sort_order": 1
   },
   {
    "session_id": "r8-june",
-   "member_name": "松下定弘",
+   "member_name": "笠井政明",
    "faction": null,
    "topics": [
-    "RSウイルス感染症接種体制について"
+    "地域猫の取組について",
+    "職員採用及び行政AI導入による人材確保について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50264.pdf",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf",
    "sort_order": 2
   },
   {
    "session_id": "r8-june",
-   "member_name": "名波和昌",
+   "member_name": "山田直志",
    "faction": null,
    "topics": [
-    "DX・デジタル化推進による業務変革について"
+    "保護者負担の軽減について",
+    "東伊豆ワークセンター等の存続について",
+    "政治姿勢について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50264.pdf",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf",
    "sort_order": 3
   },
   {
    "session_id": "r8-june",
-   "member_name": "篠崎朗子",
+   "member_name": "山田豪彦",
    "faction": null,
    "topics": [
-    "空き家予防と地域連携について",
-    "持続可能な高齢者の移動支援について"
+    "ふるさと納税について",
+    "熊対策について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50264.pdf",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf",
    "sort_order": 4
   },
   {
    "session_id": "r8-june",
-   "member_name": "絹村智昭",
+   "member_name": "西塚孝男",
    "faction": null,
    "topics": [
-    "障がい児福祉計画と課題解決について"
+    "高校生を持つ家庭への補助について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50264.pdf",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/R8dainikaiteirei.pdf",
    "sort_order": 5
   },
   {
-   "session_id": "r8-june",
-   "member_name": "木村正利",
-   "faction": null,
-   "topics": [
-    "2040年を見据えた多文化共生社会の構築について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50264.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "菅沼保弘",
-   "faction": null,
-   "topics": [
-    "市全体の公園行政の方向性と地域協働の推進について国・県方針に沿った整備の検討と、油田の里公園のモデル活用"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50264.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "加藤彰",
-   "faction": null,
-   "topics": [
-    "新しい学校づくりの推進に向けて"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50264.pdf",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "荻田信行",
-   "faction": null,
-   "topics": [
-    "自治会における環境美化作業の負担軽減について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50264.pdf",
-   "sort_order": 9
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "鈴木長馬",
-   "faction": null,
-   "topics": [
-    "市内の指定避難所、避難場所について",
-    "上水道の安全な使用について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50264.pdf",
-   "sort_order": 10
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "中山尚大",
-   "faction": null,
-   "topics": [
-    "牧之原市の外国籍住民との共存について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50264.pdf",
-   "sort_order": 11
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "石山和生",
-   "faction": null,
-   "topics": [
-    "ライドシェア勉強会を踏まえた公共交通施策について",
-    "持続可能な自治会活動に向けた市の認識について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/50264.pdf",
-   "sort_order": 12
-  },
-  {
    "session_id": "r8-september",
-   "member_name": "畑政之",
+   "member_name": "楠山節雄",
    "faction": null,
    "topics": [
-    "特定利用空港に伴う牧之原市の取組及び方策について"
+    "学校統合について",
+    "河津町との水道管連結について",
+    "白田川河川敷にある立木について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51046.pdf",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
    "sort_order": 1
   },
   {
    "session_id": "r8-september",
-   "member_name": "名波和昌",
+   "member_name": "笠井政明",
    "faction": null,
    "topics": [
-    "中長期的な財政見通しを踏まえた持続可能な財政運営について"
+    "行政DXにおける業務改革とペーパーレス化について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51046.pdf",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
    "sort_order": 2
   },
   {
    "session_id": "r8-september",
-   "member_name": "篠崎朗子",
+   "member_name": "山田豪彦",
    "faction": null,
    "topics": [
-    "今進める学校再編は、将来に責任を持てるのか"
+    "役場庁舎駐車場について",
+    "港の朝市会場の整備について",
+    "公園や校庭の遊具について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51046.pdf",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
    "sort_order": 3
   },
   {
    "session_id": "r8-september",
-   "member_name": "絹村智昭",
+   "member_name": "西塚孝男",
    "faction": null,
    "topics": [
-    "竜巻災害復旧・復興支援、地域防災力について"
+    "子育て支援について",
+    "消防団について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51046.pdf",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
    "sort_order": 4
   },
   {
    "session_id": "r8-september",
-   "member_name": "松下定弘",
+   "member_name": "山田直志",
    "faction": null,
    "topics": [
-    "ドナーミルクの利用拡大と支援体制の構築について"
+    "財政運営について",
+    "地域コミュニティの充実について",
+    "森林整備計画について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51046.pdf",
+   "source_url": "https://www.town.higashiizu.lg.jp/material/files/group/13/r80909daisankaiteireikai.pdf",
    "sort_order": 5
   },
   {
-   "session_id": "r8-september",
-   "member_name": "出縄耀戸",
+   "session_id": "r8-december",
+   "member_name": "楠山節雄",
    "faction": null,
    "topics": [
-    "小中学生に向けた教育内容の充実について"
+    "プレミアム商品券について",
+    "項目は公式サイトで未公表"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51046.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "谷口恵世",
-   "faction": null,
-   "topics": [
-    "持続可能な牧之原市の茶業と農業GXの推進について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51046.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "加藤彰",
-   "faction": null,
-   "topics": [
-    "牧之原市の健康づくりと高齢者の社会参画について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51046.pdf",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "荻田信行",
-   "faction": null,
-   "topics": [
-    "伝統行事を核とした交流人口・関係人口の創出と地域の担い手について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51046.pdf",
-   "sort_order": 9
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "木村正利",
-   "faction": null,
-   "topics": [
-    "学校跡地利活用における旧片浜小学校の事業検証と今後の方針について",
-    "地域おこし協力隊がより活躍できる環境づくりについて"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51046.pdf",
-   "sort_order": 10
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "中山尚大",
-   "faction": null,
-   "topics": [
-    "現在の二庁舎体制の検証と、将来の庁舎機能のあり方について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51046.pdf",
-   "sort_order": 11
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "石山和生",
-   "faction": null,
-   "topics": [
-    "相良中学校のサポート詐欺被害を踏まえた公金等の安全管理について",
-    "開庁時間短縮に伴うコンビニ交付の対象拡大について",
-    "起郷家教育に英語を掛け合わせた「牧之原グローカル教育」の推進について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51046.pdf",
-   "sort_order": 12
-  },
-  {
-   "session_id": "r8-november",
-   "member_name": "畑政之",
-   "faction": null,
-   "topics": [
-    "牧之原市としての防災・減災についての取組及び提案について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51715.pdf",
+   "source_url": "https://www.town.higashiizu.lg.jp/soshiki/gikai_jimukyoku/1/4/594.html",
    "sort_order": 1
   },
   {
-   "session_id": "r8-november",
-   "member_name": "谷口恵世",
+   "session_id": "r8-december",
+   "member_name": "西塚孝男",
    "faction": null,
    "topics": [
-    "富士山静岡空港を生かしたまちづくりについて"
+    "項目は公式サイトで未公表"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51715.pdf",
+   "source_url": "https://www.town.higashiizu.lg.jp/soshiki/gikai_jimukyoku/1/4/594.html",
    "sort_order": 2
   },
   {
-   "session_id": "r8-november",
-   "member_name": "篠崎朗子",
+   "session_id": "r8-december",
+   "member_name": "笠井政明",
    "faction": null,
    "topics": [
-    "こども性暴力防止法の施行に向けた子どもの安全確保と相談・支援体制の整備について"
+    "項目は公式サイトで未公表"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51715.pdf",
+   "source_url": "https://www.town.higashiizu.lg.jp/soshiki/gikai_jimukyoku/1/4/594.html",
    "sort_order": 3
   },
   {
-   "session_id": "r8-november",
-   "member_name": "絹村智昭",
+   "session_id": "r8-december",
+   "member_name": "山田直志",
    "faction": null,
    "topics": [
-    "自治振興事務費等交付金について"
+    "項目は公式サイトで未公表"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51715.pdf",
+   "source_url": "https://www.town.higashiizu.lg.jp/soshiki/gikai_jimukyoku/1/4/594.html",
    "sort_order": 4
-  },
-  {
-   "session_id": "r8-november",
-   "member_name": "松下定弘",
-   "faction": null,
-   "topics": [
-    "医療ケア児等及び重症心身障害者並びにそれらの家族に対する支援に関する法律を踏まえた地域支援体制の拡充について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51715.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-november",
-   "member_name": "加藤彰",
-   "faction": null,
-   "topics": [
-    "災害時における子どもの居場所・遊び場の確保について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51715.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-november",
-   "member_name": "名波和昌",
-   "faction": null,
-   "topics": [
-    "沿岸部の魅力向上と持続可能な活性化について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51715.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-november",
-   "member_name": "鈴木長馬",
-   "faction": null,
-   "topics": [
-    "イノシシ被害に対する対策は"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51715.pdf",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-november",
-   "member_name": "中山尚大",
-   "faction": null,
-   "topics": [
-    "防災情報の実効性と地域防災体制の継続について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51715.pdf",
-   "sort_order": 9
-  },
-  {
-   "session_id": "r8-november",
-   "member_name": "木村正利",
-   "faction": null,
-   "topics": [
-    "子どもの貧困対策計画の進捗と支援の実効性",
-    "夜間ライドシェア実証実験と地域交通計画との方向性"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51715.pdf",
-   "sort_order": 10
-  },
-  {
-   "session_id": "r8-november",
-   "member_name": "菅沼保弘",
-   "faction": null,
-   "topics": [
-    "産業部門における脱炭素普及方策、小中一貫校整備におけるZEB Readyの活用および新拠点整備の環境対応について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51715.pdf",
-   "sort_order": 11
-  },
-  {
-   "session_id": "r8-november",
-   "member_name": "石山和生",
-   "faction": null,
-   "topics": [
-    "障がい児・者と家族を支える切れ目のない支援体制について",
-    "中長期的な財政収支及び市債償還余力の見通しについて",
-    "市民活動団体向け助成の活用状況について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51715.pdf",
-   "sort_order": 12
-  },
-  {
-   "session_id": "r8-november",
-   "member_name": "荻田信行",
-   "faction": null,
-   "topics": [
-    "情報発信を通じた牧之原市の魅力向上と関係人口の創出について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51715.pdf",
-   "sort_order": 13
   }
  ],
  "councilors": [
   {
    "seat_number": 1,
-   "name": "中山尚大",
+   "name": "山田豪彦",
    "role": null,
    "faction": null,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51847.pdf"
-  },
-  {
-   "seat_number": 2,
-   "name": "篠崎朗子",
-   "role": null,
-   "faction": "共創会",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51847.pdf"
+   "source_url": "https://www.town.higashiizu.lg.jp/gikai/giin/1127.html"
   },
   {
    "seat_number": 3,
-   "name": "荻田信行",
+   "name": "楠山節雄",
    "role": null,
    "faction": null,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51847.pdf"
-  },
-  {
-   "seat_number": 4,
-   "name": "畑政之",
-   "role": null,
-   "faction": "共創会",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51847.pdf"
+   "source_url": "https://www.town.higashiizu.lg.jp/gikai/giin/1127.html"
   },
   {
    "seat_number": 5,
-   "name": "出縄耀戸",
+   "name": "笠井政明",
    "role": null,
    "faction": null,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51847.pdf"
+   "source_url": "https://www.town.higashiizu.lg.jp/gikai/giin/1127.html"
   },
   {
    "seat_number": 6,
-   "name": "菅沼保弘",
-   "role": null,
-   "faction": "共創会",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51847.pdf"
+   "name": "稲葉義仁",
+   "role": "副議長",
+   "faction": null,
+   "source_url": "https://www.town.higashiizu.lg.jp/gikai/giin/1127.html"
   },
   {
    "seat_number": 7,
-   "name": "鈴木長馬",
-   "role": null,
-   "faction": "共創会",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51847.pdf"
+   "name": "栗原京子",
+   "role": "議長",
+   "faction": null,
+   "source_url": "https://www.town.higashiizu.lg.jp/gikai/giin/1127.html"
   },
   {
    "seat_number": 8,
-   "name": "石山和生",
+   "name": "西塚孝男",
    "role": null,
    "faction": null,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51847.pdf"
-  },
-  {
-   "seat_number": 9,
-   "name": "絹村智昭",
-   "role": null,
-   "faction": "共創会",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51847.pdf"
-  },
-  {
-   "seat_number": 10,
-   "name": "名波和昌",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51847.pdf"
+   "source_url": "https://www.town.higashiizu.lg.jp/gikai/giin/1127.html"
   },
   {
    "seat_number": 11,
-   "name": "加藤彰",
+   "name": "村木脩",
    "role": null,
    "faction": null,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51847.pdf"
+   "source_url": "https://www.town.higashiizu.lg.jp/gikai/giin/1127.html"
   },
   {
    "seat_number": 12,
-   "name": "木村正利",
+   "name": "内山愼一",
    "role": null,
    "faction": null,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51847.pdf"
+   "source_url": "https://www.town.higashiizu.lg.jp/gikai/giin/1127.html"
   },
   {
    "seat_number": 13,
-   "name": "松下定弘",
+   "name": "定居利子",
    "role": null,
    "faction": null,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51847.pdf"
+   "source_url": "https://www.town.higashiizu.lg.jp/gikai/giin/1127.html"
   },
   {
    "seat_number": 14,
-   "name": "濵﨑一輝",
+   "name": "山田直志",
    "role": null,
-   "faction": "共創会",
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51847.pdf"
-  },
-  {
-   "seat_number": 15,
-   "name": "谷口恵世",
-   "role": "副議長",
    "faction": null,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51847.pdf"
-  },
-  {
-   "seat_number": 16,
-   "name": "原口康之",
-   "role": "議長",
-   "faction": null,
-   "source_url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51847.pdf"
+   "source_url": "https://www.town.higashiizu.lg.jp/gikai/giin/1127.html"
   }
  ]
 }
