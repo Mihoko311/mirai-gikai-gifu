@@ -1,1342 +1,1203 @@
 {
-  "sessions": [
-    {
-      "id": "r8-june",
-      "name": "令和8年6月定例会",
-      "kind": "定例会",
-      "starts_on": "2026-06-12",
-      "ends_on": "2026-07-02",
-      "status": "held",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
-      "sort_order": 1,
-      "summary": "6月12日から7月2日まで。報告6件と議案11件の計17件を収録。一般質問8人の答弁要旨は議会だより89号に掲載済みですが目視転記待ちです。"
-    },
-    {
-      "id": "r8-july-extra",
-      "name": "令和8年7月臨時会",
-      "kind": "臨時会",
-      "starts_on": null,
-      "ends_on": null,
-      "status": "held",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
-      "sort_order": 2,
-      "summary": "補正予算2件が可決されました。開催日は公式資料で未確認です。"
-    },
-    {
-      "id": "r8-september",
-      "name": "令和8年9月定例会",
-      "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
-      "status": "held",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
-      "sort_order": 3,
-      "summary": "議案23件、諮問1件、発議2件、請願1件の計27件を収録。請願第1号は不採択でした。一般質問8人の答弁要旨は議会だより90号に掲載済みですが目視転記待ちです。会期日程は公式資料で未確認です。"
-    },
-    {
-      "id": "r8-december",
-      "name": "令和8年12月定例会",
-      "kind": "定例会",
-      "starts_on": "2026-11-30",
-      "ends_on": "2026-12-22",
-      "status": "held",
-      "source_url": "https://www.city.izu.shizuoka.jp/shiseijoho/4/index.html",
-      "sort_order": 4,
-      "summary": "11月30日から12月22日まで。2026年12月24日確認時点で、議案一覧・審議結果は公式サイトに未掲載です（議決結果一覧の最新は令和7年分、会議録の最新は9月定例会、議会だより最新90号は9月分）。議案質疑通告書で確認できた議案第79号のみ収録済みで、一般質問10人は通告段階です。公式掲載後に追加します。"
-    },
-    {
-      "id": "r9-march",
-      "name": "令和9年3月定例会",
-      "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
-      "status": "scheduled",
-      "source_url": "https://www.city.izu.shizuoka.jp/shiseijoho/4/index.html",
-      "sort_order": 5,
-      "summary": "開催予定です。日程・議案・質問者は公式サイトで未公表です。"
-    }
-  ],
-  "bills": [
-    {
-      "id": "izu-r8-june-01",
-      "session_id": "r8-june",
-      "number_label": "報告第5号",
-      "kind": "報告",
-      "title": "専決処分の報告について（物損事故に伴う和解及び損害賠償の額の決定）",
-      "result": "報告",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "izu-r8-june-02",
-      "session_id": "r8-june",
-      "number_label": "報告第6号",
-      "kind": "報告",
-      "title": "専決処分の報告について（市有財産の管理事故に伴う和解及び損害賠償の額の決定）",
-      "result": "報告",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "izu-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "報告第7号",
-      "kind": "報告",
-      "title": "専決処分の報告について（物損事故に伴う和解及び損害賠償の額の決定）",
-      "result": "報告",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "izu-r8-june-04",
-      "session_id": "r8-june",
-      "number_label": "報告第8号",
-      "kind": "報告",
-      "title": "令和7年度伊豆市一般会計予算の繰越明許費の報告について",
-      "result": "報告",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "izu-r8-june-05",
-      "session_id": "r8-june",
-      "number_label": "報告第9号",
-      "kind": "報告",
-      "title": "令和7年度伊豆市水道事業会計予算の繰越しの報告について",
-      "result": "報告",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "izu-r8-june-06",
-      "session_id": "r8-june",
-      "number_label": "報告第10号",
-      "kind": "報告",
-      "title": "令和7年度伊豆市下水道事業会計予算の繰越しの報告について",
-      "result": "報告",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "izu-r8-june-07",
-      "session_id": "r8-june",
-      "number_label": "議案第42号",
-      "kind": "議案",
-      "title": "専決処分の報告及びその承認について（伊豆市税条例の一部改正）",
-      "result": "承認",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "izu-r8-june-08",
-      "session_id": "r8-june",
-      "number_label": "議案第43号",
-      "kind": "議案",
-      "title": "専決処分の報告及びその承認について（伊豆市国民健康保険税条例等の一部改正）",
-      "result": "承認",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "izu-r8-june-09",
-      "session_id": "r8-june",
-      "number_label": "議案第44号",
-      "kind": "議案",
-      "title": "令和8年度伊豆市一般会計補正予算（第1回）",
-      "result": "可決（賛成12・反対1）",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "izu-r8-june-10",
-      "session_id": "r8-june",
-      "number_label": "議案第45号",
-      "kind": "議案",
-      "title": "令和8年度伊豆市一般会計補正予算（第2回）",
-      "result": "可決（賛成12・反対1）",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "izu-r8-june-11",
-      "session_id": "r8-june",
-      "number_label": "議案第46号",
-      "kind": "議案",
-      "title": "令和8年度伊豆市国民健康保険特別会計補正予算（第1回）",
-      "result": "可決",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "izu-r8-june-12",
-      "session_id": "r8-june",
-      "number_label": "議案第47号",
-      "kind": "議案",
-      "title": "伊豆市印鑑条例及び伊豆市手数料徴収条例の一部改正について",
-      "result": "可決（賛成12・反対1）",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "izu-r8-june-13",
-      "session_id": "r8-june",
-      "number_label": "議案第48号",
-      "kind": "議案",
-      "title": "伊豆市行政手続条例の一部改正について",
-      "result": "可決",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "izu-r8-june-14",
-      "session_id": "r8-june",
-      "number_label": "議案第49号",
-      "kind": "議案",
-      "title": "伊豆市下水道条例等の一部改正について",
-      "result": "可決（賛成11・反対2）",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "izu-r8-june-15",
-      "session_id": "r8-june",
-      "number_label": "議案第50号",
-      "kind": "議案",
-      "title": "伊豆市消防団員等公務災害補償条例の一部改正について",
-      "result": "可決",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "izu-r8-june-16",
-      "session_id": "r8-june",
-      "number_label": "議案第51号",
-      "kind": "議案",
-      "title": "伊豆市避難行動要支援者名簿情報等の提供に関する条例の制定について",
-      "result": "可決",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "izu-r8-june-17",
-      "session_id": "r8-june",
-      "number_label": "議案第52号",
-      "kind": "議案",
-      "title": "伊豆市介護保険条例の一部改正について",
-      "result": "可決",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "izu-r8-july-extra-01",
-      "session_id": "r8-july-extra",
-      "number_label": "議案第53号",
-      "kind": "議案",
-      "title": "令和8年度伊豆市一般会計補正予算（第3回）",
-      "result": "可決",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "izu-r8-july-extra-02",
-      "session_id": "r8-july-extra",
-      "number_label": "議案第54号",
-      "kind": "議案",
-      "title": "令和8年度伊豆市国民健康保険特別会計補正予算（第2回）",
-      "result": "可決",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "izu-r8-september-01",
-      "session_id": "r8-september",
-      "number_label": "議案第55号",
-      "kind": "議案",
-      "title": "令和7年度伊豆市一般会計歳入歳出決算の認定について",
-      "result": "認定（賛成11・反対2）",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "izu-r8-september-02",
-      "session_id": "r8-september",
-      "number_label": "議案第56号",
-      "kind": "議案",
-      "title": "令和7年度伊豆市公共用地取得事業特別会計歳入歳出決算の認定について",
-      "result": "認定（賛成11・反対2）",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "izu-r8-september-03",
-      "session_id": "r8-september",
-      "number_label": "議案第57号",
-      "kind": "議案",
-      "title": "令和7年度伊豆市国民健康保険特別会計歳入歳出決算の認定について",
-      "result": "認定（賛成12・反対1）",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "izu-r8-september-04",
-      "session_id": "r8-september",
-      "number_label": "議案第58号",
-      "kind": "議案",
-      "title": "令和7年度伊豆市後期高齢者医療特別会計歳入歳出決算の認定について",
-      "result": "認定（賛成12・反対1）",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "izu-r8-september-05",
-      "session_id": "r8-september",
-      "number_label": "議案第59号",
-      "kind": "議案",
-      "title": "令和7年度伊豆市介護保険特別会計歳入歳出決算の認定について",
-      "result": "認定（賛成12・反対1）",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "izu-r8-september-06",
-      "session_id": "r8-september",
-      "number_label": "議案第60号",
-      "kind": "議案",
-      "title": "令和7年度伊豆市水道事業会計決算の認定について",
-      "result": "認定（賛成12・反対1）",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "izu-r8-september-07",
-      "session_id": "r8-september",
-      "number_label": "議案第61号",
-      "kind": "議案",
-      "title": "令和7年度伊豆市下水道事業会計決算の認定について",
-      "result": "認定（賛成12・反対1）",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "izu-r8-september-08",
-      "session_id": "r8-september",
-      "number_label": "議案第62号",
-      "kind": "議案",
-      "title": "令和7年度伊豆市持越財産区特別会計歳入歳出決算の認定について",
-      "result": "認定（賛成12・反対1）",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "izu-r8-september-09",
-      "session_id": "r8-september",
-      "number_label": "議案第63号",
-      "kind": "議案",
-      "title": "令和7年度伊豆市山田財産区特別会計歳入歳出決算の認定について",
-      "result": "認定（賛成12・反対1）",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "izu-r8-september-10",
-      "session_id": "r8-september",
-      "number_label": "議案第64号",
-      "kind": "議案",
-      "title": "令和7年度伊豆市門野原財産区特別会計歳入歳出決算の認定について",
-      "result": "認定（賛成12・反対1）",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "izu-r8-september-11",
-      "session_id": "r8-september",
-      "number_label": "議案第65号",
-      "kind": "議案",
-      "title": "令和7年度伊豆市吉奈財産区特別会計歳入歳出決算の認定について",
-      "result": "認定（賛成12・反対1）",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "izu-r8-september-12",
-      "session_id": "r8-september",
-      "number_label": "議案第66号",
-      "kind": "議案",
-      "title": "令和7年度伊豆市月ヶ瀬財産区特別会計歳入歳出決算の認定について",
-      "result": "認定（賛成12・反対1）",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "izu-r8-september-13",
-      "session_id": "r8-september",
-      "number_label": "議案第67号",
-      "kind": "議案",
-      "title": "令和7年度伊豆市田沢財産区特別会計歳入歳出決算の認定について",
-      "result": "認定（賛成12・反対1）",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "izu-r8-september-14",
-      "session_id": "r8-september",
-      "number_label": "議案第68号",
-      "kind": "議案",
-      "title": "令和7年度伊豆市矢熊財産区特別会計歳入歳出決算の認定について",
-      "result": "認定（賛成12・反対1）",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "izu-r8-september-15",
-      "session_id": "r8-september",
-      "number_label": "議案第69号",
-      "kind": "議案",
-      "title": "令和8年度伊豆市一般会計補正予算（第4回）",
-      "result": "可決（賛成12・反対1）",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "izu-r8-september-16",
-      "session_id": "r8-september",
-      "number_label": "議案第70号",
-      "kind": "議案",
-      "title": "令和8年度伊豆市国民健康保険特別会計補正予算（第3回）",
-      "result": "可決",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "izu-r8-september-17",
-      "session_id": "r8-september",
-      "number_label": "議案第71号",
-      "kind": "議案",
-      "title": "令和8年度伊豆市介護保険特別会計補正予算（第1回）",
-      "result": "可決",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "izu-r8-september-18",
-      "session_id": "r8-september",
-      "number_label": "議案第72号",
-      "kind": "議案",
-      "title": "令和8年度伊豆市水道事業会計補正予算（第1回）",
-      "result": "可決（賛成12・反対1）",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "izu-r8-september-19",
-      "session_id": "r8-september",
-      "number_label": "議案第73号",
-      "kind": "議案",
-      "title": "令和8年度伊豆市下水道事業会計補正予算（第1回）",
-      "result": "可決（賛成12・反対1）",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "izu-r8-september-20",
-      "session_id": "r8-september",
-      "number_label": "議案第74号",
-      "kind": "議案",
-      "title": "公共施設使用料等の見直しに伴う関係条例の整備に関する条例の制定について",
-      "result": "可決（賛成11・反対2）",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "izu-r8-september-21",
-      "session_id": "r8-september",
-      "number_label": "議案第75号",
-      "kind": "議案",
-      "title": "伊豆市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例等の一部改正について",
-      "result": "可決（賛成12・反対1）",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "izu-r8-september-22",
-      "session_id": "r8-september",
-      "number_label": "議案第76号",
-      "kind": "議案",
-      "title": "伊豆市水道事業会計建設改良積立金の目的外使用について",
-      "result": "可決（賛成12・反対1）",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
-      "source_is_pdf": true,
-      "sort_order": 22
-    },
-    {
-      "id": "izu-r8-september-23",
-      "session_id": "r8-september",
-      "number_label": "議案第77号",
-      "kind": "議案",
-      "title": "令和8年度伊豆市一般会計補正予算（第5回）",
-      "result": "可決",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
-      "source_is_pdf": true,
-      "sort_order": 23
-    },
-    {
-      "id": "izu-r8-september-24",
-      "session_id": "r8-september",
-      "number_label": "諮問第1号",
-      "kind": "諮問",
-      "title": "人権擁護委員候補者の推薦について",
-      "result": "適任",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
-      "source_is_pdf": true,
-      "sort_order": 24
-    },
-    {
-      "id": "izu-r8-september-25",
-      "session_id": "r8-september",
-      "number_label": "発議第1号",
-      "kind": "発議",
-      "title": "静岡県議会議員選挙における伊豆市代表性の確保を求める決議",
-      "result": "可決（賛成12・反対1）",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
-      "source_is_pdf": true,
-      "sort_order": 25
-    },
-    {
-      "id": "izu-r8-september-26",
-      "session_id": "r8-september",
-      "number_label": "発議第2号",
-      "kind": "発議",
-      "title": "「議案第74号 公共施設使用料等の見直しに伴う関係条例の整備に関する条例の制定について」に対する附帯決議",
-      "result": "可決（賛成11・反対2）",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
-      "source_is_pdf": true,
-      "sort_order": 26
-    },
-    {
-      "id": "izu-r8-september-27",
-      "session_id": "r8-september",
-      "number_label": "請願第1号",
-      "kind": "請願",
-      "title": "伊豆市41公共施設料金値上げに関しての請願",
-      "result": "不採択",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
-      "source_is_pdf": true,
-      "sort_order": 27
-    },
-    {
-      "id": "izu-r8-december-01",
-      "session_id": "r8-december",
-      "number_label": "議案第79号",
-      "kind": "議案",
-      "title": "令和8年度伊豆市一般会計補正予算（第7回）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R812giannsitugituukokusho.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    }
-  ],
-  "bill_contents": [
-    {
-      "bill_id": "izu-r8-june-01",
-      "level": "normal",
-      "summary": "「専決処分の報告について（物損事故に伴う和解及び損害賠償の額の決定）」は、令和8年6月定例会の公式資料に報告第5号として掲載されています。結果は「報告」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「専決処分の報告について（物損事故に伴う和解及び損害賠償の額の決定）」は、令和8年6月定例会の公式資料に報告第5号として掲載されています。結果は「報告」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
-    },
-    {
-      "bill_id": "izu-r8-june-02",
-      "level": "normal",
-      "summary": "「専決処分の報告について（市有財産の管理事故に伴う和解及び損害賠償の額の決定）」は、令和8年6月定例会の公式資料に報告第6号として掲載されています。結果は「報告」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「専決処分の報告について（市有財産の管理事故に伴う和解及び損害賠償の額の決定）」は、令和8年6月定例会の公式資料に報告第6号として掲載されています。結果は「報告」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
-    },
-    {
-      "bill_id": "izu-r8-june-03",
-      "level": "normal",
-      "summary": "「専決処分の報告について（物損事故に伴う和解及び損害賠償の額の決定）」は、令和8年6月定例会の公式資料に報告第7号として掲載されています。結果は「報告」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「専決処分の報告について（物損事故に伴う和解及び損害賠償の額の決定）」は、令和8年6月定例会の公式資料に報告第7号として掲載されています。結果は「報告」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
-    },
-    {
-      "bill_id": "izu-r8-june-04",
-      "level": "normal",
-      "summary": "「令和7年度伊豆市一般会計予算の繰越明許費の報告について」は、令和8年6月定例会の公式資料に報告第8号として掲載されています。結果は「報告」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「令和7年度伊豆市一般会計予算の繰越明許費の報告について」は、令和8年6月定例会の公式資料に報告第8号として掲載されています。結果は「報告」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
-    },
-    {
-      "bill_id": "izu-r8-june-05",
-      "level": "normal",
-      "summary": "「令和7年度伊豆市水道事業会計予算の繰越しの報告について」は、令和8年6月定例会の公式資料に報告第9号として掲載されています。結果は「報告」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「令和7年度伊豆市水道事業会計予算の繰越しの報告について」は、令和8年6月定例会の公式資料に報告第9号として掲載されています。結果は「報告」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
-    },
-    {
-      "bill_id": "izu-r8-june-06",
-      "level": "normal",
-      "summary": "「令和7年度伊豆市下水道事業会計予算の繰越しの報告について」は、令和8年6月定例会の公式資料に報告第10号として掲載されています。結果は「報告」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「令和7年度伊豆市下水道事業会計予算の繰越しの報告について」は、令和8年6月定例会の公式資料に報告第10号として掲載されています。結果は「報告」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
-    },
-    {
-      "bill_id": "izu-r8-june-07",
-      "level": "normal",
-      "summary": "「専決処分の報告及びその承認について（伊豆市税条例の一部改正）」は、令和8年6月定例会の公式資料に議案第42号として掲載されています。結果は「承認」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「専決処分の報告及びその承認について（伊豆市税条例の一部改正）」は、令和8年6月定例会の公式資料に議案第42号として掲載されています。結果は「承認」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
-    },
-    {
-      "bill_id": "izu-r8-june-08",
-      "level": "normal",
-      "summary": "「専決処分の報告及びその承認について（伊豆市国民健康保険税条例等の一部改正）」は、令和8年6月定例会の公式資料に議案第43号として掲載されています。結果は「承認」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「専決処分の報告及びその承認について（伊豆市国民健康保険税条例等の一部改正）」は、令和8年6月定例会の公式資料に議案第43号として掲載されています。結果は「承認」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
-    },
-    {
-      "bill_id": "izu-r8-june-09",
-      "level": "normal",
-      "summary": "「令和8年度伊豆市一般会計補正予算（第1回）」は、令和8年6月定例会の公式資料に議案第44号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「令和8年度伊豆市一般会計補正予算（第1回）」は、令和8年6月定例会の公式資料に議案第44号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
-    },
-    {
-      "bill_id": "izu-r8-june-10",
-      "level": "normal",
-      "summary": "「令和8年度伊豆市一般会計補正予算（第2回）」は、令和8年6月定例会の公式資料に議案第45号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「令和8年度伊豆市一般会計補正予算（第2回）」は、令和8年6月定例会の公式資料に議案第45号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
-    },
-    {
-      "bill_id": "izu-r8-june-11",
-      "level": "normal",
-      "summary": "「令和8年度伊豆市国民健康保険特別会計補正予算（第1回）」は、令和8年6月定例会の公式資料に議案第46号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「令和8年度伊豆市国民健康保険特別会計補正予算（第1回）」は、令和8年6月定例会の公式資料に議案第46号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
-    },
-    {
-      "bill_id": "izu-r8-june-12",
-      "level": "normal",
-      "summary": "「伊豆市印鑑条例及び伊豆市手数料徴収条例の一部改正について」は、令和8年6月定例会の公式資料に議案第47号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「伊豆市印鑑条例及び伊豆市手数料徴収条例の一部改正について」は、令和8年6月定例会の公式資料に議案第47号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
-    },
-    {
-      "bill_id": "izu-r8-june-13",
-      "level": "normal",
-      "summary": "「伊豆市行政手続条例の一部改正について」は、令和8年6月定例会の公式資料に議案第48号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「伊豆市行政手続条例の一部改正について」は、令和8年6月定例会の公式資料に議案第48号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
-    },
-    {
-      "bill_id": "izu-r8-june-14",
-      "level": "normal",
-      "summary": "「伊豆市下水道条例等の一部改正について」は、令和8年6月定例会の公式資料に議案第49号として掲載されています。結果は「可決（賛成11・反対2）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「伊豆市下水道条例等の一部改正について」は、令和8年6月定例会の公式資料に議案第49号として掲載されています。結果は「可決（賛成11・反対2）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
-    },
-    {
-      "bill_id": "izu-r8-june-15",
-      "level": "normal",
-      "summary": "「伊豆市消防団員等公務災害補償条例の一部改正について」は、令和8年6月定例会の公式資料に議案第50号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「伊豆市消防団員等公務災害補償条例の一部改正について」は、令和8年6月定例会の公式資料に議案第50号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
-    },
-    {
-      "bill_id": "izu-r8-june-16",
-      "level": "normal",
-      "summary": "「伊豆市避難行動要支援者名簿情報等の提供に関する条例の制定について」は、令和8年6月定例会の公式資料に議案第51号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「伊豆市避難行動要支援者名簿情報等の提供に関する条例の制定について」は、令和8年6月定例会の公式資料に議案第51号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
-    },
-    {
-      "bill_id": "izu-r8-june-17",
-      "level": "normal",
-      "summary": "「伊豆市介護保険条例の一部改正について」は、令和8年6月定例会の公式資料に議案第52号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「伊豆市介護保険条例の一部改正について」は、令和8年6月定例会の公式資料に議案第52号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
-    },
-    {
-      "bill_id": "izu-r8-july-extra-01",
-      "level": "normal",
-      "summary": "「令和8年度伊豆市一般会計補正予算（第3回）」は、令和8年7月臨時会の公式資料に議案第53号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「令和8年度伊豆市一般会計補正予算（第3回）」は、令和8年7月臨時会の公式資料に議案第53号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
-    },
-    {
-      "bill_id": "izu-r8-july-extra-02",
-      "level": "normal",
-      "summary": "「令和8年度伊豆市国民健康保険特別会計補正予算（第2回）」は、令和8年7月臨時会の公式資料に議案第54号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「令和8年度伊豆市国民健康保険特別会計補正予算（第2回）」は、令和8年7月臨時会の公式資料に議案第54号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
-    },
-    {
-      "bill_id": "izu-r8-september-01",
-      "level": "normal",
-      "summary": "「令和7年度伊豆市一般会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第55号として掲載されています。結果は「認定（賛成11・反対2）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「令和7年度伊豆市一般会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第55号として掲載されています。結果は「認定（賛成11・反対2）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
-    },
-    {
-      "bill_id": "izu-r8-september-02",
-      "level": "normal",
-      "summary": "「令和7年度伊豆市公共用地取得事業特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第56号として掲載されています。結果は「認定（賛成11・反対2）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「令和7年度伊豆市公共用地取得事業特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第56号として掲載されています。結果は「認定（賛成11・反対2）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
-    },
-    {
-      "bill_id": "izu-r8-september-03",
-      "level": "normal",
-      "summary": "「令和7年度伊豆市国民健康保険特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第57号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「令和7年度伊豆市国民健康保険特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第57号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
-    },
-    {
-      "bill_id": "izu-r8-september-04",
-      "level": "normal",
-      "summary": "「令和7年度伊豆市後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第58号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「令和7年度伊豆市後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第58号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
-    },
-    {
-      "bill_id": "izu-r8-september-05",
-      "level": "normal",
-      "summary": "「令和7年度伊豆市介護保険特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第59号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「令和7年度伊豆市介護保険特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第59号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
-    },
-    {
-      "bill_id": "izu-r8-september-06",
-      "level": "normal",
-      "summary": "「令和7年度伊豆市水道事業会計決算の認定について」は、令和8年9月定例会の公式資料に議案第60号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「令和7年度伊豆市水道事業会計決算の認定について」は、令和8年9月定例会の公式資料に議案第60号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
-    },
-    {
-      "bill_id": "izu-r8-september-07",
-      "level": "normal",
-      "summary": "「令和7年度伊豆市下水道事業会計決算の認定について」は、令和8年9月定例会の公式資料に議案第61号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「令和7年度伊豆市下水道事業会計決算の認定について」は、令和8年9月定例会の公式資料に議案第61号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
-    },
-    {
-      "bill_id": "izu-r8-september-08",
-      "level": "normal",
-      "summary": "「令和7年度伊豆市持越財産区特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第62号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「令和7年度伊豆市持越財産区特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第62号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
-    },
-    {
-      "bill_id": "izu-r8-september-09",
-      "level": "normal",
-      "summary": "「令和7年度伊豆市山田財産区特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第63号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「令和7年度伊豆市山田財産区特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第63号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
-    },
-    {
-      "bill_id": "izu-r8-september-10",
-      "level": "normal",
-      "summary": "「令和7年度伊豆市門野原財産区特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第64号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「令和7年度伊豆市門野原財産区特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第64号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
-    },
-    {
-      "bill_id": "izu-r8-september-11",
-      "level": "normal",
-      "summary": "「令和7年度伊豆市吉奈財産区特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第65号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「令和7年度伊豆市吉奈財産区特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第65号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
-    },
-    {
-      "bill_id": "izu-r8-september-12",
-      "level": "normal",
-      "summary": "「令和7年度伊豆市月ヶ瀬財産区特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第66号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「令和7年度伊豆市月ヶ瀬財産区特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第66号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
-    },
-    {
-      "bill_id": "izu-r8-september-13",
-      "level": "normal",
-      "summary": "「令和7年度伊豆市田沢財産区特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第67号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「令和7年度伊豆市田沢財産区特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第67号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
-    },
-    {
-      "bill_id": "izu-r8-september-14",
-      "level": "normal",
-      "summary": "「令和7年度伊豆市矢熊財産区特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第68号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「令和7年度伊豆市矢熊財産区特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第68号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
-    },
-    {
-      "bill_id": "izu-r8-september-15",
-      "level": "normal",
-      "summary": "「令和8年度伊豆市一般会計補正予算（第4回）」は、令和8年9月定例会の公式資料に議案第69号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「令和8年度伊豆市一般会計補正予算（第4回）」は、令和8年9月定例会の公式資料に議案第69号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
-    },
-    {
-      "bill_id": "izu-r8-september-16",
-      "level": "normal",
-      "summary": "「令和8年度伊豆市国民健康保険特別会計補正予算（第3回）」は、令和8年9月定例会の公式資料に議案第70号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「令和8年度伊豆市国民健康保険特別会計補正予算（第3回）」は、令和8年9月定例会の公式資料に議案第70号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
-    },
-    {
-      "bill_id": "izu-r8-september-17",
-      "level": "normal",
-      "summary": "「令和8年度伊豆市介護保険特別会計補正予算（第1回）」は、令和8年9月定例会の公式資料に議案第71号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「令和8年度伊豆市介護保険特別会計補正予算（第1回）」は、令和8年9月定例会の公式資料に議案第71号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
-    },
-    {
-      "bill_id": "izu-r8-september-18",
-      "level": "normal",
-      "summary": "「令和8年度伊豆市水道事業会計補正予算（第1回）」は、令和8年9月定例会の公式資料に議案第72号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「令和8年度伊豆市水道事業会計補正予算（第1回）」は、令和8年9月定例会の公式資料に議案第72号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
-    },
-    {
-      "bill_id": "izu-r8-september-19",
-      "level": "normal",
-      "summary": "「令和8年度伊豆市下水道事業会計補正予算（第1回）」は、令和8年9月定例会の公式資料に議案第73号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「令和8年度伊豆市下水道事業会計補正予算（第1回）」は、令和8年9月定例会の公式資料に議案第73号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
-    },
-    {
-      "bill_id": "izu-r8-september-20",
-      "level": "normal",
-      "summary": "「公共施設使用料等の見直しに伴う関係条例の整備に関する条例の制定について」は、令和8年9月定例会の公式資料に議案第74号として掲載されています。結果は「可決（賛成11・反対2）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「公共施設使用料等の見直しに伴う関係条例の整備に関する条例の制定について」は、令和8年9月定例会の公式資料に議案第74号として掲載されています。結果は「可決（賛成11・反対2）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
-    },
-    {
-      "bill_id": "izu-r8-september-21",
-      "level": "normal",
-      "summary": "「伊豆市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例等の一部改正について」は、令和8年9月定例会の公式資料に議案第75号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「伊豆市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例等の一部改正について」は、令和8年9月定例会の公式資料に議案第75号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
-    },
-    {
-      "bill_id": "izu-r8-september-22",
-      "level": "normal",
-      "summary": "「伊豆市水道事業会計建設改良積立金の目的外使用について」は、令和8年9月定例会の公式資料に議案第76号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「伊豆市水道事業会計建設改良積立金の目的外使用について」は、令和8年9月定例会の公式資料に議案第76号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
-    },
-    {
-      "bill_id": "izu-r8-september-23",
-      "level": "normal",
-      "summary": "「令和8年度伊豆市一般会計補正予算（第5回）」は、令和8年9月定例会の公式資料に議案第77号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「令和8年度伊豆市一般会計補正予算（第5回）」は、令和8年9月定例会の公式資料に議案第77号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
-    },
-    {
-      "bill_id": "izu-r8-september-24",
-      "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦について」は、令和8年9月定例会の公式資料に諮問第1号として掲載されています。結果は「適任」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「人権擁護委員候補者の推薦について」は、令和8年9月定例会の公式資料に諮問第1号として掲載されています。結果は「適任」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
-    },
-    {
-      "bill_id": "izu-r8-september-25",
-      "level": "normal",
-      "summary": "「静岡県議会議員選挙における伊豆市代表性の確保を求める決議」は、令和8年9月定例会の公式資料に発議第1号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「静岡県議会議員選挙における伊豆市代表性の確保を求める決議」は、令和8年9月定例会の公式資料に発議第1号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
-    },
-    {
-      "bill_id": "izu-r8-september-26",
-      "level": "normal",
-      "summary": "「「議案第74号 公共施設使用料等の見直しに伴う関係条例の整備に関する条例の制定について」に対する附帯決議」は、令和8年9月定例会の公式資料に発議第2号として掲載されています。結果は「可決（賛成11・反対2）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「「議案第74号 公共施設使用料等の見直しに伴う関係条例の整備に関する条例の制定について」に対する附帯決議」は、令和8年9月定例会の公式資料に発議第2号として掲載されています。結果は「可決（賛成11・反対2）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
-    },
-    {
-      "bill_id": "izu-r8-september-27",
-      "level": "normal",
-      "summary": "「伊豆市41公共施設料金値上げに関しての請願」は、令和8年9月定例会の公式資料に請願第1号として掲載されています。結果は「不採択」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「伊豆市41公共施設料金値上げに関しての請願」は、令和8年9月定例会の公式資料に請願第1号として掲載されています。結果は「不採択」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
-    },
-    {
-      "bill_id": "izu-r8-december-01",
-      "level": "normal",
-      "summary": "「令和8年度伊豆市一般会計補正予算（第7回）」は、令和8年12月定例会の公式資料に議案第79号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「令和8年度伊豆市一般会計補正予算（第7回）」は、令和8年12月定例会の公式資料に議案第79号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R812giannsitugituukokusho.pdf"
-    }
-  ],
-  "general_questions": [
-    {
-      "session_id": "r8-june",
-      "member_name": "三田忠男",
-      "faction": "IZU未来",
-      "topics": [
-        "上白岩遺跡の保存と活用について",
-        "第3次伊豆市総合計画基本構想について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R86ippannsitumonntuukokusho.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "青木靖",
-      "faction": "フロンティア伊豆",
-      "topics": [
-        "道路等地域インフラの持続的な維持管理の中長期の考え方は"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R86ippannsitumonntuukokusho.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "尾垣和則",
-      "faction": "IZU未来",
-      "topics": [
-        "外国人観光客及び外国人居住者への対応について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R86ippannsitumonntuukokusho.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "間野みどり",
-      "faction": "IZU未来",
-      "topics": [
-        "財産管理(仲間山等)の今後の問題点"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R86ippannsitumonntuukokusho.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "森良雄",
-      "faction": null,
-      "topics": [
-        "修善寺駅西口の芝生広場について",
-        "狩野川の清流を守ろう",
-        "PCBについて",
-        "有機フッ素化合物PFASについて",
-        "今年もアマモの刈り取りをしますか",
-        "土肥のオレンジゾーンについて"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R86ippannsitumonntuukokusho.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "小長谷順二",
-      "faction": "フロンティア伊豆",
-      "topics": [
-        "上下水道事業の持続可能な運営と料金改定について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R86ippannsitumonntuukokusho.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "飯田大",
-      "faction": "IZU未来",
-      "topics": [
-        "市内小学校のプールの在り方と児童の健全な発育について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R86ippannsitumonntuukokusho.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "黒須淳美",
-      "faction": "フロンティア伊豆",
-      "topics": [
-        "料金改定を踏まえた下水道事業の持続性と将来展望"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R86ippannsitumonntuukokusho.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "小川多美子",
-      "faction": null,
-      "topics": [
-        "水難事故から身を守るための着衣泳法について",
-        "ひなた公園にオアシスを"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R89ippannsitumonntuukokushoitirann97hennkou.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "木村建一",
-      "faction": null,
-      "topics": [
-        "公共施設使用料等の値上げについて",
-        "災害死者ゼロを目指す取り組みについて"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R89ippannsitumonntuukokushoitirann97hennkou.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "三田忠男",
-      "faction": "IZU未来",
-      "topics": [
-        "令和7年度に残された課題と来年度の予算編成方針について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R89ippannsitumonntuukokushoitirann97hennkou.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "波多野靖明",
-      "faction": "フロンティア伊豆",
-      "topics": [
-        "農作物鳥獣被害の防止対策について",
-        "公衆トイレの維持管理について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R89ippannsitumonntuukokushoitirann97hennkou.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "小長谷順二",
-      "faction": "フロンティア伊豆",
-      "topics": [
-        "地域資源を活かした地方創生と、ふるさと納税・シティプロモーション戦略について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R89ippannsitumonntuukokushoitirann97hennkou.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "飯田大",
-      "faction": "IZU未来",
-      "topics": [
-        "健康づくり施策と支援事業「伊豆市健康マイレージ」について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R89ippannsitumonntuukokushoitirann97hennkou.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "黒須淳美",
-      "faction": "フロンティア伊豆",
-      "topics": [
-        "かかりつけ薬局を活かした健康支援の充実のために"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R89ippannsitumonntuukokushoitirann97hennkou.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "森良雄",
-      "faction": null,
-      "topics": [
-        "修善寺駅西口の芝生広場について",
-        "狩野川の清流を守ろう"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R89ippannsitumonntuukokushoitirann97hennkou.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "小川多美子",
-      "faction": null,
-      "topics": [
-        "災害時の水の確保と井戸水利用について",
-        "子どものＳＮＳ等依存について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R812ippannsitumonntuukokusho.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "森良雄",
-      "faction": null,
-      "topics": [
-        "修善寺駅西口の芝生広場",
-        "アマモを保護しよう",
-        "タクシー券を増やしませんか",
-        "ハザードマップ"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R812ippannsitumonntuukokusho.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "尾垣和則",
-      "faction": "IZU未来",
-      "topics": [
-        "補聴器購入助成金の創設について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R812ippannsitumonntuukokusho.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "鈴木優治",
-      "faction": "IZU未来",
-      "topics": [
-        "地域連携の在り方",
-        "議会に対する考え方"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R812ippannsitumonntuukokusho.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "青木靖",
-      "faction": "フロンティア伊豆",
-      "topics": [
-        "災害関連死を減らすためにできること"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R812ippannsitumonntuukokusho.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "下山祥二",
-      "faction": "IZU未来",
-      "topics": [
-        "伊豆市の諸問題の現状とその課題解決"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R812ippannsitumonntuukokusho.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "三田忠男",
-      "faction": "IZU未来",
-      "topics": [
-        "各種分野の担い手不足と後継者育成支援事業",
-        "駿河湾フェリーの存続と伊豆市への影響"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R812ippannsitumonntuukokusho.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "浅田藤二",
-      "faction": "フロンティア伊豆",
-      "topics": [
-        "予算がないとは",
-        "災害への備え",
-        "世古峡の魅力"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R812ippannsitumonntuukokusho.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "木村建一",
-      "faction": null,
-      "topics": [
-        "伊豆市人口ビジョンの総括と人口減少問題に向けて「SRHR」の提案",
-        "学校（教師）の働き方改革を踏まえた部活動の地域移行の取り組み状況"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R812ippannsitumonntuukokusho.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "黒須淳美",
-      "faction": "フロンティア伊豆",
-      "topics": [
-        "子どもの育ちと子育て家庭を支える保育環境の充実に向けて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R812ippannsitumonntuukokusho.pdf",
-      "sort_order": 10
-    }
-  ],
-  "councilors": [
-    {
-      "seat_number": 1,
-      "name": "尾垣和則",
-      "role": null,
-      "faction": "IZU未来",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R81101giinmeibo.pdf"
-    },
-    {
-      "seat_number": 2,
-      "name": "飯田大",
-      "role": null,
-      "faction": "IZU未来",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R81101giinmeibo.pdf"
-    },
-    {
-      "seat_number": 3,
-      "name": "浅田藤二",
-      "role": null,
-      "faction": "フロンティア伊豆",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R81101giinmeibo.pdf"
-    },
-    {
-      "seat_number": 4,
-      "name": "小川多美子",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R81101giinmeibo.pdf"
-    },
-    {
-      "seat_number": 5,
-      "name": "黒須淳美",
-      "role": null,
-      "faction": "フロンティア伊豆",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R81101giinmeibo.pdf"
-    },
-    {
-      "seat_number": 6,
-      "name": "鈴木優治",
-      "role": null,
-      "faction": "IZU未来",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R81101giinmeibo.pdf"
-    },
-    {
-      "seat_number": 7,
-      "name": "下山祥二",
-      "role": null,
-      "faction": "IZU未来",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R81101giinmeibo.pdf"
-    },
-    {
-      "seat_number": 8,
-      "name": "波多野靖明",
-      "role": "副議長",
-      "faction": "フロンティア伊豆",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R81101giinmeibo.pdf"
-    },
-    {
-      "seat_number": 9,
-      "name": "間野みどり",
-      "role": null,
-      "faction": "IZU未来",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R81101giinmeibo.pdf"
-    },
-    {
-      "seat_number": 10,
-      "name": "青木靖",
-      "role": null,
-      "faction": "フロンティア伊豆",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R81101giinmeibo.pdf"
-    },
-    {
-      "seat_number": 11,
-      "name": "三田忠男",
-      "role": null,
-      "faction": "IZU未来",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R81101giinmeibo.pdf"
-    },
-    {
-      "seat_number": 12,
-      "name": "小長谷順二",
-      "role": "議長",
-      "faction": "フロンティア伊豆",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R81101giinmeibo.pdf"
-    },
-    {
-      "seat_number": 13,
-      "name": "森良雄",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R81101giinmeibo.pdf"
-    },
-    {
-      "seat_number": 14,
-      "name": "木村建一",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R81101giinmeibo.pdf"
-    }
-  ]
+ "sessions": [
+  {
+   "id": "r8-april-extra",
+   "name": "令和8年第1回議会臨時会",
+   "kind": "臨時会",
+   "starts_on": null,
+   "ends_on": null,
+   "status": "held",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_04gaiyou.pdf",
+   "sort_order": 1,
+   "summary": "同意2件・承認2件の計4件を収録。いずれも全員一致で同意・承認されました。開催日は公式資料で未確認です。"
+  },
+  {
+   "id": "r8-june",
+   "name": "令和8年6月議会定例会",
+   "kind": "定例会",
+   "starts_on": "2026-06-02",
+   "ends_on": "2026-06-30",
+   "status": "held",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_06gaiyou.pdf",
+   "sort_order": 2,
+   "summary": "6月2日から29日間の会期で開催し、6月30日に閉会。議案7件・同意3件の計10件を収録し、いずれも全員一致で可決・同意されました。一般質問は9人が通告しています。答弁要旨は議会だより（第85号、令和8年8月発行）で未転記です。"
+  },
+  {
+   "id": "r8-september",
+   "name": "令和8年9月議会定例会",
+   "kind": "定例会",
+   "starts_on": "2026-08-28",
+   "ends_on": "2026-09-30",
+   "status": "held",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf",
+   "sort_order": 3,
+   "summary": "8月28日から34日間の会期で開催し、9月30日に閉会。議案11件・認定13件の計24件を収録し、いずれも全員一致で可決・認定されました。一般質問は10人が通告しています。答弁要旨は議会だより（第86号、令和8年11月発行）で未転記です。"
+  },
+  {
+   "id": "r8-december",
+   "name": "令和8年12月議会定例会",
+   "kind": "定例会",
+   "starts_on": "2026-11-27",
+   "ends_on": "2026-12-23",
+   "status": "held",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/kurashi/shisei/shigikai/ippanshitsumon/11633.html",
+   "sort_order": 4,
+   "summary": "11月27日から27日間の会期で開催し、12月23日に閉会。2026年12月24日確認時点で、議案一覧・審議結果は公式サイトで未公表です。一般質問は9人が通告しています。"
+  },
+  {
+   "id": "r9-february",
+   "name": "令和9年2月議会定例会",
+   "kind": "定例会",
+   "starts_on": null,
+   "ends_on": null,
+   "status": "scheduled",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/",
+   "sort_order": 5,
+   "summary": "開催予定です。日程・議案・質問者は公式サイトで未公表です。"
+  }
+ ],
+ "bills": [
+  {
+   "id": "omaezaki-r8-april-extra-01",
+   "session_id": "r8-april-extra",
+   "number_label": "同意第2号",
+   "kind": "同意",
+   "title": "公の施設の廃止について",
+   "result": "同意",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_04gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "omaezaki-r8-april-extra-02",
+   "session_id": "r8-april-extra",
+   "number_label": "同意第3号",
+   "kind": "同意",
+   "title": "御前崎市監査委員の選任につき議会の同意を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_04gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "omaezaki-r8-april-extra-03",
+   "session_id": "r8-april-extra",
+   "number_label": "承認第2号",
+   "kind": "承認",
+   "title": "専決処分の報告及びその承認について（御前崎市国民健康保険税条例の一部を改正する条例）",
+   "result": "承認",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_04gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "omaezaki-r8-april-extra-04",
+   "session_id": "r8-april-extra",
+   "number_label": "承認第3号",
+   "kind": "承認",
+   "title": "専決処分の報告及びその承認について（御前崎市税条例の一部を改正する条例）",
+   "result": "承認",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_04gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "omaezaki-r8-june-01",
+   "session_id": "r8-june",
+   "number_label": "議案第34号",
+   "kind": "議案",
+   "title": "御前崎市CATV施設設置及び管理条例の一部を改正する条例の制定について",
+   "result": "可決",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_06gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "omaezaki-r8-june-02",
+   "session_id": "r8-june",
+   "number_label": "議案第35号",
+   "kind": "議案",
+   "title": "御前崎市消防団員等公務災害補償条例の一部を改正する条例の制定について",
+   "result": "可決",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_06gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "omaezaki-r8-june-03",
+   "session_id": "r8-june",
+   "number_label": "議案第36号",
+   "kind": "議案",
+   "title": "工事請負契約の締結について（御前崎市電力一括受電工事）",
+   "result": "可決",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_06gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "omaezaki-r8-june-04",
+   "session_id": "r8-june",
+   "number_label": "議案第37号",
+   "kind": "議案",
+   "title": "財産の取得について（災害対応特殊救急自動車購入）",
+   "result": "可決",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_06gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "omaezaki-r8-june-05",
+   "session_id": "r8-june",
+   "number_label": "議案第38号",
+   "kind": "議案",
+   "title": "令和8年度御前崎市一般会計予算の補正（第1号）について",
+   "result": "可決",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_06gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "omaezaki-r8-june-06",
+   "session_id": "r8-june",
+   "number_label": "議案第39号",
+   "kind": "議案",
+   "title": "令和8年度御前崎市下水道事業会計予算の補正（第1号）について",
+   "result": "可決",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_06gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "omaezaki-r8-june-07",
+   "session_id": "r8-june",
+   "number_label": "同意第4号",
+   "kind": "同意",
+   "title": "御前崎市教育委員会委員の任命につき議会の同意を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_06gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "omaezaki-r8-june-08",
+   "session_id": "r8-june",
+   "number_label": "同意第5号",
+   "kind": "同意",
+   "title": "御前崎市池新田財産区管理委員の選任につき議会の同意を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_06gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "omaezaki-r8-june-09",
+   "session_id": "r8-june",
+   "number_label": "同意第6号",
+   "kind": "同意",
+   "title": "御前崎市池新田西財産区管理委員の選任につき議会の同意を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_06gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "omaezaki-r8-june-10",
+   "session_id": "r8-june",
+   "number_label": "議案第40号",
+   "kind": "議案",
+   "title": "令和8年度御前崎市一般会計予算の補正（第2号）について",
+   "result": "可決",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_06gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "omaezaki-r8-september-01",
+   "session_id": "r8-september",
+   "number_label": "議案第41号",
+   "kind": "議案",
+   "title": "御前崎市附属機関設置条例の一部を改正する条例の制定について",
+   "result": "可決",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "omaezaki-r8-september-02",
+   "session_id": "r8-september",
+   "number_label": "議案第42号",
+   "kind": "議案",
+   "title": "御前崎市子ども・子育て会議条例の一部を改正する条例の制定について",
+   "result": "可決",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "omaezaki-r8-september-03",
+   "session_id": "r8-september",
+   "number_label": "議案第43号",
+   "kind": "議案",
+   "title": "御前崎市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+   "result": "可決",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "omaezaki-r8-september-04",
+   "session_id": "r8-september",
+   "number_label": "議案第44号",
+   "kind": "議案",
+   "title": "御前崎市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について",
+   "result": "可決",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "omaezaki-r8-september-05",
+   "session_id": "r8-september",
+   "number_label": "議案第45号",
+   "kind": "議案",
+   "title": "御前崎市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+   "result": "可決",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "omaezaki-r8-september-06",
+   "session_id": "r8-september",
+   "number_label": "議案第46号",
+   "kind": "議案",
+   "title": "御前崎市職員の特殊勤務手当に関する条例の一部を改正する条例の制定について",
+   "result": "可決",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "omaezaki-r8-september-07",
+   "session_id": "r8-september",
+   "number_label": "議案第47号",
+   "kind": "議案",
+   "title": "令和8年度御前崎市一般会計予算の補正（第3号）について",
+   "result": "可決",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "omaezaki-r8-september-08",
+   "session_id": "r8-september",
+   "number_label": "議案第48号",
+   "kind": "議案",
+   "title": "令和8年度御前崎市国民健康保険特別会計予算の補正（第1号）について",
+   "result": "可決",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "omaezaki-r8-september-09",
+   "session_id": "r8-september",
+   "number_label": "議案第49号",
+   "kind": "議案",
+   "title": "令和8年度御前崎市介護保険特別会計予算の補正（第1号）について",
+   "result": "可決",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "omaezaki-r8-september-10",
+   "session_id": "r8-september",
+   "number_label": "議案第50号",
+   "kind": "議案",
+   "title": "令和8年度御前崎市病院事業会計予算の補正（第1号）について",
+   "result": "可決",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "omaezaki-r8-september-11",
+   "session_id": "r8-september",
+   "number_label": "議案第51号",
+   "kind": "議案",
+   "title": "工事請負契約の締結について（市道216号線法面改良工事）",
+   "result": "可決",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "omaezaki-r8-september-12",
+   "session_id": "r8-september",
+   "number_label": "認定第1号",
+   "kind": "認定",
+   "title": "令和7年度御前崎市一般会計歳入歳出決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "omaezaki-r8-september-13",
+   "session_id": "r8-september",
+   "number_label": "認定第2号",
+   "kind": "認定",
+   "title": "令和7年度御前崎市国民健康保険特別会計歳入歳出決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "omaezaki-r8-september-14",
+   "session_id": "r8-september",
+   "number_label": "認定第3号",
+   "kind": "認定",
+   "title": "令和7年度御前崎市後期高齢者医療特別会計歳入歳出決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "omaezaki-r8-september-15",
+   "session_id": "r8-september",
+   "number_label": "認定第4号",
+   "kind": "認定",
+   "title": "令和7年度御前崎市介護保険特別会計歳入歳出決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "omaezaki-r8-september-16",
+   "session_id": "r8-september",
+   "number_label": "認定第5号",
+   "kind": "認定",
+   "title": "令和7年度御前崎市浜岡原子力発電所対策特別会計歳入歳出決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "omaezaki-r8-september-17",
+   "session_id": "r8-september",
+   "number_label": "認定第6号",
+   "kind": "認定",
+   "title": "令和7年度御前崎市下水道事業会計決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "omaezaki-r8-september-18",
+   "session_id": "r8-september",
+   "number_label": "認定第7号",
+   "kind": "認定",
+   "title": "令和7年度御前崎市水道事業会計決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 18
+  },
+  {
+   "id": "omaezaki-r8-september-19",
+   "session_id": "r8-september",
+   "number_label": "認定第8号",
+   "kind": "認定",
+   "title": "令和7年度御前崎市病院事業会計決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 19
+  },
+  {
+   "id": "omaezaki-r8-september-20",
+   "session_id": "r8-september",
+   "number_label": "認定第9号",
+   "kind": "認定",
+   "title": "令和7年度御前崎市御前崎港管理特別会計歳入歳出決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 20
+  },
+  {
+   "id": "omaezaki-r8-september-21",
+   "session_id": "r8-september",
+   "number_label": "認定第10号",
+   "kind": "認定",
+   "title": "令和7年度御前崎市索道事業特別会計歳入歳出決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 21
+  },
+  {
+   "id": "omaezaki-r8-september-22",
+   "session_id": "r8-september",
+   "number_label": "認定第11号",
+   "kind": "認定",
+   "title": "令和7年度御前崎市温泉事業特別会計歳入歳出決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 22
+  },
+  {
+   "id": "omaezaki-r8-september-23",
+   "session_id": "r8-september",
+   "number_label": "認定第12号",
+   "kind": "認定",
+   "title": "令和7年度御前崎市白羽財産区特別会計歳入歳出決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 23
+  },
+  {
+   "id": "omaezaki-r8-september-24",
+   "session_id": "r8-september",
+   "number_label": "認定第13号",
+   "kind": "認定",
+   "title": "令和7年度御前崎市新野財産区特別会計歳入歳出決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 24
+  }
+ ],
+ "bill_contents": [
+  {
+   "bill_id": "omaezaki-r8-april-extra-01",
+   "level": "normal",
+   "summary": "「公の施設の廃止について」は、令和8年第1回議会臨時会の公式資料に同意第2号として掲載されています。結果は「同意」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「公の施設の廃止について」は、令和8年第1回議会臨時会の公式資料に同意第2号として掲載されています。結果は「同意」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_04gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-april-extra-02",
+   "level": "normal",
+   "summary": "「御前崎市監査委員の選任につき議会の同意を求めることについて」は、令和8年第1回議会臨時会の公式資料に同意第3号として掲載されています。結果は「同意」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「御前崎市監査委員の選任につき議会の同意を求めることについて」は、令和8年第1回議会臨時会の公式資料に同意第3号として掲載されています。結果は「同意」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_04gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-april-extra-03",
+   "level": "normal",
+   "summary": "「専決処分の報告及びその承認について（御前崎市国民健康保険税条例の一部を改正する条例）」は、令和8年第1回議会臨時会の公式資料に承認第2号として掲載されています。結果は「承認」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「専決処分の報告及びその承認について（御前崎市国民健康保険税条例の一部を改正する条例）」は、令和8年第1回議会臨時会の公式資料に承認第2号として掲載されています。結果は「承認」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_04gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-april-extra-04",
+   "level": "normal",
+   "summary": "「専決処分の報告及びその承認について（御前崎市税条例の一部を改正する条例）」は、令和8年第1回議会臨時会の公式資料に承認第3号として掲載されています。結果は「承認」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「専決処分の報告及びその承認について（御前崎市税条例の一部を改正する条例）」は、令和8年第1回議会臨時会の公式資料に承認第3号として掲載されています。結果は「承認」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_04gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-june-01",
+   "level": "normal",
+   "summary": "「御前崎市CATV施設設置及び管理条例の一部を改正する条例の制定について」は、令和8年6月議会定例会の公式資料に議案第34号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「御前崎市CATV施設設置及び管理条例の一部を改正する条例の制定について」は、令和8年6月議会定例会の公式資料に議案第34号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_06gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-june-02",
+   "level": "normal",
+   "summary": "「御前崎市消防団員等公務災害補償条例の一部を改正する条例の制定について」は、令和8年6月議会定例会の公式資料に議案第35号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「御前崎市消防団員等公務災害補償条例の一部を改正する条例の制定について」は、令和8年6月議会定例会の公式資料に議案第35号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_06gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-june-03",
+   "level": "normal",
+   "summary": "「工事請負契約の締結について（御前崎市電力一括受電工事）」は、令和8年6月議会定例会の公式資料に議案第36号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「工事請負契約の締結について（御前崎市電力一括受電工事）」は、令和8年6月議会定例会の公式資料に議案第36号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_06gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-june-04",
+   "level": "normal",
+   "summary": "「財産の取得について（災害対応特殊救急自動車購入）」は、令和8年6月議会定例会の公式資料に議案第37号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「財産の取得について（災害対応特殊救急自動車購入）」は、令和8年6月議会定例会の公式資料に議案第37号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_06gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-june-05",
+   "level": "normal",
+   "summary": "「令和8年度御前崎市一般会計予算の補正（第1号）について」は、令和8年6月議会定例会の公式資料に議案第38号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和8年度御前崎市一般会計予算の補正（第1号）について」は、令和8年6月議会定例会の公式資料に議案第38号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_06gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-june-06",
+   "level": "normal",
+   "summary": "「令和8年度御前崎市下水道事業会計予算の補正（第1号）について」は、令和8年6月議会定例会の公式資料に議案第39号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和8年度御前崎市下水道事業会計予算の補正（第1号）について」は、令和8年6月議会定例会の公式資料に議案第39号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_06gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-june-07",
+   "level": "normal",
+   "summary": "「御前崎市教育委員会委員の任命につき議会の同意を求めることについて」は、令和8年6月議会定例会の公式資料に同意第4号として掲載されています。結果は「同意」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「御前崎市教育委員会委員の任命につき議会の同意を求めることについて」は、令和8年6月議会定例会の公式資料に同意第4号として掲載されています。結果は「同意」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_06gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-june-08",
+   "level": "normal",
+   "summary": "「御前崎市池新田財産区管理委員の選任につき議会の同意を求めることについて」は、令和8年6月議会定例会の公式資料に同意第5号として掲載されています。結果は「同意」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「御前崎市池新田財産区管理委員の選任につき議会の同意を求めることについて」は、令和8年6月議会定例会の公式資料に同意第5号として掲載されています。結果は「同意」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_06gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-june-09",
+   "level": "normal",
+   "summary": "「御前崎市池新田西財産区管理委員の選任につき議会の同意を求めることについて」は、令和8年6月議会定例会の公式資料に同意第6号として掲載されています。結果は「同意」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「御前崎市池新田西財産区管理委員の選任につき議会の同意を求めることについて」は、令和8年6月議会定例会の公式資料に同意第6号として掲載されています。結果は「同意」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_06gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-june-10",
+   "level": "normal",
+   "summary": "「令和8年度御前崎市一般会計予算の補正（第2号）について」は、令和8年6月議会定例会の公式資料に議案第40号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和8年度御前崎市一般会計予算の補正（第2号）について」は、令和8年6月議会定例会の公式資料に議案第40号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_06gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-september-01",
+   "level": "normal",
+   "summary": "「御前崎市附属機関設置条例の一部を改正する条例の制定について」は、令和8年9月議会定例会の公式資料に議案第41号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「御前崎市附属機関設置条例の一部を改正する条例の制定について」は、令和8年9月議会定例会の公式資料に議案第41号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-september-02",
+   "level": "normal",
+   "summary": "「御前崎市子ども・子育て会議条例の一部を改正する条例の制定について」は、令和8年9月議会定例会の公式資料に議案第42号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「御前崎市子ども・子育て会議条例の一部を改正する条例の制定について」は、令和8年9月議会定例会の公式資料に議案第42号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-september-03",
+   "level": "normal",
+   "summary": "「御前崎市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」は、令和8年9月議会定例会の公式資料に議案第43号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「御前崎市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」は、令和8年9月議会定例会の公式資料に議案第43号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-september-04",
+   "level": "normal",
+   "summary": "「御前崎市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について」は、令和8年9月議会定例会の公式資料に議案第44号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「御前崎市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について」は、令和8年9月議会定例会の公式資料に議案第44号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-september-05",
+   "level": "normal",
+   "summary": "「御前崎市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」は、令和8年9月議会定例会の公式資料に議案第45号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「御前崎市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」は、令和8年9月議会定例会の公式資料に議案第45号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-september-06",
+   "level": "normal",
+   "summary": "「御前崎市職員の特殊勤務手当に関する条例の一部を改正する条例の制定について」は、令和8年9月議会定例会の公式資料に議案第46号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「御前崎市職員の特殊勤務手当に関する条例の一部を改正する条例の制定について」は、令和8年9月議会定例会の公式資料に議案第46号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-september-07",
+   "level": "normal",
+   "summary": "「令和8年度御前崎市一般会計予算の補正（第3号）について」は、令和8年9月議会定例会の公式資料に議案第47号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和8年度御前崎市一般会計予算の補正（第3号）について」は、令和8年9月議会定例会の公式資料に議案第47号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-september-08",
+   "level": "normal",
+   "summary": "「令和8年度御前崎市国民健康保険特別会計予算の補正（第1号）について」は、令和8年9月議会定例会の公式資料に議案第48号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和8年度御前崎市国民健康保険特別会計予算の補正（第1号）について」は、令和8年9月議会定例会の公式資料に議案第48号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-september-09",
+   "level": "normal",
+   "summary": "「令和8年度御前崎市介護保険特別会計予算の補正（第1号）について」は、令和8年9月議会定例会の公式資料に議案第49号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和8年度御前崎市介護保険特別会計予算の補正（第1号）について」は、令和8年9月議会定例会の公式資料に議案第49号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-september-10",
+   "level": "normal",
+   "summary": "「令和8年度御前崎市病院事業会計予算の補正（第1号）について」は、令和8年9月議会定例会の公式資料に議案第50号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和8年度御前崎市病院事業会計予算の補正（第1号）について」は、令和8年9月議会定例会の公式資料に議案第50号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-september-11",
+   "level": "normal",
+   "summary": "「工事請負契約の締結について（市道216号線法面改良工事）」は、令和8年9月議会定例会の公式資料に議案第51号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「工事請負契約の締結について（市道216号線法面改良工事）」は、令和8年9月議会定例会の公式資料に議案第51号として掲載されています。結果は「可決」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-september-12",
+   "level": "normal",
+   "summary": "「令和7年度御前崎市一般会計歳入歳出決算の認定について」は、令和8年9月議会定例会の公式資料に認定第1号として掲載されています。結果は「認定」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和7年度御前崎市一般会計歳入歳出決算の認定について」は、令和8年9月議会定例会の公式資料に認定第1号として掲載されています。結果は「認定」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-september-13",
+   "level": "normal",
+   "summary": "「令和7年度御前崎市国民健康保険特別会計歳入歳出決算の認定について」は、令和8年9月議会定例会の公式資料に認定第2号として掲載されています。結果は「認定」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和7年度御前崎市国民健康保険特別会計歳入歳出決算の認定について」は、令和8年9月議会定例会の公式資料に認定第2号として掲載されています。結果は「認定」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-september-14",
+   "level": "normal",
+   "summary": "「令和7年度御前崎市後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年9月議会定例会の公式資料に認定第3号として掲載されています。結果は「認定」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和7年度御前崎市後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年9月議会定例会の公式資料に認定第3号として掲載されています。結果は「認定」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-september-15",
+   "level": "normal",
+   "summary": "「令和7年度御前崎市介護保険特別会計歳入歳出決算の認定について」は、令和8年9月議会定例会の公式資料に認定第4号として掲載されています。結果は「認定」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和7年度御前崎市介護保険特別会計歳入歳出決算の認定について」は、令和8年9月議会定例会の公式資料に認定第4号として掲載されています。結果は「認定」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-september-16",
+   "level": "normal",
+   "summary": "「令和7年度御前崎市浜岡原子力発電所対策特別会計歳入歳出決算の認定について」は、令和8年9月議会定例会の公式資料に認定第5号として掲載されています。結果は「認定」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和7年度御前崎市浜岡原子力発電所対策特別会計歳入歳出決算の認定について」は、令和8年9月議会定例会の公式資料に認定第5号として掲載されています。結果は「認定」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-september-17",
+   "level": "normal",
+   "summary": "「令和7年度御前崎市下水道事業会計決算の認定について」は、令和8年9月議会定例会の公式資料に認定第6号として掲載されています。結果は「認定」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和7年度御前崎市下水道事業会計決算の認定について」は、令和8年9月議会定例会の公式資料に認定第6号として掲載されています。結果は「認定」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-september-18",
+   "level": "normal",
+   "summary": "「令和7年度御前崎市水道事業会計決算の認定について」は、令和8年9月議会定例会の公式資料に認定第7号として掲載されています。結果は「認定」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和7年度御前崎市水道事業会計決算の認定について」は、令和8年9月議会定例会の公式資料に認定第7号として掲載されています。結果は「認定」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-september-19",
+   "level": "normal",
+   "summary": "「令和7年度御前崎市病院事業会計決算の認定について」は、令和8年9月議会定例会の公式資料に認定第8号として掲載されています。結果は「認定」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和7年度御前崎市病院事業会計決算の認定について」は、令和8年9月議会定例会の公式資料に認定第8号として掲載されています。結果は「認定」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-september-20",
+   "level": "normal",
+   "summary": "「令和7年度御前崎市御前崎港管理特別会計歳入歳出決算の認定について」は、令和8年9月議会定例会の公式資料に認定第9号として掲載されています。結果は「認定」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和7年度御前崎市御前崎港管理特別会計歳入歳出決算の認定について」は、令和8年9月議会定例会の公式資料に認定第9号として掲載されています。結果は「認定」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-september-21",
+   "level": "normal",
+   "summary": "「令和7年度御前崎市索道事業特別会計歳入歳出決算の認定について」は、令和8年9月議会定例会の公式資料に認定第10号として掲載されています。結果は「認定」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和7年度御前崎市索道事業特別会計歳入歳出決算の認定について」は、令和8年9月議会定例会の公式資料に認定第10号として掲載されています。結果は「認定」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-september-22",
+   "level": "normal",
+   "summary": "「令和7年度御前崎市温泉事業特別会計歳入歳出決算の認定について」は、令和8年9月議会定例会の公式資料に認定第11号として掲載されています。結果は「認定」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和7年度御前崎市温泉事業特別会計歳入歳出決算の認定について」は、令和8年9月議会定例会の公式資料に認定第11号として掲載されています。結果は「認定」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-september-23",
+   "level": "normal",
+   "summary": "「令和7年度御前崎市白羽財産区特別会計歳入歳出決算の認定について」は、令和8年9月議会定例会の公式資料に認定第12号として掲載されています。結果は「認定」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和7年度御前崎市白羽財産区特別会計歳入歳出決算の認定について」は、令和8年9月議会定例会の公式資料に認定第12号として掲載されています。結果は「認定」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf"
+  },
+  {
+   "bill_id": "omaezaki-r8-september-24",
+   "level": "normal",
+   "summary": "「令和7年度御前崎市新野財産区特別会計歳入歳出決算の認定について」は、令和8年9月議会定例会の公式資料に認定第13号として掲載されています。結果は「認定」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和7年度御前崎市新野財産区特別会計歳入歳出決算の認定について」は、令和8年9月議会定例会の公式資料に認定第13号として掲載されています。結果は「認定」で、全員一致でした。公式資料（御前崎市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/r08_09gaiyou.pdf"
+  }
+ ],
+ "general_questions": [
+  {
+   "session_id": "r8-june",
+   "faction": null,
+   "topics": [
+    "御前崎市地域公共交通計画の策定について",
+    "市職員の「働き方改革」と職場環境の改善について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/kurashi/shisei/shigikai/ippanshitsumon/11342.html",
+   "sort_order": 1,
+   "member_name": "河原﨑惠士"
+  },
+  {
+   "session_id": "r8-june",
+   "faction": null,
+   "topics": [
+    "御前崎市の「持続可能な開発目標（SDGs）」の取組について",
+    "御前崎市制20周年記念事業について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/kurashi/shisei/shigikai/ippanshitsumon/11342.html",
+   "sort_order": 2,
+   "member_name": "石川貴広"
+  },
+  {
+   "session_id": "r8-june",
+   "faction": null,
+   "topics": [
+    "御前崎市の人口減少対策について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/kurashi/shisei/shigikai/ippanshitsumon/11342.html",
+   "sort_order": 3,
+   "member_name": "阿形昭"
+  },
+  {
+   "session_id": "r8-june",
+   "faction": null,
+   "topics": [
+    "御前崎市の財政状況について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/kurashi/shisei/shigikai/ippanshitsumon/11342.html",
+   "sort_order": 4,
+   "member_name": "丸尾忠義"
+  },
+  {
+   "session_id": "r8-june",
+   "faction": null,
+   "topics": [
+    "地域包括ケアシステムの現状と課題について",
+    "市民の健康増進について",
+    "災害対策について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/kurashi/shisei/shigikai/ippanshitsumon/11342.html",
+   "sort_order": 5,
+   "member_name": "高田和幸"
+  },
+  {
+   "session_id": "r8-june",
+   "faction": null,
+   "topics": [
+    "中東情勢等による物価高騰への対応について",
+    "浜岡原子力発電所のデータ不正問題等について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/kurashi/shisei/shigikai/ippanshitsumon/11342.html",
+   "sort_order": 6,
+   "member_name": "村田明"
+  },
+  {
+   "session_id": "r8-june",
+   "faction": null,
+   "topics": [
+    "御前崎港の振興について",
+    "水産振興について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/kurashi/shisei/shigikai/ippanshitsumon/11342.html",
+   "sort_order": 7,
+   "member_name": "櫻井勝"
+  },
+  {
+   "session_id": "r8-june",
+   "faction": null,
+   "topics": [
+    "介護保険事業について",
+    "障がい者施策について",
+    "子育て支援について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/kurashi/shisei/shigikai/ippanshitsumon/11342.html",
+   "sort_order": 8,
+   "member_name": "小野田直美"
+  },
+  {
+   "session_id": "r8-june",
+   "faction": null,
+   "topics": [
+    "市民の声を市政に反映させる取組について",
+    "男女共同参画の推進について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/kurashi/shisei/shigikai/ippanshitsumon/11342.html",
+   "sort_order": 9,
+   "member_name": "斎藤佳子"
+  },
+  {
+   "session_id": "r8-september",
+   "faction": null,
+   "topics": [
+    "浜岡原子力発電所の基準地震動データ不正問題について",
+    "原子力防災対策について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/kurashi/shisei/shigikai/ippanshitsumon/11508.html",
+   "sort_order": 1,
+   "member_name": "阿形昭"
+  },
+  {
+   "session_id": "r8-september",
+   "faction": null,
+   "topics": [
+    "浜岡原子力発電所のデータ不正問題等について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/kurashi/shisei/shigikai/ippanshitsumon/11508.html",
+   "sort_order": 2,
+   "member_name": "村田明"
+  },
+  {
+   "session_id": "r8-september",
+   "faction": null,
+   "topics": [
+    "御前崎総合病院の現状と課題について",
+    "市民の健康増進について",
+    "防災対策について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/kurashi/shisei/shigikai/ippanshitsumon/11508.html",
+   "sort_order": 3,
+   "member_name": "高田和幸"
+  },
+  {
+   "session_id": "r8-september",
+   "faction": null,
+   "topics": [
+    "こども施策について",
+    "市民の声を市政に反映させる取組について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/kurashi/shisei/shigikai/ippanshitsumon/11508.html",
+   "sort_order": 4,
+   "member_name": "斎藤佳子"
+  },
+  {
+   "session_id": "r8-september",
+   "faction": null,
+   "topics": [
+    "高齢者福祉について",
+    "介護保険事業について",
+    "子育て支援について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/kurashi/shisei/shigikai/ippanshitsumon/11508.html",
+   "sort_order": 5,
+   "member_name": "小野田直美"
+  },
+  {
+   "session_id": "r8-september",
+   "faction": null,
+   "topics": [
+    "御前崎市の「持続可能な開発目標（SDGs）」の取組について",
+    "市職員の「働き方改革」と職場環境の改善について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/kurashi/shisei/shigikai/ippanshitsumon/11508.html",
+   "sort_order": 6,
+   "member_name": "河原﨑惠士"
+  },
+  {
+   "session_id": "r8-september",
+   "faction": null,
+   "topics": [
+    "御前崎港の振興について",
+    "観光振興について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/kurashi/shisei/shigikai/ippanshitsumon/11508.html",
+   "sort_order": 7,
+   "member_name": "櫻井勝"
+  },
+  {
+   "session_id": "r8-september",
+   "faction": null,
+   "topics": [
+    "御前崎市の財政状況について",
+    "行政改革について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/kurashi/shisei/shigikai/ippanshitsumon/11508.html",
+   "sort_order": 8,
+   "member_name": "増田雅伸"
+  },
+  {
+   "session_id": "r8-september",
+   "faction": null,
+   "topics": [
+    "農業振興について",
+    "商工業振興について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/kurashi/shisei/shigikai/ippanshitsumon/11508.html",
+   "sort_order": 9,
+   "member_name": "鈴木新一"
+  },
+  {
+   "session_id": "r8-september",
+   "faction": null,
+   "topics": [
+    "教育行政について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/kurashi/shisei/shigikai/ippanshitsumon/11508.html",
+   "sort_order": 10,
+   "member_name": "丸尾忠義"
+  },
+  {
+   "session_id": "r8-december",
+   "faction": null,
+   "topics": [
+    "こども施策について",
+    "市民の声を市政に反映させる取組について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/kurashi/shisei/shigikai/ippanshitsumon/11633.html",
+   "sort_order": 1,
+   "member_name": "斎藤佳子"
+  },
+  {
+   "session_id": "r8-december",
+   "faction": null,
+   "topics": [
+    "御前崎市地域公共交通計画の策定について",
+    "市職員の「働き方改革」と職場環境の改善について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/kurashi/shisei/shigikai/ippanshitsumon/11633.html",
+   "sort_order": 2,
+   "member_name": "河原﨑惠士"
+  },
+  {
+   "session_id": "r8-december",
+   "faction": null,
+   "topics": [
+    "浜岡原子力発電所のデータ不正問題等について",
+    "中東情勢等による物価高騰への対応について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/kurashi/shisei/shigikai/ippanshitsumon/11633.html",
+   "sort_order": 3,
+   "member_name": "村田明"
+  },
+  {
+   "session_id": "r8-december",
+   "faction": null,
+   "topics": [
+    "御前崎市の「持続可能な開発目標（SDGs）」の取組について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/kurashi/shisei/shigikai/ippanshitsumon/11633.html",
+   "sort_order": 4,
+   "member_name": "石川貴広"
+  },
+  {
+   "session_id": "r8-december",
+   "faction": null,
+   "topics": [
+    "御前崎総合病院の現状と課題について",
+    "市民の健康増進について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/kurashi/shisei/shigikai/ippanshitsumon/11633.html",
+   "sort_order": 5,
+   "member_name": "高田和幸"
+  },
+  {
+   "session_id": "r8-december",
+   "faction": null,
+   "topics": [
+    "介護保険事業について",
+    "子育て支援について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/kurashi/shisei/shigikai/ippanshitsumon/11633.html",
+   "sort_order": 6,
+   "member_name": "小野田直美"
+  },
+  {
+   "session_id": "r8-december",
+   "faction": null,
+   "topics": [
+    "御前崎港の振興について",
+    "観光振興について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/kurashi/shisei/shigikai/ippanshitsumon/11633.html",
+   "sort_order": 7,
+   "member_name": "櫻井勝"
+  },
+  {
+   "session_id": "r8-december",
+   "faction": null,
+   "topics": [
+    "御前崎市の人口減少対策について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/kurashi/shisei/shigikai/ippanshitsumon/11633.html",
+   "sort_order": 8,
+   "member_name": "阿形昭"
+  },
+  {
+   "session_id": "r8-december",
+   "faction": null,
+   "topics": [
+    "御前崎市の財政状況について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/kurashi/shisei/shigikai/ippanshitsumon/11633.html",
+   "sort_order": 9,
+   "member_name": "増田雅伸"
+  }
+ ],
+ "councilors": [
+  {
+   "seat_number": 1,
+   "name": "髙田和幸",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/R80424meibo.pdf"
+  },
+  {
+   "seat_number": 2,
+   "name": "福田伸次",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/R80424meibo.pdf"
+  },
+  {
+   "seat_number": 3,
+   "name": "川口知幸",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/R80424meibo.pdf"
+  },
+  {
+   "seat_number": 5,
+   "name": "石川貴広",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/R80424meibo.pdf"
+  },
+  {
+   "seat_number": 6,
+   "name": "村田明彦",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/R80424meibo.pdf"
+  },
+  {
+   "seat_number": 7,
+   "name": "小田芳久",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/R80424meibo.pdf"
+  },
+  {
+   "seat_number": 8,
+   "name": "二俣秀明",
+   "role": "副議長",
+   "faction": null,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/R80424meibo.pdf"
+  },
+  {
+   "seat_number": 9,
+   "name": "櫻井勝",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/R80424meibo.pdf"
+  },
+  {
+   "seat_number": 10,
+   "name": "河原﨑惠士",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/R80424meibo.pdf"
+  },
+  {
+   "seat_number": 11,
+   "name": "植田浩之",
+   "role": "議長",
+   "faction": null,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/R80424meibo.pdf"
+  },
+  {
+   "seat_number": 12,
+   "name": "渥美昌裕",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/R80424meibo.pdf"
+  },
+  {
+   "seat_number": 13,
+   "name": "阿形昭",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/R80424meibo.pdf"
+  },
+  {
+   "seat_number": 14,
+   "name": "阿南澄男",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/22/R80424meibo.pdf"
+  }
+ ]
 }

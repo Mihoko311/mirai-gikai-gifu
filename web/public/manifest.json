@@ -1,10 +1,10 @@
 {
-  "name": "みらい議会＠伊豆市",
-  "short_name": "みらい議会＠伊豆市",
+  "name": "みらい議会＠御前崎市",
+  "short_name": "みらい議会＠御前崎市",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#5e7a3a",
+  "theme_color": "#3a6e8a",
   "icons": [
     {
       "src": "/favicon.svg",
