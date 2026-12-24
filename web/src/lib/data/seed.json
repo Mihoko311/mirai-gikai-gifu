@@ -4,2654 +4,1947 @@
       "id": "r8-june",
       "name": "令和8年6月定例会",
       "kind": "定例会",
-      "starts_on": "2026-06-09",
-      "ends_on": "2026-06-25",
+      "starts_on": "2026-05-29",
+      "ends_on": "2026-06-12",
       "status": "held",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/202606_kaikinittei_ann0529.pdf",
       "sort_order": 1,
-      "summary": "6月9日から25日まで。報告4件・承認5件・議案31件・議員提出議案2件の計42件を収録。下水道条例の一部改正（第63号議案）は賛成16・反対1で可決され、他は全会一致でした。一般質問12人の答弁要旨は議会だより164号（令和8年8月号）に掲載済みですが目視転記待ちです。"
+      "summary": "5月29日から6月12日までの15日間。上程された17件の議案をすべて可決しました。議員定数を18人から16人に見直す条例改正（第61号）は賛成15・反対1で可決されました。一般質問13人の答弁要旨は議会だより「ぎかいのひろば」No.217（令和8年8月15日発行）に掲載済みですが目視転記待ちです。"
+    },
+    {
+      "id": "r8-july-extra",
+      "name": "令和8年第2回臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-07-23",
+      "ends_on": "2026-07-23",
+      "status": "held",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/202607rinnzi2_kaikinittei.pdf",
+      "sort_order": 2,
+      "summary": "7月23日の1日間。一般会計補正予算（第2号）1件が原案可決されました。なお令和8年第1回臨時会は令和8年1月20日開催のため令和7年度分として収録していません。"
     },
     {
       "id": "r8-september",
       "name": "令和8年9月定例会",
       "kind": "定例会",
-      "starts_on": "2026-08-13",
-      "ends_on": "2026-09-14",
+      "starts_on": "2026-09-01",
+      "ends_on": "2026-10-01",
       "status": "held",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
-      "sort_order": 2,
-      "summary": "8月13日から9月14日まで。認定9件・報告3件・承認1件・議案21件の計34件を収録。否決・不認定はありません。賛否の分かれた案件の有無と数は議会だより未掲載のため未確認です。代表質問4人・一般質問8人の答弁要旨は議会だより未掲載のため通告段階です。"
-    },
-    {
-      "id": "r8-extra2",
-      "name": "令和8年第2回臨時会",
-      "kind": "臨時会",
-      "starts_on": "2026-10-21",
-      "ends_on": "2026-10-21",
-      "status": "held",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8hatugikakekka.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/202609_kaikinittei.pdf",
       "sort_order": 3,
-      "summary": "10月21日に開催。市議会議員選挙後の初議会で、報告1件・議案1件・選挙5件の計7件を収録。議長に三富美代子議員、副議長に木村典由議員が当選しました。"
+      "summary": "9月1日から10月1日までの31日間。議案26件と請願1件の計27件を収録。一般会計補正予算（第3号）は修正可決、決算認定2件と一般会計補正予算（第4号）は賛成15・反対1、請願第1号は第1項から第3項までいずれも不採択でした。一般質問10人の答弁要旨は議会だよりNo.218（令和8年11月15日発行）に掲載済みですが目視転記待ちです。"
     },
     {
       "id": "r8-december",
       "name": "令和8年12月定例会",
       "kind": "定例会",
-      "starts_on": "2026-11-25",
-      "ends_on": "2026-12-11",
+      "starts_on": "2026-11-27",
+      "ends_on": "2026-12-09",
       "status": "held",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/202612_kaikinittei20261209.pdf",
       "sort_order": 4,
-      "summary": "11月25日から12月11日まで。報告1件・承認1件・議案22件・議員提出議案1件の計25件を収録し、審議結果は公式公表済みです。否決はありません。賛否の分かれた案件の有無と数は議会だより未掲載のため未確認です。一般質問14人の答弁要旨は議会だより未掲載のため通告段階です。"
+      "summary": "11月27日から12月9日まで（12月9日変更の日程表による。公式ページ本文には12月22日までと残っています）。議案26件と請願1件の計27件を収録し、審議結果は公式公表済みです。請願第2号は第1項・第2項とも不採択でした。代表質問4人と一般質問11人の答弁要旨は議会だより未掲載のため通告段階です。"
     },
     {
-      "id": "r9-february",
-      "name": "令和9年2月定例会",
+      "id": "r9-march",
+      "name": "令和9年3月定例会",
       "kind": "定例会",
-      "starts_on": "2027-02-12",
-      "ends_on": "2027-03-16",
+      "starts_on": null,
+      "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r9nenn2gatunainai.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/2/index.html",
       "sort_order": 5,
-      "summary": "2027年2月12日から3月16日までの開催予定です（公式日程は内々定案）。議案・質問者は公式サイトで未公表です。"
+      "summary": "開催予定です。日程・議案・質問者は公式サイトで未公表です。"
     }
   ],
   "bills": [
     {
-      "id": "susono-r8-june-01",
+      "id": "kosai-r8-june-01",
       "session_id": "r8-june",
-      "number_label": "報第1号",
-      "kind": "報告",
-      "title": "令和7年度裾野市一般会計繰越明許費繰越計算書の報告について",
-      "result": "了承",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
+      "number_label": "第48号",
+      "kind": "議案",
+      "title": "湖西市税条例の一部を改正する条例制定に係る専決処分の承認を求めることについて",
+      "result": "承認",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/260529shinngikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "susono-r8-june-02",
+      "id": "kosai-r8-june-02",
       "session_id": "r8-june",
-      "number_label": "報第2号",
-      "kind": "報告",
-      "title": "令和7年度裾野市企業版ふるさと納税地方創生特別会計繰越明許費繰越計算書の報告について",
-      "result": "了承",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
+      "number_label": "第49号",
+      "kind": "議案",
+      "title": "湖西市都市計画税条例の一部を改正する条例制定に係る専決処分の承認を求めることについて",
+      "result": "承認",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/260529shinngikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "susono-r8-june-03",
+      "id": "kosai-r8-june-03",
       "session_id": "r8-june",
-      "number_label": "報第3号",
-      "kind": "報告",
-      "title": "令和7年度裾野市下水道事業会計予算繰越計算書の報告について",
-      "result": "了承",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
+      "number_label": "第50号",
+      "kind": "議案",
+      "title": "湖西市国民健康保険税条例の一部を改正する条例制定に係る専決処分の承認を求めることについて",
+      "result": "承認",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/260529shinngikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "susono-r8-june-04",
+      "id": "kosai-r8-june-04",
       "session_id": "r8-june",
-      "number_label": "報第4号",
-      "kind": "報告",
-      "title": "裾野市土地開発公社の経営状況について",
-      "result": "了承",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
+      "number_label": "第51号",
+      "kind": "議案",
+      "title": "湖西市地区計画の区域内における建築物等の制限に関する条例の一部を改正する条例制定に係る専決処分の承認を求めることについて",
+      "result": "承認",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/260529shinngikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "susono-r8-june-05",
+      "id": "kosai-r8-june-05",
       "session_id": "r8-june",
-      "number_label": "承認第2号",
-      "kind": "承認",
-      "title": "専決処分の承認を求めることについて（令和7年度裾野市一般会計補正予算（第9回）（専決第2号））",
-      "result": "承認",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
+      "number_label": "第52号",
+      "kind": "議案",
+      "title": "湖西市印鑑条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "susono-r8-june-06",
+      "id": "kosai-r8-june-06",
       "session_id": "r8-june",
-      "number_label": "承認第3号",
-      "kind": "承認",
-      "title": "専決処分の承認を求めることについて（令和8年度裾野市一般会計補正予算（第1回）（専決第3号））",
-      "result": "承認",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
+      "number_label": "第53号",
+      "kind": "議案",
+      "title": "湖西市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "susono-r8-june-07",
+      "id": "kosai-r8-june-07",
       "session_id": "r8-june",
-      "number_label": "承認第4号",
-      "kind": "承認",
-      "title": "専決処分の承認を求めることについて（裾野市税条例の一部を改正する条例（専決第4号））",
-      "result": "承認",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
+      "number_label": "第54号",
+      "kind": "議案",
+      "title": "財産の取得について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "susono-r8-june-08",
+      "id": "kosai-r8-june-08",
       "session_id": "r8-june",
-      "number_label": "承認第5号",
-      "kind": "承認",
-      "title": "専決処分の承認を求めることについて（裾野市都市計画税条例の一部を改正する条例（専決第5号））",
-      "result": "承認",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
+      "number_label": "第55号",
+      "kind": "議案",
+      "title": "令和8年度湖西市一般会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "susono-r8-june-09",
+      "id": "kosai-r8-june-09",
       "session_id": "r8-june",
-      "number_label": "承認第6号",
-      "kind": "承認",
-      "title": "専決処分の承認を求めることについて（裾野市国民健康保険税条例の一部を改正する条例（専決第6号））",
-      "result": "承認",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
+      "number_label": "第56号",
+      "kind": "議案",
+      "title": "令和8年度湖西市国民健康保険事業特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "susono-r8-june-10",
+      "id": "kosai-r8-june-10",
       "session_id": "r8-june",
-      "number_label": "第48号議案",
+      "number_label": "第57号",
       "kind": "議案",
-      "title": "裾野市固定資産評価審査委員会委員の選任について",
-      "result": "同意",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
+      "title": "令和8年度湖西市後期高齢者医療事業特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "susono-r8-june-11",
+      "id": "kosai-r8-june-11",
       "session_id": "r8-june",
-      "number_label": "第49号議案",
+      "number_label": "第58号",
       "kind": "議案",
-      "title": "裾野市農業委員会委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
+      "title": "令和8年度湖西市公共下水道事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "susono-r8-june-12",
+      "id": "kosai-r8-june-12",
       "session_id": "r8-june",
-      "number_label": "第50号議案",
+      "number_label": "第59号",
       "kind": "議案",
-      "title": "裾野市農業委員会委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
+      "title": "令和8年度湖西市水道事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "susono-r8-june-13",
+      "id": "kosai-r8-june-13",
       "session_id": "r8-june",
-      "number_label": "第51号議案",
+      "number_label": "第60号",
       "kind": "議案",
-      "title": "裾野市農業委員会委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
+      "title": "令和8年度湖西市立岡崎中学校校舎増築他工事（建築工事）の契約締結について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "susono-r8-june-14",
+      "id": "kosai-r8-june-14",
       "session_id": "r8-june",
-      "number_label": "第52号議案",
+      "number_label": "第61号",
       "kind": "議案",
-      "title": "裾野市農業委員会委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
+      "title": "湖西市議会議員の定数を定める条例の一部を改正する条例制定について",
+      "result": "原案可決（賛成15・反対1）",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "susono-r8-june-15",
+      "id": "kosai-r8-june-15",
       "session_id": "r8-june",
-      "number_label": "第53号議案",
+      "number_label": "第62号",
       "kind": "議案",
-      "title": "裾野市農業委員会委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
+      "title": "湖西市議会委員会条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "susono-r8-june-16",
+      "id": "kosai-r8-june-16",
       "session_id": "r8-june",
-      "number_label": "第54号議案",
+      "number_label": "第63号",
       "kind": "議案",
-      "title": "裾野市農業委員会委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
+      "title": "湖西市議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "susono-r8-june-17",
+      "id": "kosai-r8-june-17",
       "session_id": "r8-june",
-      "number_label": "第55号議案",
+      "number_label": "第64号",
       "kind": "議案",
-      "title": "裾野市農業委員会委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
+      "title": "議員派遣について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "susono-r8-june-18",
-      "session_id": "r8-june",
-      "number_label": "第56号議案",
+      "id": "kosai-r8-july-extra-01",
+      "session_id": "r8-july-extra",
+      "number_label": "第65号",
       "kind": "議案",
-      "title": "裾野市農業委員会委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "susono-r8-june-19",
-      "session_id": "r8-june",
-      "number_label": "第57号議案",
-      "kind": "議案",
-      "title": "裾野市農業委員会委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "susono-r8-june-20",
-      "session_id": "r8-june",
-      "number_label": "第58号議案",
-      "kind": "議案",
-      "title": "裾野市農業委員会委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "susono-r8-june-21",
-      "session_id": "r8-june",
-      "number_label": "第59号議案",
-      "kind": "議案",
-      "title": "裾野市農業委員会委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "susono-r8-june-22",
-      "session_id": "r8-june",
-      "number_label": "第60号議案",
-      "kind": "議案",
-      "title": "裾野市農業委員会委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 22
-    },
-    {
-      "id": "susono-r8-june-23",
-      "session_id": "r8-june",
-      "number_label": "第61号議案",
-      "kind": "議案",
-      "title": "裾野市印鑑条例の一部を改正することについて",
+      "title": "令和8年度湖西市一般会計補正予算（第2号）",
       "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 23
-    },
-    {
-      "id": "susono-r8-june-24",
-      "session_id": "r8-june",
-      "number_label": "第62号議案",
-      "kind": "議案",
-      "title": "裾野市生涯学習センター条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 24
-    },
-    {
-      "id": "susono-r8-june-25",
-      "session_id": "r8-june",
-      "number_label": "第63号議案",
-      "kind": "議案",
-      "title": "裾野市下水道条例の一部を改正することについて",
-      "result": "原案可決（賛成16・反対1）",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 25
-    },
-    {
-      "id": "susono-r8-june-26",
-      "session_id": "r8-june",
-      "number_label": "第64号議案",
-      "kind": "議案",
-      "title": "裾野市消防団員等公務災害補償条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 26
-    },
-    {
-      "id": "susono-r8-june-27",
-      "session_id": "r8-june",
-      "number_label": "第65号議案",
-      "kind": "議案",
-      "title": "訴えの提起について（共有物分割請求事件）",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 27
-    },
-    {
-      "id": "susono-r8-june-28",
-      "session_id": "r8-june",
-      "number_label": "第66号議案",
-      "kind": "議案",
-      "title": "市道路線の変更について",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 28
-    },
-    {
-      "id": "susono-r8-june-29",
-      "session_id": "r8-june",
-      "number_label": "第67号議案",
-      "kind": "議案",
-      "title": "物品購入契約の締結について（令和8年度 東富士演習場周辺無線放送施設設置助成事業（裾野市） 裾野市防災行政無線（固定系）戸別受信機購入）",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 29
-    },
-    {
-      "id": "susono-r8-june-30",
-      "session_id": "r8-june",
-      "number_label": "第68号議案",
-      "kind": "議案",
-      "title": "建設工事請負変更契約の締結について（令和7～9年度 都市構造再編集中支援事業 市道1264号線橋梁上部工新設工事（富士見橋北橋））",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 30
-    },
-    {
-      "id": "susono-r8-june-31",
-      "session_id": "r8-june",
-      "number_label": "第69号議案",
-      "kind": "議案",
-      "title": "建設工事請負変更契約の締結について（令和7・8年度 東富士演習場関連公共用施設（教育文化施設：裾野市民文化センター改修）整備事業 裾野市民文化センター大ホール改修工事）",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 31
-    },
-    {
-      "id": "susono-r8-june-32",
-      "session_id": "r8-june",
-      "number_label": "第70号議案",
-      "kind": "議案",
-      "title": "令和8年度裾野市一般会計補正予算（第2回）",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 32
-    },
-    {
-      "id": "susono-r8-june-33",
-      "session_id": "r8-june",
-      "number_label": "第71号議案",
-      "kind": "議案",
-      "title": "令和8年度裾野市国民健康保険特別会計補正予算（第1回）",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 33
-    },
-    {
-      "id": "susono-r8-june-34",
-      "session_id": "r8-june",
-      "number_label": "第72号議案",
-      "kind": "議案",
-      "title": "令和8年度裾野市介護保険特別会計補正予算（第1回）",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 34
-    },
-    {
-      "id": "susono-r8-june-35",
-      "session_id": "r8-june",
-      "number_label": "第73号議案",
-      "kind": "議案",
-      "title": "令和8年度裾野市企業版ふるさと納税地方創生特別会計補正予算（第1回）",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 35
-    },
-    {
-      "id": "susono-r8-june-36",
-      "session_id": "r8-june",
-      "number_label": "第74号議案",
-      "kind": "議案",
-      "title": "令和8年度裾野市水道事業会計補正予算（第1回）",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 36
-    },
-    {
-      "id": "susono-r8-june-37",
-      "session_id": "r8-june",
-      "number_label": "第75号議案",
-      "kind": "議案",
-      "title": "令和8年度裾野市下水道事業会計補正予算（第1回）",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 37
-    },
-    {
-      "id": "susono-r8-june-38",
-      "session_id": "r8-june",
-      "number_label": "第76号議案",
-      "kind": "議案",
-      "title": "建設工事請負契約の締結について（令和8・9年度 国庫補助事業裾野市立東中学校 向田小学校からの転用工事（機械設備工事））",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 38
-    },
-    {
-      "id": "susono-r8-june-39",
-      "session_id": "r8-june",
-      "number_label": "第77号議案",
-      "kind": "議案",
-      "title": "建設工事請負契約の締結について（令和8・9年度 国庫補助事業裾野市立東中学校 向田小学校からの転用工事（建築工事））",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 39
-    },
-    {
-      "id": "susono-r8-june-40",
-      "session_id": "r8-june",
-      "number_label": "第78号議案",
-      "kind": "議案",
-      "title": "建設工事請負契約の締結について（令和8年度市単事業 裾野市運動公園陸上競技場トラック改修工事）",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 40
-    },
-    {
-      "id": "susono-r8-june-41",
-      "session_id": "r8-june",
-      "number_label": "議員提出議案第5号",
-      "kind": "議員提出議案",
-      "title": "議員派遣の件について",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 41
-    },
-    {
-      "id": "susono-r8-june-42",
-      "session_id": "r8-june",
-      "number_label": "議員提出議案第6号",
-      "kind": "議員提出議案",
-      "title": "議員派遣の件について",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 42
-    },
-    {
-      "id": "susono-r8-september-01",
-      "session_id": "r8-september",
-      "number_label": "認定第1号",
-      "kind": "認定",
-      "title": "令和7年度裾野市一般会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R8rinnzikai_sinsakekka.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "susono-r8-september-02",
+      "id": "kosai-r8-september-01",
       "session_id": "r8-september",
-      "number_label": "認定第2号",
-      "kind": "認定",
-      "title": "令和7年度裾野市国民健康保険特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
+      "number_label": "第66号",
+      "kind": "議案",
+      "title": "湖西市教育委員会委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R80901_sinngikekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "kosai-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "第67号",
+      "kind": "議案",
+      "title": "地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "susono-r8-september-03",
+      "id": "kosai-r8-september-03",
       "session_id": "r8-september",
-      "number_label": "認定第3号",
-      "kind": "認定",
-      "title": "令和7年度裾野市後期高齢者医療事業特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
+      "number_label": "第68号",
+      "kind": "議案",
+      "title": "湖西市税条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "susono-r8-september-04",
+      "id": "kosai-r8-september-04",
       "session_id": "r8-september",
-      "number_label": "認定第4号",
-      "kind": "認定",
-      "title": "令和7年度裾野市介護保険特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
+      "number_label": "第69号",
+      "kind": "議案",
+      "title": "湖西市における廃棄物の減量及び適正処理に関する条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "susono-r8-september-05",
+      "id": "kosai-r8-september-05",
       "session_id": "r8-september",
-      "number_label": "認定第5号",
-      "kind": "認定",
-      "title": "令和7年度裾野市墓地事業特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
+      "number_label": "第70号",
+      "kind": "議案",
+      "title": "湖西市企業立地促進条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "susono-r8-september-06",
+      "id": "kosai-r8-september-06",
       "session_id": "r8-september",
-      "number_label": "認定第6号",
-      "kind": "認定",
-      "title": "令和7年度裾野市企業版ふるさと納税地方創生特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
+      "number_label": "第71号",
+      "kind": "議案",
+      "title": "湖西市新居関所周辺地区景観条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "susono-r8-september-07",
+      "id": "kosai-r8-september-07",
       "session_id": "r8-september",
-      "number_label": "認定第7号",
-      "kind": "認定",
-      "title": "令和7年度裾野市水道事業会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
+      "number_label": "第72号",
+      "kind": "議案",
+      "title": "湖西市公共下水道の構造等の基準を定める条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "susono-r8-september-08",
+      "id": "kosai-r8-september-08",
       "session_id": "r8-september",
-      "number_label": "認定第8号",
-      "kind": "認定",
-      "title": "令和7年度裾野市下水道事業会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
+      "number_label": "第73号",
+      "kind": "議案",
+      "title": "湖西市消防団員等公務災害補償条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "susono-r8-september-09",
+      "id": "kosai-r8-september-09",
       "session_id": "r8-september",
-      "number_label": "認定第9号",
-      "kind": "認定",
-      "title": "令和7年度裾野市簡易水道事業会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
+      "number_label": "第74号",
+      "kind": "議案",
+      "title": "湖西市学校給食センター整備・運営事業の契約の一部変更について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "susono-r8-september-10",
+      "id": "kosai-r8-september-10",
       "session_id": "r8-september",
-      "number_label": "報第5号",
-      "kind": "報告",
-      "title": "令和7年度健全化判断比率及び資金不足比率の報告について",
-      "result": "了承",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
+      "number_label": "第75号",
+      "kind": "議案",
+      "title": "令和7年度湖西市消防防災センター第2期建設工事（解体工事）の工事請負契約の一部変更について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "susono-r8-september-11",
+      "id": "kosai-r8-september-11",
       "session_id": "r8-september",
-      "number_label": "報第6号",
-      "kind": "報告",
-      "title": "専決処分の報告について（交通事故以外に係る損害賠償の額の決定及び和解について（専決第8号））",
-      "result": "了承",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
+      "number_label": "第76号",
+      "kind": "議案",
+      "title": "令和8年度湖西市消防防災センター第2期建設工事（建築工事）の工事請負契約の締結について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "susono-r8-september-12",
+      "id": "kosai-r8-september-12",
       "session_id": "r8-september",
-      "number_label": "報第7号",
-      "kind": "報告",
-      "title": "専決処分の報告について（交通事故以外に係る損害賠償の額の決定及び和解について（専決第9号））",
-      "result": "了承",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
+      "number_label": "第77号",
+      "kind": "議案",
+      "title": "公有水面埋立てに関する意見について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "susono-r8-september-13",
+      "id": "kosai-r8-september-13",
       "session_id": "r8-september",
-      "number_label": "承認第7号",
-      "kind": "承認",
-      "title": "専決処分の承認を求めることについて（令和8年度裾野市一般会計補正予算（第3回）（専決第7号））",
-      "result": "承認",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
+      "number_label": "第78号",
+      "kind": "議案",
+      "title": "令和8年度湖西市一般会計補正予算（第3号）",
+      "result": "修正可決",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "susono-r8-september-14",
+      "id": "kosai-r8-september-14",
       "session_id": "r8-september",
-      "number_label": "第79号議案",
+      "number_label": "第79号",
       "kind": "議案",
-      "title": "令和7年度裾野市水道事業会計未処分利益剰余金の処分について",
+      "title": "令和8年度湖西市国民健康保険事業特別会計補正予算（第2号）",
       "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "susono-r8-september-15",
+      "id": "kosai-r8-september-15",
       "session_id": "r8-september",
-      "number_label": "第80号議案",
+      "number_label": "第80号",
       "kind": "議案",
-      "title": "令和7年度裾野市下水道事業会計未処分利益剰余金の処分について",
+      "title": "令和8年度湖西市介護保険事業特別会計補正予算（第1号）",
       "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "susono-r8-september-16",
+      "id": "kosai-r8-september-16",
       "session_id": "r8-september",
-      "number_label": "第81号議案",
+      "number_label": "第81号",
       "kind": "議案",
-      "title": "令和7年度裾野市簡易水道事業会計未処分利益剰余金の処分について",
+      "title": "令和8年度湖西市後期高齢者医療事業特別会計補正予算（第2号）",
       "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "susono-r8-september-17",
+      "id": "kosai-r8-september-17",
       "session_id": "r8-september",
-      "number_label": "第82号議案",
+      "number_label": "第82号",
       "kind": "議案",
-      "title": "裾野市教育委員会委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
+      "title": "令和8年度湖西市公共下水道事業会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "susono-r8-september-18",
+      "id": "kosai-r8-september-18",
       "session_id": "r8-september",
-      "number_label": "第83号議案",
+      "number_label": "第83号",
       "kind": "議案",
-      "title": "裾野市議会議員の議員報酬及び費用弁償等に関する条例の一部を改正することについて",
+      "title": "令和8年度湖西市病院事業会計補正予算（第1号）",
       "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "susono-r8-september-19",
+      "id": "kosai-r8-september-19",
       "session_id": "r8-september",
-      "number_label": "第84号議案",
-      "kind": "議案",
-      "title": "裾野市特別職の職員の給与に関する条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
+      "number_label": "請願第1号",
+      "kind": "請願",
+      "title": "交通事故等による被害を受けた胎児に係る法整備についての意見書の提出を求める請願",
+      "result": "不採択（第1項から第3項までいずれも賛成7・反対9）",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "susono-r8-september-20",
+      "id": "kosai-r8-september-20",
       "session_id": "r8-september",
-      "number_label": "第85号議案",
+      "number_label": "第84号",
       "kind": "議案",
-      "title": "裾野市家庭的保育事業等の設備及び運営に関する基準を定める条例及び裾野市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
+      "title": "令和7年度湖西市一般会計歳入歳出決算認定について",
+      "result": "認定（賛成15・反対1）",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1001_shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "susono-r8-september-21",
+      "id": "kosai-r8-september-21",
       "session_id": "r8-september",
-      "number_label": "第86号議案",
+      "number_label": "第85号",
       "kind": "議案",
-      "title": "裾野市特定教育・保育施設及び特定地域型保育事業の利用者負担額を定める条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
+      "title": "令和7年度湖西市国民健康保険事業特別会計歳入歳出決算認定について",
+      "result": "認定（賛成15・反対1）",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1001_shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "susono-r8-september-22",
+      "id": "kosai-r8-september-22",
       "session_id": "r8-september",
-      "number_label": "第87号議案",
+      "number_label": "第86号",
       "kind": "議案",
-      "title": "裾野市火入れに関する条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
+      "title": "令和7年度湖西市介護保険事業特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1001_shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 22
     },
     {
-      "id": "susono-r8-september-23",
+      "id": "kosai-r8-september-23",
       "session_id": "r8-september",
-      "number_label": "第88号議案",
+      "number_label": "第87号",
       "kind": "議案",
-      "title": "裾野市消費生活センターの組織及び運営等に関する条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
+      "title": "令和7年度湖西市後期高齢者医療事業特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1001_shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 23
     },
     {
-      "id": "susono-r8-september-24",
+      "id": "kosai-r8-september-24",
       "session_id": "r8-september",
-      "number_label": "第89号議案",
+      "number_label": "第88号",
       "kind": "議案",
-      "title": "裾野市児童館条例を廃止することについて",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
+      "title": "令和7年度湖西市公共下水道事業会計決算認定について",
+      "result": "認定",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1001_shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 24
     },
     {
-      "id": "susono-r8-september-25",
+      "id": "kosai-r8-september-25",
       "session_id": "r8-september",
-      "number_label": "第90号議案",
+      "number_label": "第89号",
       "kind": "議案",
-      "title": "市道路線の認定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
+      "title": "令和7年度湖西市水道事業会計剰余金の処分及び決算認定について",
+      "result": "認定",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1001_shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 25
     },
     {
-      "id": "susono-r8-september-26",
+      "id": "kosai-r8-september-26",
       "session_id": "r8-september",
-      "number_label": "第91号議案",
+      "number_label": "第90号",
       "kind": "議案",
-      "title": "令和8年度裾野市一般会計補正予算（第4回）",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
+      "title": "令和7年度湖西市病院事業会計決算認定について",
+      "result": "認定",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1001_shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 26
     },
     {
-      "id": "susono-r8-september-27",
+      "id": "kosai-r8-september-27",
       "session_id": "r8-september",
-      "number_label": "第92号議案",
+      "number_label": "第91号",
       "kind": "議案",
-      "title": "令和8年度裾野市国民健康保険特別会計補正予算（第2回）",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
+      "title": "令和8年度湖西市一般会計補正予算（第4号）",
+      "result": "原案可決（賛成15・反対1）",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1001_shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 27
     },
     {
-      "id": "susono-r8-september-28",
-      "session_id": "r8-september",
-      "number_label": "第93号議案",
+      "id": "kosai-r8-december-01",
+      "session_id": "r8-december",
+      "number_label": "第92号",
       "kind": "議案",
-      "title": "令和8年度裾野市後期高齢者医療事業特別会計補正予算（第1回）",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 28
-    },
-    {
-      "id": "susono-r8-september-29",
-      "session_id": "r8-september",
-      "number_label": "第94号議案",
-      "kind": "議案",
-      "title": "令和8年度裾野市介護保険特別会計補正予算（第2回）",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 29
-    },
-    {
-      "id": "susono-r8-september-30",
-      "session_id": "r8-september",
-      "number_label": "第95号議案",
-      "kind": "議案",
-      "title": "令和8年度裾野市企業版ふるさと納税地方創生特別会計補正予算（第2回）",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 30
-    },
-    {
-      "id": "susono-r8-september-31",
-      "session_id": "r8-september",
-      "number_label": "第96号議案",
-      "kind": "議案",
-      "title": "令和8年度裾野市水道事業会計補正予算（第2回）",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 31
-    },
-    {
-      "id": "susono-r8-september-32",
-      "session_id": "r8-september",
-      "number_label": "第97号議案",
-      "kind": "議案",
-      "title": "令和8年度裾野市下水道事業会計補正予算（第2回）",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 32
-    },
-    {
-      "id": "susono-r8-september-33",
-      "session_id": "r8-september",
-      "number_label": "第98号議案",
-      "kind": "議案",
-      "title": "令和8年度裾野市簡易水道事業会計補正予算（第1回）",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 33
-    },
-    {
-      "id": "susono-r8-september-34",
-      "session_id": "r8-september",
-      "number_label": "第99号議案",
-      "kind": "議案",
-      "title": "建設工事請負変更契約の締結について（令和8年度市単事業 裾野市運動公園陸上競技場トラック改修工事）",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 34
-    },
-    {
-      "id": "susono-r8-extra2-01",
-      "session_id": "r8-extra2",
-      "number_label": "報第8号",
-      "kind": "報告",
-      "title": "専決処分の報告について（交通事故以外の事故に係る損害賠償の額の決定及び和解について（専決第10号））",
-      "result": "了承",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8hatugikakekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "susono-r8-extra2-02",
-      "session_id": "r8-extra2",
-      "number_label": "第100号議案",
-      "kind": "議案",
-      "title": "監査委員の選任について",
+      "title": "人権擁護委員の候補者の推薦につき意見を求めることについて",
       "result": "同意",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8hatugikakekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "susono-r8-extra2-03",
-      "session_id": "r8-extra2",
-      "number_label": "選第2号",
-      "kind": "選挙",
-      "title": "裾野市議会議長選挙",
-      "result": "当選（三富美代子）",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8hatugikakekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "susono-r8-extra2-04",
-      "session_id": "r8-extra2",
-      "number_label": "選第3号",
-      "kind": "選挙",
-      "title": "裾野市議会副議長選挙",
-      "result": "当選（木村典由）",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8hatugikakekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "susono-r8-extra2-05",
-      "session_id": "r8-extra2",
-      "number_label": "選第4号",
-      "kind": "選挙",
-      "title": "駿東地区交通災害共済組合議会議員選挙",
-      "result": "当選（三富美代子）",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8hatugikakekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "susono-r8-extra2-06",
-      "session_id": "r8-extra2",
-      "number_label": "選第5号",
-      "kind": "選挙",
-      "title": "裾野市長泉町衛生施設組合議会議員選挙",
-      "result": "当選（小林俊・勝又利裕・増田祐二・浅田基行・杉本明義）",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8hatugikakekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "susono-r8-extra2-07",
-      "session_id": "r8-extra2",
-      "number_label": "選第6号",
-      "kind": "選挙",
-      "title": "富士山南東消防組合議会議員選挙",
-      "result": "当選（則武優貴・土屋主久・木村典由）",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8hatugikakekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "susono-r8-december-01",
-      "session_id": "r8-december",
-      "number_label": "報第9号",
-      "kind": "報告",
-      "title": "専決処分の報告について（交通事故以外に係る損害賠償の額の決定及び和解について（専決第11号））",
-      "result": "了承",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_1127.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "susono-r8-december-02",
+      "id": "kosai-r8-december-02",
       "session_id": "r8-december",
-      "number_label": "承認第8号",
-      "kind": "承認",
-      "title": "専決処分の承認を求めることについて（令和8年度裾野市一般会計補正予算（第5回）（専決第12号））",
-      "result": "承認",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf",
+      "number_label": "第93号",
+      "kind": "議案",
+      "title": "湖西市学校給食センター設置条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "susono-r8-december-03",
+      "id": "kosai-r8-december-03",
       "session_id": "r8-december",
-      "number_label": "第101号議案",
+      "number_label": "第94号",
       "kind": "議案",
-      "title": "損害賠償の額の決定及び和解について",
+      "title": "湖西市職員の給与に関する条例の一部を改正する条例制定について",
       "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "susono-r8-december-04",
+      "id": "kosai-r8-december-04",
       "session_id": "r8-december",
-      "number_label": "第102号議案",
+      "number_label": "第95号",
       "kind": "議案",
-      "title": "公の施設の指定管理者の指定について（裾野市シルバーワークプラザ）",
+      "title": "湖西市一般職の任期付職員の採用及び給与の特例に関する条例の一部を改正する条例制定について",
       "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "susono-r8-december-05",
+      "id": "kosai-r8-december-05",
       "session_id": "r8-december",
-      "number_label": "第103号議案",
+      "number_label": "第96号",
       "kind": "議案",
-      "title": "公の施設の指定管理者の指定について（裾野市民文化センター、裾野市民文化センター図書室）",
+      "title": "湖西市特別職の職員で常勤の者の給料等に関する条例の一部を改正する条例制定について",
       "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "susono-r8-december-06",
+      "id": "kosai-r8-december-06",
       "session_id": "r8-december",
-      "number_label": "第104号議案",
+      "number_label": "第97号",
       "kind": "議案",
-      "title": "裾野市公の施設に係る指定管理者の指定の手続等に関する条例の一部を改正することについて",
+      "title": "湖西市議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例制定について",
       "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "susono-r8-december-07",
+      "id": "kosai-r8-december-07",
       "session_id": "r8-december",
-      "number_label": "第105号議案",
+      "number_label": "第98号",
       "kind": "議案",
-      "title": "裾野市税条例の一部を改正することについて",
+      "title": "湖西市会計年度任用職員の給与等に関する条例の一部を改正する条例制定について",
       "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "susono-r8-december-08",
+      "id": "kosai-r8-december-08",
       "session_id": "r8-december",
-      "number_label": "第106号議案",
+      "number_label": "第99号",
       "kind": "議案",
-      "title": "裾野市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正することについて",
+      "title": "湖西市職員の特殊勤務手当に関する条例の一部を改正する条例制定について",
       "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "susono-r8-december-09",
+      "id": "kosai-r8-december-09",
       "session_id": "r8-december",
-      "number_label": "第107号議案",
+      "number_label": "第100号",
       "kind": "議案",
-      "title": "裾野市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正することについて",
+      "title": "湖西市手数料徴収条例の一部を改正する条例制定について",
       "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "susono-r8-december-10",
+      "id": "kosai-r8-december-10",
       "session_id": "r8-december",
-      "number_label": "第108号議案",
+      "number_label": "第101号",
       "kind": "議案",
-      "title": "裾野市特定教育・保育施設及び特定地域型保育事業の利用者負担額を定める条例の一部を改正することについて",
+      "title": "湖西市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例制定について",
       "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "susono-r8-december-11",
+      "id": "kosai-r8-december-11",
       "session_id": "r8-december",
-      "number_label": "第109号議案",
+      "number_label": "第102号",
       "kind": "議案",
-      "title": "裾野市における廃棄物の処理及び清掃に関する条例の一部を改正することについて",
+      "title": "湖西市営住宅管理条例の一部を改正する条例制定について",
       "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "susono-r8-december-12",
+      "id": "kosai-r8-december-12",
       "session_id": "r8-december",
-      "number_label": "第110号議案",
+      "number_label": "第103号",
       "kind": "議案",
-      "title": "裾野市景観条例の一部を改正することについて",
+      "title": "湖西市普通河川条例及び湖西市準用河川流水占用料等徴収条例の一部を改正する条例制定について",
       "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "susono-r8-december-13",
+      "id": "kosai-r8-december-13",
       "session_id": "r8-december",
-      "number_label": "第111号議案",
+      "number_label": "第104号",
       "kind": "議案",
-      "title": "裾野市公共下水道の構造の基準を定める条例の一部を改正することについて",
+      "title": "市立湖西病院使用料及び手数料条例の一部を改正する条例制定について",
       "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "susono-r8-december-14",
+      "id": "kosai-r8-december-14",
       "session_id": "r8-december",
-      "number_label": "第112号議案",
+      "number_label": "第105号",
+      "kind": "議案",
+      "title": "湖西市医学修学資金貸与条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "kosai-r8-december-15",
+      "session_id": "r8-december",
+      "number_label": "第106号",
       "kind": "議案",
       "title": "静岡地方税滞納整理機構規約の変更について",
       "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "susono-r8-december-15",
-      "session_id": "r8-december",
-      "number_label": "第113号議案",
-      "kind": "議案",
-      "title": "土地改良事業(金沢の堤地区)の緊急防災工事計画の策定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "susono-r8-december-16",
+      "id": "kosai-r8-december-16",
       "session_id": "r8-december",
-      "number_label": "第114号議案",
+      "number_label": "第107号",
       "kind": "議案",
-      "title": "市道路線の変更について",
+      "title": "令和7年度湖西市消防防災センター第2期建設工事（解体工事）の工事請負契約の一部変更について",
       "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "susono-r8-december-17",
+      "id": "kosai-r8-december-17",
       "session_id": "r8-december",
-      "number_label": "第115号議案",
+      "number_label": "第108号",
       "kind": "議案",
-      "title": "令和8年度裾野市一般会計補正予算（第6回）",
+      "title": "市有地の処分について",
       "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "susono-r8-december-18",
+      "id": "kosai-r8-december-18",
       "session_id": "r8-december",
-      "number_label": "第116号議案",
+      "number_label": "第109号",
       "kind": "議案",
-      "title": "令和8年度裾野市国民健康保険特別会計補正予算（第3回）",
+      "title": "公の施設の指定管理者の指定について",
       "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "susono-r8-december-19",
+      "id": "kosai-r8-december-19",
       "session_id": "r8-december",
-      "number_label": "第117号議案",
+      "number_label": "第110号",
       "kind": "議案",
-      "title": "令和8年度裾野市介護保険特別会計補正予算（第3回）",
+      "title": "市道の路線の認定について",
       "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "susono-r8-december-20",
+      "id": "kosai-r8-december-20",
       "session_id": "r8-december",
-      "number_label": "第118号議案",
+      "number_label": "第111号",
       "kind": "議案",
-      "title": "令和8年度裾野市企業版ふるさと納税地方創生特別会計補正予算（第3回）",
+      "title": "市道の路線の変更について",
       "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "susono-r8-december-21",
+      "id": "kosai-r8-december-21",
       "session_id": "r8-december",
-      "number_label": "第119号議案",
+      "number_label": "第112号",
       "kind": "議案",
-      "title": "令和8年度裾野市水道事業会計補正予算（第3回）",
+      "title": "令和8年度湖西市一般会計補正予算（第5号）",
       "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "susono-r8-december-22",
+      "id": "kosai-r8-december-22",
       "session_id": "r8-december",
-      "number_label": "第120号議案",
+      "number_label": "第113号",
       "kind": "議案",
-      "title": "令和8年度裾野市下水道事業会計補正予算（第3回）",
+      "title": "令和8年度湖西市公共下水道事業会計補正予算（第3号）",
       "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 22
     },
     {
-      "id": "susono-r8-december-23",
+      "id": "kosai-r8-december-23",
       "session_id": "r8-december",
-      "number_label": "第121号議案",
+      "number_label": "第114号",
       "kind": "議案",
-      "title": "令和8年度裾野市簡易水道事業会計補正予算（第2回）",
+      "title": "令和8年度湖西市水道事業会計補正予算（第2号）",
       "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 23
     },
     {
-      "id": "susono-r8-december-24",
+      "id": "kosai-r8-december-24",
       "session_id": "r8-december",
-      "number_label": "第122号議案",
+      "number_label": "第115号",
       "kind": "議案",
-      "title": "令和8年度裾野市一般会計補正予算（第7回）",
+      "title": "令和8年度湖西市病院事業会計補正予算（第2号）",
       "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 24
     },
     {
-      "id": "susono-r8-december-25",
+      "id": "kosai-r8-december-25",
       "session_id": "r8-december",
-      "number_label": "議員提出議案第7号",
-      "kind": "議員提出議案",
-      "title": "裾野市議会の個人情報の保護に関する条例の一部を改正することについて",
+      "number_label": "第116号",
+      "kind": "議案",
+      "title": "湖西市学校給食センター整備・運営事業の契約の一部変更について",
       "result": "原案可決",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 25
+    },
+    {
+      "id": "kosai-r8-december-26",
+      "session_id": "r8-december",
+      "number_label": "第117号",
+      "kind": "議案",
+      "title": "湖西市議会の個人情報の保護に関する条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "kosai-r8-december-27",
+      "session_id": "r8-december",
+      "number_label": "請願第2号",
+      "kind": "請願",
+      "title": "新型コロナワクチン接種後の健康状態の追跡調査の実施及び公開を求める意見書の提出を求める請願",
+      "result": "不採択（第1項・第2項とも賛成2・反対14）",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "susono-r8-june-01",
+      "bill_id": "kosai-r8-june-01",
       "level": "normal",
-      "summary": "「令和7年度裾野市一般会計繰越明許費繰越計算書の報告について」は、令和8年6月定例会の公式資料に報第1号として掲載されています。結果は「了承」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度裾野市一般会計繰越明許費繰越計算書の報告について」は、令和8年6月定例会の公式資料に報第1号として掲載されています。結果は「了承」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「湖西市税条例の一部を改正する条例制定に係る専決処分の承認を求めることについて」は、令和8年6月定例会の公式資料に第48号として掲載されています。結果は「承認」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「湖西市税条例の一部を改正する条例制定に係る専決処分の承認を求めることについて」は、令和8年6月定例会の公式資料に第48号として掲載されています。結果は「承認」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/260529shinngikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-june-02",
+      "bill_id": "kosai-r8-june-02",
       "level": "normal",
-      "summary": "「令和7年度裾野市企業版ふるさと納税地方創生特別会計繰越明許費繰越計算書の報告について」は、令和8年6月定例会の公式資料に報第2号として掲載されています。結果は「了承」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度裾野市企業版ふるさと納税地方創生特別会計繰越明許費繰越計算書の報告について」は、令和8年6月定例会の公式資料に報第2号として掲載されています。結果は「了承」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「湖西市都市計画税条例の一部を改正する条例制定に係る専決処分の承認を求めることについて」は、令和8年6月定例会の公式資料に第49号として掲載されています。結果は「承認」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「湖西市都市計画税条例の一部を改正する条例制定に係る専決処分の承認を求めることについて」は、令和8年6月定例会の公式資料に第49号として掲載されています。結果は「承認」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/260529shinngikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-june-03",
+      "bill_id": "kosai-r8-june-03",
       "level": "normal",
-      "summary": "「令和7年度裾野市下水道事業会計予算繰越計算書の報告について」は、令和8年6月定例会の公式資料に報第3号として掲載されています。結果は「了承」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度裾野市下水道事業会計予算繰越計算書の報告について」は、令和8年6月定例会の公式資料に報第3号として掲載されています。結果は「了承」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「湖西市国民健康保険税条例の一部を改正する条例制定に係る専決処分の承認を求めることについて」は、令和8年6月定例会の公式資料に第50号として掲載されています。結果は「承認」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「湖西市国民健康保険税条例の一部を改正する条例制定に係る専決処分の承認を求めることについて」は、令和8年6月定例会の公式資料に第50号として掲載されています。結果は「承認」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/260529shinngikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-june-04",
+      "bill_id": "kosai-r8-june-04",
       "level": "normal",
-      "summary": "「裾野市土地開発公社の経営状況について」は、令和8年6月定例会の公式資料に報第4号として掲載されています。結果は「了承」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市土地開発公社の経営状況について」は、令和8年6月定例会の公式資料に報第4号として掲載されています。結果は「了承」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「湖西市地区計画の区域内における建築物等の制限に関する条例の一部を改正する条例制定に係る専決処分の承認を求めることについて」は、令和8年6月定例会の公式資料に第51号として掲載されています。結果は「承認」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「湖西市地区計画の区域内における建築物等の制限に関する条例の一部を改正する条例制定に係る専決処分の承認を求めることについて」は、令和8年6月定例会の公式資料に第51号として掲載されています。結果は「承認」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/260529shinngikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-june-05",
+      "bill_id": "kosai-r8-june-05",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（令和7年度裾野市一般会計補正予算（第9回）（専決第2号））」は、令和8年6月定例会の公式資料に承認第2号として掲載されています。結果は「承認」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認を求めることについて（令和7年度裾野市一般会計補正予算（第9回）（専決第2号））」は、令和8年6月定例会の公式資料に承認第2号として掲載されています。結果は「承認」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「湖西市印鑑条例の一部を改正する条例制定について」は、令和8年6月定例会の公式資料に第52号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「湖西市印鑑条例の一部を改正する条例制定について」は、令和8年6月定例会の公式資料に第52号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf"
     },
     {
-      "bill_id": "susono-r8-june-06",
+      "bill_id": "kosai-r8-june-06",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（令和8年度裾野市一般会計補正予算（第1回）（専決第3号））」は、令和8年6月定例会の公式資料に承認第3号として掲載されています。結果は「承認」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認を求めることについて（令和8年度裾野市一般会計補正予算（第1回）（専決第3号））」は、令和8年6月定例会の公式資料に承認第3号として掲載されています。結果は「承認」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「湖西市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例制定について」は、令和8年6月定例会の公式資料に第53号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「湖西市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例制定について」は、令和8年6月定例会の公式資料に第53号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf"
     },
     {
-      "bill_id": "susono-r8-june-07",
+      "bill_id": "kosai-r8-june-07",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（裾野市税条例の一部を改正する条例（専決第4号））」は、令和8年6月定例会の公式資料に承認第4号として掲載されています。結果は「承認」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認を求めることについて（裾野市税条例の一部を改正する条例（専決第4号））」は、令和8年6月定例会の公式資料に承認第4号として掲載されています。結果は「承認」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「財産の取得について」は、令和8年6月定例会の公式資料に第54号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「財産の取得について」は、令和8年6月定例会の公式資料に第54号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf"
     },
     {
-      "bill_id": "susono-r8-june-08",
+      "bill_id": "kosai-r8-june-08",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（裾野市都市計画税条例の一部を改正する条例（専決第5号））」は、令和8年6月定例会の公式資料に承認第5号として掲載されています。結果は「承認」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認を求めることについて（裾野市都市計画税条例の一部を改正する条例（専決第5号））」は、令和8年6月定例会の公式資料に承認第5号として掲載されています。結果は「承認」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「令和8年度湖西市一般会計補正予算（第1号）」は、令和8年6月定例会の公式資料に第55号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度湖西市一般会計補正予算（第1号）」は、令和8年6月定例会の公式資料に第55号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf"
     },
     {
-      "bill_id": "susono-r8-june-09",
+      "bill_id": "kosai-r8-june-09",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（裾野市国民健康保険税条例の一部を改正する条例（専決第6号））」は、令和8年6月定例会の公式資料に承認第6号として掲載されています。結果は「承認」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認を求めることについて（裾野市国民健康保険税条例の一部を改正する条例（専決第6号））」は、令和8年6月定例会の公式資料に承認第6号として掲載されています。結果は「承認」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「令和8年度湖西市国民健康保険事業特別会計補正予算（第1号）」は、令和8年6月定例会の公式資料に第56号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度湖西市国民健康保険事業特別会計補正予算（第1号）」は、令和8年6月定例会の公式資料に第56号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf"
     },
     {
-      "bill_id": "susono-r8-june-10",
+      "bill_id": "kosai-r8-june-10",
       "level": "normal",
-      "summary": "「裾野市固定資産評価審査委員会委員の選任について」は、令和8年6月定例会の公式資料に第48号議案として掲載されています。結果は「同意」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市固定資産評価審査委員会委員の選任について」は、令和8年6月定例会の公式資料に第48号議案として掲載されています。結果は「同意」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「令和8年度湖西市後期高齢者医療事業特別会計補正予算（第1号）」は、令和8年6月定例会の公式資料に第57号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度湖西市後期高齢者医療事業特別会計補正予算（第1号）」は、令和8年6月定例会の公式資料に第57号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf"
     },
     {
-      "bill_id": "susono-r8-june-11",
+      "bill_id": "kosai-r8-june-11",
       "level": "normal",
-      "summary": "「裾野市農業委員会委員の任命について」は、令和8年6月定例会の公式資料に第49号議案として掲載されています。結果は「同意」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市農業委員会委員の任命について」は、令和8年6月定例会の公式資料に第49号議案として掲載されています。結果は「同意」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「令和8年度湖西市公共下水道事業会計補正予算（第1号）」は、令和8年6月定例会の公式資料に第58号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度湖西市公共下水道事業会計補正予算（第1号）」は、令和8年6月定例会の公式資料に第58号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf"
     },
     {
-      "bill_id": "susono-r8-june-12",
+      "bill_id": "kosai-r8-june-12",
       "level": "normal",
-      "summary": "「裾野市農業委員会委員の任命について」は、令和8年6月定例会の公式資料に第50号議案として掲載されています。結果は「同意」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市農業委員会委員の任命について」は、令和8年6月定例会の公式資料に第50号議案として掲載されています。結果は「同意」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「令和8年度湖西市水道事業会計補正予算（第1号）」は、令和8年6月定例会の公式資料に第59号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度湖西市水道事業会計補正予算（第1号）」は、令和8年6月定例会の公式資料に第59号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf"
     },
     {
-      "bill_id": "susono-r8-june-13",
+      "bill_id": "kosai-r8-june-13",
       "level": "normal",
-      "summary": "「裾野市農業委員会委員の任命について」は、令和8年6月定例会の公式資料に第51号議案として掲載されています。結果は「同意」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市農業委員会委員の任命について」は、令和8年6月定例会の公式資料に第51号議案として掲載されています。結果は「同意」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「令和8年度湖西市立岡崎中学校校舎増築他工事（建築工事）の契約締結について」は、令和8年6月定例会の公式資料に第60号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度湖西市立岡崎中学校校舎増築他工事（建築工事）の契約締結について」は、令和8年6月定例会の公式資料に第60号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf"
     },
     {
-      "bill_id": "susono-r8-june-14",
+      "bill_id": "kosai-r8-june-14",
       "level": "normal",
-      "summary": "「裾野市農業委員会委員の任命について」は、令和8年6月定例会の公式資料に第52号議案として掲載されています。結果は「同意」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市農業委員会委員の任命について」は、令和8年6月定例会の公式資料に第52号議案として掲載されています。結果は「同意」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「湖西市議会議員の定数を定める条例の一部を改正する条例制定について」は、令和8年6月定例会の公式資料に第61号として掲載されています。結果は「原案可決（賛成15・反対1）」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「湖西市議会議員の定数を定める条例の一部を改正する条例制定について」は、令和8年6月定例会の公式資料に第61号として掲載されています。結果は「原案可決（賛成15・反対1）」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf"
     },
     {
-      "bill_id": "susono-r8-june-15",
+      "bill_id": "kosai-r8-june-15",
       "level": "normal",
-      "summary": "「裾野市農業委員会委員の任命について」は、令和8年6月定例会の公式資料に第53号議案として掲載されています。結果は「同意」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市農業委員会委員の任命について」は、令和8年6月定例会の公式資料に第53号議案として掲載されています。結果は「同意」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「湖西市議会委員会条例の一部を改正する条例制定について」は、令和8年6月定例会の公式資料に第62号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「湖西市議会委員会条例の一部を改正する条例制定について」は、令和8年6月定例会の公式資料に第62号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf"
     },
     {
-      "bill_id": "susono-r8-june-16",
+      "bill_id": "kosai-r8-june-16",
       "level": "normal",
-      "summary": "「裾野市農業委員会委員の任命について」は、令和8年6月定例会の公式資料に第54号議案として掲載されています。結果は「同意」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市農業委員会委員の任命について」は、令和8年6月定例会の公式資料に第54号議案として掲載されています。結果は「同意」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「湖西市議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例制定について」は、令和8年6月定例会の公式資料に第63号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「湖西市議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例制定について」は、令和8年6月定例会の公式資料に第63号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf"
     },
     {
-      "bill_id": "susono-r8-june-17",
+      "bill_id": "kosai-r8-june-17",
       "level": "normal",
-      "summary": "「裾野市農業委員会委員の任命について」は、令和8年6月定例会の公式資料に第55号議案として掲載されています。結果は「同意」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市農業委員会委員の任命について」は、令和8年6月定例会の公式資料に第55号議案として掲載されています。結果は「同意」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「議員派遣について」は、令和8年6月定例会の公式資料に第64号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「議員派遣について」は、令和8年6月定例会の公式資料に第64号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf"
     },
     {
-      "bill_id": "susono-r8-june-18",
+      "bill_id": "kosai-r8-july-extra-01",
       "level": "normal",
-      "summary": "「裾野市農業委員会委員の任命について」は、令和8年6月定例会の公式資料に第56号議案として掲載されています。結果は「同意」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市農業委員会委員の任命について」は、令和8年6月定例会の公式資料に第56号議案として掲載されています。結果は「同意」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「令和8年度湖西市一般会計補正予算（第2号）」は、令和8年第2回臨時会の公式資料に第65号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度湖西市一般会計補正予算（第2号）」は、令和8年第2回臨時会の公式資料に第65号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R8rinnzikai_sinsakekka.pdf"
     },
     {
-      "bill_id": "susono-r8-june-19",
+      "bill_id": "kosai-r8-september-01",
       "level": "normal",
-      "summary": "「裾野市農業委員会委員の任命について」は、令和8年6月定例会の公式資料に第57号議案として掲載されています。結果は「同意」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市農業委員会委員の任命について」は、令和8年6月定例会の公式資料に第57号議案として掲載されています。結果は「同意」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「湖西市教育委員会委員の任命につき同意を求めることについて」は、令和8年9月定例会の公式資料に第66号として掲載されています。結果は「同意」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「湖西市教育委員会委員の任命につき同意を求めることについて」は、令和8年9月定例会の公式資料に第66号として掲載されています。結果は「同意」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R80901_sinngikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-june-20",
+      "bill_id": "kosai-r8-september-02",
       "level": "normal",
-      "summary": "「裾野市農業委員会委員の任命について」は、令和8年6月定例会の公式資料に第58号議案として掲載されています。結果は「同意」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市農業委員会委員の任命について」は、令和8年6月定例会の公式資料に第58号議案として掲載されています。結果は「同意」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例制定について」は、令和8年9月定例会の公式資料に第67号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例制定について」は、令和8年9月定例会の公式資料に第67号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
     },
     {
-      "bill_id": "susono-r8-june-21",
+      "bill_id": "kosai-r8-september-03",
       "level": "normal",
-      "summary": "「裾野市農業委員会委員の任命について」は、令和8年6月定例会の公式資料に第59号議案として掲載されています。結果は「同意」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市農業委員会委員の任命について」は、令和8年6月定例会の公式資料に第59号議案として掲載されています。結果は「同意」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「湖西市税条例の一部を改正する条例制定について」は、令和8年9月定例会の公式資料に第68号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「湖西市税条例の一部を改正する条例制定について」は、令和8年9月定例会の公式資料に第68号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
     },
     {
-      "bill_id": "susono-r8-june-22",
+      "bill_id": "kosai-r8-september-04",
       "level": "normal",
-      "summary": "「裾野市農業委員会委員の任命について」は、令和8年6月定例会の公式資料に第60号議案として掲載されています。結果は「同意」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市農業委員会委員の任命について」は、令和8年6月定例会の公式資料に第60号議案として掲載されています。結果は「同意」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「湖西市における廃棄物の減量及び適正処理に関する条例の一部を改正する条例制定について」は、令和8年9月定例会の公式資料に第69号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「湖西市における廃棄物の減量及び適正処理に関する条例の一部を改正する条例制定について」は、令和8年9月定例会の公式資料に第69号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
     },
     {
-      "bill_id": "susono-r8-june-23",
+      "bill_id": "kosai-r8-september-05",
       "level": "normal",
-      "summary": "「裾野市印鑑条例の一部を改正することについて」は、令和8年6月定例会の公式資料に第61号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市印鑑条例の一部を改正することについて」は、令和8年6月定例会の公式資料に第61号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「湖西市企業立地促進条例の一部を改正する条例制定について」は、令和8年9月定例会の公式資料に第70号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「湖西市企業立地促進条例の一部を改正する条例制定について」は、令和8年9月定例会の公式資料に第70号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
     },
     {
-      "bill_id": "susono-r8-june-24",
+      "bill_id": "kosai-r8-september-06",
       "level": "normal",
-      "summary": "「裾野市生涯学習センター条例の一部を改正することについて」は、令和8年6月定例会の公式資料に第62号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市生涯学習センター条例の一部を改正することについて」は、令和8年6月定例会の公式資料に第62号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「湖西市新居関所周辺地区景観条例の一部を改正する条例制定について」は、令和8年9月定例会の公式資料に第71号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「湖西市新居関所周辺地区景観条例の一部を改正する条例制定について」は、令和8年9月定例会の公式資料に第71号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
     },
     {
-      "bill_id": "susono-r8-june-25",
+      "bill_id": "kosai-r8-september-07",
       "level": "normal",
-      "summary": "「裾野市下水道条例の一部を改正することについて」は、令和8年6月定例会の公式資料に第63号議案として掲載されています。結果は「原案可決（賛成16・反対1）」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市下水道条例の一部を改正することについて」は、令和8年6月定例会の公式資料に第63号議案として掲載されています。結果は「原案可決（賛成16・反対1）」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「湖西市公共下水道の構造等の基準を定める条例の一部を改正する条例制定について」は、令和8年9月定例会の公式資料に第72号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「湖西市公共下水道の構造等の基準を定める条例の一部を改正する条例制定について」は、令和8年9月定例会の公式資料に第72号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
     },
     {
-      "bill_id": "susono-r8-june-26",
+      "bill_id": "kosai-r8-september-08",
       "level": "normal",
-      "summary": "「裾野市消防団員等公務災害補償条例の一部を改正することについて」は、令和8年6月定例会の公式資料に第64号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市消防団員等公務災害補償条例の一部を改正することについて」は、令和8年6月定例会の公式資料に第64号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「湖西市消防団員等公務災害補償条例の一部を改正する条例制定について」は、令和8年9月定例会の公式資料に第73号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「湖西市消防団員等公務災害補償条例の一部を改正する条例制定について」は、令和8年9月定例会の公式資料に第73号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
     },
     {
-      "bill_id": "susono-r8-june-27",
+      "bill_id": "kosai-r8-september-09",
       "level": "normal",
-      "summary": "「訴えの提起について（共有物分割請求事件）」は、令和8年6月定例会の公式資料に第65号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「訴えの提起について（共有物分割請求事件）」は、令和8年6月定例会の公式資料に第65号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「湖西市学校給食センター整備・運営事業の契約の一部変更について」は、令和8年9月定例会の公式資料に第74号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「湖西市学校給食センター整備・運営事業の契約の一部変更について」は、令和8年9月定例会の公式資料に第74号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
     },
     {
-      "bill_id": "susono-r8-june-28",
+      "bill_id": "kosai-r8-september-10",
       "level": "normal",
-      "summary": "「市道路線の変更について」は、令和8年6月定例会の公式資料に第66号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「市道路線の変更について」は、令和8年6月定例会の公式資料に第66号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「令和7年度湖西市消防防災センター第2期建設工事（解体工事）の工事請負契約の一部変更について」は、令和8年9月定例会の公式資料に第75号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度湖西市消防防災センター第2期建設工事（解体工事）の工事請負契約の一部変更について」は、令和8年9月定例会の公式資料に第75号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
     },
     {
-      "bill_id": "susono-r8-june-29",
+      "bill_id": "kosai-r8-september-11",
       "level": "normal",
-      "summary": "「物品購入契約の締結について（令和8年度 東富士演習場周辺無線放送施設設置助成事業（裾野市） 裾野市防災行政無線（固定系）戸別受信機購入）」は、令和8年6月定例会の公式資料に第67号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「物品購入契約の締結について（令和8年度 東富士演習場周辺無線放送施設設置助成事業（裾野市） 裾野市防災行政無線（固定系）戸別受信機購入）」は、令和8年6月定例会の公式資料に第67号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「令和8年度湖西市消防防災センター第2期建設工事（建築工事）の工事請負契約の締結について」は、令和8年9月定例会の公式資料に第76号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度湖西市消防防災センター第2期建設工事（建築工事）の工事請負契約の締結について」は、令和8年9月定例会の公式資料に第76号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
     },
     {
-      "bill_id": "susono-r8-june-30",
+      "bill_id": "kosai-r8-september-12",
       "level": "normal",
-      "summary": "「建設工事請負変更契約の締結について（令和7～9年度 都市構造再編集中支援事業 市道1264号線橋梁上部工新設工事（富士見橋北橋））」は、令和8年6月定例会の公式資料に第68号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「建設工事請負変更契約の締結について（令和7～9年度 都市構造再編集中支援事業 市道1264号線橋梁上部工新設工事（富士見橋北橋））」は、令和8年6月定例会の公式資料に第68号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「公有水面埋立てに関する意見について」は、令和8年9月定例会の公式資料に第77号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「公有水面埋立てに関する意見について」は、令和8年9月定例会の公式資料に第77号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
     },
     {
-      "bill_id": "susono-r8-june-31",
+      "bill_id": "kosai-r8-september-13",
       "level": "normal",
-      "summary": "「建設工事請負変更契約の締結について（令和7・8年度 東富士演習場関連公共用施設（教育文化施設：裾野市民文化センター改修）整備事業 裾野市民文化センター大ホール改修工事）」は、令和8年6月定例会の公式資料に第69号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「建設工事請負変更契約の締結について（令和7・8年度 東富士演習場関連公共用施設（教育文化施設：裾野市民文化センター改修）整備事業 裾野市民文化センター大ホール改修工事）」は、令和8年6月定例会の公式資料に第69号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「令和8年度湖西市一般会計補正予算（第3号）」は、令和8年9月定例会の公式資料に第78号として掲載されています。結果は「修正可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度湖西市一般会計補正予算（第3号）」は、令和8年9月定例会の公式資料に第78号として掲載されています。結果は「修正可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
     },
     {
-      "bill_id": "susono-r8-june-32",
+      "bill_id": "kosai-r8-september-14",
       "level": "normal",
-      "summary": "「令和8年度裾野市一般会計補正予算（第2回）」は、令和8年6月定例会の公式資料に第70号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度裾野市一般会計補正予算（第2回）」は、令和8年6月定例会の公式資料に第70号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「令和8年度湖西市国民健康保険事業特別会計補正予算（第2号）」は、令和8年9月定例会の公式資料に第79号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度湖西市国民健康保険事業特別会計補正予算（第2号）」は、令和8年9月定例会の公式資料に第79号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
     },
     {
-      "bill_id": "susono-r8-june-33",
+      "bill_id": "kosai-r8-september-15",
       "level": "normal",
-      "summary": "「令和8年度裾野市国民健康保険特別会計補正予算（第1回）」は、令和8年6月定例会の公式資料に第71号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度裾野市国民健康保険特別会計補正予算（第1回）」は、令和8年6月定例会の公式資料に第71号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「令和8年度湖西市介護保険事業特別会計補正予算（第1号）」は、令和8年9月定例会の公式資料に第80号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度湖西市介護保険事業特別会計補正予算（第1号）」は、令和8年9月定例会の公式資料に第80号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
     },
     {
-      "bill_id": "susono-r8-june-34",
+      "bill_id": "kosai-r8-september-16",
       "level": "normal",
-      "summary": "「令和8年度裾野市介護保険特別会計補正予算（第1回）」は、令和8年6月定例会の公式資料に第72号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度裾野市介護保険特別会計補正予算（第1回）」は、令和8年6月定例会の公式資料に第72号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「令和8年度湖西市後期高齢者医療事業特別会計補正予算（第2号）」は、令和8年9月定例会の公式資料に第81号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度湖西市後期高齢者医療事業特別会計補正予算（第2号）」は、令和8年9月定例会の公式資料に第81号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
     },
     {
-      "bill_id": "susono-r8-june-35",
+      "bill_id": "kosai-r8-september-17",
       "level": "normal",
-      "summary": "「令和8年度裾野市企業版ふるさと納税地方創生特別会計補正予算（第1回）」は、令和8年6月定例会の公式資料に第73号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度裾野市企業版ふるさと納税地方創生特別会計補正予算（第1回）」は、令和8年6月定例会の公式資料に第73号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「令和8年度湖西市公共下水道事業会計補正予算（第2号）」は、令和8年9月定例会の公式資料に第82号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度湖西市公共下水道事業会計補正予算（第2号）」は、令和8年9月定例会の公式資料に第82号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
     },
     {
-      "bill_id": "susono-r8-june-36",
+      "bill_id": "kosai-r8-september-18",
       "level": "normal",
-      "summary": "「令和8年度裾野市水道事業会計補正予算（第1回）」は、令和8年6月定例会の公式資料に第74号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度裾野市水道事業会計補正予算（第1回）」は、令和8年6月定例会の公式資料に第74号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「令和8年度湖西市病院事業会計補正予算（第1号）」は、令和8年9月定例会の公式資料に第83号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度湖西市病院事業会計補正予算（第1号）」は、令和8年9月定例会の公式資料に第83号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
     },
     {
-      "bill_id": "susono-r8-june-37",
+      "bill_id": "kosai-r8-september-19",
       "level": "normal",
-      "summary": "「令和8年度裾野市下水道事業会計補正予算（第1回）」は、令和8年6月定例会の公式資料に第75号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度裾野市下水道事業会計補正予算（第1回）」は、令和8年6月定例会の公式資料に第75号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「交通事故等による被害を受けた胎児に係る法整備についての意見書の提出を求める請願」は、令和8年9月定例会の公式資料に請願第1号として掲載されています。結果は「不採択（第1項から第3項までいずれも賛成7・反対9）」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「交通事故等による被害を受けた胎児に係る法整備についての意見書の提出を求める請願」は、令和8年9月定例会の公式資料に請願第1号として掲載されています。結果は「不採択（第1項から第3項までいずれも賛成7・反対9）」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
     },
     {
-      "bill_id": "susono-r8-june-38",
+      "bill_id": "kosai-r8-september-20",
       "level": "normal",
-      "summary": "「建設工事請負契約の締結について（令和8・9年度 国庫補助事業裾野市立東中学校 向田小学校からの転用工事（機械設備工事））」は、令和8年6月定例会の公式資料に第76号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「建設工事請負契約の締結について（令和8・9年度 国庫補助事業裾野市立東中学校 向田小学校からの転用工事（機械設備工事））」は、令和8年6月定例会の公式資料に第76号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「令和7年度湖西市一般会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に第84号として掲載されています。結果は「認定（賛成15・反対1）」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度湖西市一般会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に第84号として掲載されています。結果は「認定（賛成15・反対1）」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1001_shingikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-june-39",
+      "bill_id": "kosai-r8-september-21",
       "level": "normal",
-      "summary": "「建設工事請負契約の締結について（令和8・9年度 国庫補助事業裾野市立東中学校 向田小学校からの転用工事（建築工事））」は、令和8年6月定例会の公式資料に第77号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「建設工事請負契約の締結について（令和8・9年度 国庫補助事業裾野市立東中学校 向田小学校からの転用工事（建築工事））」は、令和8年6月定例会の公式資料に第77号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「令和7年度湖西市国民健康保険事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に第85号として掲載されています。結果は「認定（賛成15・反対1）」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度湖西市国民健康保険事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に第85号として掲載されています。結果は「認定（賛成15・反対1）」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1001_shingikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-june-40",
+      "bill_id": "kosai-r8-september-22",
       "level": "normal",
-      "summary": "「建設工事請負契約の締結について（令和8年度市単事業 裾野市運動公園陸上競技場トラック改修工事）」は、令和8年6月定例会の公式資料に第78号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「建設工事請負契約の締結について（令和8年度市単事業 裾野市運動公園陸上競技場トラック改修工事）」は、令和8年6月定例会の公式資料に第78号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「令和7年度湖西市介護保険事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に第86号として掲載されています。結果は「認定」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度湖西市介護保険事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に第86号として掲載されています。結果は「認定」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1001_shingikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-june-41",
+      "bill_id": "kosai-r8-september-23",
       "level": "normal",
-      "summary": "「議員派遣の件について」は、令和8年6月定例会の公式資料に議員提出議案第5号として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議員派遣の件について」は、令和8年6月定例会の公式資料に議員提出議案第5号として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「令和7年度湖西市後期高齢者医療事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に第87号として掲載されています。結果は「認定」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度湖西市後期高齢者医療事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に第87号として掲載されています。結果は「認定」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1001_shingikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-june-42",
+      "bill_id": "kosai-r8-september-24",
       "level": "normal",
-      "summary": "「議員派遣の件について」は、令和8年6月定例会の公式資料に議員提出議案第6号として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議員派遣の件について」は、令和8年6月定例会の公式資料に議員提出議案第6号として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8gatukaigikekka.pdf"
+      "summary": "「令和7年度湖西市公共下水道事業会計決算認定について」は、令和8年9月定例会の公式資料に第88号として掲載されています。結果は「認定」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度湖西市公共下水道事業会計決算認定について」は、令和8年9月定例会の公式資料に第88号として掲載されています。結果は「認定」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1001_shingikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-september-01",
+      "bill_id": "kosai-r8-september-25",
       "level": "normal",
-      "summary": "「令和7年度裾野市一般会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に認定第1号として掲載されています。結果は「認定」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度裾野市一般会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に認定第1号として掲載されています。結果は「認定」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
+      "summary": "「令和7年度湖西市水道事業会計剰余金の処分及び決算認定について」は、令和8年9月定例会の公式資料に第89号として掲載されています。結果は「認定」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度湖西市水道事業会計剰余金の処分及び決算認定について」は、令和8年9月定例会の公式資料に第89号として掲載されています。結果は「認定」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1001_shingikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-september-02",
+      "bill_id": "kosai-r8-september-26",
       "level": "normal",
-      "summary": "「令和7年度裾野市国民健康保険特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に認定第2号として掲載されています。結果は「認定」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度裾野市国民健康保険特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に認定第2号として掲載されています。結果は「認定」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
+      "summary": "「令和7年度湖西市病院事業会計決算認定について」は、令和8年9月定例会の公式資料に第90号として掲載されています。結果は「認定」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度湖西市病院事業会計決算認定について」は、令和8年9月定例会の公式資料に第90号として掲載されています。結果は「認定」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1001_shingikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-september-03",
+      "bill_id": "kosai-r8-september-27",
       "level": "normal",
-      "summary": "「令和7年度裾野市後期高齢者医療事業特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に認定第3号として掲載されています。結果は「認定」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度裾野市後期高齢者医療事業特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に認定第3号として掲載されています。結果は「認定」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
+      "summary": "「令和8年度湖西市一般会計補正予算（第4号）」は、令和8年9月定例会の公式資料に第91号として掲載されています。結果は「原案可決（賛成15・反対1）」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度湖西市一般会計補正予算（第4号）」は、令和8年9月定例会の公式資料に第91号として掲載されています。結果は「原案可決（賛成15・反対1）」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1001_shingikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-september-04",
+      "bill_id": "kosai-r8-december-01",
       "level": "normal",
-      "summary": "「令和7年度裾野市介護保険特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に認定第4号として掲載されています。結果は「認定」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度裾野市介護保険特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に認定第4号として掲載されています。結果は「認定」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
+      "summary": "「人権擁護委員の候補者の推薦につき意見を求めることについて」は、令和8年12月定例会の公式資料に第92号として掲載されています。結果は「同意」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「人権擁護委員の候補者の推薦につき意見を求めることについて」は、令和8年12月定例会の公式資料に第92号として掲載されています。結果は「同意」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_1127.pdf"
     },
     {
-      "bill_id": "susono-r8-september-05",
+      "bill_id": "kosai-r8-december-02",
       "level": "normal",
-      "summary": "「令和7年度裾野市墓地事業特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に認定第5号として掲載されています。結果は「認定」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度裾野市墓地事業特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に認定第5号として掲載されています。結果は「認定」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
+      "summary": "「湖西市学校給食センター設置条例制定について」は、令和8年12月定例会の公式資料に第93号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「湖西市学校給食センター設置条例制定について」は、令和8年12月定例会の公式資料に第93号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-september-06",
+      "bill_id": "kosai-r8-december-03",
       "level": "normal",
-      "summary": "「令和7年度裾野市企業版ふるさと納税地方創生特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に認定第6号として掲載されています。結果は「認定」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度裾野市企業版ふるさと納税地方創生特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に認定第6号として掲載されています。結果は「認定」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
+      "summary": "「湖西市職員の給与に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第94号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「湖西市職員の給与に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第94号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-september-07",
+      "bill_id": "kosai-r8-december-04",
       "level": "normal",
-      "summary": "「令和7年度裾野市水道事業会計決算の認定について」は、令和8年9月定例会の公式資料に認定第7号として掲載されています。結果は「認定」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度裾野市水道事業会計決算の認定について」は、令和8年9月定例会の公式資料に認定第7号として掲載されています。結果は「認定」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
+      "summary": "「湖西市一般職の任期付職員の採用及び給与の特例に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第95号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「湖西市一般職の任期付職員の採用及び給与の特例に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第95号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-september-08",
+      "bill_id": "kosai-r8-december-05",
       "level": "normal",
-      "summary": "「令和7年度裾野市下水道事業会計決算の認定について」は、令和8年9月定例会の公式資料に認定第8号として掲載されています。結果は「認定」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度裾野市下水道事業会計決算の認定について」は、令和8年9月定例会の公式資料に認定第8号として掲載されています。結果は「認定」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
+      "summary": "「湖西市特別職の職員で常勤の者の給料等に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第96号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「湖西市特別職の職員で常勤の者の給料等に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第96号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-september-09",
+      "bill_id": "kosai-r8-december-06",
       "level": "normal",
-      "summary": "「令和7年度裾野市簡易水道事業会計決算の認定について」は、令和8年9月定例会の公式資料に認定第9号として掲載されています。結果は「認定」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度裾野市簡易水道事業会計決算の認定について」は、令和8年9月定例会の公式資料に認定第9号として掲載されています。結果は「認定」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
+      "summary": "「湖西市議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第97号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「湖西市議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第97号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-september-10",
+      "bill_id": "kosai-r8-december-07",
       "level": "normal",
-      "summary": "「令和7年度健全化判断比率及び資金不足比率の報告について」は、令和8年9月定例会の公式資料に報第5号として掲載されています。結果は「了承」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度健全化判断比率及び資金不足比率の報告について」は、令和8年9月定例会の公式資料に報第5号として掲載されています。結果は「了承」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
+      "summary": "「湖西市会計年度任用職員の給与等に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第98号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「湖西市会計年度任用職員の給与等に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第98号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-september-11",
+      "bill_id": "kosai-r8-december-08",
       "level": "normal",
-      "summary": "「専決処分の報告について（交通事故以外に係る損害賠償の額の決定及び和解について（専決第8号））」は、令和8年9月定例会の公式資料に報第6号として掲載されています。結果は「了承」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告について（交通事故以外に係る損害賠償の額の決定及び和解について（専決第8号））」は、令和8年9月定例会の公式資料に報第6号として掲載されています。結果は「了承」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
+      "summary": "「湖西市職員の特殊勤務手当に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第99号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「湖西市職員の特殊勤務手当に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第99号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-september-12",
+      "bill_id": "kosai-r8-december-09",
       "level": "normal",
-      "summary": "「専決処分の報告について（交通事故以外に係る損害賠償の額の決定及び和解について（専決第9号））」は、令和8年9月定例会の公式資料に報第7号として掲載されています。結果は「了承」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告について（交通事故以外に係る損害賠償の額の決定及び和解について（専決第9号））」は、令和8年9月定例会の公式資料に報第7号として掲載されています。結果は「了承」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
+      "summary": "「湖西市手数料徴収条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第100号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「湖西市手数料徴収条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第100号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-september-13",
+      "bill_id": "kosai-r8-december-10",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（令和8年度裾野市一般会計補正予算（第3回）（専決第7号））」は、令和8年9月定例会の公式資料に承認第7号として掲載されています。結果は「承認」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認を求めることについて（令和8年度裾野市一般会計補正予算（第3回）（専決第7号））」は、令和8年9月定例会の公式資料に承認第7号として掲載されています。結果は「承認」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
+      "summary": "「湖西市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第101号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「湖西市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第101号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-september-14",
+      "bill_id": "kosai-r8-december-11",
       "level": "normal",
-      "summary": "「令和7年度裾野市水道事業会計未処分利益剰余金の処分について」は、令和8年9月定例会の公式資料に第79号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度裾野市水道事業会計未処分利益剰余金の処分について」は、令和8年9月定例会の公式資料に第79号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
+      "summary": "「湖西市営住宅管理条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第102号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「湖西市営住宅管理条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第102号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-september-15",
+      "bill_id": "kosai-r8-december-12",
       "level": "normal",
-      "summary": "「令和7年度裾野市下水道事業会計未処分利益剰余金の処分について」は、令和8年9月定例会の公式資料に第80号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度裾野市下水道事業会計未処分利益剰余金の処分について」は、令和8年9月定例会の公式資料に第80号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
+      "summary": "「湖西市普通河川条例及び湖西市準用河川流水占用料等徴収条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第103号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「湖西市普通河川条例及び湖西市準用河川流水占用料等徴収条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第103号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-september-16",
+      "bill_id": "kosai-r8-december-13",
       "level": "normal",
-      "summary": "「令和7年度裾野市簡易水道事業会計未処分利益剰余金の処分について」は、令和8年9月定例会の公式資料に第81号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度裾野市簡易水道事業会計未処分利益剰余金の処分について」は、令和8年9月定例会の公式資料に第81号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
+      "summary": "「市立湖西病院使用料及び手数料条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第104号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「市立湖西病院使用料及び手数料条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第104号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-september-17",
+      "bill_id": "kosai-r8-december-14",
       "level": "normal",
-      "summary": "「裾野市教育委員会委員の任命について」は、令和8年9月定例会の公式資料に第82号議案として掲載されています。結果は「同意」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市教育委員会委員の任命について」は、令和8年9月定例会の公式資料に第82号議案として掲載されています。結果は「同意」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
+      "summary": "「湖西市医学修学資金貸与条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第105号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「湖西市医学修学資金貸与条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第105号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-september-18",
+      "bill_id": "kosai-r8-december-15",
       "level": "normal",
-      "summary": "「裾野市議会議員の議員報酬及び費用弁償等に関する条例の一部を改正することについて」は、令和8年9月定例会の公式資料に第83号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市議会議員の議員報酬及び費用弁償等に関する条例の一部を改正することについて」は、令和8年9月定例会の公式資料に第83号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
+      "summary": "「静岡地方税滞納整理機構規約の変更について」は、令和8年12月定例会の公式資料に第106号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「静岡地方税滞納整理機構規約の変更について」は、令和8年12月定例会の公式資料に第106号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-september-19",
+      "bill_id": "kosai-r8-december-16",
       "level": "normal",
-      "summary": "「裾野市特別職の職員の給与に関する条例の一部を改正することについて」は、令和8年9月定例会の公式資料に第84号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市特別職の職員の給与に関する条例の一部を改正することについて」は、令和8年9月定例会の公式資料に第84号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
+      "summary": "「令和7年度湖西市消防防災センター第2期建設工事（解体工事）の工事請負契約の一部変更について」は、令和8年12月定例会の公式資料に第107号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度湖西市消防防災センター第2期建設工事（解体工事）の工事請負契約の一部変更について」は、令和8年12月定例会の公式資料に第107号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-september-20",
+      "bill_id": "kosai-r8-december-17",
       "level": "normal",
-      "summary": "「裾野市家庭的保育事業等の設備及び運営に関する基準を定める条例及び裾野市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正することについて」は、令和8年9月定例会の公式資料に第85号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市家庭的保育事業等の設備及び運営に関する基準を定める条例及び裾野市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正することについて」は、令和8年9月定例会の公式資料に第85号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
+      "summary": "「市有地の処分について」は、令和8年12月定例会の公式資料に第108号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「市有地の処分について」は、令和8年12月定例会の公式資料に第108号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-september-21",
+      "bill_id": "kosai-r8-december-18",
       "level": "normal",
-      "summary": "「裾野市特定教育・保育施設及び特定地域型保育事業の利用者負担額を定める条例の一部を改正することについて」は、令和8年9月定例会の公式資料に第86号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市特定教育・保育施設及び特定地域型保育事業の利用者負担額を定める条例の一部を改正することについて」は、令和8年9月定例会の公式資料に第86号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
+      "summary": "「公の施設の指定管理者の指定について」は、令和8年12月定例会の公式資料に第109号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「公の施設の指定管理者の指定について」は、令和8年12月定例会の公式資料に第109号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-september-22",
+      "bill_id": "kosai-r8-december-19",
       "level": "normal",
-      "summary": "「裾野市火入れに関する条例の一部を改正することについて」は、令和8年9月定例会の公式資料に第87号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市火入れに関する条例の一部を改正することについて」は、令和8年9月定例会の公式資料に第87号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
+      "summary": "「市道の路線の認定について」は、令和8年12月定例会の公式資料に第110号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「市道の路線の認定について」は、令和8年12月定例会の公式資料に第110号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-september-23",
+      "bill_id": "kosai-r8-december-20",
       "level": "normal",
-      "summary": "「裾野市消費生活センターの組織及び運営等に関する条例の一部を改正することについて」は、令和8年9月定例会の公式資料に第88号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市消費生活センターの組織及び運営等に関する条例の一部を改正することについて」は、令和8年9月定例会の公式資料に第88号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
+      "summary": "「市道の路線の変更について」は、令和8年12月定例会の公式資料に第111号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「市道の路線の変更について」は、令和8年12月定例会の公式資料に第111号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-september-24",
+      "bill_id": "kosai-r8-december-21",
       "level": "normal",
-      "summary": "「裾野市児童館条例を廃止することについて」は、令和8年9月定例会の公式資料に第89号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市児童館条例を廃止することについて」は、令和8年9月定例会の公式資料に第89号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
+      "summary": "「令和8年度湖西市一般会計補正予算（第5号）」は、令和8年12月定例会の公式資料に第112号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度湖西市一般会計補正予算（第5号）」は、令和8年12月定例会の公式資料に第112号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-september-25",
+      "bill_id": "kosai-r8-december-22",
       "level": "normal",
-      "summary": "「市道路線の認定について」は、令和8年9月定例会の公式資料に第90号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「市道路線の認定について」は、令和8年9月定例会の公式資料に第90号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
+      "summary": "「令和8年度湖西市公共下水道事業会計補正予算（第3号）」は、令和8年12月定例会の公式資料に第113号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度湖西市公共下水道事業会計補正予算（第3号）」は、令和8年12月定例会の公式資料に第113号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-september-26",
+      "bill_id": "kosai-r8-december-23",
       "level": "normal",
-      "summary": "「令和8年度裾野市一般会計補正予算（第4回）」は、令和8年9月定例会の公式資料に第91号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度裾野市一般会計補正予算（第4回）」は、令和8年9月定例会の公式資料に第91号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
+      "summary": "「令和8年度湖西市水道事業会計補正予算（第2号）」は、令和8年12月定例会の公式資料に第114号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度湖西市水道事業会計補正予算（第2号）」は、令和8年12月定例会の公式資料に第114号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-september-27",
+      "bill_id": "kosai-r8-december-24",
       "level": "normal",
-      "summary": "「令和8年度裾野市国民健康保険特別会計補正予算（第2回）」は、令和8年9月定例会の公式資料に第92号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度裾野市国民健康保険特別会計補正予算（第2回）」は、令和8年9月定例会の公式資料に第92号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
+      "summary": "「令和8年度湖西市病院事業会計補正予算（第2号）」は、令和8年12月定例会の公式資料に第115号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度湖西市病院事業会計補正予算（第2号）」は、令和8年12月定例会の公式資料に第115号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-september-28",
+      "bill_id": "kosai-r8-december-25",
       "level": "normal",
-      "summary": "「令和8年度裾野市後期高齢者医療事業特別会計補正予算（第1回）」は、令和8年9月定例会の公式資料に第93号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度裾野市後期高齢者医療事業特別会計補正予算（第1回）」は、令和8年9月定例会の公式資料に第93号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
+      "summary": "「湖西市学校給食センター整備・運営事業の契約の一部変更について」は、令和8年12月定例会の公式資料に第116号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「湖西市学校給食センター整備・運営事業の契約の一部変更について」は、令和8年12月定例会の公式資料に第116号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-september-29",
+      "bill_id": "kosai-r8-december-26",
       "level": "normal",
-      "summary": "「令和8年度裾野市介護保険特別会計補正予算（第2回）」は、令和8年9月定例会の公式資料に第94号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度裾野市介護保険特別会計補正予算（第2回）」は、令和8年9月定例会の公式資料に第94号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
+      "summary": "「湖西市議会の個人情報の保護に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第117号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「湖西市議会の個人情報の保護に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第117号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
     },
     {
-      "bill_id": "susono-r8-september-30",
+      "bill_id": "kosai-r8-december-27",
       "level": "normal",
-      "summary": "「令和8年度裾野市企業版ふるさと納税地方創生特別会計補正予算（第2回）」は、令和8年9月定例会の公式資料に第95号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度裾野市企業版ふるさと納税地方創生特別会計補正予算（第2回）」は、令和8年9月定例会の公式資料に第95号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
-    },
-    {
-      "bill_id": "susono-r8-september-31",
-      "level": "normal",
-      "summary": "「令和8年度裾野市水道事業会計補正予算（第2回）」は、令和8年9月定例会の公式資料に第96号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度裾野市水道事業会計補正予算（第2回）」は、令和8年9月定例会の公式資料に第96号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
-    },
-    {
-      "bill_id": "susono-r8-september-32",
-      "level": "normal",
-      "summary": "「令和8年度裾野市下水道事業会計補正予算（第2回）」は、令和8年9月定例会の公式資料に第97号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度裾野市下水道事業会計補正予算（第2回）」は、令和8年9月定例会の公式資料に第97号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
-    },
-    {
-      "bill_id": "susono-r8-september-33",
-      "level": "normal",
-      "summary": "「令和8年度裾野市簡易水道事業会計補正予算（第1回）」は、令和8年9月定例会の公式資料に第98号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度裾野市簡易水道事業会計補正予算（第1回）」は、令和8年9月定例会の公式資料に第98号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
-    },
-    {
-      "bill_id": "susono-r8-september-34",
-      "level": "normal",
-      "summary": "「建設工事請負変更契約の締結について（令和8年度市単事業 裾野市運動公園陸上競技場トラック改修工事）」は、令和8年9月定例会の公式資料に第99号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「建設工事請負変更契約の締結について（令和8年度市単事業 裾野市運動公園陸上競技場トラック改修工事）」は、令和8年9月定例会の公式資料に第99号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/fugijikennkekka.pdf"
-    },
-    {
-      "bill_id": "susono-r8-extra2-01",
-      "level": "normal",
-      "summary": "「専決処分の報告について（交通事故以外の事故に係る損害賠償の額の決定及び和解について（専決第10号））」は、令和8年第2回臨時会の公式資料に報第8号として掲載されています。結果は「了承」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告について（交通事故以外の事故に係る損害賠償の額の決定及び和解について（専決第10号））」は、令和8年第2回臨時会の公式資料に報第8号として掲載されています。結果は「了承」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8hatugikakekka.pdf"
-    },
-    {
-      "bill_id": "susono-r8-extra2-02",
-      "level": "normal",
-      "summary": "「監査委員の選任について」は、令和8年第2回臨時会の公式資料に第100号議案として掲載されています。結果は「同意」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「監査委員の選任について」は、令和8年第2回臨時会の公式資料に第100号議案として掲載されています。結果は「同意」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8hatugikakekka.pdf"
-    },
-    {
-      "bill_id": "susono-r8-extra2-03",
-      "level": "normal",
-      "summary": "「裾野市議会議長選挙」は、令和8年第2回臨時会の公式資料に選第2号として掲載されています。結果は「当選（三富美代子）」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市議会議長選挙」は、令和8年第2回臨時会の公式資料に選第2号として掲載されています。結果は「当選（三富美代子）」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8hatugikakekka.pdf"
-    },
-    {
-      "bill_id": "susono-r8-extra2-04",
-      "level": "normal",
-      "summary": "「裾野市議会副議長選挙」は、令和8年第2回臨時会の公式資料に選第3号として掲載されています。結果は「当選（木村典由）」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市議会副議長選挙」は、令和8年第2回臨時会の公式資料に選第3号として掲載されています。結果は「当選（木村典由）」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8hatugikakekka.pdf"
-    },
-    {
-      "bill_id": "susono-r8-extra2-05",
-      "level": "normal",
-      "summary": "「駿東地区交通災害共済組合議会議員選挙」は、令和8年第2回臨時会の公式資料に選第4号として掲載されています。結果は「当選（三富美代子）」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「駿東地区交通災害共済組合議会議員選挙」は、令和8年第2回臨時会の公式資料に選第4号として掲載されています。結果は「当選（三富美代子）」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8hatugikakekka.pdf"
-    },
-    {
-      "bill_id": "susono-r8-extra2-06",
-      "level": "normal",
-      "summary": "「裾野市長泉町衛生施設組合議会議員選挙」は、令和8年第2回臨時会の公式資料に選第5号として掲載されています。結果は「当選（小林俊・勝又利裕・増田祐二・浅田基行・杉本明義）」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市長泉町衛生施設組合議会議員選挙」は、令和8年第2回臨時会の公式資料に選第5号として掲載されています。結果は「当選（小林俊・勝又利裕・増田祐二・浅田基行・杉本明義）」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8hatugikakekka.pdf"
-    },
-    {
-      "bill_id": "susono-r8-extra2-07",
-      "level": "normal",
-      "summary": "「富士山南東消防組合議会議員選挙」は、令和8年第2回臨時会の公式資料に選第6号として掲載されています。結果は「当選（則武優貴・土屋主久・木村典由）」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「富士山南東消防組合議会議員選挙」は、令和8年第2回臨時会の公式資料に選第6号として掲載されています。結果は「当選（則武優貴・土屋主久・木村典由）」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r8hatugikakekka.pdf"
-    },
-    {
-      "bill_id": "susono-r8-december-01",
-      "level": "normal",
-      "summary": "「専決処分の報告について（交通事故以外に係る損害賠償の額の決定及び和解について（専決第11号））」は、令和8年12月定例会の公式資料に報第9号として掲載されています。結果は「了承」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告について（交通事故以外に係る損害賠償の額の決定及び和解について（専決第11号））」は、令和8年12月定例会の公式資料に報第9号として掲載されています。結果は「了承」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf"
-    },
-    {
-      "bill_id": "susono-r8-december-02",
-      "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（令和8年度裾野市一般会計補正予算（第5回）（専決第12号））」は、令和8年12月定例会の公式資料に承認第8号として掲載されています。結果は「承認」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認を求めることについて（令和8年度裾野市一般会計補正予算（第5回）（専決第12号））」は、令和8年12月定例会の公式資料に承認第8号として掲載されています。結果は「承認」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf"
-    },
-    {
-      "bill_id": "susono-r8-december-03",
-      "level": "normal",
-      "summary": "「損害賠償の額の決定及び和解について」は、令和8年12月定例会の公式資料に第101号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「損害賠償の額の決定及び和解について」は、令和8年12月定例会の公式資料に第101号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf"
-    },
-    {
-      "bill_id": "susono-r8-december-04",
-      "level": "normal",
-      "summary": "「公の施設の指定管理者の指定について（裾野市シルバーワークプラザ）」は、令和8年12月定例会の公式資料に第102号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「公の施設の指定管理者の指定について（裾野市シルバーワークプラザ）」は、令和8年12月定例会の公式資料に第102号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf"
-    },
-    {
-      "bill_id": "susono-r8-december-05",
-      "level": "normal",
-      "summary": "「公の施設の指定管理者の指定について（裾野市民文化センター、裾野市民文化センター図書室）」は、令和8年12月定例会の公式資料に第103号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「公の施設の指定管理者の指定について（裾野市民文化センター、裾野市民文化センター図書室）」は、令和8年12月定例会の公式資料に第103号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf"
-    },
-    {
-      "bill_id": "susono-r8-december-06",
-      "level": "normal",
-      "summary": "「裾野市公の施設に係る指定管理者の指定の手続等に関する条例の一部を改正することについて」は、令和8年12月定例会の公式資料に第104号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市公の施設に係る指定管理者の指定の手続等に関する条例の一部を改正することについて」は、令和8年12月定例会の公式資料に第104号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf"
-    },
-    {
-      "bill_id": "susono-r8-december-07",
-      "level": "normal",
-      "summary": "「裾野市税条例の一部を改正することについて」は、令和8年12月定例会の公式資料に第105号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市税条例の一部を改正することについて」は、令和8年12月定例会の公式資料に第105号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf"
-    },
-    {
-      "bill_id": "susono-r8-december-08",
-      "level": "normal",
-      "summary": "「裾野市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正することについて」は、令和8年12月定例会の公式資料に第106号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正することについて」は、令和8年12月定例会の公式資料に第106号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf"
-    },
-    {
-      "bill_id": "susono-r8-december-09",
-      "level": "normal",
-      "summary": "「裾野市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正することについて」は、令和8年12月定例会の公式資料に第107号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正することについて」は、令和8年12月定例会の公式資料に第107号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf"
-    },
-    {
-      "bill_id": "susono-r8-december-10",
-      "level": "normal",
-      "summary": "「裾野市特定教育・保育施設及び特定地域型保育事業の利用者負担額を定める条例の一部を改正することについて」は、令和8年12月定例会の公式資料に第108号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市特定教育・保育施設及び特定地域型保育事業の利用者負担額を定める条例の一部を改正することについて」は、令和8年12月定例会の公式資料に第108号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf"
-    },
-    {
-      "bill_id": "susono-r8-december-11",
-      "level": "normal",
-      "summary": "「裾野市における廃棄物の処理及び清掃に関する条例の一部を改正することについて」は、令和8年12月定例会の公式資料に第109号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市における廃棄物の処理及び清掃に関する条例の一部を改正することについて」は、令和8年12月定例会の公式資料に第109号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf"
-    },
-    {
-      "bill_id": "susono-r8-december-12",
-      "level": "normal",
-      "summary": "「裾野市景観条例の一部を改正することについて」は、令和8年12月定例会の公式資料に第110号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市景観条例の一部を改正することについて」は、令和8年12月定例会の公式資料に第110号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf"
-    },
-    {
-      "bill_id": "susono-r8-december-13",
-      "level": "normal",
-      "summary": "「裾野市公共下水道の構造の基準を定める条例の一部を改正することについて」は、令和8年12月定例会の公式資料に第111号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市公共下水道の構造の基準を定める条例の一部を改正することについて」は、令和8年12月定例会の公式資料に第111号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf"
-    },
-    {
-      "bill_id": "susono-r8-december-14",
-      "level": "normal",
-      "summary": "「静岡地方税滞納整理機構規約の変更について」は、令和8年12月定例会の公式資料に第112号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「静岡地方税滞納整理機構規約の変更について」は、令和8年12月定例会の公式資料に第112号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf"
-    },
-    {
-      "bill_id": "susono-r8-december-15",
-      "level": "normal",
-      "summary": "「土地改良事業(金沢の堤地区)の緊急防災工事計画の策定について」は、令和8年12月定例会の公式資料に第113号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「土地改良事業(金沢の堤地区)の緊急防災工事計画の策定について」は、令和8年12月定例会の公式資料に第113号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf"
-    },
-    {
-      "bill_id": "susono-r8-december-16",
-      "level": "normal",
-      "summary": "「市道路線の変更について」は、令和8年12月定例会の公式資料に第114号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「市道路線の変更について」は、令和8年12月定例会の公式資料に第114号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf"
-    },
-    {
-      "bill_id": "susono-r8-december-17",
-      "level": "normal",
-      "summary": "「令和8年度裾野市一般会計補正予算（第6回）」は、令和8年12月定例会の公式資料に第115号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度裾野市一般会計補正予算（第6回）」は、令和8年12月定例会の公式資料に第115号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf"
-    },
-    {
-      "bill_id": "susono-r8-december-18",
-      "level": "normal",
-      "summary": "「令和8年度裾野市国民健康保険特別会計補正予算（第3回）」は、令和8年12月定例会の公式資料に第116号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度裾野市国民健康保険特別会計補正予算（第3回）」は、令和8年12月定例会の公式資料に第116号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf"
-    },
-    {
-      "bill_id": "susono-r8-december-19",
-      "level": "normal",
-      "summary": "「令和8年度裾野市介護保険特別会計補正予算（第3回）」は、令和8年12月定例会の公式資料に第117号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度裾野市介護保険特別会計補正予算（第3回）」は、令和8年12月定例会の公式資料に第117号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf"
-    },
-    {
-      "bill_id": "susono-r8-december-20",
-      "level": "normal",
-      "summary": "「令和8年度裾野市企業版ふるさと納税地方創生特別会計補正予算（第3回）」は、令和8年12月定例会の公式資料に第118号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度裾野市企業版ふるさと納税地方創生特別会計補正予算（第3回）」は、令和8年12月定例会の公式資料に第118号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf"
-    },
-    {
-      "bill_id": "susono-r8-december-21",
-      "level": "normal",
-      "summary": "「令和8年度裾野市水道事業会計補正予算（第3回）」は、令和8年12月定例会の公式資料に第119号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度裾野市水道事業会計補正予算（第3回）」は、令和8年12月定例会の公式資料に第119号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf"
-    },
-    {
-      "bill_id": "susono-r8-december-22",
-      "level": "normal",
-      "summary": "「令和8年度裾野市下水道事業会計補正予算（第3回）」は、令和8年12月定例会の公式資料に第120号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度裾野市下水道事業会計補正予算（第3回）」は、令和8年12月定例会の公式資料に第120号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf"
-    },
-    {
-      "bill_id": "susono-r8-december-23",
-      "level": "normal",
-      "summary": "「令和8年度裾野市簡易水道事業会計補正予算（第2回）」は、令和8年12月定例会の公式資料に第121号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度裾野市簡易水道事業会計補正予算（第2回）」は、令和8年12月定例会の公式資料に第121号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf"
-    },
-    {
-      "bill_id": "susono-r8-december-24",
-      "level": "normal",
-      "summary": "「令和8年度裾野市一般会計補正予算（第7回）」は、令和8年12月定例会の公式資料に第122号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度裾野市一般会計補正予算（第7回）」は、令和8年12月定例会の公式資料に第122号議案として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf"
-    },
-    {
-      "bill_id": "susono-r8-december-25",
-      "level": "normal",
-      "summary": "「裾野市議会の個人情報の保護に関する条例の一部を改正することについて」は、令和8年12月定例会の公式資料に議員提出議案第7号として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「裾野市議会の個人情報の保護に関する条例の一部を改正することについて」は、令和8年12月定例会の公式資料に議員提出議案第7号として掲載されています。結果は「原案可決」です。公式資料（裾野市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/singikekka12gatu.pdf"
+      "summary": "「新型コロナワクチン接種後の健康状態の追跡調査の実施及び公開を求める意見書の提出を求める請願」は、令和8年12月定例会の公式資料に請願第2号として掲載されています。結果は「不採択（第1項・第2項とも賛成2・反対14）」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「新型コロナワクチン接種後の健康状態の追跡調査の実施及び公開を求める意見書の提出を求める請願」は、令和8年12月定例会の公式資料に請願第2号として掲載されています。結果は「不採択（第1項・第2項とも賛成2・反対14）」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-june",
-      "member_name": "木村典由",
+      "member_name": "柴田一雄",
       "faction": null,
       "topics": [
-        "TOYOTAGAZOO Racing RallyChallenge 2026 in 富士山すそのイベントの評価と裾野市の戦略的関与について",
-        "マンホールカード配布事業の評価と、観光振興への更なる展開",
-        "防災水利の強化に向けた給水車導入と埋設式耐震性貯水槽の整備"
+        "市内公共施設の利活用と歳入確保について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/ippannsitumonnsyuuseibann.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R8ippannsitumonntuukokuitiran.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-june",
-      "member_name": "大橋勝彦",
+      "member_name": "菅沼淳",
       "faction": null,
       "topics": [
-        "読書バリアフリーの観点から見たこれからの図書館サービスのあり方について",
-        "健康文化都市宣言の理念を、市民と育てる“健康文化”につなげよう"
+        "公共施設に設置されている自動販売機の設置者について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/ippannsitumonnsyuuseibann.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R8ippannsitumonntuukokuitiran.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-june",
-      "member_name": "勝又豊",
+      "member_name": "楠浩幸",
       "faction": null,
       "topics": [
-        "市民の幸福感を高めるまちづくりを"
+        "地域人材循環を基盤とした持続可能な産業政策について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/ippannsitumonnsyuuseibann.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R8ippannsitumonntuukokuitiran.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-june",
-      "member_name": "三富美代子",
+      "member_name": "福永桂子",
       "faction": null,
       "topics": [
-        "ＲＳウイルスワクチン接種費用の助成拡充について",
-        "子どもの人権と尊厳を守る「生命（いのち）の安全教育」の推進を",
-        "子育て世帯や保護者の負担軽減について"
+        "高齢者のデジタル活用支援について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/ippannsitumonnsyuuseibann.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R8ippannsitumonntuukokuitiran.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-june",
-      "member_name": "岡本和枝",
+      "member_name": "相曽桃子",
       "faction": null,
       "topics": [
-        "裾野高校の存続のために何をすべきか",
-        "可燃ごみ等収集運搬業務委託について",
-        "公共下水道接続工事に補助金制度の導入を求めます。"
+        "少子化時代における保育・教育施設のあり方について",
+        "環境基本計画に基づくごみ減量及び生物多様性保全について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/ippannsitumonnsyuuseibann.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R8ippannsitumonntuukokuitiran.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-june",
-      "member_name": "増田祐二",
+      "member_name": "二橋益良",
       "faction": null,
       "topics": [
-        "高校再編による裾野高校廃校の方針への市の考え方について",
-        "裾野市の観光戦略の包括的な進捗と今後のビジョンについて"
+        "湖西市指定避難所の開設・運営について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/ippannsitumonnsyuuseibann.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R8ippannsitumonntuukokuitiran.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-june",
-      "member_name": "小林浩文",
+      "member_name": "山口裕教",
       "faction": null,
       "topics": [
-        "人事異動と諸課題への取り組みについて",
-        "県立高校再編について",
-        "県管理河川等からの農業用水の取水について"
+        "浜松湖西豊橋道路について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/ippannsitumonnsyuuseibann.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R8ippannsitumonntuukokuitiran.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-june",
-      "member_name": "土屋主久",
+      "member_name": "佐原佳美",
       "faction": null,
       "topics": [
-        "大規模災害への備えについて",
-        "市内への移住者増加施策の推進について"
+        "災害関連死を防ぐ事前準備について",
+        "子どもの健康管理について（給食と熱中症対策）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/ippannsitumonnsyuuseibann.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R8ippannsitumonntuukokuitiran.pdf",
       "sort_order": 8
     },
     {
       "session_id": "r8-june",
-      "member_name": "則武優貴",
+      "member_name": "荻野利明",
       "faction": null,
       "topics": [
-        "空き家対策と地域活性化を連動させたまちづくりについて",
-        "千福が丘接続道路の桜並木の維持管理と、実証フィールドとしての今後の在り方について"
+        "運転免許証の自主返納促進に向けた取り組みと公共交通サービスの強化について",
+        "学校健診は役割を果たしているか"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/ippannsitumonnsyuuseibann.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R8ippannsitumonntuukokuitiran.pdf",
       "sort_order": 9
     },
     {
       "session_id": "r8-june",
-      "member_name": "浅田基行",
+      "member_name": "三上元",
       "faction": null,
       "topics": [
-        "両副市長の令和８年度のミッションについて",
-        "公立認定子ども園と誰でも通園制度の状況と課題について"
+        "当市の不登校児童とフリースクールの今後の見通しについて",
+        "天竜浜名湖鉄道の実状と今後の見通しについて"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/ippannsitumonnsyuuseibann.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R8ippannsitumonntuukokuitiran.pdf",
       "sort_order": 10
     },
     {
       "session_id": "r8-june",
-      "member_name": "内藤法子",
+      "member_name": "土屋和幸",
       "faction": null,
       "topics": [
-        "地域防災力の向上の為の人材育成と活用について",
-        "高齢者バス・タクシー利用助成券の見直しを問う",
-        "財政部門の AI 活用における予算査定業務の効率化について"
+        "湖西市における工業用水・農業用水の水不足対策について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/ippannsitumonnsyuuseibann.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R8ippannsitumonntuukokuitiran.pdf",
       "sort_order": 11
     },
     {
       "session_id": "r8-june",
-      "member_name": "小林俊",
+      "member_name": "山本晃子",
       "faction": null,
       "topics": [
-        "有機農産品を学校給食に提供する可能性について",
-        "Woven city の有るまち裾野市の活性化策を多方面から考えよう"
+        "公的式典における象徴の扱いと運営の統一性について",
+        "21年を生き抜いた新居漂流生還史の継承と郷土教育・観光振興への展開について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/ippannsitumonnsyuuseibann.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R8ippannsitumonntuukokuitiran.pdf",
       "sort_order": 12
     },
     {
-      "session_id": "r8-september",
-      "member_name": "大橋勝彦",
+      "session_id": "r8-june",
+      "member_name": "寺田悟",
       "faction": null,
       "topics": [
-        "平時と災害時をつなぐ航空防災体制について"
+        "独居高齢者等の孤立化防止について"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/R89ippannsitumontuukokusyo.pdf",
+      "notice_only": false,
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R8ippannsitumonntuukokuitiran.pdf",
+      "sort_order": 13
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "相曽桃子",
+      "faction": null,
+      "topics": [
+        "台風時の小中学校、幼稚園、こども園、保育所等の対応方針について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/202609ippannsitumontuukokuitiran.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-september",
-      "member_name": "増田祐二",
+      "member_name": "山口裕教",
       "faction": null,
       "topics": [
-        "長期休暇中の子どもの居場所づくりと地域主体のコミュニティ醸成の支援拡充について",
-        "ナショナルサイクルルートにフジイチ（富士山一周サイクリングルート）が指定されたことに伴うサイクルツーリズム推進について"
+        "高齢者転倒・転落防止による健康寿命（お達者年齢）の更なる延伸について"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/R89ippannsitumontuukokusyo.pdf",
+      "notice_only": false,
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/202609ippannsitumontuukokuitiran.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-september",
-      "member_name": "勝又豊",
+      "member_name": "加藤治司",
       "faction": null,
       "topics": [
-        "校庭樹木の計画的な維持管理の体系化について",
-        "次世代型の健康文化都市市へ"
+        "一般廃棄物処理の現状と今後について"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/R89ippannsitumontuukokusyo.pdf",
+      "notice_only": false,
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/202609ippannsitumontuukokuitiran.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-september",
-      "member_name": "内藤法子",
+      "member_name": "福永桂子",
       "faction": null,
       "topics": [
-        "市の保有する資金の管理と運営について",
-        "財務マネジメントの専門人材の育成について"
+        "高齢者の生きがい創出と市民主体の「地域の居場所づくり」"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/R89ippannsitumontuukokusyo.pdf",
+      "notice_only": false,
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/202609ippannsitumontuukokuitiran.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-september",
-      "member_name": "浅田基行",
+      "member_name": "楠浩幸",
       "faction": null,
       "topics": [
-        "「児童館機能の集約と南小こどもの居場所の今後」について",
-        "裾野駅・岩波駅周辺の「賑わい拠点」創出について"
+        "学習面や生活面に困難さのある児童生徒への切れ目ない支援について"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/R89ippannsitumontuukokusyo.pdf",
+      "notice_only": false,
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/202609ippannsitumontuukokuitiran.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-september",
-      "member_name": "小林俊",
+      "member_name": "佐原佳美",
       "faction": null,
       "topics": [
-        "市の施設の休館日の分散について",
-        "岩波駅周辺整備を市民生活向上に結び付けよう",
-        "有機農業の推進、有機給食について",
-        "観光振興、交流人口拡大のために出来ることを捜そう"
+        "郵便請求による証明書交付手数料のキャッシュレス化について",
+        "市民の終活支援と一体的な市営合葬式墓地の整備について"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/R89ippannsitumontuukokusyo.pdf",
+      "notice_only": false,
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/202609ippannsitumontuukokuitiran.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-september",
-      "member_name": "杉山茂規",
+      "member_name": "山本晃子",
       "faction": null,
       "topics": [
-        "区長・自治会長が自治会として真に必要な部分に注力できるように区長の負担軽減を一層進めよう",
-        "裾野市での緊急銃猟体制を向上させよう",
-        "通学路における安全対策の手法を確立させ共有しよう"
+        "市民に信頼される行政組織の人材育成と組織運営について",
+        "「魅力ある湖西市を子どもたちへ」～シビックプライドの醸成について～"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/R89ippannsitumontuukokusyo.pdf",
+      "notice_only": false,
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/202609ippannsitumontuukokuitiran.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-september",
-      "member_name": "岡本和枝",
+      "member_name": "三上元",
       "faction": null,
       "topics": [
-        "保育教諭、会計年度任用職員の処遇について",
-        "市街地の身近な公園整備について",
-        "地区集会所の管理委託について"
+        "職員研修費の充実",
+        "深刻な人口減少社会"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/R89ippannsitumontuukokusyo.pdf",
+      "notice_only": false,
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/202609ippannsitumontuukokuitiran.pdf",
       "sort_order": 8
     },
     {
       "session_id": "r8-september",
-      "member_name": "木村典由",
-      "faction": "もののふ",
+      "member_name": "寺田悟",
+      "faction": null,
       "topics": [
-        "令和８年度普通交付税算定結果を受けた財政運営の状況と、経済成長への転換について",
-        "水道インフラ（簡易水道・上水道）の老朽化対策と計画的な更新体制の構築について",
-        "消防団員の確保と、地域防災力の実効性向上について",
-        "産業振興・交流人口拡大策の進捗と、経済成長に向けた展開について",
-        "静岡県立裾野高等学校の再編をめぐる報道を受けた、市の考え方について"
+        "管理不全林等の倒木及び土砂災害の防止対策について"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/R89daihyousitumonntuukokusyo.pdf",
+      "notice_only": false,
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/202609ippannsitumontuukokuitiran.pdf",
       "sort_order": 9
     },
     {
       "session_id": "r8-september",
-      "member_name": "中村純也",
-      "faction": "未来すその",
+      "member_name": "竹内祐子",
+      "faction": null,
       "topics": [
-        "日本一市民目線の市役所という市役所の使命の浸透度合いについて",
-        "人と企業に選ばれるまちとしての、地域参画による受け皿の構築と振興について",
-        "地域課題解決に向けた実証実験の推進と市役所の役割について"
+        "公共施設の運営の改善や再配置について",
+        "猛暑期の大規模地震に備えた災害対策について"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/R89daihyousitumonntuukokusyo.pdf",
+      "notice_only": false,
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/202609ippannsitumontuukokuitiran.pdf",
       "sort_order": 10
     },
     {
-      "session_id": "r8-september",
-      "member_name": "小林浩文",
-      "faction": "真政会",
-      "topics": [
-        "財政健全化の推進について",
-        "北部まちづくり基本構想の推進について",
-        "幼児施設と学校教育施設の再編計画の適正な推進及び地域防災計画との連携について",
-        "高校再編への対応強化について",
-        "一般廃棄物処理施設整備について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/R89daihyousitumonntuukokusyo.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "三富美代子",
-      "faction": "公明党",
-      "topics": [
-        "誰一人取り残さない災害対応を",
-        "公園の整備促進を",
-        "医療・福祉施策について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/R89daihyousitumonntuukokusyo.pdf",
-      "sort_order": 12
-    },
-    {
       "session_id": "r8-december",
-      "member_name": "大橋勝彦",
-      "faction": "SEED＋",
+      "member_name": "相曽桃子",
+      "faction": null,
       "topics": [
-        "市民の個人情報を守る情報セキュリティ対策について",
-        "「禁煙したい」を支える卒煙支援の充実について―オンラインの活用と医療・地域との連携―",
-        "災害時に命を守る個別避難計画の実効性向上について"
+        "体験と食でつなぐ産業振興"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/R812ippannsitumonn.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/0812_daihyouippannsitumonntuukokuitiran.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-december",
-      "member_name": "勝又豊",
-      "faction": "かがやき",
+      "member_name": "山口裕教",
+      "faction": null,
       "topics": [
-        "グランド再編計画と総合グランドの活用",
-        "高齢者の一人暮らし対策について"
+        "湖西病院が目指す「市民に寄り添う地域医療のあり方」について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/R812ippannsitumonn.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/0812_daihyouippannsitumonntuukokuitiran.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-december",
-      "member_name": "渡邉孝明",
-      "faction": "公明党",
+      "member_name": "二橋益良",
+      "faction": null,
       "topics": [
-        "福祉保健会館を地域福祉の実践拠点として活用することについて",
-        "大学等へ進学する学生への通学支援について"
+        "人口減少社会を見据えた都市・住宅政策と空き家対策について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/R812ippannsitumonn.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/0812_daihyouippannsitumonntuukokuitiran.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-december",
-      "member_name": "杉山慎太郎",
-      "faction": "富士の風",
+      "member_name": "寺田悟",
+      "faction": null,
       "topics": [
-        "子育て世代に選ばれるまちへ 公立こども園の入園状況と移住定住施策",
-        "防災庁の発足を踏まえた、災害想定別の避難所生活環境の充足状況と不足解消",
-        "総合計画の成果指標評価と事業調書の公表方法"
+        "浜名湖再生とブルーカーボンの活用について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/R812ippannsitumonn.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/0812_daihyouippannsitumonntuukokuitiran.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-december",
-      "member_name": "浅田基行",
-      "faction": "未来すその",
+      "member_name": "柴田一雄",
+      "faction": null,
       "topics": [
-        "美化センター（一般廃棄物処理施設）の更新について",
-        "学校再編等の過渡期における教育環境の充実について"
+        "各種協定の実効性の向上と官民連携による行政課題の解決について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/R812ippannsitumonn.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/0812_daihyouippannsitumonntuukokuitiran.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-december",
-      "member_name": "則武優貴",
-      "faction": "SEED＋",
+      "member_name": "福永桂子",
+      "faction": null,
       "topics": [
-        "郷土文化の振興と裾野音頭の普及について",
-        "猛暑に対応した地域活動の安全確保と今後のあり方について",
-        "企業誘致の推進と産業用地の早期整備について"
+        "eスポーツを活用した介護予防と地域活性化について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/R812ippannsitumonn.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/0812_daihyouippannsitumonntuukokuitiran.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-december",
-      "member_name": "大宮山健太郎",
-      "faction": "結",
+      "member_name": "楠浩幸",
+      "faction": null,
       "topics": [
-        "国の制度設計が本市の財政運営に与える影響について"
+        "持続可能なモノづくりのまちの実現に向けた産業政策の推進について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/R812ippannsitumonn.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/0812_daihyouippannsitumonntuukokuitiran.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-december",
-      "member_name": "内藤法子",
-      "faction": "結",
+      "member_name": "菅沼淳",
+      "faction": null,
       "topics": [
-        "大谷選手寄贈グローブの活用と児童の運動機会の充実について",
-        "ベンチの設置と休憩・交流の場の充実について"
+        "市役所本庁舎及び敷地内の喫煙所の整備について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/R812ippannsitumonn.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/0812_daihyouippannsitumonntuukokuitiran.pdf",
       "sort_order": 8
     },
     {
       "session_id": "r8-december",
-      "member_name": "杉本明義",
-      "faction": "真政会",
+      "member_name": "佐原佳美",
+      "faction": null,
       "topics": [
-        "富岡第二小学校の閉校後の管理・跡地活用と、今後の学校跡地等の全庁的な活用推進について",
-        "須山小学校の小規模特認校制度の成功に向けた通学支援及び組織横断の検討体制について"
+        "5歳児健診の導入について",
+        "遺贈寄附の受け入れと意向に沿った運用体制の構築について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/R812ippannsitumonn.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/0812_daihyouippannsitumonntuukokuitiran.pdf",
       "sort_order": 9
     },
     {
       "session_id": "r8-december",
-      "member_name": "星野大海",
-      "faction": "真政会",
+      "member_name": "三上元",
+      "faction": null,
       "topics": [
-        "鈴木図書館における教育支援施設の配置と関係法令等との整合性について",
-        "若年層の定住促進に向けた通学支援について"
+        "コーちゃんタクシーの総括と期待",
+        "ボートレース事業からの収入の活用方針"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/R812ippannsitumonn.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/0812_daihyouippannsitumonntuukokuitiran.pdf",
       "sort_order": 10
     },
     {
       "session_id": "r8-december",
-      "member_name": "増田祐二",
-      "faction": "真政会",
+      "member_name": "滝本幸夫",
+      "faction": null,
       "topics": [
-        "市の移動施策とその展望について",
-        "須山小学校小規模特認校制度について、今後の展望は"
+        "スマート農業の推進について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/R812ippannsitumonn.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/0812_daihyouippannsitumonntuukokuitiran.pdf",
       "sort_order": 11
     },
     {
       "session_id": "r8-december",
-      "member_name": "小林俊",
-      "faction": "かがやき",
+      "member_name": "土屋和幸",
+      "faction": null,
       "topics": [
-        "市営住宅の有効活用推進策",
-        "岩波駅周辺整備賑わい拠点誘導施設を素晴らしいものにしよう",
-        "道の駅の進捗状況はどうか"
+        "学校再編への市民や地域の理解について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/R812ippannsitumonn.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/0812_daihyouippannsitumonntuukokuitiran.pdf",
       "sort_order": 12
     },
     {
       "session_id": "r8-december",
-      "member_name": "岡本和枝",
+      "member_name": "荻野利明",
       "faction": null,
       "topics": [
-        "東富士演習場において、全国に例のない国道を一時封鎖して行う、高機動ロケット砲システム（ハイマース）射撃訓練の常態化をさせないための方策（決意）を伺う",
-        "国立駿河療養所を福祉避難所として指定の要請をすることについて",
-        "内水氾濫に関する雨水対策について"
+        "大地震への対応について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/R812ippannsitumonn.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/0812_daihyouippannsitumonntuukokuitiran.pdf",
       "sort_order": 13
     },
     {
       "session_id": "r8-december",
-      "member_name": "賀茂博美",
-      "faction": "未来すその",
+      "member_name": "山本晃子",
+      "faction": null,
       "topics": [
-        "北部地域の工業団地整備における埋設物等のリスク管理と市の役割について",
-        "市長の市議会議員選挙への関与について"
+        "公園の安全確保と維持管理体制について",
+        "学校給食センターの供用開始に向けた運用体制と給食の充実について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/R812ippannsitumonn.pdf",
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/0812_daihyouippannsitumonntuukokuitiran.pdf",
       "sort_order": 14
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "竹内祐子",
+      "faction": null,
+      "topics": [
+        "市長就任2年の総括と任期後半に向けて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/0812_daihyouippannsitumonntuukokuitiran.pdf",
+      "sort_order": 15
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "杉山慎太郎",
+      "name": "相曽桃子",
       "role": null,
-      "faction": "富士の風",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/giinnmeibo1116.pdf"
+      "faction": null,
+      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
     },
     {
       "seat_number": 2,
-      "name": "大宮山健太郎",
+      "name": "山本晃子",
       "role": null,
-      "faction": "結",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/giinnmeibo1116.pdf"
+      "faction": null,
+      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
     },
     {
       "seat_number": 3,
-      "name": "渡邉孝明",
+      "name": "寺田悟",
       "role": null,
-      "faction": "公明党",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/giinnmeibo1116.pdf"
+      "faction": null,
+      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
     },
     {
       "seat_number": 4,
-      "name": "杉本明義",
+      "name": "山口裕教",
       "role": null,
-      "faction": "真政会",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/giinnmeibo1116.pdf"
+      "faction": null,
+      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
     },
     {
       "seat_number": 5,
-      "name": "星野大海",
+      "name": "柴田一雄",
       "role": null,
-      "faction": "真政会",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/giinnmeibo1116.pdf"
+      "faction": null,
+      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
     },
     {
       "seat_number": 6,
-      "name": "大橋勝彦",
+      "name": "加藤治司",
       "role": null,
-      "faction": "SEED＋",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/giinnmeibo1116.pdf"
+      "faction": null,
+      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
     },
     {
       "seat_number": 7,
-      "name": "則武優貴",
+      "name": "瀧本幸夫",
       "role": null,
-      "faction": "SEED＋",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/giinnmeibo1116.pdf"
+      "faction": null,
+      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
     },
     {
       "seat_number": 8,
-      "name": "勝又豊",
+      "name": "三上元",
       "role": null,
-      "faction": "かがやき",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/giinnmeibo1116.pdf"
+      "faction": null,
+      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
     },
     {
       "seat_number": 9,
-      "name": "浅田基行",
+      "name": "福永桂子",
       "role": null,
-      "faction": "未来すその",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/giinnmeibo1116.pdf"
+      "faction": null,
+      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
     },
     {
       "seat_number": 10,
-      "name": "増田祐二",
+      "name": "菅沼淳",
       "role": null,
-      "faction": "真政会",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/giinnmeibo1116.pdf"
+      "faction": null,
+      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
     },
     {
       "seat_number": 11,
-      "name": "勝又利裕",
+      "name": "土屋和幸",
       "role": null,
-      "faction": "真政会",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/giinnmeibo1116.pdf"
+      "faction": null,
+      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
     },
     {
       "seat_number": 12,
-      "name": "木村典由",
-      "role": "副議長",
-      "faction": "富士の風",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/giinnmeibo1116.pdf"
+      "name": "楠浩幸",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
     },
     {
       "seat_number": 13,
-      "name": "土屋主久",
+      "name": "佐原佳美",
       "role": null,
-      "faction": "真政会",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/giinnmeibo1116.pdf"
+      "faction": null,
+      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
     },
     {
       "seat_number": 14,
-      "name": "杉山茂規",
-      "role": null,
-      "faction": "未来すその",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/giinnmeibo1116.pdf"
+      "name": "竹内祐子",
+      "role": "副議長",
+      "faction": null,
+      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
     },
     {
       "seat_number": 15,
-      "name": "三富美代子",
-      "role": "議長",
-      "faction": "公明党",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/giinnmeibo1116.pdf"
+      "name": "荻野利明",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
     },
     {
       "seat_number": 16,
-      "name": "賀茂博美",
-      "role": null,
-      "faction": "未来すその",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/giinnmeibo1116.pdf"
-    },
-    {
-      "seat_number": 17,
-      "name": "岡本和枝",
-      "role": null,
+      "name": "馬場衛",
+      "role": "議長",
       "faction": null,
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/giinnmeibo1116.pdf"
+      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
     },
     {
       "seat_number": 18,
-      "name": "小林俊",
+      "name": "二橋益良",
       "role": null,
-      "faction": "かがやき",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/giinnmeibo1116.pdf"
-    },
-    {
-      "seat_number": 19,
-      "name": "内藤法子",
-      "role": null,
-      "faction": "結",
-      "source_url": "https://www.city.susono.shizuoka.jp/material/files/group/23/giinnmeibo1116.pdf"
+      "faction": null,
+      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
     }
   ]
 }
