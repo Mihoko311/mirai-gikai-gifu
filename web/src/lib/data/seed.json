@@ -1,1454 +1,2006 @@
 {
- "sessions": [
-  {
-   "id": "r8-june",
-   "name": "令和8年第2回長泉町議会定例会（6月）",
-   "kind": "定例会",
-   "starts_on": "2026-06-01",
-   "ends_on": "2026-06-16",
-   "status": "held",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf",
-   "sort_order": 1,
-   "summary": "6月1日から16日までの会期で開催。同意1件・議案7件・承認3件・報告3件・意見書1件の計15件を収録し、議決事項はいずれも可決・同意・承認されました。一般質問は8人が通告しています。答弁要旨は議会だより第219号（2026年8月1日発行）に掲載されていますが未転記です。"
-  },
-  {
-   "id": "r8-august-extra",
-   "name": "令和8年第1回長泉町議会臨時会",
-   "kind": "臨時会",
-   "starts_on": "2026-08-07",
-   "ends_on": "2026-08-07",
-   "status": "held",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-1rinjikekka.pdf",
-   "sort_order": 2,
-   "summary": "8月7日に1日限りの日程で開催。議第63号 長泉町文化センター大規模改修工事請負契約の締結1件が可決されました。"
-  },
-  {
-   "id": "r8-september",
-   "name": "令和8年第3回長泉町議会定例会（9月）",
-   "kind": "定例会",
-   "starts_on": "2026-08-31",
-   "ends_on": "2026-09-18",
-   "status": "held",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
-   "sort_order": 3,
-   "summary": "8月31日から9月18日までの会期で開催。同意2件・議案12件・認定7件・報告2件の計23件を収録し、議決事項はいずれも可決・同意・認定されました。一般質問は6人が行っています。答弁要旨は議会だより第220号（2026年10月31日発行）に掲載されていますが未転記です。"
-  },
-  {
-   "id": "r8-november",
-   "name": "令和8年第4回長泉町議会定例会（11月）",
-   "kind": "定例会",
-   "starts_on": "2026-11-24",
-   "ends_on": "2026-12-09",
-   "status": "held",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
-   "sort_order": 4,
-   "summary": "11月24日から12月9日までの会期で開催。議第76〜90号15件と発議第3・4号の計17件を収録し、いずれも可決されました。一般質問は7人が行っています。答弁要旨は議会だより第221号が未発行のため公式未公表です。"
-  },
-  {
-   "id": "r9-march",
-   "name": "令和9年第1回長泉町議会定例会（3月）",
-   "kind": "定例会",
-   "starts_on": null,
-   "ends_on": null,
-   "status": "scheduled",
-   "source_url": "https://www.town.nagaizumi.lg.jp/soshiki/infostrategy/jyouhou/diary/11945.html",
-   "sort_order": 5,
-   "summary": "開催予定です。日程・議案・質問者は公式サイトで未公表です。"
-  }
- ],
- "bills": [
-  {
-   "id": "nagaizumi-r8-june-01",
-   "session_id": "r8-june",
-   "number_label": "同意第5号",
-   "kind": "同意",
-   "title": "長泉町農業委員会委員の任命",
-   "result": "同意",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "nagaizumi-r8-june-02",
-   "session_id": "r8-june",
-   "number_label": "議第56号",
-   "kind": "議案",
-   "title": "長泉町印鑑条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "nagaizumi-r8-june-03",
-   "session_id": "r8-june",
-   "number_label": "議第57号",
-   "kind": "議案",
-   "title": "長泉町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "nagaizumi-r8-june-04",
-   "session_id": "r8-june",
-   "number_label": "議第58号",
-   "kind": "議案",
-   "title": "長泉町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "nagaizumi-r8-june-05",
-   "session_id": "r8-june",
-   "number_label": "議第59号",
-   "kind": "議案",
-   "title": "長泉町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "nagaizumi-r8-june-06",
-   "session_id": "r8-june",
-   "number_label": "議第60号",
-   "kind": "議案",
-   "title": "長泉町消防団員等公務災害補償条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "nagaizumi-r8-june-07",
-   "session_id": "r8-june",
-   "number_label": "議第61号",
-   "kind": "議案",
-   "title": "令和8年度長泉町一般会計補正予算（第1回）",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "nagaizumi-r8-june-08",
-   "session_id": "r8-june",
-   "number_label": "議第62号",
-   "kind": "議案",
-   "title": "令和8年度長泉町介護保険事業特別会計補正予算（第1回）",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "nagaizumi-r8-june-09",
-   "session_id": "r8-june",
-   "number_label": "承第2号",
-   "kind": "承認",
-   "title": "専決処分の報告及びその承認（長泉町税条例の一部を改正する条例）",
-   "result": "承認",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "nagaizumi-r8-june-10",
-   "session_id": "r8-june",
-   "number_label": "承第3号",
-   "kind": "承認",
-   "title": "専決処分の報告及びその承認（長泉町都市計画税条例の一部を改正する条例）",
-   "result": "承認",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "nagaizumi-r8-june-11",
-   "session_id": "r8-june",
-   "number_label": "承第4号",
-   "kind": "承認",
-   "title": "専決処分の報告及びその承認（長泉町国民健康保険税条例の一部を改正する条例）",
-   "result": "承認",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "nagaizumi-r8-june-12",
-   "session_id": "r8-june",
-   "number_label": "報第3号",
-   "kind": "報告",
-   "title": "令和7年度長泉町一般会計繰越明許費繰越計算書の報告",
-   "result": "報告（議決なし）",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "nagaizumi-r8-june-13",
-   "session_id": "r8-june",
-   "number_label": "報第4号",
-   "kind": "報告",
-   "title": "令和7年度長泉町水道事業会計予算繰越計算書の報告",
-   "result": "報告（議決なし）",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "nagaizumi-r8-june-14",
-   "session_id": "r8-june",
-   "number_label": "報第5号",
-   "kind": "報告",
-   "title": "令和7年度長泉町下水道事業会計予算繰越計算書の報告",
-   "result": "報告（議決なし）",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "nagaizumi-r8-june-15",
-   "session_id": "r8-june",
-   "number_label": "意見書第1号",
-   "kind": "意見書",
-   "title": "普通交付税不交付団体における財源充実に関する意見書",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "nagaizumi-r8-august-extra-01",
-   "session_id": "r8-august-extra",
-   "number_label": "議第63号",
-   "kind": "議案",
-   "title": "長泉町文化センター大規模改修工事請負契約の締結",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-1rinjikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "nagaizumi-r8-september-01",
-   "session_id": "r8-september",
-   "number_label": "同意第6号",
-   "kind": "同意",
-   "title": "長泉町教育委員会教育長の任命",
-   "result": "同意",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "nagaizumi-r8-september-02",
-   "session_id": "r8-september",
-   "number_label": "同意第7号",
-   "kind": "同意",
-   "title": "長泉町教育委員会委員の任命",
-   "result": "同意",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "nagaizumi-r8-september-03",
-   "session_id": "r8-september",
-   "number_label": "議第64号",
-   "kind": "議案",
-   "title": "地方自治法の一部を改正する法律等の施行に伴う関係条例の整理に関する条例",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "nagaizumi-r8-september-04",
-   "session_id": "r8-september",
-   "number_label": "議第65号",
-   "kind": "議案",
-   "title": "長泉町景観条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "nagaizumi-r8-september-05",
-   "session_id": "r8-september",
-   "number_label": "議第66号",
-   "kind": "議案",
-   "title": "長泉町給水条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "nagaizumi-r8-september-06",
-   "session_id": "r8-september",
-   "number_label": "議第67号",
-   "kind": "議案",
-   "title": "長泉町下水道条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "nagaizumi-r8-september-07",
-   "session_id": "r8-september",
-   "number_label": "議第68号",
-   "kind": "議案",
-   "title": "旧不二精機製造所跡地解体工事請負契約の締結",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "nagaizumi-r8-september-08",
-   "session_id": "r8-september",
-   "number_label": "議第69号",
-   "kind": "議案",
-   "title": "令和7年度長泉町水道事業会計未処分利益剰余金の処分",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "nagaizumi-r8-september-09",
-   "session_id": "r8-september",
-   "number_label": "議第70号",
-   "kind": "議案",
-   "title": "令和7年度長泉町下水道事業会計未処分利益剰余金の処分",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "nagaizumi-r8-september-10",
-   "session_id": "r8-september",
-   "number_label": "議第71号",
-   "kind": "議案",
-   "title": "令和8年度長泉町一般会計補正予算（第2回）",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "nagaizumi-r8-september-11",
-   "session_id": "r8-september",
-   "number_label": "議第72号",
-   "kind": "議案",
-   "title": "令和8年度長泉町国民健康保険事業特別会計補正予算（第1回）",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "nagaizumi-r8-september-12",
-   "session_id": "r8-september",
-   "number_label": "議第73号",
-   "kind": "議案",
-   "title": "令和8年度長泉町後期高齢者医療特別会計補正予算（第1回）",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "nagaizumi-r8-september-13",
-   "session_id": "r8-september",
-   "number_label": "議第74号",
-   "kind": "議案",
-   "title": "令和8年度長泉町介護保険事業特別会計補正予算（第2回）",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "nagaizumi-r8-september-14",
-   "session_id": "r8-september",
-   "number_label": "議第75号",
-   "kind": "議案",
-   "title": "令和8年度長泉町水道事業会計補正予算（第1回）",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "nagaizumi-r8-september-15",
-   "session_id": "r8-september",
-   "number_label": "認第8号",
-   "kind": "認定",
-   "title": "令和7年度長泉町一般会計歳入歳出決算の認定",
-   "result": "認定",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "nagaizumi-r8-september-16",
-   "session_id": "r8-september",
-   "number_label": "認第9号",
-   "kind": "認定",
-   "title": "令和7年度長泉町国民健康保険事業特別会計歳入歳出決算の認定",
-   "result": "認定",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "nagaizumi-r8-september-17",
-   "session_id": "r8-september",
-   "number_label": "認第10号",
-   "kind": "認定",
-   "title": "令和7年度長泉町後期高齢者医療特別会計歳入歳出決算の認定",
-   "result": "認定",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "nagaizumi-r8-september-18",
-   "session_id": "r8-september",
-   "number_label": "認第11号",
-   "kind": "認定",
-   "title": "令和7年度長泉町介護保険事業特別会計歳入歳出決算の認定",
-   "result": "認定",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "nagaizumi-r8-september-19",
-   "session_id": "r8-september",
-   "number_label": "認第12号",
-   "kind": "認定",
-   "title": "令和7年度長泉町土地取得事業特別会計歳入歳出決算の認定",
-   "result": "認定",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "nagaizumi-r8-september-20",
-   "session_id": "r8-september",
-   "number_label": "認第13号",
-   "kind": "認定",
-   "title": "令和7年度長泉町水道事業会計決算の認定",
-   "result": "認定",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "nagaizumi-r8-september-21",
-   "session_id": "r8-september",
-   "number_label": "認第14号",
-   "kind": "認定",
-   "title": "令和7年度長泉町下水道事業会計決算の認定",
-   "result": "認定",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "nagaizumi-r8-september-22",
-   "session_id": "r8-september",
-   "number_label": "報第6号",
-   "kind": "報告",
-   "title": "令和7年度長泉町健全化判断比率の報告",
-   "result": "報告（議決なし）",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9gian.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "nagaizumi-r8-september-23",
-   "session_id": "r8-september",
-   "number_label": "報第7号",
-   "kind": "報告",
-   "title": "令和7年度長泉町資金不足比率の報告",
-   "result": "報告（議決なし）",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9gian.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "nagaizumi-r8-november-01",
-   "session_id": "r8-november",
-   "number_label": "議第76号",
-   "kind": "議案",
-   "title": "長泉町工場立地法第4条の2第1項に規定する準則を定める条例",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "nagaizumi-r8-november-02",
-   "session_id": "r8-november",
-   "number_label": "議第77号",
-   "kind": "議案",
-   "title": "長泉町職員の給与に関する条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "nagaizumi-r8-november-03",
-   "session_id": "r8-november",
-   "number_label": "議第78号",
-   "kind": "議案",
-   "title": "長泉町税条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "nagaizumi-r8-november-04",
-   "session_id": "r8-november",
-   "number_label": "議第79号",
-   "kind": "議案",
-   "title": "長泉町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "nagaizumi-r8-november-05",
-   "session_id": "r8-november",
-   "number_label": "議第80号",
-   "kind": "議案",
-   "title": "長泉町廃棄物の処理及び清掃に関する条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "nagaizumi-r8-november-06",
-   "session_id": "r8-november",
-   "number_label": "議第81号",
-   "kind": "議案",
-   "title": "長泉町障害者就労支援施設の設置及び管理に関する条例を廃止する条例",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "nagaizumi-r8-november-07",
-   "session_id": "r8-november",
-   "number_label": "議第82号",
-   "kind": "議案",
-   "title": "財産の無償譲渡について",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "nagaizumi-r8-november-08",
-   "session_id": "r8-november",
-   "number_label": "議第83号",
-   "kind": "議案",
-   "title": "令和8年度長泉町一般会計補正予算（第3回）",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "nagaizumi-r8-november-09",
-   "session_id": "r8-november",
-   "number_label": "議第84号",
-   "kind": "議案",
-   "title": "令和8年度長泉町国民健康保険事業特別会計補正予算（第2回）",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "nagaizumi-r8-november-10",
-   "session_id": "r8-november",
-   "number_label": "議第85号",
-   "kind": "議案",
-   "title": "令和8年度長泉町後期高齢者医療特別会計補正予算（第2回）",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "nagaizumi-r8-november-11",
-   "session_id": "r8-november",
-   "number_label": "議第86号",
-   "kind": "議案",
-   "title": "令和8年度長泉町介護保険事業特別会計補正予算（第3回）",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "nagaizumi-r8-november-12",
-   "session_id": "r8-november",
-   "number_label": "議第87号",
-   "kind": "議案",
-   "title": "令和8年度長泉町水道事業会計補正予算（第2回）",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "nagaizumi-r8-november-13",
-   "session_id": "r8-november",
-   "number_label": "議第88号",
-   "kind": "議案",
-   "title": "令和8年度長泉町下水道事業会計補正予算（第1回）",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "nagaizumi-r8-november-14",
-   "session_id": "r8-november",
-   "number_label": "議第89号",
-   "kind": "議案",
-   "title": "静岡地方税滞納整理機構規約の変更",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "nagaizumi-r8-november-15",
-   "session_id": "r8-november",
-   "number_label": "議第90号",
-   "kind": "議案",
-   "title": "北部地域幹線道路整備工事請負契約の締結",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "nagaizumi-r8-november-16",
-   "session_id": "r8-november",
-   "number_label": "発議第3号",
-   "kind": "発議",
-   "title": "長泉町議会の個人情報の保護に関する条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "nagaizumi-r8-november-17",
-   "session_id": "r8-november",
-   "number_label": "発議第4号",
-   "kind": "発議",
-   "title": "長泉町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  }
- ],
- "bill_contents": [
-  {
-   "bill_id": "nagaizumi-r8-june-01",
-   "level": "normal",
-   "summary": "「長泉町農業委員会委員の任命」は、令和8年第2回長泉町議会定例会（6月）の公式資料に同意第5号として掲載されています。結果は「同意」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「長泉町農業委員会委員の任命」は、令和8年第2回長泉町議会定例会（6月）の公式資料に同意第5号として掲載されています。結果は「同意」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-june-02",
-   "level": "normal",
-   "summary": "「長泉町印鑑条例の一部を改正する条例」は、令和8年第2回長泉町議会定例会（6月）の公式資料に議第56号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「長泉町印鑑条例の一部を改正する条例」は、令和8年第2回長泉町議会定例会（6月）の公式資料に議第56号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-june-03",
-   "level": "normal",
-   "summary": "「長泉町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例」は、令和8年第2回長泉町議会定例会（6月）の公式資料に議第57号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「長泉町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例」は、令和8年第2回長泉町議会定例会（6月）の公式資料に議第57号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-june-04",
-   "level": "normal",
-   "summary": "「長泉町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例」は、令和8年第2回長泉町議会定例会（6月）の公式資料に議第58号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「長泉町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例」は、令和8年第2回長泉町議会定例会（6月）の公式資料に議第58号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-june-05",
-   "level": "normal",
-   "summary": "「長泉町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」は、令和8年第2回長泉町議会定例会（6月）の公式資料に議第59号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「長泉町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」は、令和8年第2回長泉町議会定例会（6月）の公式資料に議第59号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-june-06",
-   "level": "normal",
-   "summary": "「長泉町消防団員等公務災害補償条例の一部を改正する条例」は、令和8年第2回長泉町議会定例会（6月）の公式資料に議第60号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「長泉町消防団員等公務災害補償条例の一部を改正する条例」は、令和8年第2回長泉町議会定例会（6月）の公式資料に議第60号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-june-07",
-   "level": "normal",
-   "summary": "「令和8年度長泉町一般会計補正予算（第1回）」は、令和8年第2回長泉町議会定例会（6月）の公式資料に議第61号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「令和8年度長泉町一般会計補正予算（第1回）」は、令和8年第2回長泉町議会定例会（6月）の公式資料に議第61号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-june-08",
-   "level": "normal",
-   "summary": "「令和8年度長泉町介護保険事業特別会計補正予算（第1回）」は、令和8年第2回長泉町議会定例会（6月）の公式資料に議第62号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「令和8年度長泉町介護保険事業特別会計補正予算（第1回）」は、令和8年第2回長泉町議会定例会（6月）の公式資料に議第62号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-june-09",
-   "level": "normal",
-   "summary": "「専決処分の報告及びその承認（長泉町税条例の一部を改正する条例）」は、令和8年第2回長泉町議会定例会（6月）の公式資料に承第2号として掲載されています。結果は「承認」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「専決処分の報告及びその承認（長泉町税条例の一部を改正する条例）」は、令和8年第2回長泉町議会定例会（6月）の公式資料に承第2号として掲載されています。結果は「承認」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-june-10",
-   "level": "normal",
-   "summary": "「専決処分の報告及びその承認（長泉町都市計画税条例の一部を改正する条例）」は、令和8年第2回長泉町議会定例会（6月）の公式資料に承第3号として掲載されています。結果は「承認」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「専決処分の報告及びその承認（長泉町都市計画税条例の一部を改正する条例）」は、令和8年第2回長泉町議会定例会（6月）の公式資料に承第3号として掲載されています。結果は「承認」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-june-11",
-   "level": "normal",
-   "summary": "「専決処分の報告及びその承認（長泉町国民健康保険税条例の一部を改正する条例）」は、令和8年第2回長泉町議会定例会（6月）の公式資料に承第4号として掲載されています。結果は「承認」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「専決処分の報告及びその承認（長泉町国民健康保険税条例の一部を改正する条例）」は、令和8年第2回長泉町議会定例会（6月）の公式資料に承第4号として掲載されています。結果は「承認」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-june-12",
-   "level": "normal",
-   "summary": "「令和7年度長泉町一般会計繰越明許費繰越計算書の報告」は、令和8年第2回長泉町議会定例会（6月）の公式資料に報第3号として掲載されています。結果は「報告（議決なし）」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「令和7年度長泉町一般会計繰越明許費繰越計算書の報告」は、令和8年第2回長泉町議会定例会（6月）の公式資料に報第3号として掲載されています。結果は「報告（議決なし）」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-june-13",
-   "level": "normal",
-   "summary": "「令和7年度長泉町水道事業会計予算繰越計算書の報告」は、令和8年第2回長泉町議会定例会（6月）の公式資料に報第4号として掲載されています。結果は「報告（議決なし）」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「令和7年度長泉町水道事業会計予算繰越計算書の報告」は、令和8年第2回長泉町議会定例会（6月）の公式資料に報第4号として掲載されています。結果は「報告（議決なし）」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-june-14",
-   "level": "normal",
-   "summary": "「令和7年度長泉町下水道事業会計予算繰越計算書の報告」は、令和8年第2回長泉町議会定例会（6月）の公式資料に報第5号として掲載されています。結果は「報告（議決なし）」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「令和7年度長泉町下水道事業会計予算繰越計算書の報告」は、令和8年第2回長泉町議会定例会（6月）の公式資料に報第5号として掲載されています。結果は「報告（議決なし）」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-june-15",
-   "level": "normal",
-   "summary": "「普通交付税不交付団体における財源充実に関する意見書」は、令和8年第2回長泉町議会定例会（6月）の公式資料に意見書第1号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「普通交付税不交付団体における財源充実に関する意見書」は、令和8年第2回長泉町議会定例会（6月）の公式資料に意見書第1号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-2kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-august-extra-01",
-   "level": "normal",
-   "summary": "「長泉町文化センター大規模改修工事請負契約の締結」は、令和8年第1回長泉町議会臨時会の公式資料に議第63号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「長泉町文化センター大規模改修工事請負契約の締結」は、令和8年第1回長泉町議会臨時会の公式資料に議第63号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-1rinjikekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-september-01",
-   "level": "normal",
-   "summary": "「長泉町教育委員会教育長の任命」は、令和8年第3回長泉町議会定例会（9月）の公式資料に同意第6号として掲載されています。結果は「同意」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「長泉町教育委員会教育長の任命」は、令和8年第3回長泉町議会定例会（9月）の公式資料に同意第6号として掲載されています。結果は「同意」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-september-02",
-   "level": "normal",
-   "summary": "「長泉町教育委員会委員の任命」は、令和8年第3回長泉町議会定例会（9月）の公式資料に同意第7号として掲載されています。結果は「同意」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「長泉町教育委員会委員の任命」は、令和8年第3回長泉町議会定例会（9月）の公式資料に同意第7号として掲載されています。結果は「同意」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-september-03",
-   "level": "normal",
-   "summary": "「地方自治法の一部を改正する法律等の施行に伴う関係条例の整理に関する条例」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第64号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「地方自治法の一部を改正する法律等の施行に伴う関係条例の整理に関する条例」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第64号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-september-04",
-   "level": "normal",
-   "summary": "「長泉町景観条例の一部を改正する条例」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第65号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「長泉町景観条例の一部を改正する条例」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第65号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-september-05",
-   "level": "normal",
-   "summary": "「長泉町給水条例の一部を改正する条例」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第66号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「長泉町給水条例の一部を改正する条例」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第66号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-september-06",
-   "level": "normal",
-   "summary": "「長泉町下水道条例の一部を改正する条例」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第67号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「長泉町下水道条例の一部を改正する条例」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第67号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-september-07",
-   "level": "normal",
-   "summary": "「旧不二精機製造所跡地解体工事請負契約の締結」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第68号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「旧不二精機製造所跡地解体工事請負契約の締結」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第68号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-september-08",
-   "level": "normal",
-   "summary": "「令和7年度長泉町水道事業会計未処分利益剰余金の処分」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第69号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「令和7年度長泉町水道事業会計未処分利益剰余金の処分」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第69号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-september-09",
-   "level": "normal",
-   "summary": "「令和7年度長泉町下水道事業会計未処分利益剰余金の処分」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第70号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「令和7年度長泉町下水道事業会計未処分利益剰余金の処分」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第70号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-september-10",
-   "level": "normal",
-   "summary": "「令和8年度長泉町一般会計補正予算（第2回）」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第71号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「令和8年度長泉町一般会計補正予算（第2回）」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第71号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-september-11",
-   "level": "normal",
-   "summary": "「令和8年度長泉町国民健康保険事業特別会計補正予算（第1回）」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第72号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「令和8年度長泉町国民健康保険事業特別会計補正予算（第1回）」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第72号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-september-12",
-   "level": "normal",
-   "summary": "「令和8年度長泉町後期高齢者医療特別会計補正予算（第1回）」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第73号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「令和8年度長泉町後期高齢者医療特別会計補正予算（第1回）」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第73号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-september-13",
-   "level": "normal",
-   "summary": "「令和8年度長泉町介護保険事業特別会計補正予算（第2回）」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第74号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「令和8年度長泉町介護保険事業特別会計補正予算（第2回）」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第74号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-september-14",
-   "level": "normal",
-   "summary": "「令和8年度長泉町水道事業会計補正予算（第1回）」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第75号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「令和8年度長泉町水道事業会計補正予算（第1回）」は、令和8年第3回長泉町議会定例会（9月）の公式資料に議第75号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-september-15",
-   "level": "normal",
-   "summary": "「令和7年度長泉町一般会計歳入歳出決算の認定」は、令和8年第3回長泉町議会定例会（9月）の公式資料に認第8号として掲載されています。結果は「認定」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「令和7年度長泉町一般会計歳入歳出決算の認定」は、令和8年第3回長泉町議会定例会（9月）の公式資料に認第8号として掲載されています。結果は「認定」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-september-16",
-   "level": "normal",
-   "summary": "「令和7年度長泉町国民健康保険事業特別会計歳入歳出決算の認定」は、令和8年第3回長泉町議会定例会（9月）の公式資料に認第9号として掲載されています。結果は「認定」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「令和7年度長泉町国民健康保険事業特別会計歳入歳出決算の認定」は、令和8年第3回長泉町議会定例会（9月）の公式資料に認第9号として掲載されています。結果は「認定」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-september-17",
-   "level": "normal",
-   "summary": "「令和7年度長泉町後期高齢者医療特別会計歳入歳出決算の認定」は、令和8年第3回長泉町議会定例会（9月）の公式資料に認第10号として掲載されています。結果は「認定」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「令和7年度長泉町後期高齢者医療特別会計歳入歳出決算の認定」は、令和8年第3回長泉町議会定例会（9月）の公式資料に認第10号として掲載されています。結果は「認定」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-september-18",
-   "level": "normal",
-   "summary": "「令和7年度長泉町介護保険事業特別会計歳入歳出決算の認定」は、令和8年第3回長泉町議会定例会（9月）の公式資料に認第11号として掲載されています。結果は「認定」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「令和7年度長泉町介護保険事業特別会計歳入歳出決算の認定」は、令和8年第3回長泉町議会定例会（9月）の公式資料に認第11号として掲載されています。結果は「認定」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-september-19",
-   "level": "normal",
-   "summary": "「令和7年度長泉町土地取得事業特別会計歳入歳出決算の認定」は、令和8年第3回長泉町議会定例会（9月）の公式資料に認第12号として掲載されています。結果は「認定」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「令和7年度長泉町土地取得事業特別会計歳入歳出決算の認定」は、令和8年第3回長泉町議会定例会（9月）の公式資料に認第12号として掲載されています。結果は「認定」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-september-20",
-   "level": "normal",
-   "summary": "「令和7年度長泉町水道事業会計決算の認定」は、令和8年第3回長泉町議会定例会（9月）の公式資料に認第13号として掲載されています。結果は「認定」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「令和7年度長泉町水道事業会計決算の認定」は、令和8年第3回長泉町議会定例会（9月）の公式資料に認第13号として掲載されています。結果は「認定」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-september-21",
-   "level": "normal",
-   "summary": "「令和7年度長泉町下水道事業会計決算の認定」は、令和8年第3回長泉町議会定例会（9月）の公式資料に認第14号として掲載されています。結果は「認定」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「令和7年度長泉町下水道事業会計決算の認定」は、令和8年第3回長泉町議会定例会（9月）の公式資料に認第14号として掲載されています。結果は「認定」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-september-22",
-   "level": "normal",
-   "summary": "「令和7年度長泉町健全化判断比率の報告」は、令和8年第3回長泉町議会定例会（9月）の公式資料に報第6号として掲載されています。結果は「報告（議決なし）」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「令和7年度長泉町健全化判断比率の報告」は、令和8年第3回長泉町議会定例会（9月）の公式資料に報第6号として掲載されています。結果は「報告（議決なし）」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9gian.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-september-23",
-   "level": "normal",
-   "summary": "「令和7年度長泉町資金不足比率の報告」は、令和8年第3回長泉町議会定例会（9月）の公式資料に報第7号として掲載されています。結果は「報告（議決なし）」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「令和7年度長泉町資金不足比率の報告」は、令和8年第3回長泉町議会定例会（9月）の公式資料に報第7号として掲載されています。結果は「報告（議決なし）」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9gian.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-november-01",
-   "level": "normal",
-   "summary": "「長泉町工場立地法第4条の2第1項に規定する準則を定める条例」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第76号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「長泉町工場立地法第4条の2第1項に規定する準則を定める条例」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第76号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-november-02",
-   "level": "normal",
-   "summary": "「長泉町職員の給与に関する条例の一部を改正する条例」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第77号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「長泉町職員の給与に関する条例の一部を改正する条例」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第77号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-november-03",
-   "level": "normal",
-   "summary": "「長泉町税条例の一部を改正する条例」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第78号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「長泉町税条例の一部を改正する条例」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第78号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-november-04",
-   "level": "normal",
-   "summary": "「長泉町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第79号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「長泉町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第79号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-november-05",
-   "level": "normal",
-   "summary": "「長泉町廃棄物の処理及び清掃に関する条例の一部を改正する条例」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第80号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「長泉町廃棄物の処理及び清掃に関する条例の一部を改正する条例」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第80号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-november-06",
-   "level": "normal",
-   "summary": "「長泉町障害者就労支援施設の設置及び管理に関する条例を廃止する条例」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第81号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「長泉町障害者就労支援施設の設置及び管理に関する条例を廃止する条例」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第81号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-november-07",
-   "level": "normal",
-   "summary": "「財産の無償譲渡について」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第82号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「財産の無償譲渡について」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第82号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-november-08",
-   "level": "normal",
-   "summary": "「令和8年度長泉町一般会計補正予算（第3回）」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第83号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「令和8年度長泉町一般会計補正予算（第3回）」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第83号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-november-09",
-   "level": "normal",
-   "summary": "「令和8年度長泉町国民健康保険事業特別会計補正予算（第2回）」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第84号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「令和8年度長泉町国民健康保険事業特別会計補正予算（第2回）」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第84号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-november-10",
-   "level": "normal",
-   "summary": "「令和8年度長泉町後期高齢者医療特別会計補正予算（第2回）」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第85号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「令和8年度長泉町後期高齢者医療特別会計補正予算（第2回）」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第85号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-november-11",
-   "level": "normal",
-   "summary": "「令和8年度長泉町介護保険事業特別会計補正予算（第3回）」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第86号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「令和8年度長泉町介護保険事業特別会計補正予算（第3回）」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第86号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-november-12",
-   "level": "normal",
-   "summary": "「令和8年度長泉町水道事業会計補正予算（第2回）」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第87号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「令和8年度長泉町水道事業会計補正予算（第2回）」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第87号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-november-13",
-   "level": "normal",
-   "summary": "「令和8年度長泉町下水道事業会計補正予算（第1回）」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第88号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「令和8年度長泉町下水道事業会計補正予算（第1回）」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第88号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-november-14",
-   "level": "normal",
-   "summary": "「静岡地方税滞納整理機構規約の変更」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第89号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「静岡地方税滞納整理機構規約の変更」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第89号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-november-15",
-   "level": "normal",
-   "summary": "「北部地域幹線道路整備工事請負契約の締結」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第90号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「北部地域幹線道路整備工事請負契約の締結」は、令和8年第4回長泉町議会定例会（11月）の公式資料に議第90号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-november-16",
-   "level": "normal",
-   "summary": "「長泉町議会の個人情報の保護に関する条例の一部を改正する条例」は、令和8年第4回長泉町議会定例会（11月）の公式資料に発議第3号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「長泉町議会の個人情報の保護に関する条例の一部を改正する条例」は、令和8年第4回長泉町議会定例会（11月）の公式資料に発議第3号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
-  },
-  {
-   "bill_id": "nagaizumi-r8-november-17",
-   "level": "normal",
-   "summary": "「長泉町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例」は、令和8年第4回長泉町議会定例会（11月）の公式資料に発議第4号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "body": "「長泉町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例」は、令和8年第4回長泉町議会定例会（11月）の公式資料に発議第4号として掲載されています。結果は「可決」です。公式資料（長泉町公式ウェブサイト）に基づきます。",
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-kekka.pdf"
-  }
- ],
- "general_questions": [
-  {
-   "session_id": "r8-june",
-   "member_name": "廣末美香",
-   "faction": null,
-   "topics": [
-    "小学校の生活支援員削減後の現状について",
-    "パークゴルフ場の在り方について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8_6ippan.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "安田三津子",
-   "faction": null,
-   "topics": [
-    "投資する効率化する分野を明確にし、移住者転入者を増やす施策を",
-    "更なる住民生活向上のためには"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8_6ippan.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "若林徹",
-   "faction": null,
-   "topics": [
-    "未来につながる子どもたちの教育について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8_6ippan.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "堀内浩",
-   "faction": null,
-   "topics": [
-    "関係人口創出への取り組みを",
-    "市民後見人制度の活用促進と手続きのワンストップ化を",
-    "RSウイルスワクチンを高齢者にも公費助成で実施を",
-    "ドナーミルクの利用拡大を"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8_6ippan.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "杉森賢二",
-   "faction": null,
-   "topics": [
-    "次世代につなぐ環境にやさしい持続可能なまちづくりを"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8_6ippan.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "下山和則",
-   "faction": null,
-   "topics": [
-    "桃沢地先のスポーツ及びレクリエーション施設の現状と今後の方向性について",
-    "下水道の現状及び三島駅北口周辺の進捗状況について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8_6ippan.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "井出春彦",
-   "faction": null,
-   "topics": [
-    "自転車罰則強化について",
-    "指定ゴミ袋について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8_6ippan.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "福田明",
-   "faction": null,
-   "topics": [
-    "平和と共生、子どもを守るために"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8_6ippan.pdf",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "安田三津子",
-   "faction": null,
-   "topics": [
-    "町の活性化とふるさと納税",
-    "住民生活環境について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9ippan.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "石川美穂",
-   "faction": null,
-   "topics": [
-    "試行期間中の開庁時間短縮の本格実施は",
-    "介護に頼らない高齢者の自立に向けたリエイブルメント事業の取組と高齢者の居場所づくりの構築を"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9ippan.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "髙田昌直",
-   "faction": null,
-   "topics": [
-    "将来のごみ処理施設の方針は"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9ippan.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "堀内浩",
-   "faction": null,
-   "topics": [
-    "交流型オンデマンド交通の充実に向けて",
-    "証明書の郵送交付請求に伴う手数料のキャッシュレス化を",
-    "教員志望者への奨学金返還支援を",
-    "災害時の人的受援体制の強化を",
-    "ごみ処理施設広域化の今後は"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9ippan.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "杉森賢二",
-   "faction": null,
-   "topics": [
-    "こどもの未来を地域で支える「子育て・教育モデル」の構築を"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9ippan.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "福田明",
-   "faction": null,
-   "topics": [
-    "いつまでも心配なく過ごすために"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-9ippan.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-november",
-   "member_name": "廣末美香",
-   "faction": null,
-   "topics": [
-    "中学校のリニューアルした制服について",
-    "児童・生徒の放課後の居場所づくりについて"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-11ippan.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-november",
-   "member_name": "安田三津子",
-   "faction": null,
-   "topics": [
-    "住民生活に関わる環境と住民サービス"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-11ippan.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-november",
-   "member_name": "長野晋治",
-   "faction": null,
-   "topics": [
-    "入札制度について",
-    "行政評価について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-11ippan.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-november",
-   "member_name": "杉森賢二",
-   "faction": null,
-   "topics": [
-    "誰もが安心して暮らし続けられる地域づくりを"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-11ippan.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-november",
-   "member_name": "石川美穂",
-   "faction": null,
-   "topics": [
-    "保育サービスの質のさらなる向上を"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-11ippan.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-november",
-   "member_name": "土山純",
-   "faction": null,
-   "topics": [
-    "災害発生時における初動対応の強化について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-11ippan.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-november",
-   "member_name": "福田明",
-   "faction": null,
-   "topics": [
-    "安心して暮らすために"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/R8-11ippan.pdf",
-   "sort_order": 7
-  }
- ],
- "councilors": [
-  {
-   "seat_number": 1,
-   "name": "石川美穂",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/miraizumi216gou.pdf"
-  },
-  {
-   "seat_number": 2,
-   "name": "土山純",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/miraizumi216gou.pdf"
-  },
-  {
-   "seat_number": 3,
-   "name": "髙田昌直",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/miraizumi216gou.pdf"
-  },
-  {
-   "seat_number": 4,
-   "name": "廣末美香",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/miraizumi216gou.pdf"
-  },
-  {
-   "seat_number": 5,
-   "name": "小永井康一",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/miraizumi216gou.pdf"
-  },
-  {
-   "seat_number": 6,
-   "name": "安田三津子",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/miraizumi216gou.pdf"
-  },
-  {
-   "seat_number": 7,
-   "name": "若林徹",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/miraizumi216gou.pdf"
-  },
-  {
-   "seat_number": 8,
-   "name": "福田明",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/miraizumi216gou.pdf"
-  },
-  {
-   "seat_number": 9,
-   "name": "長野晋治",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/miraizumi216gou.pdf"
-  },
-  {
-   "seat_number": 10,
-   "name": "堀内浩",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/miraizumi216gou.pdf"
-  },
-  {
-   "seat_number": 11,
-   "name": "下山和則",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/miraizumi216gou.pdf"
-  },
-  {
-   "seat_number": 12,
-   "name": "大沼正明",
-   "role": "副議長",
-   "faction": null,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/miraizumi216gou.pdf"
-  },
-  {
-   "seat_number": 13,
-   "name": "杉森賢二",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/miraizumi216gou.pdf"
-  },
-  {
-   "seat_number": 14,
-   "name": "宮口嘉隆",
-   "role": "議長",
-   "faction": null,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/miraizumi216gou.pdf"
-  },
-  {
-   "seat_number": 15,
-   "name": "井出春彦",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/miraizumi216gou.pdf"
-  },
-  {
-   "seat_number": 16,
-   "name": "植松英樹",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.nagaizumi.lg.jp/material/files/group/20/miraizumi216gou.pdf"
-  }
- ]
+  "sessions": [
+    {
+      "id": "r8-april-extra",
+      "name": "令和8年第3回4月臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-04-27",
+      "ends_on": "2026-04-27",
+      "status": "held",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4240.pdf",
+      "sort_order": 1,
+      "summary": "承認3件・議案1件の計4件を収録。いずれも承認・原案可決されました。会議録も公式サイトに掲載されています。"
+    },
+    {
+      "id": "r8-june",
+      "name": "令和8年第4回6月定例会",
+      "kind": "定例会",
+      "starts_on": "2026-06-04",
+      "ends_on": "2026-06-19",
+      "status": "held",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf",
+      "sort_order": 2,
+      "summary": "報告7件・同意1件・議案12件の計20件と、一般質問9人を収録。会期は会議録で6月4日から6月19日までの16日間と確認できます。答弁要旨は議会だよりNo.187（令和8年8月1日発行）に掲載されていますが未転記です。"
+    },
+    {
+      "id": "r8-september",
+      "name": "令和8年第5回9月定例会",
+      "kind": "定例会",
+      "starts_on": "2026-08-25",
+      "ends_on": "2026-09-18",
+      "status": "held",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "sort_order": 3,
+      "summary": "承認1件・報告2件・同意3件・議案21件・認定10件の計37件と、代表質問2人・一般質問6人を収録。日付は議決結果一覧の議決等年月日の最初と最後によります。令和7年度決算の認定10件を含みます。答弁要旨は議会だよりNo.188（令和8年11月1日発行）に掲載されていますが未転記です。"
+    },
+    {
+      "id": "r8-december",
+      "name": "令和8年第6回12月定例会",
+      "kind": "定例会",
+      "starts_on": "2026-11-27",
+      "ends_on": "2026-12-14",
+      "status": "held",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf",
+      "sort_order": 4,
+      "summary": "発議2件・報告3件・議案25件の計30件を収録。議員定数条例の改正（発議第1号）や小山町宿泊税条例の制定（議案第82号）が原案可決されました。一般質問は公式サイトで未公表です（2026年12月24日時点）。日付は議決結果一覧の議決等年月日の最初と最後によります。"
+    },
+    {
+      "id": "r9-march",
+      "name": "令和9年3月定例会（予定）",
+      "kind": "定例会",
+      "starts_on": null,
+      "ends_on": null,
+      "status": "scheduled",
+      "source_url": "https://www.fuji-oyama.jp/page/3782.html",
+      "sort_order": 5,
+      "summary": "定例会は年4回（3月・6月・9月・12月）開催されます。令和9年3月定例会の日程・議案・質問者は公式サイトで未公表です。"
+    }
+  ],
+  "bills": [
+    {
+      "id": "oyama-r8-april-extra-01",
+      "session_id": "r8-april-extra",
+      "number_label": "承認第3号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（小山町税条例の一部を改正する条例）",
+      "result": "承認",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4240.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "oyama-r8-april-extra-02",
+      "session_id": "r8-april-extra",
+      "number_label": "承認第4号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（小山町国民健康保険税条例の一部を改正する条例）",
+      "result": "承認",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4240.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "oyama-r8-april-extra-03",
+      "session_id": "r8-april-extra",
+      "number_label": "承認第5号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（令和7年度小山町一般会計補正予算（第10号））",
+      "result": "承認",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4240.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "oyama-r8-april-extra-04",
+      "session_id": "r8-april-extra",
+      "number_label": "議案第37号",
+      "kind": "議案",
+      "title": "訴えの提起について",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4240.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "oyama-r8-june-01",
+      "session_id": "r8-june",
+      "number_label": "報告第1号",
+      "kind": "報告",
+      "title": "令和7年度小山町一般会計予算継続費繰越計算書の報告について",
+      "result": "報告",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "oyama-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "報告第2号",
+      "kind": "報告",
+      "title": "令和7年度小山町一般会計予算繰越明許費繰越計算書の報告について",
+      "result": "報告",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "oyama-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "報告第3号",
+      "kind": "報告",
+      "title": "令和7年度小山町一般会計予算事故繰越し繰越計算書の報告について",
+      "result": "報告",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "oyama-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "報告第4号",
+      "kind": "報告",
+      "title": "令和7年度小山町宅地造成事業特別会計予算継続費繰越計算書の報告について",
+      "result": "報告",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "oyama-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "報告第5号",
+      "kind": "報告",
+      "title": "令和7年度小山町小山PA周辺開発事業特別会計予算事故繰越し繰越計算書の報告について",
+      "result": "報告",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "oyama-r8-june-06",
+      "session_id": "r8-june",
+      "number_label": "報告第6号",
+      "kind": "報告",
+      "title": "令和7年度小山町水道事業会計予算建設改良費繰越計算書の報告について",
+      "result": "報告",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "oyama-r8-june-07",
+      "session_id": "r8-june",
+      "number_label": "報告第7号",
+      "kind": "報告",
+      "title": "令和7年度小山町下水道事業会計予算継続費繰越計算書の報告について",
+      "result": "報告",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "oyama-r8-june-08",
+      "session_id": "r8-june",
+      "number_label": "同意第1号",
+      "kind": "同意",
+      "title": "小山町農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "oyama-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "議案第38号",
+      "kind": "議案",
+      "title": "財産の取得について（令和8年度 消防団第3分団消防ポンプ自動車購入事業）",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "oyama-r8-june-10",
+      "session_id": "r8-june",
+      "number_label": "議案第39号",
+      "kind": "議案",
+      "title": "財産の取得について（令和7年度 循環式シャワーキット購入事業）",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "oyama-r8-june-11",
+      "session_id": "r8-june",
+      "number_label": "議案第40号",
+      "kind": "議案",
+      "title": "財産の取得について（令和8年度 小山町総合体育館移動式バスケットゴール購入事業）",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "oyama-r8-june-12",
+      "session_id": "r8-june",
+      "number_label": "議案第41号",
+      "kind": "議案",
+      "title": "工事請負契約（変更）の締結について（令和7年度 地域連携道路事業",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "oyama-r8-june-13",
+      "session_id": "r8-june",
+      "number_label": "議案第42号",
+      "kind": "議案",
+      "title": "小山町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例及び小山町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "oyama-r8-june-14",
+      "session_id": "r8-june",
+      "number_label": "議案第43号",
+      "kind": "議案",
+      "title": "小山町給水条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "oyama-r8-june-15",
+      "session_id": "r8-june",
+      "number_label": "議案第44号",
+      "kind": "議案",
+      "title": "小山町消防団員等公務災害補償条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "oyama-r8-june-16",
+      "session_id": "r8-june",
+      "number_label": "議案第45号",
+      "kind": "議案",
+      "title": "町道路線の認定について",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "oyama-r8-june-17",
+      "session_id": "r8-june",
+      "number_label": "議案第46号",
+      "kind": "議案",
+      "title": "令和8年度小山町一般会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "oyama-r8-june-18",
+      "session_id": "r8-june",
+      "number_label": "議案第47号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（令和7・8年度 小山町食の創造拠点施設整備事業）",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "oyama-r8-june-19",
+      "session_id": "r8-june",
+      "number_label": "議案第48号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（令和8年度 小山町町民いこいの家「あしがら温泉」合併浄化槽設置工事）",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "oyama-r8-june-20",
+      "session_id": "r8-june",
+      "number_label": "議案第49号",
+      "kind": "議案",
+      "title": "令和8年度小山町一般会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "oyama-r8-september-01",
+      "session_id": "r8-september",
+      "number_label": "承認第6号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（令和8年度小山町一般会計補正予算（第3号））",
+      "result": "承認",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "oyama-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "報告第8号",
+      "kind": "報告",
+      "title": "令和7年度小山町一般会計等健全化判断比率の報告について",
+      "result": "報告",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "oyama-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "報告第9号",
+      "kind": "報告",
+      "title": "令和7年度小山町特別会計等資金不足比率の報告について",
+      "result": "報告",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "oyama-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "同意第2号",
+      "kind": "同意",
+      "title": "小山町固定資産評価審査委員会委員の選任について",
+      "result": "同意",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "oyama-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "同意第3号",
+      "kind": "同意",
+      "title": "小山町教育委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "oyama-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "同意第4号",
+      "kind": "同意",
+      "title": "人権擁護委員候補者の推薦に伴う議会の意見について",
+      "result": "同意",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "oyama-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "議案第50号",
+      "kind": "議案",
+      "title": "建設工事に関する協定（変更）の締結について",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "oyama-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "議案第51号",
+      "kind": "議案",
+      "title": "小山町議会議員及び小山町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "oyama-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "議案第52号",
+      "kind": "議案",
+      "title": "小山町家庭的保育事業等の設備及び運営に関する基準を定める条例及び小山町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "oyama-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "議案第53号",
+      "kind": "議案",
+      "title": "小山町火入れに関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "oyama-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "議案第54号",
+      "kind": "議案",
+      "title": "小山町育英奨学資金貸付基金の設置、管理及び処分に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "oyama-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "議案第55号",
+      "kind": "議案",
+      "title": "小山町地域優良賃貸住宅の設置及び管理に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "oyama-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "議案第56号",
+      "kind": "議案",
+      "title": "令和8年度小山町一般会計補正予算（第4号）",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "oyama-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "議案第57号",
+      "kind": "議案",
+      "title": "令和8年度小山町国民健康保険特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "oyama-r8-september-15",
+      "session_id": "r8-september",
+      "number_label": "議案第58号",
+      "kind": "議案",
+      "title": "令和8年度小山町育英奨学資金特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "oyama-r8-september-16",
+      "session_id": "r8-september",
+      "number_label": "議案第59号",
+      "kind": "議案",
+      "title": "令和8年度小山町後期高齢者医療特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "oyama-r8-september-17",
+      "session_id": "r8-september",
+      "number_label": "議案第60号",
+      "kind": "議案",
+      "title": "令和8年度小山町介護保険特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "oyama-r8-september-18",
+      "session_id": "r8-september",
+      "number_label": "議案第61号",
+      "kind": "議案",
+      "title": "令和8年度小山町宅地造成事業特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "oyama-r8-september-19",
+      "session_id": "r8-september",
+      "number_label": "議案第62号",
+      "kind": "議案",
+      "title": "令和8年度小山町木質バイオマス発電事業特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "oyama-r8-september-20",
+      "session_id": "r8-september",
+      "number_label": "議案第63号",
+      "kind": "議案",
+      "title": "令和8年度小山町温泉供給事業特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "oyama-r8-september-21",
+      "session_id": "r8-september",
+      "number_label": "議案第64号",
+      "kind": "議案",
+      "title": "令和8年度小山町水道事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "oyama-r8-september-22",
+      "session_id": "r8-september",
+      "number_label": "認定第1号",
+      "kind": "認定",
+      "title": "令和7年度小山町一般会計歳入歳出決算",
+      "result": "認定",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "oyama-r8-september-23",
+      "session_id": "r8-september",
+      "number_label": "認定第2号",
+      "kind": "認定",
+      "title": "令和7年度小山町国民健康保険特別会計歳入歳出決算",
+      "result": "明治33年1月0日",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "oyama-r8-september-24",
+      "session_id": "r8-september",
+      "number_label": "認定第3号",
+      "kind": "認定",
+      "title": "令和7年度小山町育英奨学資金特別会計歳入歳出決算",
+      "result": "認定",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "oyama-r8-september-25",
+      "session_id": "r8-september",
+      "number_label": "認定第4号",
+      "kind": "認定",
+      "title": "令和7年度小山町後期高齢者医療特別会計歳入歳出決算",
+      "result": "認定",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "oyama-r8-september-26",
+      "session_id": "r8-september",
+      "number_label": "認定第5号",
+      "kind": "認定",
+      "title": "令和7年度小山町土地取得特別会計歳入歳出決算",
+      "result": "認定",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "oyama-r8-september-27",
+      "session_id": "r8-september",
+      "number_label": "認定第6号",
+      "kind": "認定",
+      "title": "令和7年度小山町介護保険特別会計歳入歳出決算",
+      "result": "認定",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "oyama-r8-september-28",
+      "session_id": "r8-september",
+      "number_label": "認定第7号",
+      "kind": "認定",
+      "title": "令和7年度小山町宅地造成事業特別会計歳入歳出決算",
+      "result": "認定",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
+    },
+    {
+      "id": "oyama-r8-september-29",
+      "session_id": "r8-september",
+      "number_label": "認定第8号",
+      "kind": "認定",
+      "title": "令和7年度小山町木質バイオマス発電事業特別会計歳入歳出決算",
+      "result": "認定",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 29
+    },
+    {
+      "id": "oyama-r8-september-30",
+      "session_id": "r8-september",
+      "number_label": "認定第9号",
+      "kind": "認定",
+      "title": "令和7年度小山町小山PA周辺開発事業特別会計歳入歳出決算",
+      "result": "認定",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 30
+    },
+    {
+      "id": "oyama-r8-september-31",
+      "session_id": "r8-september",
+      "number_label": "認定第10号",
+      "kind": "認定",
+      "title": "令和7年度小山町温泉供給事業特別会計歳入歳出決算",
+      "result": "認定",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 31
+    },
+    {
+      "id": "oyama-r8-september-32",
+      "session_id": "r8-september",
+      "number_label": "議案第65号",
+      "kind": "議案",
+      "title": "令和7年度小山町水道事業会計利益の処分及び決算の認定",
+      "result": "認定原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 32
+    },
+    {
+      "id": "oyama-r8-september-33",
+      "session_id": "r8-september",
+      "number_label": "議案第66号",
+      "kind": "議案",
+      "title": "令和7年度小山町下水道事業会計利益の処分及び決算の認定",
+      "result": "認定原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 33
+    },
+    {
+      "id": "oyama-r8-september-34",
+      "session_id": "r8-september",
+      "number_label": "議案第67号",
+      "kind": "議案",
+      "title": "財産の取得について（令和7年度 地域未来交付金事業 避難所用間仕切りテント等購入事業）",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 34
+    },
+    {
+      "id": "oyama-r8-september-35",
+      "session_id": "r8-september",
+      "number_label": "議案第68号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（令和8年度 （普）須川河川改修工事）",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 35
+    },
+    {
+      "id": "oyama-r8-september-36",
+      "session_id": "r8-september",
+      "number_label": "議案第69号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（令和8・9年度 東富士演習場周辺水泳プール設置助成事業 小山町屋内プール建設工事）",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 36
+    },
+    {
+      "id": "oyama-r8-september-37",
+      "session_id": "r8-september",
+      "number_label": "議案第70号",
+      "kind": "議案",
+      "title": "工事請負契約（変更）の締結について（令和7・8年度小山町温水プール造成工事）",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf",
+      "source_is_pdf": true,
+      "sort_order": 37
+    },
+    {
+      "id": "oyama-r8-december-01",
+      "session_id": "r8-december",
+      "number_label": "発議第1号",
+      "kind": "発議",
+      "title": "小山町議会議員定数条例及び小山町議会委員会条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "oyama-r8-december-02",
+      "session_id": "r8-december",
+      "number_label": "報告第10号",
+      "kind": "報告",
+      "title": "専決処分の報告について",
+      "result": "報告",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "oyama-r8-december-03",
+      "session_id": "r8-december",
+      "number_label": "報告第11号",
+      "kind": "報告",
+      "title": "専決処分の報告について",
+      "result": "報告",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "oyama-r8-december-04",
+      "session_id": "r8-december",
+      "number_label": "報告第12号",
+      "kind": "報告",
+      "title": "町営住宅家賃に係る債権放棄の報告について",
+      "result": "報告",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "oyama-r8-december-05",
+      "session_id": "r8-december",
+      "number_label": "議案第71号",
+      "kind": "議案",
+      "title": "静岡地方税滞納整理機構規約の変更について",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "oyama-r8-december-06",
+      "session_id": "r8-december",
+      "number_label": "議案第72号",
+      "kind": "議案",
+      "title": "小山町認可地縁団体印鑑登録条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "oyama-r8-december-07",
+      "session_id": "r8-december",
+      "number_label": "議案第73号",
+      "kind": "議案",
+      "title": "小山町職員の給与に関する条例及び小山町一般職の任期付職員の採用等に関する条例の一部を",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "oyama-r8-december-08",
+      "session_id": "r8-december",
+      "number_label": "議案第74号",
+      "kind": "議案",
+      "title": "小山町特別職の職員の給与に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "oyama-r8-december-09",
+      "session_id": "r8-december",
+      "number_label": "議案第75号",
+      "kind": "議案",
+      "title": "小山町議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "oyama-r8-december-10",
+      "session_id": "r8-december",
+      "number_label": "議案第76号",
+      "kind": "議案",
+      "title": "令和8年度小山町一般会計補正予算（第5号）",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "oyama-r8-december-11",
+      "session_id": "r8-december",
+      "number_label": "議案第77号",
+      "kind": "議案",
+      "title": "令和8年度小山町国民健康保険特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "oyama-r8-december-12",
+      "session_id": "r8-december",
+      "number_label": "議案第78号",
+      "kind": "議案",
+      "title": "令和8年度小山町介護保険特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "oyama-r8-december-13",
+      "session_id": "r8-december",
+      "number_label": "議案第79号",
+      "kind": "議案",
+      "title": "令和8年度小山町水道事業会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "oyama-r8-december-14",
+      "session_id": "r8-december",
+      "number_label": "議案第80号",
+      "kind": "議案",
+      "title": "令和8年度小山町下水道事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "oyama-r8-december-15",
+      "session_id": "r8-december",
+      "number_label": "議案第81号",
+      "kind": "議案",
+      "title": "小山フィルムファクトリーの設置及び管理に関する条例を廃止する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "oyama-r8-december-16",
+      "session_id": "r8-december",
+      "number_label": "議案第82号",
+      "kind": "議案",
+      "title": "小山町宿泊税条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "oyama-r8-december-17",
+      "session_id": "r8-december",
+      "number_label": "議案第83号",
+      "kind": "議案",
+      "title": "小山町無線放送施設の設置及び管理に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "oyama-r8-december-18",
+      "session_id": "r8-december",
+      "number_label": "議案第84号",
+      "kind": "議案",
+      "title": "緊急防災工事計画の策定について",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "oyama-r8-december-19",
+      "session_id": "r8-december",
+      "number_label": "議案第85号",
+      "kind": "議案",
+      "title": "町道路線の廃止について",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "oyama-r8-december-20",
+      "session_id": "r8-december",
+      "number_label": "議案第86号",
+      "kind": "議案",
+      "title": "町道路線の認定について",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "oyama-r8-december-21",
+      "session_id": "r8-december",
+      "number_label": "議案第87号",
+      "kind": "議案",
+      "title": "町道路線の変更について",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "oyama-r8-december-22",
+      "session_id": "r8-december",
+      "number_label": "議案第88号",
+      "kind": "議案",
+      "title": "小山町健康福祉会館の指定管理者の指定について",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "oyama-r8-december-23",
+      "session_id": "r8-december",
+      "number_label": "議案第89号",
+      "kind": "議案",
+      "title": "小山町食の創造拠点施設の指定管理者の指定について",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "oyama-r8-december-24",
+      "session_id": "r8-december",
+      "number_label": "議案第90号",
+      "kind": "議案",
+      "title": "令和8年度小山町一般会計補正予算（第6号）",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "oyama-r8-december-25",
+      "session_id": "r8-december",
+      "number_label": "議案第91号",
+      "kind": "議案",
+      "title": "令和8年度小山町国民健康保険特別会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "oyama-r8-december-26",
+      "session_id": "r8-december",
+      "number_label": "議案第92号",
+      "kind": "議案",
+      "title": "令和8年度小山町介護保険特別会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "oyama-r8-december-27",
+      "session_id": "r8-december",
+      "number_label": "議案第93号",
+      "kind": "議案",
+      "title": "令和8年度小山町水道事業会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "oyama-r8-december-28",
+      "session_id": "r8-december",
+      "number_label": "議案第94号",
+      "kind": "議案",
+      "title": "財産の取得について（令和8年度小山町備蓄食料購入事業）",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
+    },
+    {
+      "id": "oyama-r8-december-29",
+      "session_id": "r8-december",
+      "number_label": "議案第95号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（令和8・9年度 東富士演習場周辺道路整備事業 町道3866",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf",
+      "source_is_pdf": true,
+      "sort_order": 29
+    },
+    {
+      "id": "oyama-r8-december-30",
+      "session_id": "r8-december",
+      "number_label": "発議第2号",
+      "kind": "発議",
+      "title": "小山町議会個人情報の保護に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf",
+      "source_is_pdf": true,
+      "sort_order": 30
+    }
+  ],
+  "bill_contents": [
+    {
+      "bill_id": "oyama-r8-april-extra-01",
+      "level": "normal",
+      "summary": "「専決処分の承認を求めることについて（小山町税条例の一部を改正する条例）」は、令和8年第3回4月臨時会の公式議決結果一覧に承認第3号として掲載されています。結果は「承認」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「専決処分の承認を求めることについて（小山町税条例の一部を改正する条例）」は、令和8年第3回4月臨時会の公式議決結果一覧に承認第3号として掲載されています。結果は「承認」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4240.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-april-extra-02",
+      "level": "normal",
+      "summary": "「専決処分の承認を求めることについて（小山町国民健康保険税条例の一部を改正する条例）」は、令和8年第3回4月臨時会の公式議決結果一覧に承認第4号として掲載されています。結果は「承認」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「専決処分の承認を求めることについて（小山町国民健康保険税条例の一部を改正する条例）」は、令和8年第3回4月臨時会の公式議決結果一覧に承認第4号として掲載されています。結果は「承認」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4240.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-april-extra-03",
+      "level": "normal",
+      "summary": "「専決処分の承認を求めることについて（令和7年度小山町一般会計補正予算（第10号））」は、令和8年第3回4月臨時会の公式議決結果一覧に承認第5号として掲載されています。結果は「承認」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「専決処分の承認を求めることについて（令和7年度小山町一般会計補正予算（第10号））」は、令和8年第3回4月臨時会の公式議決結果一覧に承認第5号として掲載されています。結果は「承認」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4240.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-april-extra-04",
+      "level": "normal",
+      "summary": "「訴えの提起について」は、令和8年第3回4月臨時会の公式議決結果一覧に議案第37号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「訴えの提起について」は、令和8年第3回4月臨時会の公式議決結果一覧に議案第37号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4240.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-june-01",
+      "level": "normal",
+      "summary": "「令和7年度小山町一般会計予算継続費繰越計算書の報告について」は、令和8年第4回6月定例会の公式議決結果一覧に報告第1号として掲載されています。結果は「報告」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和7年度小山町一般会計予算継続費繰越計算書の報告について」は、令和8年第4回6月定例会の公式議決結果一覧に報告第1号として掲載されています。結果は「報告」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-june-02",
+      "level": "normal",
+      "summary": "「令和7年度小山町一般会計予算繰越明許費繰越計算書の報告について」は、令和8年第4回6月定例会の公式議決結果一覧に報告第2号として掲載されています。結果は「報告」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和7年度小山町一般会計予算繰越明許費繰越計算書の報告について」は、令和8年第4回6月定例会の公式議決結果一覧に報告第2号として掲載されています。結果は「報告」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-june-03",
+      "level": "normal",
+      "summary": "「令和7年度小山町一般会計予算事故繰越し繰越計算書の報告について」は、令和8年第4回6月定例会の公式議決結果一覧に報告第3号として掲載されています。結果は「報告」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和7年度小山町一般会計予算事故繰越し繰越計算書の報告について」は、令和8年第4回6月定例会の公式議決結果一覧に報告第3号として掲載されています。結果は「報告」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-june-04",
+      "level": "normal",
+      "summary": "「令和7年度小山町宅地造成事業特別会計予算継続費繰越計算書の報告について」は、令和8年第4回6月定例会の公式議決結果一覧に報告第4号として掲載されています。結果は「報告」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和7年度小山町宅地造成事業特別会計予算継続費繰越計算書の報告について」は、令和8年第4回6月定例会の公式議決結果一覧に報告第4号として掲載されています。結果は「報告」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-june-05",
+      "level": "normal",
+      "summary": "「令和7年度小山町小山PA周辺開発事業特別会計予算事故繰越し繰越計算書の報告について」は、令和8年第4回6月定例会の公式議決結果一覧に報告第5号として掲載されています。結果は「報告」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和7年度小山町小山PA周辺開発事業特別会計予算事故繰越し繰越計算書の報告について」は、令和8年第4回6月定例会の公式議決結果一覧に報告第5号として掲載されています。結果は「報告」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-june-06",
+      "level": "normal",
+      "summary": "「令和7年度小山町水道事業会計予算建設改良費繰越計算書の報告について」は、令和8年第4回6月定例会の公式議決結果一覧に報告第6号として掲載されています。結果は「報告」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和7年度小山町水道事業会計予算建設改良費繰越計算書の報告について」は、令和8年第4回6月定例会の公式議決結果一覧に報告第6号として掲載されています。結果は「報告」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-june-07",
+      "level": "normal",
+      "summary": "「令和7年度小山町下水道事業会計予算継続費繰越計算書の報告について」は、令和8年第4回6月定例会の公式議決結果一覧に報告第7号として掲載されています。結果は「報告」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和7年度小山町下水道事業会計予算継続費繰越計算書の報告について」は、令和8年第4回6月定例会の公式議決結果一覧に報告第7号として掲載されています。結果は「報告」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-june-08",
+      "level": "normal",
+      "summary": "「小山町農業委員会委員の任命について」は、令和8年第4回6月定例会の公式議決結果一覧に同意第1号として掲載されています。結果は「同意」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「小山町農業委員会委員の任命について」は、令和8年第4回6月定例会の公式議決結果一覧に同意第1号として掲載されています。結果は「同意」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-june-09",
+      "level": "normal",
+      "summary": "「財産の取得について（令和8年度 消防団第3分団消防ポンプ自動車購入事業）」は、令和8年第4回6月定例会の公式議決結果一覧に議案第38号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「財産の取得について（令和8年度 消防団第3分団消防ポンプ自動車購入事業）」は、令和8年第4回6月定例会の公式議決結果一覧に議案第38号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-june-10",
+      "level": "normal",
+      "summary": "「財産の取得について（令和7年度 循環式シャワーキット購入事業）」は、令和8年第4回6月定例会の公式議決結果一覧に議案第39号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「財産の取得について（令和7年度 循環式シャワーキット購入事業）」は、令和8年第4回6月定例会の公式議決結果一覧に議案第39号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-june-11",
+      "level": "normal",
+      "summary": "「財産の取得について（令和8年度 小山町総合体育館移動式バスケットゴール購入事業）」は、令和8年第4回6月定例会の公式議決結果一覧に議案第40号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「財産の取得について（令和8年度 小山町総合体育館移動式バスケットゴール購入事業）」は、令和8年第4回6月定例会の公式議決結果一覧に議案第40号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-june-12",
+      "level": "normal",
+      "summary": "「工事請負契約（変更）の締結について（令和7年度 地域連携道路事業」は、令和8年第4回6月定例会の公式議決結果一覧に議案第41号として掲載されています。結果は「原案可決」です。公式一覧の件名表示はここで終わっています。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「工事請負契約（変更）の締結について（令和7年度 地域連携道路事業」は、令和8年第4回6月定例会の公式議決結果一覧に議案第41号として掲載されています。結果は「原案可決」です。公式一覧の件名表示はここで終わっています。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-june-13",
+      "level": "normal",
+      "summary": "「小山町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例及び小山町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回6月定例会の公式議決結果一覧に議案第42号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「小山町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例及び小山町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回6月定例会の公式議決結果一覧に議案第42号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-june-14",
+      "level": "normal",
+      "summary": "「小山町給水条例の一部を改正する条例について」は、令和8年第4回6月定例会の公式議決結果一覧に議案第43号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「小山町給水条例の一部を改正する条例について」は、令和8年第4回6月定例会の公式議決結果一覧に議案第43号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-june-15",
+      "level": "normal",
+      "summary": "「小山町消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第4回6月定例会の公式議決結果一覧に議案第44号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「小山町消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第4回6月定例会の公式議決結果一覧に議案第44号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-june-16",
+      "level": "normal",
+      "summary": "「町道路線の認定について」は、令和8年第4回6月定例会の公式議決結果一覧に議案第45号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「町道路線の認定について」は、令和8年第4回6月定例会の公式議決結果一覧に議案第45号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-june-17",
+      "level": "normal",
+      "summary": "「令和8年度小山町一般会計補正予算（第1号）」は、令和8年第4回6月定例会の公式議決結果一覧に議案第46号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度小山町一般会計補正予算（第1号）」は、令和8年第4回6月定例会の公式議決結果一覧に議案第46号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-june-18",
+      "level": "normal",
+      "summary": "「工事請負契約の締結について（令和7・8年度 小山町食の創造拠点施設整備事業）」は、令和8年第4回6月定例会の公式議決結果一覧に議案第47号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「工事請負契約の締結について（令和7・8年度 小山町食の創造拠点施設整備事業）」は、令和8年第4回6月定例会の公式議決結果一覧に議案第47号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-june-19",
+      "level": "normal",
+      "summary": "「工事請負契約の締結について（令和8年度 小山町町民いこいの家「あしがら温泉」合併浄化槽設置工事）」は、令和8年第4回6月定例会の公式議決結果一覧に議案第48号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「工事請負契約の締結について（令和8年度 小山町町民いこいの家「あしがら温泉」合併浄化槽設置工事）」は、令和8年第4回6月定例会の公式議決結果一覧に議案第48号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-june-20",
+      "level": "normal",
+      "summary": "「令和8年度小山町一般会計補正予算（第2号）」は、令和8年第4回6月定例会の公式議決結果一覧に議案第49号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度小山町一般会計補正予算（第2号）」は、令和8年第4回6月定例会の公式議決結果一覧に議案第49号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4392.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-01",
+      "level": "normal",
+      "summary": "「専決処分の承認を求めることについて（令和8年度小山町一般会計補正予算（第3号））」は、令和8年第5回9月定例会の公式議決結果一覧に承認第6号として掲載されています。結果は「承認」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「専決処分の承認を求めることについて（令和8年度小山町一般会計補正予算（第3号））」は、令和8年第5回9月定例会の公式議決結果一覧に承認第6号として掲載されています。結果は「承認」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-02",
+      "level": "normal",
+      "summary": "「令和7年度小山町一般会計等健全化判断比率の報告について」は、令和8年第5回9月定例会の公式議決結果一覧に報告第8号として掲載されています。結果は「報告」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和7年度小山町一般会計等健全化判断比率の報告について」は、令和8年第5回9月定例会の公式議決結果一覧に報告第8号として掲載されています。結果は「報告」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-03",
+      "level": "normal",
+      "summary": "「令和7年度小山町特別会計等資金不足比率の報告について」は、令和8年第5回9月定例会の公式議決結果一覧に報告第9号として掲載されています。結果は「報告」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和7年度小山町特別会計等資金不足比率の報告について」は、令和8年第5回9月定例会の公式議決結果一覧に報告第9号として掲載されています。結果は「報告」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-04",
+      "level": "normal",
+      "summary": "「小山町固定資産評価審査委員会委員の選任について」は、令和8年第5回9月定例会の公式議決結果一覧に同意第2号として掲載されています。結果は「同意」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「小山町固定資産評価審査委員会委員の選任について」は、令和8年第5回9月定例会の公式議決結果一覧に同意第2号として掲載されています。結果は「同意」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-05",
+      "level": "normal",
+      "summary": "「小山町教育委員会委員の任命について」は、令和8年第5回9月定例会の公式議決結果一覧に同意第3号として掲載されています。結果は「同意」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「小山町教育委員会委員の任命について」は、令和8年第5回9月定例会の公式議決結果一覧に同意第3号として掲載されています。結果は「同意」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-06",
+      "level": "normal",
+      "summary": "「人権擁護委員候補者の推薦に伴う議会の意見について」は、令和8年第5回9月定例会の公式議決結果一覧に同意第4号として掲載されています。結果は「同意」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「人権擁護委員候補者の推薦に伴う議会の意見について」は、令和8年第5回9月定例会の公式議決結果一覧に同意第4号として掲載されています。結果は「同意」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-07",
+      "level": "normal",
+      "summary": "「建設工事に関する協定（変更）の締結について」は、令和8年第5回9月定例会の公式議決結果一覧に議案第50号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「建設工事に関する協定（変更）の締結について」は、令和8年第5回9月定例会の公式議決結果一覧に議案第50号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-08",
+      "level": "normal",
+      "summary": "「小山町議会議員及び小山町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例について」は、令和8年第5回9月定例会の公式議決結果一覧に議案第51号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「小山町議会議員及び小山町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例について」は、令和8年第5回9月定例会の公式議決結果一覧に議案第51号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-09",
+      "level": "normal",
+      "summary": "「小山町家庭的保育事業等の設備及び運営に関する基準を定める条例及び小山町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第5回9月定例会の公式議決結果一覧に議案第52号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「小山町家庭的保育事業等の設備及び運営に関する基準を定める条例及び小山町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第5回9月定例会の公式議決結果一覧に議案第52号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-10",
+      "level": "normal",
+      "summary": "「小山町火入れに関する条例の一部を改正する条例について」は、令和8年第5回9月定例会の公式議決結果一覧に議案第53号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「小山町火入れに関する条例の一部を改正する条例について」は、令和8年第5回9月定例会の公式議決結果一覧に議案第53号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-11",
+      "level": "normal",
+      "summary": "「小山町育英奨学資金貸付基金の設置、管理及び処分に関する条例の一部を改正する条例について」は、令和8年第5回9月定例会の公式議決結果一覧に議案第54号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「小山町育英奨学資金貸付基金の設置、管理及び処分に関する条例の一部を改正する条例について」は、令和8年第5回9月定例会の公式議決結果一覧に議案第54号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-12",
+      "level": "normal",
+      "summary": "「小山町地域優良賃貸住宅の設置及び管理に関する条例の一部を改正する条例について」は、令和8年第5回9月定例会の公式議決結果一覧に議案第55号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「小山町地域優良賃貸住宅の設置及び管理に関する条例の一部を改正する条例について」は、令和8年第5回9月定例会の公式議決結果一覧に議案第55号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-13",
+      "level": "normal",
+      "summary": "「令和8年度小山町一般会計補正予算（第4号）」は、令和8年第5回9月定例会の公式議決結果一覧に議案第56号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度小山町一般会計補正予算（第4号）」は、令和8年第5回9月定例会の公式議決結果一覧に議案第56号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-14",
+      "level": "normal",
+      "summary": "「令和8年度小山町国民健康保険特別会計補正予算（第1号）」は、令和8年第5回9月定例会の公式議決結果一覧に議案第57号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度小山町国民健康保険特別会計補正予算（第1号）」は、令和8年第5回9月定例会の公式議決結果一覧に議案第57号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-15",
+      "level": "normal",
+      "summary": "「令和8年度小山町育英奨学資金特別会計補正予算（第1号）」は、令和8年第5回9月定例会の公式議決結果一覧に議案第58号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度小山町育英奨学資金特別会計補正予算（第1号）」は、令和8年第5回9月定例会の公式議決結果一覧に議案第58号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-16",
+      "level": "normal",
+      "summary": "「令和8年度小山町後期高齢者医療特別会計補正予算（第1号）」は、令和8年第5回9月定例会の公式議決結果一覧に議案第59号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度小山町後期高齢者医療特別会計補正予算（第1号）」は、令和8年第5回9月定例会の公式議決結果一覧に議案第59号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-17",
+      "level": "normal",
+      "summary": "「令和8年度小山町介護保険特別会計補正予算（第1号）」は、令和8年第5回9月定例会の公式議決結果一覧に議案第60号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度小山町介護保険特別会計補正予算（第1号）」は、令和8年第5回9月定例会の公式議決結果一覧に議案第60号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-18",
+      "level": "normal",
+      "summary": "「令和8年度小山町宅地造成事業特別会計補正予算（第1号）」は、令和8年第5回9月定例会の公式議決結果一覧に議案第61号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度小山町宅地造成事業特別会計補正予算（第1号）」は、令和8年第5回9月定例会の公式議決結果一覧に議案第61号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-19",
+      "level": "normal",
+      "summary": "「令和8年度小山町木質バイオマス発電事業特別会計補正予算（第1号）」は、令和8年第5回9月定例会の公式議決結果一覧に議案第62号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度小山町木質バイオマス発電事業特別会計補正予算（第1号）」は、令和8年第5回9月定例会の公式議決結果一覧に議案第62号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-20",
+      "level": "normal",
+      "summary": "「令和8年度小山町温泉供給事業特別会計補正予算（第1号）」は、令和8年第5回9月定例会の公式議決結果一覧に議案第63号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度小山町温泉供給事業特別会計補正予算（第1号）」は、令和8年第5回9月定例会の公式議決結果一覧に議案第63号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-21",
+      "level": "normal",
+      "summary": "「令和8年度小山町水道事業会計補正予算（第1号）」は、令和8年第5回9月定例会の公式議決結果一覧に議案第64号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度小山町水道事業会計補正予算（第1号）」は、令和8年第5回9月定例会の公式議決結果一覧に議案第64号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-22",
+      "level": "normal",
+      "summary": "「令和7年度小山町一般会計歳入歳出決算」は、令和8年第5回9月定例会の公式議決結果一覧に認定第1号として掲載されています。結果は「認定」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和7年度小山町一般会計歳入歳出決算」は、令和8年第5回9月定例会の公式議決結果一覧に認定第1号として掲載されています。結果は「認定」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-23",
+      "level": "normal",
+      "summary": "「令和7年度小山町国民健康保険特別会計歳入歳出決算」は、令和8年第5回9月定例会の公式議決結果一覧に認定第2号として掲載されています。結果は「明治33年1月0日」です。公式一覧の結果欄は「明治33年1月0日」と表示されています（表示どおり収録）。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和7年度小山町国民健康保険特別会計歳入歳出決算」は、令和8年第5回9月定例会の公式議決結果一覧に認定第2号として掲載されています。結果は「明治33年1月0日」です。公式一覧の結果欄は「明治33年1月0日」と表示されています（表示どおり収録）。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-24",
+      "level": "normal",
+      "summary": "「令和7年度小山町育英奨学資金特別会計歳入歳出決算」は、令和8年第5回9月定例会の公式議決結果一覧に認定第3号として掲載されています。結果は「認定」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和7年度小山町育英奨学資金特別会計歳入歳出決算」は、令和8年第5回9月定例会の公式議決結果一覧に認定第3号として掲載されています。結果は「認定」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-25",
+      "level": "normal",
+      "summary": "「令和7年度小山町後期高齢者医療特別会計歳入歳出決算」は、令和8年第5回9月定例会の公式議決結果一覧に認定第4号として掲載されています。結果は「認定」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和7年度小山町後期高齢者医療特別会計歳入歳出決算」は、令和8年第5回9月定例会の公式議決結果一覧に認定第4号として掲載されています。結果は「認定」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-26",
+      "level": "normal",
+      "summary": "「令和7年度小山町土地取得特別会計歳入歳出決算」は、令和8年第5回9月定例会の公式議決結果一覧に認定第5号として掲載されています。結果は「認定」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和7年度小山町土地取得特別会計歳入歳出決算」は、令和8年第5回9月定例会の公式議決結果一覧に認定第5号として掲載されています。結果は「認定」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-27",
+      "level": "normal",
+      "summary": "「令和7年度小山町介護保険特別会計歳入歳出決算」は、令和8年第5回9月定例会の公式議決結果一覧に認定第6号として掲載されています。結果は「認定」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和7年度小山町介護保険特別会計歳入歳出決算」は、令和8年第5回9月定例会の公式議決結果一覧に認定第6号として掲載されています。結果は「認定」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-28",
+      "level": "normal",
+      "summary": "「令和7年度小山町宅地造成事業特別会計歳入歳出決算」は、令和8年第5回9月定例会の公式議決結果一覧に認定第7号として掲載されています。結果は「認定」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和7年度小山町宅地造成事業特別会計歳入歳出決算」は、令和8年第5回9月定例会の公式議決結果一覧に認定第7号として掲載されています。結果は「認定」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-29",
+      "level": "normal",
+      "summary": "「令和7年度小山町木質バイオマス発電事業特別会計歳入歳出決算」は、令和8年第5回9月定例会の公式議決結果一覧に認定第8号として掲載されています。結果は「認定」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和7年度小山町木質バイオマス発電事業特別会計歳入歳出決算」は、令和8年第5回9月定例会の公式議決結果一覧に認定第8号として掲載されています。結果は「認定」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-30",
+      "level": "normal",
+      "summary": "「令和7年度小山町小山PA周辺開発事業特別会計歳入歳出決算」は、令和8年第5回9月定例会の公式議決結果一覧に認定第9号として掲載されています。結果は「認定」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和7年度小山町小山PA周辺開発事業特別会計歳入歳出決算」は、令和8年第5回9月定例会の公式議決結果一覧に認定第9号として掲載されています。結果は「認定」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-31",
+      "level": "normal",
+      "summary": "「令和7年度小山町温泉供給事業特別会計歳入歳出決算」は、令和8年第5回9月定例会の公式議決結果一覧に認定第10号として掲載されています。結果は「認定」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和7年度小山町温泉供給事業特別会計歳入歳出決算」は、令和8年第5回9月定例会の公式議決結果一覧に認定第10号として掲載されています。結果は「認定」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-32",
+      "level": "normal",
+      "summary": "「令和7年度小山町水道事業会計利益の処分及び決算の認定」は、令和8年第5回9月定例会の公式議決結果一覧に議案第65号として掲載されています。結果は「認定原案可決」です。公式一覧の結果欄は「認定原案可決」と表示されています（表示どおり収録）。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和7年度小山町水道事業会計利益の処分及び決算の認定」は、令和8年第5回9月定例会の公式議決結果一覧に議案第65号として掲載されています。結果は「認定原案可決」です。公式一覧の結果欄は「認定原案可決」と表示されています（表示どおり収録）。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-33",
+      "level": "normal",
+      "summary": "「令和7年度小山町下水道事業会計利益の処分及び決算の認定」は、令和8年第5回9月定例会の公式議決結果一覧に議案第66号として掲載されています。結果は「認定原案可決」です。公式一覧の結果欄は「認定原案可決」と表示されています（表示どおり収録）。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和7年度小山町下水道事業会計利益の処分及び決算の認定」は、令和8年第5回9月定例会の公式議決結果一覧に議案第66号として掲載されています。結果は「認定原案可決」です。公式一覧の結果欄は「認定原案可決」と表示されています（表示どおり収録）。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-34",
+      "level": "normal",
+      "summary": "「財産の取得について（令和7年度 地域未来交付金事業 避難所用間仕切りテント等購入事業）」は、令和8年第5回9月定例会の公式議決結果一覧に議案第67号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「財産の取得について（令和7年度 地域未来交付金事業 避難所用間仕切りテント等購入事業）」は、令和8年第5回9月定例会の公式議決結果一覧に議案第67号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-35",
+      "level": "normal",
+      "summary": "「工事請負契約の締結について（令和8年度 （普）須川河川改修工事）」は、令和8年第5回9月定例会の公式議決結果一覧に議案第68号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「工事請負契約の締結について（令和8年度 （普）須川河川改修工事）」は、令和8年第5回9月定例会の公式議決結果一覧に議案第68号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-36",
+      "level": "normal",
+      "summary": "「工事請負契約の締結について（令和8・9年度 東富士演習場周辺水泳プール設置助成事業 小山町屋内プール建設工事）」は、令和8年第5回9月定例会の公式議決結果一覧に議案第69号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「工事請負契約の締結について（令和8・9年度 東富士演習場周辺水泳プール設置助成事業 小山町屋内プール建設工事）」は、令和8年第5回9月定例会の公式議決結果一覧に議案第69号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-september-37",
+      "level": "normal",
+      "summary": "「工事請負契約（変更）の締結について（令和7・8年度小山町温水プール造成工事）」は、令和8年第5回9月定例会の公式議決結果一覧に議案第70号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「工事請負契約（変更）の締結について（令和7・8年度小山町温水プール造成工事）」は、令和8年第5回9月定例会の公式議決結果一覧に議案第70号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4954.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-december-01",
+      "level": "normal",
+      "summary": "「小山町議会議員定数条例及び小山町議会委員会条例の一部を改正する条例について」は、令和8年第6回12月定例会の公式議決結果一覧に発議第1号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「小山町議会議員定数条例及び小山町議会委員会条例の一部を改正する条例について」は、令和8年第6回12月定例会の公式議決結果一覧に発議第1号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-december-02",
+      "level": "normal",
+      "summary": "「専決処分の報告について」は、令和8年第6回12月定例会の公式議決結果一覧に報告第10号として掲載されています。結果は「報告」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「専決処分の報告について」は、令和8年第6回12月定例会の公式議決結果一覧に報告第10号として掲載されています。結果は「報告」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-december-03",
+      "level": "normal",
+      "summary": "「専決処分の報告について」は、令和8年第6回12月定例会の公式議決結果一覧に報告第11号として掲載されています。結果は「報告」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「専決処分の報告について」は、令和8年第6回12月定例会の公式議決結果一覧に報告第11号として掲載されています。結果は「報告」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-december-04",
+      "level": "normal",
+      "summary": "「町営住宅家賃に係る債権放棄の報告について」は、令和8年第6回12月定例会の公式議決結果一覧に報告第12号として掲載されています。結果は「報告」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「町営住宅家賃に係る債権放棄の報告について」は、令和8年第6回12月定例会の公式議決結果一覧に報告第12号として掲載されています。結果は「報告」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-december-05",
+      "level": "normal",
+      "summary": "「静岡地方税滞納整理機構規約の変更について」は、令和8年第6回12月定例会の公式議決結果一覧に議案第71号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「静岡地方税滞納整理機構規約の変更について」は、令和8年第6回12月定例会の公式議決結果一覧に議案第71号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-december-06",
+      "level": "normal",
+      "summary": "「小山町認可地縁団体印鑑登録条例の一部を改正する条例について」は、令和8年第6回12月定例会の公式議決結果一覧に議案第72号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「小山町認可地縁団体印鑑登録条例の一部を改正する条例について」は、令和8年第6回12月定例会の公式議決結果一覧に議案第72号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-december-07",
+      "level": "normal",
+      "summary": "「小山町職員の給与に関する条例及び小山町一般職の任期付職員の採用等に関する条例の一部を」は、令和8年第6回12月定例会の公式議決結果一覧に議案第73号として掲載されています。結果は「原案可決」です。公式一覧の件名表示はここで終わっています。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「小山町職員の給与に関する条例及び小山町一般職の任期付職員の採用等に関する条例の一部を」は、令和8年第6回12月定例会の公式議決結果一覧に議案第73号として掲載されています。結果は「原案可決」です。公式一覧の件名表示はここで終わっています。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-december-08",
+      "level": "normal",
+      "summary": "「小山町特別職の職員の給与に関する条例の一部を改正する条例について」は、令和8年第6回12月定例会の公式議決結果一覧に議案第74号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「小山町特別職の職員の給与に関する条例の一部を改正する条例について」は、令和8年第6回12月定例会の公式議決結果一覧に議案第74号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-december-09",
+      "level": "normal",
+      "summary": "「小山町議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例について」は、令和8年第6回12月定例会の公式議決結果一覧に議案第75号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「小山町議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例について」は、令和8年第6回12月定例会の公式議決結果一覧に議案第75号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-december-10",
+      "level": "normal",
+      "summary": "「令和8年度小山町一般会計補正予算（第5号）」は、令和8年第6回12月定例会の公式議決結果一覧に議案第76号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度小山町一般会計補正予算（第5号）」は、令和8年第6回12月定例会の公式議決結果一覧に議案第76号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-december-11",
+      "level": "normal",
+      "summary": "「令和8年度小山町国民健康保険特別会計補正予算（第2号）」は、令和8年第6回12月定例会の公式議決結果一覧に議案第77号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度小山町国民健康保険特別会計補正予算（第2号）」は、令和8年第6回12月定例会の公式議決結果一覧に議案第77号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-december-12",
+      "level": "normal",
+      "summary": "「令和8年度小山町介護保険特別会計補正予算（第2号）」は、令和8年第6回12月定例会の公式議決結果一覧に議案第78号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度小山町介護保険特別会計補正予算（第2号）」は、令和8年第6回12月定例会の公式議決結果一覧に議案第78号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-december-13",
+      "level": "normal",
+      "summary": "「令和8年度小山町水道事業会計補正予算（第2号）」は、令和8年第6回12月定例会の公式議決結果一覧に議案第79号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度小山町水道事業会計補正予算（第2号）」は、令和8年第6回12月定例会の公式議決結果一覧に議案第79号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-december-14",
+      "level": "normal",
+      "summary": "「令和8年度小山町下水道事業会計補正予算（第1号）」は、令和8年第6回12月定例会の公式議決結果一覧に議案第80号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度小山町下水道事業会計補正予算（第1号）」は、令和8年第6回12月定例会の公式議決結果一覧に議案第80号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-december-15",
+      "level": "normal",
+      "summary": "「小山フィルムファクトリーの設置及び管理に関する条例を廃止する条例について」は、令和8年第6回12月定例会の公式議決結果一覧に議案第81号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「小山フィルムファクトリーの設置及び管理に関する条例を廃止する条例について」は、令和8年第6回12月定例会の公式議決結果一覧に議案第81号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-december-16",
+      "level": "normal",
+      "summary": "「小山町宿泊税条例の制定について」は、令和8年第6回12月定例会の公式議決結果一覧に議案第82号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「小山町宿泊税条例の制定について」は、令和8年第6回12月定例会の公式議決結果一覧に議案第82号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-december-17",
+      "level": "normal",
+      "summary": "「小山町無線放送施設の設置及び管理に関する条例の一部を改正する条例について」は、令和8年第6回12月定例会の公式議決結果一覧に議案第83号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「小山町無線放送施設の設置及び管理に関する条例の一部を改正する条例について」は、令和8年第6回12月定例会の公式議決結果一覧に議案第83号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-december-18",
+      "level": "normal",
+      "summary": "「緊急防災工事計画の策定について」は、令和8年第6回12月定例会の公式議決結果一覧に議案第84号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「緊急防災工事計画の策定について」は、令和8年第6回12月定例会の公式議決結果一覧に議案第84号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-december-19",
+      "level": "normal",
+      "summary": "「町道路線の廃止について」は、令和8年第6回12月定例会の公式議決結果一覧に議案第85号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「町道路線の廃止について」は、令和8年第6回12月定例会の公式議決結果一覧に議案第85号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-december-20",
+      "level": "normal",
+      "summary": "「町道路線の認定について」は、令和8年第6回12月定例会の公式議決結果一覧に議案第86号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「町道路線の認定について」は、令和8年第6回12月定例会の公式議決結果一覧に議案第86号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-december-21",
+      "level": "normal",
+      "summary": "「町道路線の変更について」は、令和8年第6回12月定例会の公式議決結果一覧に議案第87号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「町道路線の変更について」は、令和8年第6回12月定例会の公式議決結果一覧に議案第87号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-december-22",
+      "level": "normal",
+      "summary": "「小山町健康福祉会館の指定管理者の指定について」は、令和8年第6回12月定例会の公式議決結果一覧に議案第88号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「小山町健康福祉会館の指定管理者の指定について」は、令和8年第6回12月定例会の公式議決結果一覧に議案第88号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-december-23",
+      "level": "normal",
+      "summary": "「小山町食の創造拠点施設の指定管理者の指定について」は、令和8年第6回12月定例会の公式議決結果一覧に議案第89号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「小山町食の創造拠点施設の指定管理者の指定について」は、令和8年第6回12月定例会の公式議決結果一覧に議案第89号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-december-24",
+      "level": "normal",
+      "summary": "「令和8年度小山町一般会計補正予算（第6号）」は、令和8年第6回12月定例会の公式議決結果一覧に議案第90号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度小山町一般会計補正予算（第6号）」は、令和8年第6回12月定例会の公式議決結果一覧に議案第90号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-december-25",
+      "level": "normal",
+      "summary": "「令和8年度小山町国民健康保険特別会計補正予算（第3号）」は、令和8年第6回12月定例会の公式議決結果一覧に議案第91号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度小山町国民健康保険特別会計補正予算（第3号）」は、令和8年第6回12月定例会の公式議決結果一覧に議案第91号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-december-26",
+      "level": "normal",
+      "summary": "「令和8年度小山町介護保険特別会計補正予算（第3号）」は、令和8年第6回12月定例会の公式議決結果一覧に議案第92号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度小山町介護保険特別会計補正予算（第3号）」は、令和8年第6回12月定例会の公式議決結果一覧に議案第92号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-december-27",
+      "level": "normal",
+      "summary": "「令和8年度小山町水道事業会計補正予算（第3号）」は、令和8年第6回12月定例会の公式議決結果一覧に議案第93号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度小山町水道事業会計補正予算（第3号）」は、令和8年第6回12月定例会の公式議決結果一覧に議案第93号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-december-28",
+      "level": "normal",
+      "summary": "「財産の取得について（令和8年度小山町備蓄食料購入事業）」は、令和8年第6回12月定例会の公式議決結果一覧に議案第94号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「財産の取得について（令和8年度小山町備蓄食料購入事業）」は、令和8年第6回12月定例会の公式議決結果一覧に議案第94号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-december-29",
+      "level": "normal",
+      "summary": "「工事請負契約の締結について（令和8・9年度 東富士演習場周辺道路整備事業 町道3866」は、令和8年第6回12月定例会の公式議決結果一覧に議案第95号として掲載されています。結果は「原案可決」です。公式一覧の件名表示はここで終わっています。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「工事請負契約の締結について（令和8・9年度 東富士演習場周辺道路整備事業 町道3866」は、令和8年第6回12月定例会の公式議決結果一覧に議案第95号として掲載されています。結果は「原案可決」です。公式一覧の件名表示はここで終わっています。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf"
+    },
+    {
+      "bill_id": "oyama-r8-december-30",
+      "level": "normal",
+      "summary": "「小山町議会個人情報の保護に関する条例の一部を改正する条例について」は、令和8年第6回12月定例会の公式議決結果一覧に発議第2号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "body": "「小山町議会個人情報の保護に関する条例の一部を改正する条例について」は、令和8年第6回12月定例会の公式議決結果一覧に発議第2号として掲載されています。結果は「原案可決」です。公式資料（小山町公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/5110.pdf"
+    }
+  ],
+  "general_questions": [
+    {
+      "session_id": "r8-june",
+      "member_name": "石原和美",
+      "faction": null,
+      "topics": [
+        "誓いの丘の整備効果を最大化するための町の取り組みについて",
+        "ネット社会の中で正しく判断できる力を育てる主権者教育について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.fuji-oyama.jp/page/6538.html",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "室伏辰彦",
+      "faction": null,
+      "topics": [
+        "「儲かる農業」の育成について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.fuji-oyama.jp/page/6538.html",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "岩田治和",
+      "faction": null,
+      "topics": [
+        "マダニ、ヤマビルなどの接触被害の防止について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.fuji-oyama.jp/page/6538.html",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "小林千江子",
+      "faction": null,
+      "topics": [
+        "人口減少・人材不足時代における職員の働き方改革と持続可能な行政運営について",
+        "小山高等学校の魅力化と地域連携について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.fuji-oyama.jp/page/6538.html",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "臼井光昭",
+      "faction": null,
+      "topics": [
+        "外国人材と地域の持続可能性について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.fuji-oyama.jp/page/6538.html",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "平野正紀",
+      "faction": null,
+      "topics": [
+        "小山町バイオマス産業都市構想と町民生活への効果について",
+        "自転車の車道交通厳格化と道路安全対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.fuji-oyama.jp/page/6538.html",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "牧野惠一",
+      "faction": null,
+      "topics": [
+        "町営住宅の施設整備について",
+        "行政財産の目的外使用について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.fuji-oyama.jp/page/6538.html",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "池谷元",
+      "faction": null,
+      "topics": [
+        "通学路における子どもの安全・安心の確保"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.fuji-oyama.jp/page/6538.html",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "渡辺悦郎",
+      "faction": null,
+      "topics": [
+        "「ふるさと納税」について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.fuji-oyama.jp/page/6538.html",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "米山千晴",
+      "faction": "新生会",
+      "topics": [
+        "込山町長の次期小山町長選挙への出馬について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.fuji-oyama.jp/page/6723.html",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "薗田豊造",
+      "faction": "町民本位の会",
+      "topics": [
+        "町長の政治姿勢について",
+        "町の成長戦略について",
+        "今後の町政への町長の取り組みは"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.fuji-oyama.jp/page/6723.html",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "石原和美",
+      "faction": null,
+      "topics": [
+        "被災者一人ひとりに寄り添う生活再建支援システムについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.fuji-oyama.jp/page/6723.html",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "牧野惠一",
+      "faction": null,
+      "topics": [
+        "小山町における地域おこし協力隊の運用状況と課題、展望について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.fuji-oyama.jp/page/6723.html",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "臼井光昭",
+      "faction": null,
+      "topics": [
+        "6月26日地震を教訓とした初動対応と町民の安心・安全確保について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.fuji-oyama.jp/page/6723.html",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "平野正紀",
+      "faction": null,
+      "topics": [
+        "町営温水プール建設の現状と町民への情報提供について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.fuji-oyama.jp/page/6723.html",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "小林千江子",
+      "faction": null,
+      "topics": [
+        "世界文化遺産・富士山を活用した郷土教育について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.fuji-oyama.jp/page/6723.html",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "岩田治和",
+      "faction": null,
+      "topics": [
+        "首都圏への交通アクセスの整備について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.fuji-oyama.jp/page/6723.html",
+      "sort_order": 8
+    }
+  ],
+  "councilors": [
+    {
+      "seat_number": 1,
+      "name": "平野正紀",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4955.pdf"
+    },
+    {
+      "seat_number": 2,
+      "name": "池谷元",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4955.pdf"
+    },
+    {
+      "seat_number": 3,
+      "name": "石原和美",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4955.pdf"
+    },
+    {
+      "seat_number": 4,
+      "name": "牧野惠一",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4955.pdf"
+    },
+    {
+      "seat_number": 5,
+      "name": "臼井光昭",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4955.pdf"
+    },
+    {
+      "seat_number": 6,
+      "name": "小林千江子",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4955.pdf"
+    },
+    {
+      "seat_number": 7,
+      "name": "遠藤豪",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4955.pdf"
+    },
+    {
+      "seat_number": 8,
+      "name": "渡辺悦郎",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4955.pdf"
+    },
+    {
+      "seat_number": 9,
+      "name": "岩田治和",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4955.pdf"
+    },
+    {
+      "seat_number": 10,
+      "name": "薗田豊造",
+      "role": null,
+      "faction": "町民本位の会",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4955.pdf"
+    },
+    {
+      "seat_number": 11,
+      "name": "米山千晴",
+      "role": null,
+      "faction": "新生会",
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4955.pdf"
+    },
+    {
+      "seat_number": 12,
+      "name": "室伏辰彦",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4955.pdf"
+    },
+    {
+      "seat_number": 13,
+      "name": "鈴木豊",
+      "role": "議長",
+      "faction": null,
+      "source_url": "https://www.fuji-oyama.jp/uploaded/attachment/4955.pdf"
+    }
+  ]
 }
