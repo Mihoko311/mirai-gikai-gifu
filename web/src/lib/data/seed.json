@@ -2,2117 +2,1925 @@
  "sessions": [
   {
    "id": "r8-june",
-   "name": "令和8年6月定例会",
+   "name": "令和8年第2回（6月）議会定例会",
    "kind": "定例会",
-   "starts_on": "2026-06-01",
+   "starts_on": "2026-06-05",
    "ends_on": "2026-06-24",
    "status": "held",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
    "sort_order": 1,
-   "summary": "6月1日に開会し、6月24日に閉会。報告3件・議案27件の計30件を収録。一般質問は12人が通告しています。答弁要旨は議会だより第87号（令和8年8月号）で未転記です。"
+   "summary": "6月5日から6月24日まで開催。報告6件・議案14件・諮問1件・請願1件・選挙1件の計23件を収録（会議録に基づく）。請願第1号（非核三原則の堅持を求める意見書提出）は不採択、議案第36号は起立多数で可決、その他は全員起立で可決・適任。一般質問は12人が行いました。答弁要旨は議会だよりNo.81のリンク不具合のため未転記です。"
   },
   {
    "id": "r8-september",
-   "name": "令和8年9月定例会",
+   "name": "令和8年第3回（9月）議会定例会",
    "kind": "定例会",
-   "starts_on": "2026-08-31",
-   "ends_on": "2026-09-30",
+   "starts_on": "2026-08-25",
+   "ends_on": "2026-09-18",
    "status": "held",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "sort_order": 2,
-   "summary": "8月31日に開会し、9月30日に閉会。報告5件・議案21件の計26件を収録。一般質問は12人が通告しています。答弁要旨は2026年12月24日時点で公式サイト未公表です（議会だより最新号は第87号・令和8年8月号）。"
+   "summary": "8月25日から25日間の会期で開催し、9月18日に閉会。議案28件・委員会提出議案1件の計29件を収録。決算認定5件と条例改正9件・委員会提出議案1件は賛成多数、その他は全会一致で可決・認定されました。一般質問は9人が行いました。答弁要旨は議会だよりNo.82（令和8年11月1日発行）で未転記です。"
   },
   {
    "id": "r8-december",
-   "name": "令和8年12月定例会",
+   "name": "令和8年第4回（12月）議会定例会",
    "kind": "定例会",
    "starts_on": "2026-11-27",
-   "ends_on": "2026-12-21",
+   "ends_on": "2026-12-16",
    "status": "held",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html",
    "sort_order": 3,
-   "summary": "11月27日に開会し、12月21日に閉会。諮問1件・報告2件・議案20件・請願1件・発議2件の計26件を収録し、請願8-2は不採択でした。一般質問は13人が通告しています。答弁要旨は公式サイト未公表です。"
+   "summary": "11月27日から12月16日まで開催。議案21件・委員会提出議案2件の計23件を収録し、いずれも原案可決されました。一般質問は11人が通告しています。答弁要旨は公式サイトで未公表です。"
   },
   {
-   "id": "r9-february",
-   "name": "令和9年2月定例会",
+   "id": "r9-march",
+   "name": "令和9年第1回（3月）議会定例会",
    "kind": "定例会",
    "starts_on": null,
    "ends_on": null,
    "status": "scheduled",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/nittei.html",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/index.html",
    "sort_order": 4,
    "summary": "開催予定です。日程・議案・質問者は公式サイトで未公表です。"
   }
  ],
  "bills": [
   {
-   "id": "kikugawa-r8-june-01",
-   "session_id": "r8-june",
-   "number_label": "報告第1号",
-   "kind": "報告",
-   "title": "令和7年度菊川市一般会計予算繰越明許費の報告について",
-   "result": "議決なし",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf",
+   "id": "izunokuni-r8-september-01",
+   "session_id": "r8-september",
+   "number_label": "議案第50号",
+   "kind": "議案",
+   "title": "令和7年度伊豆の国市一般会計歳入歳出決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "source_is_pdf": true,
    "sort_order": 1
   },
   {
-   "id": "kikugawa-r8-june-02",
-   "session_id": "r8-june",
-   "number_label": "報告第2号",
-   "kind": "報告",
-   "title": "令和7年度菊川市水道事業会計予算繰越の報告について",
-   "result": "議決なし",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf",
+   "id": "izunokuni-r8-september-02",
+   "session_id": "r8-september",
+   "number_label": "議案第51号",
+   "kind": "議案",
+   "title": "令和7年度伊豆の国市国民健康保険特別会計歳入歳出決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "source_is_pdf": true,
    "sort_order": 2
   },
   {
-   "id": "kikugawa-r8-june-03",
-   "session_id": "r8-june",
-   "number_label": "報告第3号",
-   "kind": "報告",
-   "title": "有限会社菊川生活環境センターの経営状況について",
-   "result": "議決なし",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf",
+   "id": "izunokuni-r8-september-03",
+   "session_id": "r8-september",
+   "number_label": "議案第52号",
+   "kind": "議案",
+   "title": "令和7年度伊豆の国市後期高齢者医療特別会計歳入歳出決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "source_is_pdf": true,
    "sort_order": 3
   },
   {
-   "id": "kikugawa-r8-june-04",
-   "session_id": "r8-june",
-   "number_label": "議案第42号",
+   "id": "izunokuni-r8-september-04",
+   "session_id": "r8-september",
+   "number_label": "議案第53号",
    "kind": "議案",
-   "title": "専決処分の承認について（菊川市税条例等の一部を改正する条例の制定について）",
-   "result": "承認",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf",
+   "title": "令和7年度伊豆の国市介護保険特別会計歳入歳出決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "source_is_pdf": true,
    "sort_order": 4
   },
   {
-   "id": "kikugawa-r8-june-05",
-   "session_id": "r8-june",
-   "number_label": "議案第43号",
+   "id": "izunokuni-r8-september-05",
+   "session_id": "r8-september",
+   "number_label": "議案第54号",
    "kind": "議案",
-   "title": "専決処分の承認について（菊川市都市計画税条例の一部を改正する条例の制定について）",
-   "result": "承認",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf",
+   "title": "令和7年度伊豆の国市水道事業会計決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "source_is_pdf": true,
    "sort_order": 5
   },
   {
-   "id": "kikugawa-r8-june-06",
-   "session_id": "r8-june",
-   "number_label": "議案第44号",
+   "id": "izunokuni-r8-september-06",
+   "session_id": "r8-september",
+   "number_label": "議案第55号",
    "kind": "議案",
-   "title": "専決処分の承認について（菊川市国民健康保険税条例の一部を改正する条例の制定について）",
-   "result": "承認",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf",
+   "title": "令和7年度伊豆の国市簡易水道事業会計決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "source_is_pdf": true,
    "sort_order": 6
   },
   {
-   "id": "kikugawa-r8-june-07",
-   "session_id": "r8-june",
-   "number_label": "議案第45号",
+   "id": "izunokuni-r8-september-07",
+   "session_id": "r8-september",
+   "number_label": "議案第56号",
    "kind": "議案",
-   "title": "菊川市印鑑条例の一部改正について",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf",
+   "title": "令和7年度伊豆の国市下水道事業会計決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "source_is_pdf": true,
    "sort_order": 7
   },
   {
-   "id": "kikugawa-r8-june-08",
-   "session_id": "r8-june",
-   "number_label": "議案第46号",
+   "id": "izunokuni-r8-september-08",
+   "session_id": "r8-september",
+   "number_label": "議案第57号",
    "kind": "議案",
-   "title": "菊川市介護保険条例の一部改正について",
+   "title": "伊豆の国市廃棄物の処理に関する条例の一部を改正する条例の制定について",
    "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "source_is_pdf": true,
    "sort_order": 8
   },
   {
-   "id": "kikugawa-r8-june-09",
-   "session_id": "r8-june",
-   "number_label": "議案第47号",
+   "id": "izunokuni-r8-september-09",
+   "session_id": "r8-september",
+   "number_label": "議案第58号",
    "kind": "議案",
-   "title": "菊川市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
+   "title": "伊豆の国市児童館の設置及び管理に関する条例の制定について",
    "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "source_is_pdf": true,
    "sort_order": 9
   },
   {
-   "id": "kikugawa-r8-june-10",
-   "session_id": "r8-june",
-   "number_label": "議案第48号",
+   "id": "izunokuni-r8-september-10",
+   "session_id": "r8-september",
+   "number_label": "議案第59号",
    "kind": "議案",
-   "title": "令和8年度菊川市一般会計補正予算（第1号）",
+   "title": "伊豆の国市火葬場の設置、管理及び使用料に関する条例の一部を改正する条例の制定について",
    "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "source_is_pdf": true,
    "sort_order": 10
   },
   {
-   "id": "kikugawa-r8-june-11",
-   "session_id": "r8-june",
-   "number_label": "議案第49号",
+   "id": "izunokuni-r8-september-11",
+   "session_id": "r8-september",
+   "number_label": "議案第60号",
    "kind": "議案",
-   "title": "市有財産の取得について（学習者用パーソナルコンピューターの新規購入）",
+   "title": "伊豆の国市都市公園条例の一部を改正する条例の制定について",
    "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "source_is_pdf": true,
    "sort_order": 11
   },
   {
-   "id": "kikugawa-r8-june-12",
-   "session_id": "r8-june",
-   "number_label": "議案第50号",
+   "id": "izunokuni-r8-september-12",
+   "session_id": "r8-september",
+   "number_label": "議案第61号",
    "kind": "議案",
-   "title": "市有財産の取得について（消防団配置消防ポンプ自動車の買換え）",
+   "title": "伊豆の国市立学校施設使用料徴収条例の一部を改正する条例の制定について",
    "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "source_is_pdf": true,
    "sort_order": 12
   },
   {
-   "id": "kikugawa-r8-june-13",
-   "session_id": "r8-june",
-   "number_label": "議案第51号",
+   "id": "izunokuni-r8-september-13",
+   "session_id": "r8-september",
+   "number_label": "議案第62号",
    "kind": "議案",
-   "title": "菊川市消防団員等公務災害補償条例の一部改正について",
+   "title": "伊豆の国市公民館条例の一部を改正する条例の制定について",
    "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "source_is_pdf": true,
    "sort_order": 13
   },
   {
-   "id": "kikugawa-r8-june-14",
-   "session_id": "r8-june",
-   "number_label": "議案第52号",
+   "id": "izunokuni-r8-september-14",
+   "session_id": "r8-september",
+   "number_label": "議案第63号",
    "kind": "議案",
-   "title": "菊川市行政手続における特定の個人を識別するための番号の利用等に関する法律施行条例の一部改正について",
+   "title": "伊豆の国市スポーツ施設の設置、管理及び使用料に関する条例の一部を改正する条例の制定について",
    "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "source_is_pdf": true,
    "sort_order": 14
   },
   {
-   "id": "kikugawa-r8-june-15",
-   "session_id": "r8-june",
-   "number_label": "議案第53号",
+   "id": "izunokuni-r8-september-15",
+   "session_id": "r8-september",
+   "number_label": "議案第64号",
    "kind": "議案",
-   "title": "菊川市農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf",
+   "title": "伊豆の国市韮山農村環境改善センターの設置、管理及び使用料に関する条例の一部を改正する条例の制定について",
+   "result": "可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "source_is_pdf": true,
    "sort_order": 15
   },
   {
-   "id": "kikugawa-r8-june-16",
-   "session_id": "r8-june",
-   "number_label": "議案第54号",
+   "id": "izunokuni-r8-september-16",
+   "session_id": "r8-september",
+   "number_label": "議案第65号",
    "kind": "議案",
-   "title": "菊川市農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf",
+   "title": "伊豆の国市野外活動センターの設置、管理及び使用料に関する条例の一部を改正する条例の制定について",
+   "result": "可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "source_is_pdf": true,
    "sort_order": 16
   },
   {
-   "id": "kikugawa-r8-june-17",
-   "session_id": "r8-june",
-   "number_label": "議案第55号",
+   "id": "izunokuni-r8-september-17",
+   "session_id": "r8-september",
+   "number_label": "議案第66号",
    "kind": "議案",
-   "title": "菊川市農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf",
+   "title": "伊豆の国市韮山文化センターの設置、管理及び使用料に関する条例の一部を改正する条例の制定について",
+   "result": "可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "source_is_pdf": true,
    "sort_order": 17
   },
   {
-   "id": "kikugawa-r8-june-18",
-   "session_id": "r8-june",
-   "number_label": "議案第56号",
+   "id": "izunokuni-r8-september-18",
+   "session_id": "r8-september",
+   "number_label": "議案第67号",
    "kind": "議案",
-   "title": "菊川市農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf",
+   "title": "伊豆の国市長岡総合会館の設置、管理及び使用料に関する条例の一部を改正する条例の制定について",
+   "result": "可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "source_is_pdf": true,
    "sort_order": 18
   },
   {
-   "id": "kikugawa-r8-june-19",
-   "session_id": "r8-june",
-   "number_label": "議案第57号",
+   "id": "izunokuni-r8-september-19",
+   "session_id": "r8-september",
+   "number_label": "議案第68号",
    "kind": "議案",
-   "title": "菊川市農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf",
+   "title": "伊豆の国市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例の制定について",
+   "result": "可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "source_is_pdf": true,
    "sort_order": 19
   },
   {
-   "id": "kikugawa-r8-june-20",
-   "session_id": "r8-june",
-   "number_label": "議案第58号",
+   "id": "izunokuni-r8-september-20",
+   "session_id": "r8-september",
+   "number_label": "議案第69号",
    "kind": "議案",
-   "title": "菊川市農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf",
+   "title": "伊豆の国市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+   "result": "可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "source_is_pdf": true,
    "sort_order": 20
   },
   {
-   "id": "kikugawa-r8-june-21",
-   "session_id": "r8-june",
-   "number_label": "議案第59号",
+   "id": "izunokuni-r8-september-21",
+   "session_id": "r8-september",
+   "number_label": "議案第70号",
    "kind": "議案",
-   "title": "菊川市農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf",
+   "title": "伊豆の国市市民交流センターの設置、管理及び使用料に関する条例の一部を改正する条例の制定について",
+   "result": "可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "source_is_pdf": true,
    "sort_order": 21
   },
   {
-   "id": "kikugawa-r8-june-22",
-   "session_id": "r8-june",
-   "number_label": "議案第60号",
+   "id": "izunokuni-r8-september-22",
+   "session_id": "r8-september",
+   "number_label": "議案第71号",
    "kind": "議案",
-   "title": "菊川市農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf",
+   "title": "令和8年度伊豆の国市一般会計補正予算（第3号）",
+   "result": "可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "source_is_pdf": true,
    "sort_order": 22
   },
   {
-   "id": "kikugawa-r8-june-23",
-   "session_id": "r8-june",
-   "number_label": "議案第61号",
+   "id": "izunokuni-r8-september-23",
+   "session_id": "r8-september",
+   "number_label": "議案第72号",
    "kind": "議案",
-   "title": "菊川市農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf",
+   "title": "令和8年度伊豆の国市国民健康保険特別会計補正予算（第1号）",
+   "result": "可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "source_is_pdf": true,
    "sort_order": 23
   },
   {
-   "id": "kikugawa-r8-june-24",
-   "session_id": "r8-june",
-   "number_label": "議案第62号",
+   "id": "izunokuni-r8-september-24",
+   "session_id": "r8-september",
+   "number_label": "議案第73号",
    "kind": "議案",
-   "title": "菊川市農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf",
+   "title": "令和8年度伊豆の国市後期高齢者医療特別会計補正予算（第1号）",
+   "result": "可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "source_is_pdf": true,
    "sort_order": 24
   },
   {
-   "id": "kikugawa-r8-june-25",
-   "session_id": "r8-june",
-   "number_label": "議案第63号",
+   "id": "izunokuni-r8-september-25",
+   "session_id": "r8-september",
+   "number_label": "議案第74号",
    "kind": "議案",
-   "title": "菊川市農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf",
+   "title": "令和8年度伊豆の国市介護保険特別会計補正予算（第2号）",
+   "result": "可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "source_is_pdf": true,
    "sort_order": 25
   },
   {
-   "id": "kikugawa-r8-june-26",
-   "session_id": "r8-june",
-   "number_label": "議案第64号",
+   "id": "izunokuni-r8-september-26",
+   "session_id": "r8-september",
+   "number_label": "議案第75号",
    "kind": "議案",
-   "title": "菊川市農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf",
+   "title": "令和8年度伊豆の国市簡易水道事業会計補正予算（第1号）",
+   "result": "可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "source_is_pdf": true,
    "sort_order": 26
   },
   {
-   "id": "kikugawa-r8-june-27",
-   "session_id": "r8-june",
-   "number_label": "議案第65号",
+   "id": "izunokuni-r8-september-27",
+   "session_id": "r8-september",
+   "number_label": "議案第76号",
    "kind": "議案",
-   "title": "菊川市農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf",
+   "title": "伊豆の国市認可地縁団体印鑑条例の一部を改正する条例の制定について",
+   "result": "可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "source_is_pdf": true,
    "sort_order": 27
   },
   {
-   "id": "kikugawa-r8-june-28",
-   "session_id": "r8-june",
-   "number_label": "議案第66号",
+   "id": "izunokuni-r8-september-28",
+   "session_id": "r8-september",
+   "number_label": "議案第77号",
    "kind": "議案",
-   "title": "菊川市農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf",
+   "title": "地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例の制定について",
+   "result": "可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "source_is_pdf": true,
    "sort_order": 28
   },
   {
-   "id": "kikugawa-r8-june-29",
-   "session_id": "r8-june",
-   "number_label": "議案第67号",
-   "kind": "議案",
-   "title": "菊川市農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf",
+   "id": "izunokuni-r8-september-29",
+   "session_id": "r8-september",
+   "number_label": "委提第3号",
+   "kind": "委員会提出議案",
+   "title": "市長の専決処分事項の指定についての全部改正",
+   "result": "可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "source_is_pdf": true,
    "sort_order": 29
   },
   {
-   "id": "kikugawa-r8-june-30",
-   "session_id": "r8-june",
-   "number_label": "議案第68号",
+   "id": "izunokuni-r8-december-01",
+   "session_id": "r8-december",
+   "number_label": "議案第78号",
    "kind": "議案",
-   "title": "菊川市農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 30
-  },
-  {
-   "id": "kikugawa-r8-september-01",
-   "session_id": "r8-september",
-   "number_label": "報告第4号",
-   "kind": "報告",
-   "title": "専決処分の報告について（菊川市水道事業の設置等に関する条例の一部を改正する条例の制定について）",
-   "result": "議決なし",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf",
-   "source_is_pdf": true,
+   "title": "伊豆の国市教育委員会の職務権限の特例に関する条例の制定について",
+   "result": "原案可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html",
+   "source_is_pdf": false,
    "sort_order": 1
   },
   {
-   "id": "kikugawa-r8-september-02",
-   "session_id": "r8-september",
-   "number_label": "報告第5号",
-   "kind": "報告",
-   "title": "専決処分の報告について（菊川市立病院事業の設置等に関する条例の一部を改正する条例の制定について）",
-   "result": "議決なし",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf",
-   "source_is_pdf": true,
+   "id": "izunokuni-r8-december-02",
+   "session_id": "r8-december",
+   "number_label": "議案第79号",
+   "kind": "議案",
+   "title": "伊豆の国市職員の給与に関する条例等の一部を改正する条例の制定について",
+   "result": "原案可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html",
+   "source_is_pdf": false,
    "sort_order": 2
   },
   {
-   "id": "kikugawa-r8-september-03",
-   "session_id": "r8-september",
-   "number_label": "報告第6号",
-   "kind": "報告",
-   "title": "専決処分の報告について（菊川市監査委員条例の一部を改正する条例の制定について）",
-   "result": "議決なし",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf",
-   "source_is_pdf": true,
+   "id": "izunokuni-r8-december-03",
+   "session_id": "r8-december",
+   "number_label": "議案第80号",
+   "kind": "議案",
+   "title": "伊豆の国市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例の制定について",
+   "result": "原案可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html",
+   "source_is_pdf": false,
    "sort_order": 3
   },
   {
-   "id": "kikugawa-r8-september-04",
-   "session_id": "r8-september",
-   "number_label": "報告第7号",
-   "kind": "報告",
-   "title": "令和7年度決算に基づく健全化判断比率及び資金不足比率の報告について",
-   "result": "議決なし",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf",
-   "source_is_pdf": true,
+   "id": "izunokuni-r8-december-04",
+   "session_id": "r8-december",
+   "number_label": "議案第81号",
+   "kind": "議案",
+   "title": "伊豆の国市消防団員等公務災害補償条例の一部を改正する条例の制定について",
+   "result": "原案可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html",
+   "source_is_pdf": false,
    "sort_order": 4
   },
   {
-   "id": "kikugawa-r8-september-05",
-   "session_id": "r8-september",
-   "number_label": "報告第8号",
-   "kind": "報告",
-   "title": "専決処分の報告について（令和8年6月29日に菊川市加茂地内で発生した交通事故に係る和解及び損害賠償の額を定めることについて）",
-   "result": "議決なし",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf",
-   "source_is_pdf": true,
+   "id": "izunokuni-r8-december-05",
+   "session_id": "r8-december",
+   "number_label": "議案第82号",
+   "kind": "議案",
+   "title": "伊豆の国市高齢者レクリエーション施設の設置、管理及び使用料に関する条例の一部を改正する条例の制定について",
+   "result": "原案可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html",
+   "source_is_pdf": false,
    "sort_order": 5
   },
   {
-   "id": "kikugawa-r8-september-06",
-   "session_id": "r8-september",
-   "number_label": "議案第69号",
+   "id": "izunokuni-r8-december-06",
+   "session_id": "r8-december",
+   "number_label": "議案第83号",
    "kind": "議案",
-   "title": "菊川市職員の特殊勤務手当支給条例の一部改正について",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf",
-   "source_is_pdf": true,
+   "title": "令和8年度伊豆の国市一般会計補正予算（第4号）",
+   "result": "原案可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html",
+   "source_is_pdf": false,
    "sort_order": 6
   },
   {
-   "id": "kikugawa-r8-september-07",
-   "session_id": "r8-september",
-   "number_label": "議案第70号",
+   "id": "izunokuni-r8-december-07",
+   "session_id": "r8-december",
+   "number_label": "議案第84号",
    "kind": "議案",
-   "title": "菊川市水道事業給水条例の一部改正について",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf",
-   "source_is_pdf": true,
+   "title": "令和8年度伊豆の国市国民健康保険特別会計補正予算（第2号）",
+   "result": "原案可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html",
+   "source_is_pdf": false,
    "sort_order": 7
   },
   {
-   "id": "kikugawa-r8-september-08",
-   "session_id": "r8-september",
-   "number_label": "議案第71号",
+   "id": "izunokuni-r8-december-08",
+   "session_id": "r8-december",
+   "number_label": "議案第85号",
    "kind": "議案",
-   "title": "菊川市下水道事業の設置等に関する条例の一部改正について",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf",
-   "source_is_pdf": true,
+   "title": "令和8年度伊豆の国市後期高齢者医療特別会計補正予算（第2号）",
+   "result": "原案可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html",
+   "source_is_pdf": false,
    "sort_order": 8
   },
   {
-   "id": "kikugawa-r8-september-09",
-   "session_id": "r8-september",
-   "number_label": "議案第72号",
+   "id": "izunokuni-r8-december-09",
+   "session_id": "r8-december",
+   "number_label": "議案第86号",
    "kind": "議案",
-   "title": "菊川市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf",
-   "source_is_pdf": true,
+   "title": "令和8年度伊豆の国市介護保険特別会計補正予算（第3号）",
+   "result": "原案可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html",
+   "source_is_pdf": false,
    "sort_order": 9
   },
   {
-   "id": "kikugawa-r8-september-10",
-   "session_id": "r8-september",
-   "number_label": "議案第73号",
+   "id": "izunokuni-r8-december-10",
+   "session_id": "r8-december",
+   "number_label": "議案第87号",
    "kind": "議案",
-   "title": "菊川市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf",
-   "source_is_pdf": true,
+   "title": "令和8年度伊豆の国市水道事業会計補正予算（第1号）",
+   "result": "原案可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html",
+   "source_is_pdf": false,
    "sort_order": 10
   },
   {
-   "id": "kikugawa-r8-september-11",
-   "session_id": "r8-september",
-   "number_label": "議案第74号",
+   "id": "izunokuni-r8-december-11",
+   "session_id": "r8-december",
+   "number_label": "議案第88号",
    "kind": "議案",
-   "title": "菊川市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf",
-   "source_is_pdf": true,
+   "title": "令和8年度伊豆の国市簡易水道事業会計補正予算（第2号）",
+   "result": "原案可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html",
+   "source_is_pdf": false,
    "sort_order": 11
   },
   {
-   "id": "kikugawa-r8-september-12",
-   "session_id": "r8-september",
-   "number_label": "議案第75号",
+   "id": "izunokuni-r8-december-12",
+   "session_id": "r8-december",
+   "number_label": "議案第89号",
    "kind": "議案",
-   "title": "菊川市企業版ふるさと納税部活動地域展開支援基金条例の制定について",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf",
-   "source_is_pdf": true,
+   "title": "田中山辺地に係る総合整備計画の変更について",
+   "result": "原案可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html",
+   "source_is_pdf": false,
    "sort_order": 12
   },
   {
-   "id": "kikugawa-r8-september-13",
-   "session_id": "r8-september",
-   "number_label": "議案第76号",
-   "kind": "議案",
-   "title": "令和7年度菊川市一般会計歳入歳出決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "kikugawa-r8-september-14",
-   "session_id": "r8-september",
-   "number_label": "議案第77号",
-   "kind": "議案",
-   "title": "令和7年度菊川市国民健康保険特別会計歳入歳出決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "kikugawa-r8-september-15",
-   "session_id": "r8-september",
-   "number_label": "議案第78号",
-   "kind": "議案",
-   "title": "令和7年度菊川市後期高齢者医療特別会計歳入歳出決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "kikugawa-r8-september-16",
-   "session_id": "r8-september",
-   "number_label": "議案第79号",
-   "kind": "議案",
-   "title": "令和7年度菊川市介護保険特別会計歳入歳出決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "kikugawa-r8-september-17",
-   "session_id": "r8-september",
-   "number_label": "議案第80号",
-   "kind": "議案",
-   "title": "令和7年度菊川市土地取得特別会計歳入歳出決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "kikugawa-r8-september-18",
-   "session_id": "r8-september",
-   "number_label": "議案第81号",
-   "kind": "議案",
-   "title": "令和7年度菊川市病院事業会計決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "kikugawa-r8-september-19",
-   "session_id": "r8-september",
-   "number_label": "議案第82号",
-   "kind": "議案",
-   "title": "令和7年度菊川市水道事業会計未処分利益剰余金の処分及び決算の認定について",
-   "result": "可決及び認定",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "kikugawa-r8-september-20",
-   "session_id": "r8-september",
-   "number_label": "議案第83号",
-   "kind": "議案",
-   "title": "令和7年度菊川市下水道事業会計決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "kikugawa-r8-september-21",
-   "session_id": "r8-september",
-   "number_label": "議案第84号",
-   "kind": "議案",
-   "title": "令和8年度菊川市一般会計補正予算（第2号）",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "kikugawa-r8-september-22",
-   "session_id": "r8-september",
-   "number_label": "議案第85号",
-   "kind": "議案",
-   "title": "令和8年度菊川市国民健康保険特別会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "kikugawa-r8-september-23",
-   "session_id": "r8-september",
-   "number_label": "議案第86号",
-   "kind": "議案",
-   "title": "令和8年度菊川市後期高齢者医療特別会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "kikugawa-r8-september-24",
-   "session_id": "r8-september",
-   "number_label": "議案第87号",
-   "kind": "議案",
-   "title": "令和8年度菊川市介護保険特別会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
-  },
-  {
-   "id": "kikugawa-r8-september-25",
-   "session_id": "r8-september",
-   "number_label": "議案第88号",
-   "kind": "議案",
-   "title": "令和8年度菊川市病院事業会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 25
-  },
-  {
-   "id": "kikugawa-r8-september-26",
-   "session_id": "r8-september",
-   "number_label": "議案第89号",
-   "kind": "議案",
-   "title": "菊川市監査委員の選任について",
-   "result": "同意",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 26
-  },
-  {
-   "id": "kikugawa-r8-december-01",
-   "session_id": "r8-december",
-   "number_label": "諮問第2号",
-   "kind": "諮問",
-   "title": "人権擁護委員候補者の推薦について",
-   "result": "同意",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "kikugawa-r8-december-02",
-   "session_id": "r8-december",
-   "number_label": "報告第9号",
-   "kind": "報告",
-   "title": "専決処分の報告について（令和8年2月9日に菊川市加茂地内で発生した交通事故に係る和解及び損害賠償の額を定めることについて）",
-   "result": "議決なし",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "kikugawa-r8-december-03",
-   "session_id": "r8-december",
-   "number_label": "報告第10号",
-   "kind": "報告",
-   "title": "専決処分の報告について（令和8年6月15日に磐田市見付地内で発生した交通事故に係る和解及び損害賠償の額を定めることについて）",
-   "result": "議決なし",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "kikugawa-r8-december-04",
+   "id": "izunokuni-r8-december-13",
    "session_id": "r8-december",
    "number_label": "議案第90号",
    "kind": "議案",
-   "title": "菊川市行政組織条例等の一部改正について",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "kikugawa-r8-december-05",
-   "session_id": "r8-december",
-   "number_label": "議案第91号",
-   "kind": "議案",
-   "title": "菊川市議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "kikugawa-r8-december-06",
-   "session_id": "r8-december",
-   "number_label": "議案第92号",
-   "kind": "議案",
-   "title": "菊川市特別職の職員で常勤のものの給料等に関する条例の一部改正について",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "kikugawa-r8-december-07",
-   "session_id": "r8-december",
-   "number_label": "議案第93号",
-   "kind": "議案",
-   "title": "菊川市教育委員会教育長の給与及び勤務時間等に関する条例の一部改正について",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "kikugawa-r8-december-08",
-   "session_id": "r8-december",
-   "number_label": "議案第94号",
-   "kind": "議案",
-   "title": "菊川市職員の給与に関する条例の一部改正について",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "kikugawa-r8-december-09",
-   "session_id": "r8-december",
-   "number_label": "議案第95号",
-   "kind": "議案",
-   "title": "菊川市税条例の一部改正について",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "kikugawa-r8-december-10",
-   "session_id": "r8-december",
-   "number_label": "議案第96号",
-   "kind": "議案",
-   "title": "菊川市立学校施設使用条例の一部改正について",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "kikugawa-r8-december-11",
-   "session_id": "r8-december",
-   "number_label": "議案第97号",
-   "kind": "議案",
-   "title": "菊川市体育館条例の一部改正について",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "kikugawa-r8-december-12",
-   "session_id": "r8-december",
-   "number_label": "議案第98号",
-   "kind": "議案",
-   "title": "菊川市火災予防条例の一部改正について",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "kikugawa-r8-december-13",
-   "session_id": "r8-december",
-   "number_label": "議案第99号",
-   "kind": "議案",
-   "title": "令和8年度菊川市一般会計補正予算（第3号）",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf",
-   "source_is_pdf": true,
+   "title": "伊豆の国市江間防災センターの指定管理者の指定について",
+   "result": "原案可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html",
+   "source_is_pdf": false,
    "sort_order": 13
   },
   {
-   "id": "kikugawa-r8-december-14",
+   "id": "izunokuni-r8-december-14",
    "session_id": "r8-december",
-   "number_label": "議案第100号",
+   "number_label": "議案第91号",
    "kind": "議案",
-   "title": "令和8年度菊川市国民健康保険特別会計補正予算（第2号）",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf",
-   "source_is_pdf": true,
+   "title": "伊豆の国市中島防災センターの指定管理者の指定について",
+   "result": "原案可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html",
+   "source_is_pdf": false,
    "sort_order": 14
   },
   {
-   "id": "kikugawa-r8-december-15",
+   "id": "izunokuni-r8-december-15",
    "session_id": "r8-december",
-   "number_label": "議案第101号",
+   "number_label": "議案第92号",
    "kind": "議案",
-   "title": "令和8年度菊川市介護保険特別会計補正予算（第2号）",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf",
-   "source_is_pdf": true,
+   "title": "伊豆の国市御門防災センターの指定管理者の指定について",
+   "result": "原案可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html",
+   "source_is_pdf": false,
    "sort_order": 15
   },
   {
-   "id": "kikugawa-r8-december-16",
+   "id": "izunokuni-r8-december-16",
    "session_id": "r8-december",
-   "number_label": "議案第102号",
+   "number_label": "議案第93号",
    "kind": "議案",
-   "title": "令和8年度菊川市病院事業会計補正予算（第2号）",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf",
-   "source_is_pdf": true,
+   "title": "伊豆の国市まごころ市場の指定管理者の指定について",
+   "result": "原案可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html",
+   "source_is_pdf": false,
    "sort_order": 16
   },
   {
-   "id": "kikugawa-r8-december-17",
+   "id": "izunokuni-r8-december-17",
    "session_id": "r8-december",
-   "number_label": "議案第103号",
+   "number_label": "議案第94号",
    "kind": "議案",
-   "title": "令和8年度菊川市水道事業会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf",
-   "source_is_pdf": true,
+   "title": "伊豆の国市韮山生涯学習センターの指定管理者の指定について",
+   "result": "原案可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html",
+   "source_is_pdf": false,
    "sort_order": 17
   },
   {
-   "id": "kikugawa-r8-december-18",
+   "id": "izunokuni-r8-december-18",
    "session_id": "r8-december",
-   "number_label": "議案第104号",
+   "number_label": "議案第95号",
    "kind": "議案",
-   "title": "令和8年度菊川市下水道事業会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf",
-   "source_is_pdf": true,
+   "title": "静岡地方税滞納整理機構規約の一部を変更する規約について",
+   "result": "原案可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html",
+   "source_is_pdf": false,
    "sort_order": 18
   },
   {
-   "id": "kikugawa-r8-december-19",
+   "id": "izunokuni-r8-december-19",
    "session_id": "r8-december",
-   "number_label": "議案第105号",
+   "number_label": "議案第96号",
    "kind": "議案",
-   "title": "静岡地方税滞納整理機構規約の変更について",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf",
-   "source_is_pdf": true,
+   "title": "伊豆の国市部設置条例の一部を改正する条例の制定について",
+   "result": "原案可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html",
+   "source_is_pdf": false,
    "sort_order": 19
   },
   {
-   "id": "kikugawa-r8-december-20",
+   "id": "izunokuni-r8-december-20",
    "session_id": "r8-december",
-   "number_label": "議案第106号",
+   "number_label": "議案第97号",
    "kind": "議案",
-   "title": "指定管理者の指定について（菊川市東部ふれあいプラザ）",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf",
-   "source_is_pdf": true,
+   "title": "令和8年度伊豆の国市一般会計補正予算（第5号）",
+   "result": "原案可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html",
+   "source_is_pdf": false,
    "sort_order": 20
   },
   {
-   "id": "kikugawa-r8-december-21",
+   "id": "izunokuni-r8-december-21",
    "session_id": "r8-december",
-   "number_label": "議案第107号",
+   "number_label": "議案第98号",
    "kind": "議案",
-   "title": "指定管理者の指定について（菊川文化会館アエル）",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf",
-   "source_is_pdf": true,
+   "title": "令和8年度伊豆の国市簡易水道事業会計補正予算（第3号）",
+   "result": "原案可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html",
+   "source_is_pdf": false,
    "sort_order": 21
   },
   {
-   "id": "kikugawa-r8-december-22",
+   "id": "izunokuni-r8-december-22",
    "session_id": "r8-december",
-   "number_label": "議案第108号",
-   "kind": "議案",
-   "title": "菊川市道路線の廃止について",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf",
-   "source_is_pdf": true,
+   "number_label": "委提第4号",
+   "kind": "委員会提出議案",
+   "title": "伊豆の国市議会の個人情報の保護に関する条例の一部を改正する条例の制定について",
+   "result": "原案可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html",
+   "source_is_pdf": false,
    "sort_order": 22
   },
   {
-   "id": "kikugawa-r8-december-23",
+   "id": "izunokuni-r8-december-23",
    "session_id": "r8-december",
-   "number_label": "議案第109号",
-   "kind": "議案",
-   "title": "菊川市教育委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf",
-   "source_is_pdf": true,
+   "number_label": "委提第5号",
+   "kind": "委員会提出議案",
+   "title": "伊豆の国市議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
+   "result": "原案可決",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html",
+   "source_is_pdf": false,
    "sort_order": 23
   },
   {
-   "id": "kikugawa-r8-december-24",
-   "session_id": "r8-december",
-   "number_label": "請願8-2",
+   "id": "izunokuni-r8-june-01",
+   "session_id": "r8-june",
+   "number_label": "報告第4号",
+   "kind": "報告",
+   "title": "専決処分の報告について（損害賠償の額の決定及び和解）",
+   "result": "報告終了",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "source_is_pdf": false,
+   "sort_order": 1
+  },
+  {
+   "id": "izunokuni-r8-june-02",
+   "session_id": "r8-june",
+   "number_label": "報告第5号",
+   "kind": "報告",
+   "title": "令和7年度伊豆の国市一般会計継続費繰越計算書の報告について",
+   "result": "報告終了",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "source_is_pdf": false,
+   "sort_order": 2
+  },
+  {
+   "id": "izunokuni-r8-june-03",
+   "session_id": "r8-june",
+   "number_label": "報告第6号",
+   "kind": "報告",
+   "title": "令和7年度伊豆の国市一般会計繰越明許費繰越計算書の報告について",
+   "result": "報告終了",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "source_is_pdf": false,
+   "sort_order": 3
+  },
+  {
+   "id": "izunokuni-r8-june-04",
+   "session_id": "r8-june",
+   "number_label": "報告第7号",
+   "kind": "報告",
+   "title": "令和7年度伊豆の国市簡易水道事業会計継続費繰越計算書の報告について",
+   "result": "報告終了",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "source_is_pdf": false,
+   "sort_order": 4
+  },
+  {
+   "id": "izunokuni-r8-june-05",
+   "session_id": "r8-june",
+   "number_label": "報告第8号",
+   "kind": "報告",
+   "title": "令和7年度伊豆の国市下水道事業会計予算繰越計算書の報告について",
+   "result": "報告終了",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "source_is_pdf": false,
+   "sort_order": 5
+  },
+  {
+   "id": "izunokuni-r8-june-06",
+   "session_id": "r8-june",
+   "number_label": "報告第9号",
+   "kind": "報告",
+   "title": "令和7年度伊豆の国市下水道事業会計継続費繰越計算書の報告について",
+   "result": "報告終了",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "source_is_pdf": false,
+   "sort_order": 6
+  },
+  {
+   "id": "izunokuni-r8-june-07",
+   "session_id": "r8-june",
+   "number_label": "議案第36号",
+   "kind": "議案",
+   "title": "専決処分の報告及び承認について（伊豆の国市税条例の一部改正）",
+   "result": "可決（起立多数）",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "source_is_pdf": false,
+   "sort_order": 7
+  },
+  {
+   "id": "izunokuni-r8-june-08",
+   "session_id": "r8-june",
+   "number_label": "議案第37号",
+   "kind": "議案",
+   "title": "専決処分の報告及び承認について（伊豆の国市国民健康保険税条例の一部改正）",
+   "result": "可決",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "source_is_pdf": false,
+   "sort_order": 8
+  },
+  {
+   "id": "izunokuni-r8-june-09",
+   "session_id": "r8-june",
+   "number_label": "議案第38号",
+   "kind": "議案",
+   "title": "伊豆の国市長等の損害賠償責任の一部の免責に関する条例の一部を改正する条例の制定について",
+   "result": "可決",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "source_is_pdf": false,
+   "sort_order": 9
+  },
+  {
+   "id": "izunokuni-r8-june-10",
+   "session_id": "r8-june",
+   "number_label": "議案第39号",
+   "kind": "議案",
+   "title": "伊豆の国市財産の交換、譲与、無償貸付け等に関する条例の一部を改正する条例の制定について",
+   "result": "可決",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "source_is_pdf": false,
+   "sort_order": 10
+  },
+  {
+   "id": "izunokuni-r8-june-11",
+   "session_id": "r8-june",
+   "number_label": "議案第40号",
+   "kind": "議案",
+   "title": "伊豆の国市印鑑条例の一部を改正する条例の制定について",
+   "result": "可決",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "source_is_pdf": false,
+   "sort_order": 11
+  },
+  {
+   "id": "izunokuni-r8-june-12",
+   "session_id": "r8-june",
+   "number_label": "議案第41号",
+   "kind": "議案",
+   "title": "伊豆の国市税条例の一部を改正する条例の制定について",
+   "result": "可決",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "source_is_pdf": false,
+   "sort_order": 12
+  },
+  {
+   "id": "izunokuni-r8-june-13",
+   "session_id": "r8-june",
+   "number_label": "議案第42号",
+   "kind": "議案",
+   "title": "伊豆の国市介護保険条例の一部を改正する条例の制定について",
+   "result": "可決",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "source_is_pdf": false,
+   "sort_order": 13
+  },
+  {
+   "id": "izunokuni-r8-june-14",
+   "session_id": "r8-june",
+   "number_label": "議案第43号",
+   "kind": "議案",
+   "title": "令和8年度伊豆の国市一般会計補正予算（第1号）",
+   "result": "可決",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "source_is_pdf": false,
+   "sort_order": 14
+  },
+  {
+   "id": "izunokuni-r8-june-15",
+   "session_id": "r8-june",
+   "number_label": "議案第44号",
+   "kind": "議案",
+   "title": "令和8年度伊豆の国市介護保険特別会計補正予算（第1号）",
+   "result": "可決",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "source_is_pdf": false,
+   "sort_order": 15
+  },
+  {
+   "id": "izunokuni-r8-june-16",
+   "session_id": "r8-june",
+   "number_label": "議案第45号",
+   "kind": "議案",
+   "title": "伊豆の国市農業委員会委員の任命の同意について",
+   "result": "可決",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "source_is_pdf": false,
+   "sort_order": 16
+  },
+  {
+   "id": "izunokuni-r8-june-17",
+   "session_id": "r8-june",
+   "number_label": "議案第46号",
+   "kind": "議案",
+   "title": "令和8年度伊豆の国市一般会計補正予算（第2号）",
+   "result": "可決",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "source_is_pdf": false,
+   "sort_order": 17
+  },
+  {
+   "id": "izunokuni-r8-june-18",
+   "session_id": "r8-june",
+   "number_label": "議案第47号",
+   "kind": "議案",
+   "title": "動産の買入れの一部変更について（消防ポンプ自動車）",
+   "result": "可決",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "source_is_pdf": false,
+   "sort_order": 18
+  },
+  {
+   "id": "izunokuni-r8-june-19",
+   "session_id": "r8-june",
+   "number_label": "議案第48号",
+   "kind": "議案",
+   "title": "動産の買入れについて（消防ポンプ自動車）",
+   "result": "可決",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "source_is_pdf": false,
+   "sort_order": 19
+  },
+  {
+   "id": "izunokuni-r8-june-20",
+   "session_id": "r8-june",
+   "number_label": "議案第49号",
+   "kind": "議案",
+   "title": "損害賠償の額の決定及び和解について",
+   "result": "可決",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "source_is_pdf": false,
+   "sort_order": 20
+  },
+  {
+   "id": "izunokuni-r8-june-21",
+   "session_id": "r8-june",
+   "number_label": "諮問第1号",
+   "kind": "諮問",
+   "title": "人権擁護委員の推薦につき意見を求めることについて",
+   "result": "適任",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "source_is_pdf": false,
+   "sort_order": 21
+  },
+  {
+   "id": "izunokuni-r8-june-22",
+   "session_id": "r8-june",
+   "number_label": "請願第1号",
    "kind": "請願",
-   "title": "日本政府と国会に非核三原則の堅持を求める意見書の提出を求める請願書",
+   "title": "日本政府に「平和を守るため、日本国憲法・非核三原則の堅持を求める意見書」の提出を求める請願",
    "result": "不採択",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "source_is_pdf": false,
+   "sort_order": 22
   },
   {
-   "id": "kikugawa-r8-december-25",
-   "session_id": "r8-december",
-   "number_label": "発議第1号",
-   "kind": "発議",
-   "title": "菊川市議会委員会条例の一部改正について",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 25
-  },
-  {
-   "id": "kikugawa-r8-december-26",
-   "session_id": "r8-december",
-   "number_label": "発議第2号",
-   "kind": "発議",
-   "title": "菊川市議会の個人情報の保護に関する条例の一部改正について",
-   "result": "可決",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 26
+   "id": "izunokuni-r8-june-23",
+   "session_id": "r8-june",
+   "number_label": "選第1号",
+   "kind": "選挙",
+   "title": "静岡県後期高齢者医療広域連合議会議員の選挙",
+   "result": "選挙実施",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "source_is_pdf": false,
+   "sort_order": 23
   }
  ],
  "bill_contents": [
   {
-   "bill_id": "kikugawa-r8-june-01",
+   "bill_id": "izunokuni-r8-september-01",
    "level": "normal",
-   "summary": "「令和7年度菊川市一般会計予算繰越明許費の報告について」は、令和8年6月定例会の公式審議結果に報告第1号として掲載されています。結果は「議決なし」でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度菊川市一般会計予算繰越明許費の報告について」は、令和8年6月定例会の公式審議結果に報告第1号として掲載されています。結果は「議決なし」でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf"
+   "summary": "「令和7年度伊豆の国市一般会計歳入歳出決算の認定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第50号として掲載されています。結果は「認定」で、賛成多数（賛成13・反対3、議長は採決に加わらない。議会だよりNo.82賛否一覧から集計）でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和7年度伊豆の国市一般会計歳入歳出決算の認定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第50号として掲載されています。結果は「認定」で、賛成多数（賛成13・反対3、議長は採決に加わらない。議会だよりNo.82賛否一覧から集計）でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf"
   },
   {
-   "bill_id": "kikugawa-r8-june-02",
+   "bill_id": "izunokuni-r8-september-02",
    "level": "normal",
-   "summary": "「令和7年度菊川市水道事業会計予算繰越の報告について」は、令和8年6月定例会の公式審議結果に報告第2号として掲載されています。結果は「議決なし」でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度菊川市水道事業会計予算繰越の報告について」は、令和8年6月定例会の公式審議結果に報告第2号として掲載されています。結果は「議決なし」でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf"
+   "summary": "「令和7年度伊豆の国市国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第51号として掲載されています。結果は「認定」で、賛成多数（賛成13・反対3、議長は採決に加わらない。議会だよりNo.82賛否一覧から集計）でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和7年度伊豆の国市国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第51号として掲載されています。結果は「認定」で、賛成多数（賛成13・反対3、議長は採決に加わらない。議会だよりNo.82賛否一覧から集計）でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf"
   },
   {
-   "bill_id": "kikugawa-r8-june-03",
+   "bill_id": "izunokuni-r8-september-03",
    "level": "normal",
-   "summary": "「有限会社菊川生活環境センターの経営状況について」は、令和8年6月定例会の公式審議結果に報告第3号として掲載されています。結果は「議決なし」でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「有限会社菊川生活環境センターの経営状況について」は、令和8年6月定例会の公式審議結果に報告第3号として掲載されています。結果は「議決なし」でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf"
+   "summary": "「令和7年度伊豆の国市後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第52号として掲載されています。結果は「認定」で、賛成多数（賛成13・反対3、議長は採決に加わらない。議会だよりNo.82賛否一覧から集計）でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和7年度伊豆の国市後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第52号として掲載されています。結果は「認定」で、賛成多数（賛成13・反対3、議長は採決に加わらない。議会だよりNo.82賛否一覧から集計）でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf"
   },
   {
-   "bill_id": "kikugawa-r8-june-04",
+   "bill_id": "izunokuni-r8-september-04",
    "level": "normal",
-   "summary": "「専決処分の承認について（菊川市税条例等の一部を改正する条例の制定について）」は、令和8年6月定例会の公式審議結果に議案第42号として掲載されています。結果は「承認」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分の承認について（菊川市税条例等の一部を改正する条例の制定について）」は、令和8年6月定例会の公式審議結果に議案第42号として掲載されています。結果は「承認」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf"
+   "summary": "「令和7年度伊豆の国市介護保険特別会計歳入歳出決算の認定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第53号として掲載されています。結果は「認定」で、賛成多数（賛成13・反対3、議長は採決に加わらない。議会だよりNo.82賛否一覧から集計）でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和7年度伊豆の国市介護保険特別会計歳入歳出決算の認定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第53号として掲載されています。結果は「認定」で、賛成多数（賛成13・反対3、議長は採決に加わらない。議会だよりNo.82賛否一覧から集計）でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf"
   },
   {
-   "bill_id": "kikugawa-r8-june-05",
+   "bill_id": "izunokuni-r8-september-05",
    "level": "normal",
-   "summary": "「専決処分の承認について（菊川市都市計画税条例の一部を改正する条例の制定について）」は、令和8年6月定例会の公式審議結果に議案第43号として掲載されています。結果は「承認」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分の承認について（菊川市都市計画税条例の一部を改正する条例の制定について）」は、令和8年6月定例会の公式審議結果に議案第43号として掲載されています。結果は「承認」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf"
+   "summary": "「令和7年度伊豆の国市水道事業会計決算の認定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第54号として掲載されています。結果は「認定」で、全会一致でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和7年度伊豆の国市水道事業会計決算の認定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第54号として掲載されています。結果は「認定」で、全会一致でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf"
   },
   {
-   "bill_id": "kikugawa-r8-june-06",
+   "bill_id": "izunokuni-r8-september-06",
    "level": "normal",
-   "summary": "「専決処分の承認について（菊川市国民健康保険税条例の一部を改正する条例の制定について）」は、令和8年6月定例会の公式審議結果に議案第44号として掲載されています。結果は「承認」（賛成多数。賛成でない議員は奥野寿夫議員）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分の承認について（菊川市国民健康保険税条例の一部を改正する条例の制定について）」は、令和8年6月定例会の公式審議結果に議案第44号として掲載されています。結果は「承認」（賛成多数。賛成でない議員は奥野寿夫議員）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf"
+   "summary": "「令和7年度伊豆の国市簡易水道事業会計決算の認定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第55号として掲載されています。結果は「認定」で、全会一致でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和7年度伊豆の国市簡易水道事業会計決算の認定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第55号として掲載されています。結果は「認定」で、全会一致でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf"
   },
   {
-   "bill_id": "kikugawa-r8-june-07",
+   "bill_id": "izunokuni-r8-september-07",
    "level": "normal",
-   "summary": "「菊川市印鑑条例の一部改正について」は、令和8年6月定例会の公式審議結果に議案第45号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市印鑑条例の一部改正について」は、令和8年6月定例会の公式審議結果に議案第45号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf"
+   "summary": "「令和7年度伊豆の国市下水道事業会計決算の認定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第56号として掲載されています。結果は「認定」で、賛成多数（賛成14・反対2、議長は採決に加わらない。議会だよりNo.82賛否一覧から集計）でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和7年度伊豆の国市下水道事業会計決算の認定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第56号として掲載されています。結果は「認定」で、賛成多数（賛成14・反対2、議長は採決に加わらない。議会だよりNo.82賛否一覧から集計）でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf"
   },
   {
-   "bill_id": "kikugawa-r8-june-08",
+   "bill_id": "izunokuni-r8-september-08",
    "level": "normal",
-   "summary": "「菊川市介護保険条例の一部改正について」は、令和8年6月定例会の公式審議結果に議案第46号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市介護保険条例の一部改正について」は、令和8年6月定例会の公式審議結果に議案第46号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf"
+   "summary": "「伊豆の国市廃棄物の処理に関する条例の一部を改正する条例の制定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第57号として掲載されています。結果は「可決」で、全会一致でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「伊豆の国市廃棄物の処理に関する条例の一部を改正する条例の制定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第57号として掲載されています。結果は「可決」で、全会一致でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf"
   },
   {
-   "bill_id": "kikugawa-r8-june-09",
+   "bill_id": "izunokuni-r8-september-09",
    "level": "normal",
-   "summary": "「菊川市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年6月定例会の公式審議結果に議案第47号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年6月定例会の公式審議結果に議案第47号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf"
+   "summary": "「伊豆の国市児童館の設置及び管理に関する条例の制定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第58号として掲載されています。結果は「可決」で、全会一致でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「伊豆の国市児童館の設置及び管理に関する条例の制定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第58号として掲載されています。結果は「可決」で、全会一致でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf"
   },
   {
-   "bill_id": "kikugawa-r8-june-10",
+   "bill_id": "izunokuni-r8-september-10",
    "level": "normal",
-   "summary": "「令和8年度菊川市一般会計補正予算（第1号）」は、令和8年6月定例会の公式審議結果に議案第48号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度菊川市一般会計補正予算（第1号）」は、令和8年6月定例会の公式審議結果に議案第48号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf"
+   "summary": "「伊豆の国市火葬場の設置、管理及び使用料に関する条例の一部を改正する条例の制定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第59号として掲載されています。結果は「可決」で、賛成多数（賛成11・反対5、議長は採決に加わらない。議会だよりNo.82賛否一覧から集計）でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「伊豆の国市火葬場の設置、管理及び使用料に関する条例の一部を改正する条例の制定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第59号として掲載されています。結果は「可決」で、賛成多数（賛成11・反対5、議長は採決に加わらない。議会だよりNo.82賛否一覧から集計）でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf"
   },
   {
-   "bill_id": "kikugawa-r8-june-11",
+   "bill_id": "izunokuni-r8-september-11",
    "level": "normal",
-   "summary": "「市有財産の取得について（学習者用パーソナルコンピューターの新規購入）」は、令和8年6月定例会の公式審議結果に議案第49号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「市有財産の取得について（学習者用パーソナルコンピューターの新規購入）」は、令和8年6月定例会の公式審議結果に議案第49号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf"
+   "summary": "「伊豆の国市都市公園条例の一部を改正する条例の制定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第60号として掲載されています。結果は「可決」で、賛成多数（賛成11・反対5、議長は採決に加わらない。議会だよりNo.82賛否一覧から集計）でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「伊豆の国市都市公園条例の一部を改正する条例の制定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第60号として掲載されています。結果は「可決」で、賛成多数（賛成11・反対5、議長は採決に加わらない。議会だよりNo.82賛否一覧から集計）でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf"
   },
   {
-   "bill_id": "kikugawa-r8-june-12",
+   "bill_id": "izunokuni-r8-september-12",
    "level": "normal",
-   "summary": "「市有財産の取得について（消防団配置消防ポンプ自動車の買換え）」は、令和8年6月定例会の公式審議結果に議案第50号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「市有財産の取得について（消防団配置消防ポンプ自動車の買換え）」は、令和8年6月定例会の公式審議結果に議案第50号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf"
+   "summary": "「伊豆の国市立学校施設使用料徴収条例の一部を改正する条例の制定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第61号として掲載されています。結果は「可決」で、賛成多数（賛成12・反対4、議長は採決に加わらない。議会だよりNo.82賛否一覧から集計）でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「伊豆の国市立学校施設使用料徴収条例の一部を改正する条例の制定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第61号として掲載されています。結果は「可決」で、賛成多数（賛成12・反対4、議長は採決に加わらない。議会だよりNo.82賛否一覧から集計）でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf"
   },
   {
-   "bill_id": "kikugawa-r8-june-13",
+   "bill_id": "izunokuni-r8-september-13",
    "level": "normal",
-   "summary": "「菊川市消防団員等公務災害補償条例の一部改正について」は、令和8年6月定例会の公式審議結果に議案第51号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市消防団員等公務災害補償条例の一部改正について」は、令和8年6月定例会の公式審議結果に議案第51号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf"
+   "summary": "「伊豆の国市公民館条例の一部を改正する条例の制定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第62号として掲載されています。結果は「可決」で、賛成多数（賛成13・反対3、議長は採決に加わらない。議会だよりNo.82賛否一覧から集計）でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「伊豆の国市公民館条例の一部を改正する条例の制定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第62号として掲載されています。結果は「可決」で、賛成多数（賛成13・反対3、議長は採決に加わらない。議会だよりNo.82賛否一覧から集計）でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf"
   },
   {
-   "bill_id": "kikugawa-r8-june-14",
+   "bill_id": "izunokuni-r8-september-14",
    "level": "normal",
-   "summary": "「菊川市行政手続における特定の個人を識別するための番号の利用等に関する法律施行条例の一部改正について」は、令和8年6月定例会の公式審議結果に議案第52号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市行政手続における特定の個人を識別するための番号の利用等に関する法律施行条例の一部改正について」は、令和8年6月定例会の公式審議結果に議案第52号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf"
+   "summary": "「伊豆の国市スポーツ施設の設置、管理及び使用料に関する条例の一部を改正する条例の制定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第63号として掲載されています。結果は「可決」で、賛成多数（賛成13・反対3、議長は採決に加わらない。議会だよりNo.82賛否一覧から集計）でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「伊豆の国市スポーツ施設の設置、管理及び使用料に関する条例の一部を改正する条例の制定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第63号として掲載されています。結果は「可決」で、賛成多数（賛成13・反対3、議長は採決に加わらない。議会だよりNo.82賛否一覧から集計）でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf"
   },
   {
-   "bill_id": "kikugawa-r8-june-15",
+   "bill_id": "izunokuni-r8-september-15",
    "level": "normal",
-   "summary": "「菊川市農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果に議案第53号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果に議案第53号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf"
+   "summary": "「伊豆の国市韮山農村環境改善センターの設置、管理及び使用料に関する条例の一部を改正する条例の制定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第64号として掲載されています。結果は「可決」で、賛成多数（賛成13・反対3、議長は採決に加わらない。議会だよりNo.82賛否一覧から集計）でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「伊豆の国市韮山農村環境改善センターの設置、管理及び使用料に関する条例の一部を改正する条例の制定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第64号として掲載されています。結果は「可決」で、賛成多数（賛成13・反対3、議長は採決に加わらない。議会だよりNo.82賛否一覧から集計）でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf"
   },
   {
-   "bill_id": "kikugawa-r8-june-16",
+   "bill_id": "izunokuni-r8-september-16",
    "level": "normal",
-   "summary": "「菊川市農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果に議案第54号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果に議案第54号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf"
+   "summary": "「伊豆の国市野外活動センターの設置、管理及び使用料に関する条例の一部を改正する条例の制定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第65号として掲載されています。結果は「可決」で、賛成多数（賛成13・反対3、議長は採決に加わらない。議会だよりNo.82賛否一覧から集計）でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「伊豆の国市野外活動センターの設置、管理及び使用料に関する条例の一部を改正する条例の制定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第65号として掲載されています。結果は「可決」で、賛成多数（賛成13・反対3、議長は採決に加わらない。議会だよりNo.82賛否一覧から集計）でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf"
   },
   {
-   "bill_id": "kikugawa-r8-june-17",
+   "bill_id": "izunokuni-r8-september-17",
    "level": "normal",
-   "summary": "「菊川市農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果に議案第55号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果に議案第55号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf"
+   "summary": "「伊豆の国市韮山文化センターの設置、管理及び使用料に関する条例の一部を改正する条例の制定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第66号として掲載されています。結果は「可決」で、賛成多数（賛成11・反対5、議長は採決に加わらない。議会だよりNo.82賛否一覧から集計）でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「伊豆の国市韮山文化センターの設置、管理及び使用料に関する条例の一部を改正する条例の制定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第66号として掲載されています。結果は「可決」で、賛成多数（賛成11・反対5、議長は採決に加わらない。議会だよりNo.82賛否一覧から集計）でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf"
   },
   {
-   "bill_id": "kikugawa-r8-june-18",
+   "bill_id": "izunokuni-r8-september-18",
    "level": "normal",
-   "summary": "「菊川市農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果に議案第56号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果に議案第56号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf"
+   "summary": "「伊豆の国市長岡総合会館の設置、管理及び使用料に関する条例の一部を改正する条例の制定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第67号として掲載されています。結果は「可決」で、賛成多数（賛成11・反対5、議長は採決に加わらない。議会だよりNo.82賛否一覧から集計）でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「伊豆の国市長岡総合会館の設置、管理及び使用料に関する条例の一部を改正する条例の制定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第67号として掲載されています。結果は「可決」で、賛成多数（賛成11・反対5、議長は採決に加わらない。議会だよりNo.82賛否一覧から集計）でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf"
   },
   {
-   "bill_id": "kikugawa-r8-june-19",
+   "bill_id": "izunokuni-r8-september-19",
    "level": "normal",
-   "summary": "「菊川市農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果に議案第57号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果に議案第57号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf"
+   "summary": "「伊豆の国市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例の制定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第68号として掲載されています。結果は「可決」で、全会一致でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「伊豆の国市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例の制定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第68号として掲載されています。結果は「可決」で、全会一致でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf"
   },
   {
-   "bill_id": "kikugawa-r8-june-20",
+   "bill_id": "izunokuni-r8-september-20",
    "level": "normal",
-   "summary": "「菊川市農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果に議案第58号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果に議案第58号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf"
+   "summary": "「伊豆の国市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第69号として掲載されています。結果は「可決」で、全会一致でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「伊豆の国市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第69号として掲載されています。結果は「可決」で、全会一致でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf"
   },
   {
-   "bill_id": "kikugawa-r8-june-21",
+   "bill_id": "izunokuni-r8-september-21",
    "level": "normal",
-   "summary": "「菊川市農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果に議案第59号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果に議案第59号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf"
+   "summary": "「伊豆の国市市民交流センターの設置、管理及び使用料に関する条例の一部を改正する条例の制定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第70号として掲載されています。結果は「可決」で、全会一致でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「伊豆の国市市民交流センターの設置、管理及び使用料に関する条例の一部を改正する条例の制定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第70号として掲載されています。結果は「可決」で、全会一致でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf"
   },
   {
-   "bill_id": "kikugawa-r8-june-22",
+   "bill_id": "izunokuni-r8-september-22",
    "level": "normal",
-   "summary": "「菊川市農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果に議案第60号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果に議案第60号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf"
+   "summary": "「令和8年度伊豆の国市一般会計補正予算（第3号）」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第71号として掲載されています。結果は「可決」で、全会一致でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和8年度伊豆の国市一般会計補正予算（第3号）」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第71号として掲載されています。結果は「可決」で、全会一致でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf"
   },
   {
-   "bill_id": "kikugawa-r8-june-23",
+   "bill_id": "izunokuni-r8-september-23",
    "level": "normal",
-   "summary": "「菊川市農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果に議案第61号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果に議案第61号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf"
+   "summary": "「令和8年度伊豆の国市国民健康保険特別会計補正予算（第1号）」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第72号として掲載されています。結果は「可決」で、全会一致でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和8年度伊豆の国市国民健康保険特別会計補正予算（第1号）」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第72号として掲載されています。結果は「可決」で、全会一致でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf"
   },
   {
-   "bill_id": "kikugawa-r8-june-24",
+   "bill_id": "izunokuni-r8-september-24",
    "level": "normal",
-   "summary": "「菊川市農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果に議案第62号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果に議案第62号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf"
+   "summary": "「令和8年度伊豆の国市後期高齢者医療特別会計補正予算（第1号）」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第73号として掲載されています。結果は「可決」で、全会一致でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和8年度伊豆の国市後期高齢者医療特別会計補正予算（第1号）」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第73号として掲載されています。結果は「可決」で、全会一致でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf"
   },
   {
-   "bill_id": "kikugawa-r8-june-25",
+   "bill_id": "izunokuni-r8-september-25",
    "level": "normal",
-   "summary": "「菊川市農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果に議案第63号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果に議案第63号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf"
+   "summary": "「令和8年度伊豆の国市介護保険特別会計補正予算（第2号）」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第74号として掲載されています。結果は「可決」で、全会一致でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和8年度伊豆の国市介護保険特別会計補正予算（第2号）」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第74号として掲載されています。結果は「可決」で、全会一致でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf"
   },
   {
-   "bill_id": "kikugawa-r8-june-26",
+   "bill_id": "izunokuni-r8-september-26",
    "level": "normal",
-   "summary": "「菊川市農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果に議案第64号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果に議案第64号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf"
+   "summary": "「令和8年度伊豆の国市簡易水道事業会計補正予算（第1号）」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第75号として掲載されています。結果は「可決」で、全会一致でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和8年度伊豆の国市簡易水道事業会計補正予算（第1号）」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第75号として掲載されています。結果は「可決」で、全会一致でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf"
   },
   {
-   "bill_id": "kikugawa-r8-june-27",
+   "bill_id": "izunokuni-r8-september-27",
    "level": "normal",
-   "summary": "「菊川市農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果に議案第65号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果に議案第65号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf"
+   "summary": "「伊豆の国市認可地縁団体印鑑条例の一部を改正する条例の制定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第76号として掲載されています。結果は「可決」で、全会一致でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「伊豆の国市認可地縁団体印鑑条例の一部を改正する条例の制定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第76号として掲載されています。結果は「可決」で、全会一致でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf"
   },
   {
-   "bill_id": "kikugawa-r8-june-28",
+   "bill_id": "izunokuni-r8-september-28",
    "level": "normal",
-   "summary": "「菊川市農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果に議案第66号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果に議案第66号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf"
+   "summary": "「地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例の制定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第77号として掲載されています。結果は「可決」で、全会一致でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例の制定について」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に議案第77号として掲載されています。結果は「可決」で、全会一致でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf"
   },
   {
-   "bill_id": "kikugawa-r8-june-29",
+   "bill_id": "izunokuni-r8-september-29",
    "level": "normal",
-   "summary": "「菊川市農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果に議案第67号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果に議案第67号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf"
+   "summary": "「市長の専決処分事項の指定についての全部改正」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に委提第3号として掲載されています。結果は「可決」で、賛成多数（賛成15・反対1、議長は採決に加わらない。議会だよりNo.82賛否一覧から集計）でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「市長の専決処分事項の指定についての全部改正」は、令和8年第3回（9月）議会定例会の公式資料（議会だよりNo.82）に委提第3号として掲載されています。結果は「可決」で、賛成多数（賛成15・反対1、議長は採決に加わらない。議会だよりNo.82賛否一覧から集計）でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf"
   },
   {
-   "bill_id": "kikugawa-r8-june-30",
+   "bill_id": "izunokuni-r8-december-01",
    "level": "normal",
-   "summary": "「菊川市農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果に議案第68号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果に議案第68号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202806shinngikekka.pdf"
+   "summary": "「伊豆の国市教育委員会の職務権限の特例に関する条例の制定について」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第78号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「伊豆の国市教育委員会の職務権限の特例に関する条例の制定について」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第78号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html"
   },
   {
-   "bill_id": "kikugawa-r8-september-01",
+   "bill_id": "izunokuni-r8-december-02",
    "level": "normal",
-   "summary": "「専決処分の報告について（菊川市水道事業の設置等に関する条例の一部を改正する条例の制定について）」は、令和8年9月定例会の公式審議結果に報告第4号として掲載されています。結果は「議決なし」でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分の報告について（菊川市水道事業の設置等に関する条例の一部を改正する条例の制定について）」は、令和8年9月定例会の公式審議結果に報告第4号として掲載されています。結果は「議決なし」でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf"
+   "summary": "「伊豆の国市職員の給与に関する条例等の一部を改正する条例の制定について」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第79号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「伊豆の国市職員の給与に関する条例等の一部を改正する条例の制定について」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第79号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html"
   },
   {
-   "bill_id": "kikugawa-r8-september-02",
+   "bill_id": "izunokuni-r8-december-03",
    "level": "normal",
-   "summary": "「専決処分の報告について（菊川市立病院事業の設置等に関する条例の一部を改正する条例の制定について）」は、令和8年9月定例会の公式審議結果に報告第5号として掲載されています。結果は「議決なし」でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分の報告について（菊川市立病院事業の設置等に関する条例の一部を改正する条例の制定について）」は、令和8年9月定例会の公式審議結果に報告第5号として掲載されています。結果は「議決なし」でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf"
+   "summary": "「伊豆の国市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例の制定について」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第80号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「伊豆の国市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例の制定について」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第80号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html"
   },
   {
-   "bill_id": "kikugawa-r8-september-03",
+   "bill_id": "izunokuni-r8-december-04",
    "level": "normal",
-   "summary": "「専決処分の報告について（菊川市監査委員条例の一部を改正する条例の制定について）」は、令和8年9月定例会の公式審議結果に報告第6号として掲載されています。結果は「議決なし」でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分の報告について（菊川市監査委員条例の一部を改正する条例の制定について）」は、令和8年9月定例会の公式審議結果に報告第6号として掲載されています。結果は「議決なし」でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf"
+   "summary": "「伊豆の国市消防団員等公務災害補償条例の一部を改正する条例の制定について」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第81号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「伊豆の国市消防団員等公務災害補償条例の一部を改正する条例の制定について」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第81号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html"
   },
   {
-   "bill_id": "kikugawa-r8-september-04",
+   "bill_id": "izunokuni-r8-december-05",
    "level": "normal",
-   "summary": "「令和7年度決算に基づく健全化判断比率及び資金不足比率の報告について」は、令和8年9月定例会の公式審議結果に報告第7号として掲載されています。結果は「議決なし」でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度決算に基づく健全化判断比率及び資金不足比率の報告について」は、令和8年9月定例会の公式審議結果に報告第7号として掲載されています。結果は「議決なし」でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf"
+   "summary": "「伊豆の国市高齢者レクリエーション施設の設置、管理及び使用料に関する条例の一部を改正する条例の制定について」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第82号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「伊豆の国市高齢者レクリエーション施設の設置、管理及び使用料に関する条例の一部を改正する条例の制定について」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第82号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html"
   },
   {
-   "bill_id": "kikugawa-r8-september-05",
+   "bill_id": "izunokuni-r8-december-06",
    "level": "normal",
-   "summary": "「専決処分の報告について（令和8年6月29日に菊川市加茂地内で発生した交通事故に係る和解及び損害賠償の額を定めることについて）」は、令和8年9月定例会の公式審議結果に報告第8号として掲載されています。結果は「議決なし」でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分の報告について（令和8年6月29日に菊川市加茂地内で発生した交通事故に係る和解及び損害賠償の額を定めることについて）」は、令和8年9月定例会の公式審議結果に報告第8号として掲載されています。結果は「議決なし」でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf"
+   "summary": "「令和8年度伊豆の国市一般会計補正予算（第4号）」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第83号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和8年度伊豆の国市一般会計補正予算（第4号）」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第83号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html"
   },
   {
-   "bill_id": "kikugawa-r8-september-06",
+   "bill_id": "izunokuni-r8-december-07",
    "level": "normal",
-   "summary": "「菊川市職員の特殊勤務手当支給条例の一部改正について」は、令和8年9月定例会の公式審議結果に議案第69号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市職員の特殊勤務手当支給条例の一部改正について」は、令和8年9月定例会の公式審議結果に議案第69号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf"
+   "summary": "「令和8年度伊豆の国市国民健康保険特別会計補正予算（第2号）」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第84号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和8年度伊豆の国市国民健康保険特別会計補正予算（第2号）」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第84号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html"
   },
   {
-   "bill_id": "kikugawa-r8-september-07",
+   "bill_id": "izunokuni-r8-december-08",
    "level": "normal",
-   "summary": "「菊川市水道事業給水条例の一部改正について」は、令和8年9月定例会の公式審議結果に議案第70号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市水道事業給水条例の一部改正について」は、令和8年9月定例会の公式審議結果に議案第70号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf"
+   "summary": "「令和8年度伊豆の国市後期高齢者医療特別会計補正予算（第2号）」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第85号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和8年度伊豆の国市後期高齢者医療特別会計補正予算（第2号）」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第85号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html"
   },
   {
-   "bill_id": "kikugawa-r8-september-08",
+   "bill_id": "izunokuni-r8-december-09",
    "level": "normal",
-   "summary": "「菊川市下水道事業の設置等に関する条例の一部改正について」は、令和8年9月定例会の公式審議結果に議案第71号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市下水道事業の設置等に関する条例の一部改正について」は、令和8年9月定例会の公式審議結果に議案第71号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf"
+   "summary": "「令和8年度伊豆の国市介護保険特別会計補正予算（第3号）」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第86号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和8年度伊豆の国市介護保険特別会計補正予算（第3号）」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第86号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html"
   },
   {
-   "bill_id": "kikugawa-r8-september-09",
+   "bill_id": "izunokuni-r8-december-10",
    "level": "normal",
-   "summary": "「菊川市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」は、令和8年9月定例会の公式審議結果に議案第72号として掲載されています。結果は「可決」（賛成多数。賛成でない議員は奥野寿夫・織部光男議員）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」は、令和8年9月定例会の公式審議結果に議案第72号として掲載されています。結果は「可決」（賛成多数。賛成でない議員は奥野寿夫・織部光男議員）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf"
+   "summary": "「令和8年度伊豆の国市水道事業会計補正予算（第1号）」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第87号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和8年度伊豆の国市水道事業会計補正予算（第1号）」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第87号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html"
   },
   {
-   "bill_id": "kikugawa-r8-september-10",
+   "bill_id": "izunokuni-r8-december-11",
    "level": "normal",
-   "summary": "「菊川市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年9月定例会の公式審議結果に議案第73号として掲載されています。結果は「可決」（賛成多数。賛成でない議員は奥野寿夫議員）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年9月定例会の公式審議結果に議案第73号として掲載されています。結果は「可決」（賛成多数。賛成でない議員は奥野寿夫議員）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf"
+   "summary": "「令和8年度伊豆の国市簡易水道事業会計補正予算（第2号）」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第88号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和8年度伊豆の国市簡易水道事業会計補正予算（第2号）」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第88号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html"
   },
   {
-   "bill_id": "kikugawa-r8-september-11",
+   "bill_id": "izunokuni-r8-december-12",
    "level": "normal",
-   "summary": "「菊川市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年9月定例会の公式審議結果に議案第74号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年9月定例会の公式審議結果に議案第74号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf"
+   "summary": "「田中山辺地に係る総合整備計画の変更について」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第89号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「田中山辺地に係る総合整備計画の変更について」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第89号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html"
   },
   {
-   "bill_id": "kikugawa-r8-september-12",
+   "bill_id": "izunokuni-r8-december-13",
    "level": "normal",
-   "summary": "「菊川市企業版ふるさと納税部活動地域展開支援基金条例の制定について」は、令和8年9月定例会の公式審議結果に議案第75号として掲載されています。結果は「可決」（修正案は賛成多数（賛成でない議員は坪井仲治・織部光男議員）、修正部分を除く原案も賛成多数（賛成でない議員は織部光男議員）で可決）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市企業版ふるさと納税部活動地域展開支援基金条例の制定について」は、令和8年9月定例会の公式審議結果に議案第75号として掲載されています。結果は「可決」（修正案は賛成多数（賛成でない議員は坪井仲治・織部光男議員）、修正部分を除く原案も賛成多数（賛成でない議員は織部光男議員）で可決）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf"
+   "summary": "「伊豆の国市江間防災センターの指定管理者の指定について」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第90号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「伊豆の国市江間防災センターの指定管理者の指定について」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第90号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html"
   },
   {
-   "bill_id": "kikugawa-r8-september-13",
+   "bill_id": "izunokuni-r8-december-14",
    "level": "normal",
-   "summary": "「令和7年度菊川市一般会計歳入歳出決算の認定について」は、令和8年9月定例会の公式審議結果に議案第76号として掲載されています。結果は「認定」（賛成多数。賛成でない議員は奥野寿夫・織部光男議員）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度菊川市一般会計歳入歳出決算の認定について」は、令和8年9月定例会の公式審議結果に議案第76号として掲載されています。結果は「認定」（賛成多数。賛成でない議員は奥野寿夫・織部光男議員）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf"
+   "summary": "「伊豆の国市中島防災センターの指定管理者の指定について」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第91号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「伊豆の国市中島防災センターの指定管理者の指定について」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第91号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html"
   },
   {
-   "bill_id": "kikugawa-r8-september-14",
+   "bill_id": "izunokuni-r8-december-15",
    "level": "normal",
-   "summary": "「令和7年度菊川市国民健康保険特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式審議結果に議案第77号として掲載されています。結果は「認定」（賛成多数。賛成でない議員は奥野寿夫・織部光男議員）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度菊川市国民健康保険特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式審議結果に議案第77号として掲載されています。結果は「認定」（賛成多数。賛成でない議員は奥野寿夫・織部光男議員）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf"
+   "summary": "「伊豆の国市御門防災センターの指定管理者の指定について」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第92号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「伊豆の国市御門防災センターの指定管理者の指定について」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第92号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html"
   },
   {
-   "bill_id": "kikugawa-r8-september-15",
+   "bill_id": "izunokuni-r8-december-16",
    "level": "normal",
-   "summary": "「令和7年度菊川市後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式審議結果に議案第78号として掲載されています。結果は「認定」（賛成多数。賛成でない議員は奥野寿夫議員）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度菊川市後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式審議結果に議案第78号として掲載されています。結果は「認定」（賛成多数。賛成でない議員は奥野寿夫議員）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf"
+   "summary": "「伊豆の国市まごころ市場の指定管理者の指定について」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第93号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「伊豆の国市まごころ市場の指定管理者の指定について」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第93号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html"
   },
   {
-   "bill_id": "kikugawa-r8-september-16",
+   "bill_id": "izunokuni-r8-december-17",
    "level": "normal",
-   "summary": "「令和7年度菊川市介護保険特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式審議結果に議案第79号として掲載されています。結果は「認定」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度菊川市介護保険特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式審議結果に議案第79号として掲載されています。結果は「認定」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf"
+   "summary": "「伊豆の国市韮山生涯学習センターの指定管理者の指定について」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第94号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「伊豆の国市韮山生涯学習センターの指定管理者の指定について」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第94号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html"
   },
   {
-   "bill_id": "kikugawa-r8-september-17",
+   "bill_id": "izunokuni-r8-december-18",
    "level": "normal",
-   "summary": "「令和7年度菊川市土地取得特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式審議結果に議案第80号として掲載されています。結果は「認定」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度菊川市土地取得特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式審議結果に議案第80号として掲載されています。結果は「認定」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf"
+   "summary": "「静岡地方税滞納整理機構規約の一部を変更する規約について」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第95号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「静岡地方税滞納整理機構規約の一部を変更する規約について」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第95号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html"
   },
   {
-   "bill_id": "kikugawa-r8-september-18",
+   "bill_id": "izunokuni-r8-december-19",
    "level": "normal",
-   "summary": "「令和7年度菊川市病院事業会計決算の認定について」は、令和8年9月定例会の公式審議結果に議案第81号として掲載されています。結果は「認定」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度菊川市病院事業会計決算の認定について」は、令和8年9月定例会の公式審議結果に議案第81号として掲載されています。結果は「認定」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf"
+   "summary": "「伊豆の国市部設置条例の一部を改正する条例の制定について」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第96号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「伊豆の国市部設置条例の一部を改正する条例の制定について」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第96号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html"
   },
   {
-   "bill_id": "kikugawa-r8-september-19",
+   "bill_id": "izunokuni-r8-december-20",
    "level": "normal",
-   "summary": "「令和7年度菊川市水道事業会計未処分利益剰余金の処分及び決算の認定について」は、令和8年9月定例会の公式審議結果に議案第82号として掲載されています。結果は「可決及び認定」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度菊川市水道事業会計未処分利益剰余金の処分及び決算の認定について」は、令和8年9月定例会の公式審議結果に議案第82号として掲載されています。結果は「可決及び認定」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf"
+   "summary": "「令和8年度伊豆の国市一般会計補正予算（第5号）」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第97号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和8年度伊豆の国市一般会計補正予算（第5号）」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第97号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html"
   },
   {
-   "bill_id": "kikugawa-r8-september-20",
+   "bill_id": "izunokuni-r8-december-21",
    "level": "normal",
-   "summary": "「令和7年度菊川市下水道事業会計決算の認定について」は、令和8年9月定例会の公式審議結果に議案第83号として掲載されています。結果は「認定」（賛成多数。賛成でない議員は織部光男議員）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度菊川市下水道事業会計決算の認定について」は、令和8年9月定例会の公式審議結果に議案第83号として掲載されています。結果は「認定」（賛成多数。賛成でない議員は織部光男議員）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf"
+   "summary": "「令和8年度伊豆の国市簡易水道事業会計補正予算（第3号）」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第98号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和8年度伊豆の国市簡易水道事業会計補正予算（第3号）」は、令和8年第4回（12月）議会定例会の公式議決結果に議案第98号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html"
   },
   {
-   "bill_id": "kikugawa-r8-september-21",
+   "bill_id": "izunokuni-r8-december-22",
    "level": "normal",
-   "summary": "「令和8年度菊川市一般会計補正予算（第2号）」は、令和8年9月定例会の公式審議結果に議案第84号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度菊川市一般会計補正予算（第2号）」は、令和8年9月定例会の公式審議結果に議案第84号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf"
+   "summary": "「伊豆の国市議会の個人情報の保護に関する条例の一部を改正する条例の制定について」は、令和8年第4回（12月）議会定例会の公式議決結果に委提第4号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「伊豆の国市議会の個人情報の保護に関する条例の一部を改正する条例の制定について」は、令和8年第4回（12月）議会定例会の公式議決結果に委提第4号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html"
   },
   {
-   "bill_id": "kikugawa-r8-september-22",
+   "bill_id": "izunokuni-r8-december-23",
    "level": "normal",
-   "summary": "「令和8年度菊川市国民健康保険特別会計補正予算（第1号）」は、令和8年9月定例会の公式審議結果に議案第85号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度菊川市国民健康保険特別会計補正予算（第1号）」は、令和8年9月定例会の公式審議結果に議案第85号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf"
+   "summary": "「伊豆の国市議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について」は、令和8年第4回（12月）議会定例会の公式議決結果に委提第5号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「伊豆の国市議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について」は、令和8年第4回（12月）議会定例会の公式議決結果に委提第5号として掲載されています。結果は「原案可決」でした。公式資料（伊豆の国市公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/kekka.html"
   },
   {
-   "bill_id": "kikugawa-r8-september-23",
+   "bill_id": "izunokuni-r8-june-01",
    "level": "normal",
-   "summary": "「令和8年度菊川市後期高齢者医療特別会計補正予算（第1号）」は、令和8年9月定例会の公式審議結果に議案第86号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度菊川市後期高齢者医療特別会計補正予算（第1号）」は、令和8年9月定例会の公式審議結果に議案第86号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf"
+   "summary": "「専決処分の報告について（損害賠償の額の決定及び和解）」は、令和8年6月定例会の会議録に報告第4号として掲載されています。結果は「報告終了」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "body": "「専決処分の報告について（損害賠償の額の決定及び和解）」は、令和8年6月定例会の会議録に報告第4号として掲載されています。結果は「報告終了」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026"
   },
   {
-   "bill_id": "kikugawa-r8-september-24",
+   "bill_id": "izunokuni-r8-june-02",
    "level": "normal",
-   "summary": "「令和8年度菊川市介護保険特別会計補正予算（第1号）」は、令和8年9月定例会の公式審議結果に議案第87号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度菊川市介護保険特別会計補正予算（第1号）」は、令和8年9月定例会の公式審議結果に議案第87号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf"
+   "summary": "「令和7年度伊豆の国市一般会計継続費繰越計算書の報告について」は、令和8年6月定例会の会議録に報告第5号として掲載されています。結果は「報告終了」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "body": "「令和7年度伊豆の国市一般会計継続費繰越計算書の報告について」は、令和8年6月定例会の会議録に報告第5号として掲載されています。結果は「報告終了」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026"
   },
   {
-   "bill_id": "kikugawa-r8-september-25",
+   "bill_id": "izunokuni-r8-june-03",
    "level": "normal",
-   "summary": "「令和8年度菊川市病院事業会計補正予算（第1号）」は、令和8年9月定例会の公式審議結果に議案第88号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度菊川市病院事業会計補正予算（第1号）」は、令和8年9月定例会の公式審議結果に議案第88号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf"
+   "summary": "「令和7年度伊豆の国市一般会計繰越明許費繰越計算書の報告について」は、令和8年6月定例会の会議録に報告第6号として掲載されています。結果は「報告終了」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "body": "「令和7年度伊豆の国市一般会計繰越明許費繰越計算書の報告について」は、令和8年6月定例会の会議録に報告第6号として掲載されています。結果は「報告終了」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026"
   },
   {
-   "bill_id": "kikugawa-r8-september-26",
+   "bill_id": "izunokuni-r8-june-04",
    "level": "normal",
-   "summary": "「菊川市監査委員の選任について」は、令和8年9月定例会の公式審議結果に議案第89号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市監査委員の選任について」は、令和8年9月定例会の公式審議結果に議案第89号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202609shingikekka.pdf"
+   "summary": "「令和7年度伊豆の国市簡易水道事業会計継続費繰越計算書の報告について」は、令和8年6月定例会の会議録に報告第7号として掲載されています。結果は「報告終了」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "body": "「令和7年度伊豆の国市簡易水道事業会計継続費繰越計算書の報告について」は、令和8年6月定例会の会議録に報告第7号として掲載されています。結果は「報告終了」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026"
   },
   {
-   "bill_id": "kikugawa-r8-december-01",
+   "bill_id": "izunokuni-r8-june-05",
    "level": "normal",
-   "summary": "「人権擁護委員候補者の推薦について」は、令和8年12月定例会の公式審議結果に諮問第2号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「人権擁護委員候補者の推薦について」は、令和8年12月定例会の公式審議結果に諮問第2号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf"
+   "summary": "「令和7年度伊豆の国市下水道事業会計予算繰越計算書の報告について」は、令和8年6月定例会の会議録に報告第8号として掲載されています。結果は「報告終了」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "body": "「令和7年度伊豆の国市下水道事業会計予算繰越計算書の報告について」は、令和8年6月定例会の会議録に報告第8号として掲載されています。結果は「報告終了」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026"
   },
   {
-   "bill_id": "kikugawa-r8-december-02",
+   "bill_id": "izunokuni-r8-june-06",
    "level": "normal",
-   "summary": "「専決処分の報告について（令和8年2月9日に菊川市加茂地内で発生した交通事故に係る和解及び損害賠償の額を定めることについて）」は、令和8年12月定例会の公式審議結果に報告第9号として掲載されています。結果は「議決なし」でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分の報告について（令和8年2月9日に菊川市加茂地内で発生した交通事故に係る和解及び損害賠償の額を定めることについて）」は、令和8年12月定例会の公式審議結果に報告第9号として掲載されています。結果は「議決なし」でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf"
+   "summary": "「令和7年度伊豆の国市下水道事業会計継続費繰越計算書の報告について」は、令和8年6月定例会の会議録に報告第9号として掲載されています。結果は「報告終了」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "body": "「令和7年度伊豆の国市下水道事業会計継続費繰越計算書の報告について」は、令和8年6月定例会の会議録に報告第9号として掲載されています。結果は「報告終了」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026"
   },
   {
-   "bill_id": "kikugawa-r8-december-03",
+   "bill_id": "izunokuni-r8-june-07",
    "level": "normal",
-   "summary": "「専決処分の報告について（令和8年6月15日に磐田市見付地内で発生した交通事故に係る和解及び損害賠償の額を定めることについて）」は、令和8年12月定例会の公式審議結果に報告第10号として掲載されています。結果は「議決なし」でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分の報告について（令和8年6月15日に磐田市見付地内で発生した交通事故に係る和解及び損害賠償の額を定めることについて）」は、令和8年12月定例会の公式審議結果に報告第10号として掲載されています。結果は「議決なし」でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf"
+   "summary": "「専決処分の報告及び承認について（伊豆の国市税条例の一部改正）」は、令和8年6月定例会の会議録に議案第36号として掲載されています。結果は「可決（起立多数）」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "body": "「専決処分の報告及び承認について（伊豆の国市税条例の一部改正）」は、令和8年6月定例会の会議録に議案第36号として掲載されています。結果は「可決（起立多数）」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026"
   },
   {
-   "bill_id": "kikugawa-r8-december-04",
+   "bill_id": "izunokuni-r8-june-08",
    "level": "normal",
-   "summary": "「菊川市行政組織条例等の一部改正について」は、令和8年12月定例会の公式審議結果に議案第90号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市行政組織条例等の一部改正について」は、令和8年12月定例会の公式審議結果に議案第90号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf"
+   "summary": "「専決処分の報告及び承認について（伊豆の国市国民健康保険税条例の一部改正）」は、令和8年6月定例会の会議録に議案第37号として掲載されています。結果は「可決」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "body": "「専決処分の報告及び承認について（伊豆の国市国民健康保険税条例の一部改正）」は、令和8年6月定例会の会議録に議案第37号として掲載されています。結果は「可決」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026"
   },
   {
-   "bill_id": "kikugawa-r8-december-05",
+   "bill_id": "izunokuni-r8-june-09",
    "level": "normal",
-   "summary": "「菊川市議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について」は、令和8年12月定例会の公式審議結果に議案第91号として掲載されています。結果は「可決」（賛成多数。賛成でない議員は本田高一・黒田茂・奥野寿夫・須藤有紀・織部光男議員）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について」は、令和8年12月定例会の公式審議結果に議案第91号として掲載されています。結果は「可決」（賛成多数。賛成でない議員は本田高一・黒田茂・奥野寿夫・須藤有紀・織部光男議員）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf"
+   "summary": "「伊豆の国市長等の損害賠償責任の一部の免責に関する条例の一部を改正する条例の制定について」は、令和8年6月定例会の会議録に議案第38号として掲載されています。結果は「可決」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "body": "「伊豆の国市長等の損害賠償責任の一部の免責に関する条例の一部を改正する条例の制定について」は、令和8年6月定例会の会議録に議案第38号として掲載されています。結果は「可決」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026"
   },
   {
-   "bill_id": "kikugawa-r8-december-06",
+   "bill_id": "izunokuni-r8-june-10",
    "level": "normal",
-   "summary": "「菊川市特別職の職員で常勤のものの給料等に関する条例の一部改正について」は、令和8年12月定例会の公式審議結果に議案第92号として掲載されています。結果は「可決」（賛成多数。賛成でない議員は奥野寿夫・織部光男議員）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市特別職の職員で常勤のものの給料等に関する条例の一部改正について」は、令和8年12月定例会の公式審議結果に議案第92号として掲載されています。結果は「可決」（賛成多数。賛成でない議員は奥野寿夫・織部光男議員）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf"
+   "summary": "「伊豆の国市財産の交換、譲与、無償貸付け等に関する条例の一部を改正する条例の制定について」は、令和8年6月定例会の会議録に議案第39号として掲載されています。結果は「可決」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "body": "「伊豆の国市財産の交換、譲与、無償貸付け等に関する条例の一部を改正する条例の制定について」は、令和8年6月定例会の会議録に議案第39号として掲載されています。結果は「可決」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026"
   },
   {
-   "bill_id": "kikugawa-r8-december-07",
+   "bill_id": "izunokuni-r8-june-11",
    "level": "normal",
-   "summary": "「菊川市教育委員会教育長の給与及び勤務時間等に関する条例の一部改正について」は、令和8年12月定例会の公式審議結果に議案第93号として掲載されています。結果は「可決」（賛成多数。賛成でない議員は奥野寿夫・織部光男議員）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市教育委員会教育長の給与及び勤務時間等に関する条例の一部改正について」は、令和8年12月定例会の公式審議結果に議案第93号として掲載されています。結果は「可決」（賛成多数。賛成でない議員は奥野寿夫・織部光男議員）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf"
+   "summary": "「伊豆の国市印鑑条例の一部を改正する条例の制定について」は、令和8年6月定例会の会議録に議案第40号として掲載されています。結果は「可決」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "body": "「伊豆の国市印鑑条例の一部を改正する条例の制定について」は、令和8年6月定例会の会議録に議案第40号として掲載されています。結果は「可決」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026"
   },
   {
-   "bill_id": "kikugawa-r8-december-08",
+   "bill_id": "izunokuni-r8-june-12",
    "level": "normal",
-   "summary": "「菊川市職員の給与に関する条例の一部改正について」は、令和8年12月定例会の公式審議結果に議案第94号として掲載されています。結果は「可決」（賛成多数。賛成でない議員は織部光男議員）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市職員の給与に関する条例の一部改正について」は、令和8年12月定例会の公式審議結果に議案第94号として掲載されています。結果は「可決」（賛成多数。賛成でない議員は織部光男議員）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf"
+   "summary": "「伊豆の国市税条例の一部を改正する条例の制定について」は、令和8年6月定例会の会議録に議案第41号として掲載されています。結果は「可決」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "body": "「伊豆の国市税条例の一部を改正する条例の制定について」は、令和8年6月定例会の会議録に議案第41号として掲載されています。結果は「可決」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026"
   },
   {
-   "bill_id": "kikugawa-r8-december-09",
+   "bill_id": "izunokuni-r8-june-13",
    "level": "normal",
-   "summary": "「菊川市税条例の一部改正について」は、令和8年12月定例会の公式審議結果に議案第95号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市税条例の一部改正について」は、令和8年12月定例会の公式審議結果に議案第95号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf"
+   "summary": "「伊豆の国市介護保険条例の一部を改正する条例の制定について」は、令和8年6月定例会の会議録に議案第42号として掲載されています。結果は「可決」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "body": "「伊豆の国市介護保険条例の一部を改正する条例の制定について」は、令和8年6月定例会の会議録に議案第42号として掲載されています。結果は「可決」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026"
   },
   {
-   "bill_id": "kikugawa-r8-december-10",
+   "bill_id": "izunokuni-r8-june-14",
    "level": "normal",
-   "summary": "「菊川市立学校施設使用条例の一部改正について」は、令和8年12月定例会の公式審議結果に議案第96号として掲載されています。結果は「可決」（賛成多数。賛成でない議員は本田高一・黒田茂・奥野寿夫・織部光男議員）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市立学校施設使用条例の一部改正について」は、令和8年12月定例会の公式審議結果に議案第96号として掲載されています。結果は「可決」（賛成多数。賛成でない議員は本田高一・黒田茂・奥野寿夫・織部光男議員）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf"
+   "summary": "「令和8年度伊豆の国市一般会計補正予算（第1号）」は、令和8年6月定例会の会議録に議案第43号として掲載されています。結果は「可決」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "body": "「令和8年度伊豆の国市一般会計補正予算（第1号）」は、令和8年6月定例会の会議録に議案第43号として掲載されています。結果は「可決」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026"
   },
   {
-   "bill_id": "kikugawa-r8-december-11",
+   "bill_id": "izunokuni-r8-june-15",
    "level": "normal",
-   "summary": "「菊川市体育館条例の一部改正について」は、令和8年12月定例会の公式審議結果に議案第97号として掲載されています。結果は「可決」（賛成多数。賛成でない議員は本田高一・黒田茂・奥野寿夫・織部光男議員）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市体育館条例の一部改正について」は、令和8年12月定例会の公式審議結果に議案第97号として掲載されています。結果は「可決」（賛成多数。賛成でない議員は本田高一・黒田茂・奥野寿夫・織部光男議員）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf"
+   "summary": "「令和8年度伊豆の国市介護保険特別会計補正予算（第1号）」は、令和8年6月定例会の会議録に議案第44号として掲載されています。結果は「可決」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "body": "「令和8年度伊豆の国市介護保険特別会計補正予算（第1号）」は、令和8年6月定例会の会議録に議案第44号として掲載されています。結果は「可決」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026"
   },
   {
-   "bill_id": "kikugawa-r8-december-12",
+   "bill_id": "izunokuni-r8-june-16",
    "level": "normal",
-   "summary": "「菊川市火災予防条例の一部改正について」は、令和8年12月定例会の公式審議結果に議案第98号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市火災予防条例の一部改正について」は、令和8年12月定例会の公式審議結果に議案第98号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf"
+   "summary": "「伊豆の国市農業委員会委員の任命の同意について」は、令和8年6月定例会の会議録に議案第45号として掲載されています。結果は「可決」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "body": "「伊豆の国市農業委員会委員の任命の同意について」は、令和8年6月定例会の会議録に議案第45号として掲載されています。結果は「可決」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026"
   },
   {
-   "bill_id": "kikugawa-r8-december-13",
+   "bill_id": "izunokuni-r8-june-17",
    "level": "normal",
-   "summary": "「令和8年度菊川市一般会計補正予算（第3号）」は、令和8年12月定例会の公式審議結果に議案第99号として掲載されています。結果は「可決」（賛成多数。賛成でない議員は奥野寿夫議員）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度菊川市一般会計補正予算（第3号）」は、令和8年12月定例会の公式審議結果に議案第99号として掲載されています。結果は「可決」（賛成多数。賛成でない議員は奥野寿夫議員）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf"
+   "summary": "「令和8年度伊豆の国市一般会計補正予算（第2号）」は、令和8年6月定例会の会議録に議案第46号として掲載されています。結果は「可決」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "body": "「令和8年度伊豆の国市一般会計補正予算（第2号）」は、令和8年6月定例会の会議録に議案第46号として掲載されています。結果は「可決」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026"
   },
   {
-   "bill_id": "kikugawa-r8-december-14",
+   "bill_id": "izunokuni-r8-june-18",
    "level": "normal",
-   "summary": "「令和8年度菊川市国民健康保険特別会計補正予算（第2号）」は、令和8年12月定例会の公式審議結果に議案第100号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度菊川市国民健康保険特別会計補正予算（第2号）」は、令和8年12月定例会の公式審議結果に議案第100号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf"
+   "summary": "「動産の買入れの一部変更について（消防ポンプ自動車）」は、令和8年6月定例会の会議録に議案第47号として掲載されています。結果は「可決」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "body": "「動産の買入れの一部変更について（消防ポンプ自動車）」は、令和8年6月定例会の会議録に議案第47号として掲載されています。結果は「可決」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026"
   },
   {
-   "bill_id": "kikugawa-r8-december-15",
+   "bill_id": "izunokuni-r8-june-19",
    "level": "normal",
-   "summary": "「令和8年度菊川市介護保険特別会計補正予算（第2号）」は、令和8年12月定例会の公式審議結果に議案第101号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度菊川市介護保険特別会計補正予算（第2号）」は、令和8年12月定例会の公式審議結果に議案第101号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf"
+   "summary": "「動産の買入れについて（消防ポンプ自動車）」は、令和8年6月定例会の会議録に議案第48号として掲載されています。結果は「可決」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "body": "「動産の買入れについて（消防ポンプ自動車）」は、令和8年6月定例会の会議録に議案第48号として掲載されています。結果は「可決」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026"
   },
   {
-   "bill_id": "kikugawa-r8-december-16",
+   "bill_id": "izunokuni-r8-june-20",
    "level": "normal",
-   "summary": "「令和8年度菊川市病院事業会計補正予算（第2号）」は、令和8年12月定例会の公式審議結果に議案第102号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度菊川市病院事業会計補正予算（第2号）」は、令和8年12月定例会の公式審議結果に議案第102号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf"
+   "summary": "「損害賠償の額の決定及び和解について」は、令和8年6月定例会の会議録に議案第49号として掲載されています。結果は「可決」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "body": "「損害賠償の額の決定及び和解について」は、令和8年6月定例会の会議録に議案第49号として掲載されています。結果は「可決」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026"
   },
   {
-   "bill_id": "kikugawa-r8-december-17",
+   "bill_id": "izunokuni-r8-june-21",
    "level": "normal",
-   "summary": "「令和8年度菊川市水道事業会計補正予算（第1号）」は、令和8年12月定例会の公式審議結果に議案第103号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度菊川市水道事業会計補正予算（第1号）」は、令和8年12月定例会の公式審議結果に議案第103号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf"
+   "summary": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年6月定例会の会議録に諮問第1号として掲載されています。結果は「適任」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "body": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年6月定例会の会議録に諮問第1号として掲載されています。結果は「適任」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026"
   },
   {
-   "bill_id": "kikugawa-r8-december-18",
+   "bill_id": "izunokuni-r8-june-22",
    "level": "normal",
-   "summary": "「令和8年度菊川市下水道事業会計補正予算（第1号）」は、令和8年12月定例会の公式審議結果に議案第104号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度菊川市下水道事業会計補正予算（第1号）」は、令和8年12月定例会の公式審議結果に議案第104号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf"
+   "summary": "「日本政府に「平和を守るため、日本国憲法・非核三原則の堅持を求める意見書」の提出を求める請願」は、令和8年6月定例会の会議録に請願第1号として掲載されています。結果は「不採択」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "body": "「日本政府に「平和を守るため、日本国憲法・非核三原則の堅持を求める意見書」の提出を求める請願」は、令和8年6月定例会の会議録に請願第1号として掲載されています。結果は「不採択」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026"
   },
   {
-   "bill_id": "kikugawa-r8-december-19",
+   "bill_id": "izunokuni-r8-june-23",
    "level": "normal",
-   "summary": "「静岡地方税滞納整理機構規約の変更について」は、令和8年12月定例会の公式審議結果に議案第105号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「静岡地方税滞納整理機構規約の変更について」は、令和8年12月定例会の公式審議結果に議案第105号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf"
-  },
-  {
-   "bill_id": "kikugawa-r8-december-20",
-   "level": "normal",
-   "summary": "「指定管理者の指定について（菊川市東部ふれあいプラザ）」は、令和8年12月定例会の公式審議結果に議案第106号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「指定管理者の指定について（菊川市東部ふれあいプラザ）」は、令和8年12月定例会の公式審議結果に議案第106号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf"
-  },
-  {
-   "bill_id": "kikugawa-r8-december-21",
-   "level": "normal",
-   "summary": "「指定管理者の指定について（菊川文化会館アエル）」は、令和8年12月定例会の公式審議結果に議案第107号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「指定管理者の指定について（菊川文化会館アエル）」は、令和8年12月定例会の公式審議結果に議案第107号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf"
-  },
-  {
-   "bill_id": "kikugawa-r8-december-22",
-   "level": "normal",
-   "summary": "「菊川市道路線の廃止について」は、令和8年12月定例会の公式審議結果に議案第108号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市道路線の廃止について」は、令和8年12月定例会の公式審議結果に議案第108号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf"
-  },
-  {
-   "bill_id": "kikugawa-r8-december-23",
-   "level": "normal",
-   "summary": "「菊川市教育委員会委員の任命について」は、令和8年12月定例会の公式審議結果に議案第109号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市教育委員会委員の任命について」は、令和8年12月定例会の公式審議結果に議案第109号として掲載されています。結果は「同意」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf"
-  },
-  {
-   "bill_id": "kikugawa-r8-december-24",
-   "level": "normal",
-   "summary": "「日本政府と国会に非核三原則の堅持を求める意見書の提出を求める請願書」は、令和8年12月定例会の公式審議結果に請願8-2として掲載されています。結果は「不採択」（賛成少数。賛成でない議員は松永晴香・白松光好・藤原万起子・石井祐太・渡辺修・須藤有紀・東和子・坪井仲治・織部ひとみ・小林博文・西下敦基・山下修議員）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「日本政府と国会に非核三原則の堅持を求める意見書の提出を求める請願書」は、令和8年12月定例会の公式審議結果に請願8-2として掲載されています。結果は「不採択」（賛成少数。賛成でない議員は松永晴香・白松光好・藤原万起子・石井祐太・渡辺修・須藤有紀・東和子・坪井仲治・織部ひとみ・小林博文・西下敦基・山下修議員）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf"
-  },
-  {
-   "bill_id": "kikugawa-r8-december-25",
-   "level": "normal",
-   "summary": "「菊川市議会委員会条例の一部改正について」は、令和8年12月定例会の公式審議結果に発議第1号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市議会委員会条例の一部改正について」は、令和8年12月定例会の公式審議結果に発議第1号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf"
-  },
-  {
-   "bill_id": "kikugawa-r8-december-26",
-   "level": "normal",
-   "summary": "「菊川市議会の個人情報の保護に関する条例の一部改正について」は、令和8年12月定例会の公式審議結果に発議第2号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「菊川市議会の個人情報の保護に関する条例の一部改正について」は、令和8年12月定例会の公式審議結果に発議第2号として掲載されています。結果は「可決」（全会一致）でした。議長（赤堀博）は採決に加わりません。公式資料（菊川市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/documents/202612shingikekka.pdf"
+   "summary": "「静岡県後期高齢者医療広域連合議会議員の選挙」は、令和8年6月定例会の会議録に選第1号として掲載されています。結果は「選挙実施」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "body": "「静岡県後期高齢者医療広域連合議会議員の選挙」は、令和8年6月定例会の会議録に選第1号として掲載されています。結果は「選挙実施」でした。公式資料（伊豆の国市議会会議録）に基づきます。",
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026"
   }
  ],
  "general_questions": [
   {
-   "session_id": "r8-june",
-   "member_name": "坪井仲治",
-   "faction": "みどり21",
-   "topics": [
-    "菊川市防災強靱化に向けて"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-6.html",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "松永晴香",
-   "faction": "みどり21",
-   "topics": [
-    "菊川の魅力を外へつなぐ挑戦"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-6.html",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "西下敦基",
-   "faction": "市民ネット",
-   "topics": [
-    "計画策定業務の見直しについて",
-    "公共施設の電気使用量削減について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-6.html",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "白松光好",
-   "faction": "みどり21",
-   "topics": [
-    "犯罪被害者等支援対応について",
-    "道路の整備計画の現状と今後の方針について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-6.html",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "本田高一",
-   "faction": "菊川ゆめ未来",
-   "topics": [
-    "スポーツ施策と地域活動の連携による健康づくりの推進について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-6.html",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "奥野寿夫",
-   "faction": null,
-   "topics": [
-    "南海トラフ巨大地震など自然災害への対策について",
-    "菊川市職員の時間外勤務、休暇取得の状況について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-6.html",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "渡辺修",
-   "faction": "みどり21",
-   "topics": [
-    "頑張る職員が長く活躍できる菊川市役所を目指して",
-    "年金制度改正に伴う社会保険適用拡大とインボイス制度特例終了が市内小規模事業者に与える複合的影響と経営支援について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-6.html",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "須藤有紀",
-   "faction": "みどり21",
-   "topics": [
-    "市内中学校の学力について",
-    "菊川市職員の仕事環境について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-6.html",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "藤原万起子",
-   "faction": "市民ネット",
-   "topics": [
-    "大災害時のし尿・汚物処理計画について",
-    "健康寿命の延伸と地域資源を活かしたウェルネス施策について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-6.html",
-   "sort_order": 9
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "黒田茂",
-   "faction": "菊川ゆめ未来",
-   "topics": [
-    "スタグフレーション下における市内経済と行政運営について",
-    "学校開校日における猛獣出没時の危機管理体制と児童生徒安全対策について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-6.html",
-   "sort_order": 10
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "織部光男",
-   "faction": null,
-   "topics": [
-    "広報菊川4月号から考えること"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-6.html",
-   "sort_order": 11
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "石井祐太",
-   "faction": "みどり21",
-   "topics": [
-    "鳥獣対策の今後について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-6.html",
-   "sort_order": 12
-  },
-  {
    "session_id": "r8-september",
-   "member_name": "坪井仲治",
-   "faction": "みどり21",
+   "member_name": "古屋鋭治",
+   "faction": null,
    "topics": [
-    "人が訪れ戻ってくるまちづくり"
+    "高齢者温泉施設の今後のあり方について",
+    "韮山第一簡水の問題解決について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-9.html",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "sort_order": 1
   },
   {
    "session_id": "r8-september",
-   "member_name": "松永晴香",
-   "faction": "みどり21",
+   "member_name": "高橋隆子",
+   "faction": null,
    "topics": [
-    "児童の通学時における荷物の負担軽減について",
-    "児童生徒の命を守る学校の熱中症対策について"
+    "歴史館いずしるを親しみやすくするには",
+    "オーガニックビレッジ宣言市として今後の施策は"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-9.html",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "sort_order": 2
   },
   {
    "session_id": "r8-september",
-   "member_name": "石井祐太",
-   "faction": "みどり21",
+   "member_name": "小澤五月江",
+   "faction": null,
    "topics": [
-    "ICT教育の検証と今後の運用について"
+    "避難所としての学校施設の利用について",
+    "応急給水体制の強化のための「加圧式給水車」の追加導入について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-9.html",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "sort_order": 3
   },
   {
    "session_id": "r8-september",
-   "member_name": "西下敦基",
-   "faction": "市民ネット",
+   "member_name": "深井利憲",
+   "faction": null,
    "topics": [
-    "交通安全の推進について",
-    "リニア中央新幹線工事の当市に関係する事項について"
+    "LOVOTの聖地づくりと多面的な活用について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-9.html",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "sort_order": 4
   },
   {
    "session_id": "r8-september",
-   "member_name": "渡辺修",
-   "faction": "みどり21",
+   "member_name": "笹原惠子",
+   "faction": null,
    "topics": [
-    "環境保全型農業の推進による菊川農業ブランド力向上について",
-    "「日本茶」のGI登録による「GI深蒸し菊川茶」への影響について",
-    "株式会社全東信の破産に伴う市内事業者への影響把握と対応について"
+    "水泳授業の将来像と学校プールの今後について",
+    "若者が参画できる政策展開を目指して"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-9.html",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "sort_order": 5
   },
   {
    "session_id": "r8-september",
-   "member_name": "奥野寿夫",
+   "member_name": "飯田康",
    "faction": null,
    "topics": [
-    "リニア中央新幹線工事による水問題について",
-    "中部電力による浜岡原発再稼働審査におけるデータ不正について",
-    "会計年度任用職員の処遇改善について"
+    "南海トラフ地震の大規模災害時の自助・共助・公助について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-9.html",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "sort_order": 6
   },
   {
    "session_id": "r8-september",
-   "member_name": "本田高一",
-   "faction": "菊川ゆめ未来",
+   "member_name": "三好陽子",
+   "faction": null,
    "topics": [
-    "部活動の地域展開と地域スポーツ・文化活動の未来について"
+    "市民が使いやすい公共施設の充実を",
+    "防災訓練と避難計画について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-9.html",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "sort_order": 7
   },
   {
    "session_id": "r8-september",
-   "member_name": "東和子",
-   "faction": "みどり21",
+   "member_name": "山口貴子",
+   "faction": null,
    "topics": [
-    "防災庁発足と菊川市地域防災計画の対応について"
+    "公共施設における脱炭素化のさらなる推進"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-9.html",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "sort_order": 8
   },
   {
    "session_id": "r8-september",
-   "member_name": "須藤有紀",
-   "faction": "みどり21",
+   "member_name": "田中正男",
+   "faction": null,
    "topics": [
-    "いじめ防止対策",
-    "菊川市の茶業について",
-    "こども・若者施策について"
+    "エメラルドタウン（みどり区）の市簡易水道事業について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-9.html",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/82_p7-9.pdf",
    "sort_order": 9
   },
   {
-   "session_id": "r8-september",
-   "member_name": "藤原万起子",
-   "faction": "市民ネット",
-   "topics": [
-    "次期男女共同参画プランの策定に向けて",
-    "未来を切り拓くアントレプレナーシップ教育について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-9.html",
-   "sort_order": 10
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "黒田茂",
-   "faction": "菊川ゆめ未来",
-   "topics": [
-    "原子力災害時における要配慮者の避難"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-9.html",
-   "sort_order": 11
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "織部光男",
+   "session_id": "r8-december",
+   "member_name": "古屋鋭治",
    "faction": null,
    "topics": [
-    "ゼロカーボン宣言の責任"
+    "青色防犯パトロールの燃料費補助制度の創設を",
+    "高齢者温泉施設の問題点と今後について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-9.html",
-   "sort_order": 12
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "坪井仲治",
-   "faction": "みどり21",
-   "topics": [
-    "更なるシティプロモーションの推進"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-12.html",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/nitte.html",
    "sort_order": 1
   },
   {
    "session_id": "r8-december",
-   "member_name": "白松光好",
-   "faction": "みどり21",
+   "member_name": "高橋隆子",
+   "faction": null,
    "topics": [
-    "菊川インターチェンジ周辺の菊川市の第3次総合計画や立地適正化計画について",
-    "菊川市に於ける歩道整備について"
+    "コミュニティ・スクールで持続可能な地域づくりを"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-12.html",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/nitte.html",
    "sort_order": 2
   },
   {
    "session_id": "r8-december",
-   "member_name": "松永晴香",
-   "faction": "みどり21",
+   "member_name": "森下茂",
+   "faction": null,
    "topics": [
-    "安心して楽しめる菊川市の学校給食について"
+    "市内の倒木による被害防止対策について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-12.html",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/nitte.html",
    "sort_order": 3
   },
   {
    "session_id": "r8-december",
-   "member_name": "西下敦基",
-   "faction": "市民ネット",
+   "member_name": "笹原惠子",
+   "faction": null,
    "topics": [
-    "防災対応力の向上にむけて",
-    "学校施設の断熱化の推進について"
+    "地域医療体制の維持と将来展望について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-12.html",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/nitte.html",
    "sort_order": 4
   },
   {
    "session_id": "r8-december",
-   "member_name": "渡辺修",
-   "faction": "みどり21",
+   "member_name": "田中正男",
+   "faction": null,
    "topics": [
-    "近年の大規模災害と防災法制の変化を踏まえた本市の危機管理・受援体制について",
-    "世界かんがい施設遺産「小笠地域かんがい用水群」を未来につなぐ取組について"
+    "不正アクセスによる個人情報の漏洩対策について",
+    "学校の統廃合についての市の基本姿勢を問う"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-12.html",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/nitte.html",
    "sort_order": 5
   },
   {
    "session_id": "r8-december",
-   "member_name": "東和子",
-   "faction": "みどり21",
+   "member_name": "三好陽子",
+   "faction": null,
    "topics": [
-    "菊川市都市計画マスタープランについて"
+    "ごみ処理手数料改定に関する検討状況について",
+    "公共施設新予約システム導入にあたって"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-12.html",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/nitte.html",
    "sort_order": 6
   },
   {
    "session_id": "r8-december",
-   "member_name": "藤原万起子",
-   "faction": "市民ネット",
+   "member_name": "長谷川浩",
+   "faction": null,
    "topics": [
-    "ふるさと住民登録制度を活用した関係人口の創出と地域の担い手確保について",
-    "子どもの口腔機能の発達支援と健やかな成長について"
+    "中学校部活動の地域連携・地域展開の推進と、子どもたちのスポーツ・文化活動の機会確保について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-12.html",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/nitte.html",
    "sort_order": 7
   },
   {
    "session_id": "r8-december",
-   "member_name": "奥野寿夫",
+   "member_name": "米山則夫",
    "faction": null,
    "topics": [
-    "水害対策について",
-    "中部電力による浜岡原発再稼働審査におけるデータ不正について"
+    "資源循環センター農土香の現状と今後について",
+    "伊豆の国市の空き家対策について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-12.html",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/nitte.html",
    "sort_order": 8
   },
   {
    "session_id": "r8-december",
-   "member_name": "須藤有紀",
-   "faction": "みどり21",
+   "member_name": "山本昭彦",
+   "faction": null,
    "topics": [
-    "菊川市における救急の状況について"
+    "文化財の保存活用計画について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-12.html",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/nitte.html",
    "sort_order": 9
   },
   {
    "session_id": "r8-december",
-   "member_name": "石井祐太",
-   "faction": "みどり21",
+   "member_name": "蒲原宏幸",
+   "faction": null,
    "topics": [
-    "ストリートスポーツの普及について",
-    "クラウドファンディング型ふるさと納税の活用について",
-    "ひとり親家庭支援の現状と課題について"
+    "政策の進捗と市民参加の見える化について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-12.html",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/nitte.html",
    "sort_order": 10
   },
   {
    "session_id": "r8-december",
-   "member_name": "山下修",
-   "faction": "みどり21",
+   "member_name": "山口貴子",
+   "faction": null,
    "topics": [
-    "空き家・空き地等の管理不全対策"
+    "災害時の廃棄物処理体制について",
+    "猫の不妊手術費補助金交付要綱を現在の問題に合わせて改定すべき"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-12.html",
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/nitte.html",
    "sort_order": 11
   },
   {
-   "session_id": "r8-december",
-   "member_name": "織部光男",
+   "session_id": "r8-june",
+   "member_name": "高橋隆子",
    "faction": null,
    "topics": [
-    "中部電力の不正と原発再稼働"
+    "高齢者福祉施設の温泉設備の統廃合について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-12.html",
-   "sort_order": 12
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "sort_order": 1
   },
   {
-   "session_id": "r8-december",
-   "member_name": "黒田茂",
-   "faction": "菊川ゆめ未来",
+   "session_id": "r8-june",
+   "member_name": "古屋鋭治",
+   "faction": null,
    "topics": [
-    "企業立地推進事業における政策判断の検証と小笠高校農場跡地の今後"
+    "行政が関わる地域防災訓練の充実と実践に即したリアルHUG・インクルーシブ避難所運営訓練の実施について",
+    "海外の都市交流について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/ippan8-12.html",
-   "sort_order": 13
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "笹原惠子",
+   "faction": null,
+   "topics": [
+    "伊豆の国市立小・中学校の適正規模・適正配置について",
+    "放課後児童クラブの指定管理導入の1年目の検証について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "米山則夫",
+   "faction": null,
+   "topics": [
+    "伊豆の国市の農業振興と農地の保全について",
+    "家畜伝染病の防疫体制について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "三好陽子",
+   "faction": null,
+   "topics": [
+    "高齢者補聴器購入補助制度の充実について",
+    "小学校の次は中学校の給食無償化について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "田中正男",
+   "faction": null,
+   "topics": [
+    "貴重な温泉の利活用と高齢者福祉の充実を",
+    "環境保全と市民生活の安全・安心について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "山口貴子",
+   "faction": null,
+   "topics": [
+    "高齢者福祉施設の温泉設備の統廃合について",
+    "ペットの終活と飼い主の終活支援について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "森下茂",
+   "faction": null,
+   "topics": [
+    "行政が関わる地域防災訓練の充実と実践に即したリアルHUG・インクルーシブ避難所運営訓練の実施について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "柴田三敏",
+   "faction": null,
+   "topics": [
+    "美しい伊豆創造センターの取組成果を本市の観光振興にどのように生かすか"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "sort_order": 9
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "蒲原宏幸",
+   "faction": null,
+   "topics": [
+    "一般質問に関する行政の実務対応について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "sort_order": 10
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "天野佐代里",
+   "faction": null,
+   "topics": [
+    "水道行政の課題と水道料金について",
+    "高齢者福祉施設の在り方について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "sort_order": 11
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "深井利憲",
+   "faction": null,
+   "topics": [
+    "高齢者福祉施設の温泉設備の統廃合について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://ssp.kaigiroku.net/tenant/izunokuni/SpMinuteView.html?power_user=false&tenant_id=223&council_id=129&schedule_id=1&view_years=2026",
+   "sort_order": 12
   }
  ],
  "councilors": [
   {
    "seat_number": 1,
-   "name": "本田高一",
+   "name": "蒲原宏幸",
    "role": null,
-   "faction": "菊川ゆめ未来",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/meibo.html"
+   "faction": null,
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/mebo.html"
   },
   {
    "seat_number": 2,
-   "name": "黒田茂",
+   "name": "深井利憲",
    "role": null,
-   "faction": "菊川ゆめ未来",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/meibo.html"
+   "faction": null,
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/mebo.html"
   },
   {
    "seat_number": 3,
-   "name": "松永晴香",
+   "name": "飯田康",
    "role": null,
-   "faction": "みどり21",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/meibo.html"
+   "faction": null,
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/mebo.html"
   },
   {
    "seat_number": 4,
-   "name": "白松光好",
+   "name": "米山則夫",
    "role": null,
-   "faction": "みどり21",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/meibo.html"
+   "faction": null,
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/mebo.html"
   },
   {
    "seat_number": 5,
-   "name": "奥野寿夫",
+   "name": "山口貴子",
    "role": null,
    "faction": null,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/meibo.html"
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/mebo.html"
   },
   {
    "seat_number": 6,
-   "name": "藤原万起子",
+   "name": "長谷川浩",
    "role": null,
-   "faction": "市民ネット",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/meibo.html"
+   "faction": null,
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/mebo.html"
   },
   {
    "seat_number": 7,
-   "name": "石井祐太",
+   "name": "山本昭彦",
    "role": null,
-   "faction": "みどり21",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/meibo.html"
+   "faction": null,
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/mebo.html"
   },
   {
    "seat_number": 8,
-   "name": "渡辺修",
+   "name": "高橋隆子",
    "role": null,
-   "faction": "みどり21",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/meibo.html"
+   "faction": null,
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/mebo.html"
   },
   {
    "seat_number": 9,
-   "name": "須藤有紀",
+   "name": "森下茂",
    "role": null,
-   "faction": "みどり21",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/meibo.html"
+   "faction": null,
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/mebo.html"
   },
   {
    "seat_number": 10,
-   "name": "東和子",
+   "name": "笹原惠子",
    "role": null,
-   "faction": "みどり21",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/meibo.html"
+   "faction": null,
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/mebo.html"
   },
   {
    "seat_number": 11,
-   "name": "坪井仲治",
+   "name": "柴田三敏",
    "role": null,
-   "faction": "みどり21",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/meibo.html"
+   "faction": null,
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/mebo.html"
   },
   {
    "seat_number": 12,
-   "name": "織部ひとみ",
+   "name": "天野佐代里",
    "role": null,
    "faction": null,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/meibo.html"
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/mebo.html"
   },
   {
    "seat_number": 13,
-   "name": "織部光男",
+   "name": "古屋鋭治",
    "role": null,
    "faction": null,
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/meibo.html"
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/mebo.html"
   },
   {
    "seat_number": 14,
-   "name": "小林博文",
-   "role": "副議長",
-   "faction": "みどり21",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/meibo.html"
+   "name": "田中正男",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/mebo.html"
   },
   {
    "seat_number": 15,
-   "name": "西下敦基",
+   "name": "三好陽子",
    "role": null,
-   "faction": "市民ネット",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/meibo.html"
+   "faction": null,
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/mebo.html"
   },
   {
    "seat_number": 16,
-   "name": "山下修",
-   "role": null,
-   "faction": "みどり21",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/meibo.html"
+   "name": "小澤五月江",
+   "role": "副議長",
+   "faction": null,
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/mebo.html"
   },
   {
    "seat_number": 17,
-   "name": "赤堀博",
+   "name": "鈴木俊治",
    "role": "議長",
-   "faction": "みどり21",
-   "source_url": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/meibo.html"
+   "faction": null,
+   "source_url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/mebo.html"
   }
  ]
 }
