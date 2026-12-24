@@ -4,45 +4,45 @@
       "id": "r8-june",
       "name": "令和8年6月定例会",
       "kind": "定例会",
-      "starts_on": "2026-05-29",
-      "ends_on": "2026-06-12",
+      "starts_on": "2026-06-12",
+      "ends_on": "2026-07-02",
       "status": "held",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/202606_kaikinittei_ann0529.pdf",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
       "sort_order": 1,
-      "summary": "5月29日から6月12日までの15日間。上程された17件の議案をすべて可決しました。議員定数を18人から16人に見直す条例改正（第61号）は賛成15・反対1で可決されました。一般質問13人の答弁要旨は議会だより「ぎかいのひろば」No.217（令和8年8月15日発行）に掲載済みですが目視転記待ちです。"
+      "summary": "6月12日から7月2日まで。報告6件と議案11件の計17件を収録。一般質問8人の答弁要旨は議会だより89号に掲載済みですが目視転記待ちです。"
     },
     {
       "id": "r8-july-extra",
-      "name": "令和8年第2回臨時会",
+      "name": "令和8年7月臨時会",
       "kind": "臨時会",
-      "starts_on": "2026-07-23",
-      "ends_on": "2026-07-23",
+      "starts_on": null,
+      "ends_on": null,
       "status": "held",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/202607rinnzi2_kaikinittei.pdf",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "sort_order": 2,
-      "summary": "7月23日の1日間。一般会計補正予算（第2号）1件が原案可決されました。なお令和8年第1回臨時会は令和8年1月20日開催のため令和7年度分として収録していません。"
+      "summary": "補正予算2件が可決されました。開催日は公式資料で未確認です。"
     },
     {
       "id": "r8-september",
       "name": "令和8年9月定例会",
       "kind": "定例会",
-      "starts_on": "2026-09-01",
-      "ends_on": "2026-10-01",
+      "starts_on": null,
+      "ends_on": null,
       "status": "held",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/202609_kaikinittei.pdf",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "sort_order": 3,
-      "summary": "9月1日から10月1日までの31日間。議案26件と請願1件の計27件を収録。一般会計補正予算（第3号）は修正可決、決算認定2件と一般会計補正予算（第4号）は賛成15・反対1、請願第1号は第1項から第3項までいずれも不採択でした。一般質問10人の答弁要旨は議会だよりNo.218（令和8年11月15日発行）に掲載済みですが目視転記待ちです。"
+      "summary": "議案23件、諮問1件、発議2件、請願1件の計27件を収録。請願第1号は不採択でした。一般質問8人の答弁要旨は議会だより90号に掲載済みですが目視転記待ちです。会期日程は公式資料で未確認です。"
     },
     {
       "id": "r8-december",
       "name": "令和8年12月定例会",
       "kind": "定例会",
-      "starts_on": "2026-11-27",
-      "ends_on": "2026-12-09",
+      "starts_on": "2026-11-30",
+      "ends_on": "2026-12-22",
       "status": "held",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/202612_kaikinittei20261209.pdf",
+      "source_url": "https://www.city.izu.shizuoka.jp/shiseijoho/4/index.html",
       "sort_order": 4,
-      "summary": "11月27日から12月9日まで（12月9日変更の日程表による。公式ページ本文には12月22日までと残っています）。議案26件と請願1件の計27件を収録し、審議結果は公式公表済みです。請願第2号は第1項・第2項とも不採択でした。代表質問4人と一般質問11人の答弁要旨は議会だより未掲載のため通告段階です。"
+      "summary": "11月30日から12月22日まで。2026年12月24日確認時点で、議案一覧・審議結果は公式サイトに未掲載です（議決結果一覧の最新は令和7年分、会議録の最新は9月定例会、議会だより最新90号は9月分）。議案質疑通告書で確認できた議案第79号のみ収録済みで、一般質問10人は通告段階です。公式掲載後に追加します。"
     },
     {
       "id": "r9-march",
@@ -51,1900 +51,1292 @@
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/2/index.html",
+      "source_url": "https://www.city.izu.shizuoka.jp/shiseijoho/4/index.html",
       "sort_order": 5,
       "summary": "開催予定です。日程・議案・質問者は公式サイトで未公表です。"
     }
   ],
   "bills": [
     {
-      "id": "kosai-r8-june-01",
+      "id": "izu-r8-june-01",
       "session_id": "r8-june",
-      "number_label": "第48号",
-      "kind": "議案",
-      "title": "湖西市税条例の一部を改正する条例制定に係る専決処分の承認を求めることについて",
-      "result": "承認",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/260529shinngikekka.pdf",
+      "number_label": "報告第5号",
+      "kind": "報告",
+      "title": "専決処分の報告について（物損事故に伴う和解及び損害賠償の額の決定）",
+      "result": "報告",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "kosai-r8-june-02",
+      "id": "izu-r8-june-02",
       "session_id": "r8-june",
-      "number_label": "第49号",
-      "kind": "議案",
-      "title": "湖西市都市計画税条例の一部を改正する条例制定に係る専決処分の承認を求めることについて",
-      "result": "承認",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/260529shinngikekka.pdf",
+      "number_label": "報告第6号",
+      "kind": "報告",
+      "title": "専決処分の報告について（市有財産の管理事故に伴う和解及び損害賠償の額の決定）",
+      "result": "報告",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "kosai-r8-june-03",
+      "id": "izu-r8-june-03",
       "session_id": "r8-june",
-      "number_label": "第50号",
-      "kind": "議案",
-      "title": "湖西市国民健康保険税条例の一部を改正する条例制定に係る専決処分の承認を求めることについて",
-      "result": "承認",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/260529shinngikekka.pdf",
+      "number_label": "報告第7号",
+      "kind": "報告",
+      "title": "専決処分の報告について（物損事故に伴う和解及び損害賠償の額の決定）",
+      "result": "報告",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "kosai-r8-june-04",
+      "id": "izu-r8-june-04",
       "session_id": "r8-june",
-      "number_label": "第51号",
-      "kind": "議案",
-      "title": "湖西市地区計画の区域内における建築物等の制限に関する条例の一部を改正する条例制定に係る専決処分の承認を求めることについて",
-      "result": "承認",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/260529shinngikekka.pdf",
+      "number_label": "報告第8号",
+      "kind": "報告",
+      "title": "令和7年度伊豆市一般会計予算の繰越明許費の報告について",
+      "result": "報告",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "kosai-r8-june-05",
+      "id": "izu-r8-june-05",
       "session_id": "r8-june",
-      "number_label": "第52号",
-      "kind": "議案",
-      "title": "湖西市印鑑条例の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf",
+      "number_label": "報告第9号",
+      "kind": "報告",
+      "title": "令和7年度伊豆市水道事業会計予算の繰越しの報告について",
+      "result": "報告",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "kosai-r8-june-06",
+      "id": "izu-r8-june-06",
       "session_id": "r8-june",
-      "number_label": "第53号",
-      "kind": "議案",
-      "title": "湖西市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf",
+      "number_label": "報告第10号",
+      "kind": "報告",
+      "title": "令和7年度伊豆市下水道事業会計予算の繰越しの報告について",
+      "result": "報告",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "kosai-r8-june-07",
+      "id": "izu-r8-june-07",
       "session_id": "r8-june",
-      "number_label": "第54号",
+      "number_label": "議案第42号",
       "kind": "議案",
-      "title": "財産の取得について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf",
+      "title": "専決処分の報告及びその承認について（伊豆市税条例の一部改正）",
+      "result": "承認",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "kosai-r8-june-08",
+      "id": "izu-r8-june-08",
       "session_id": "r8-june",
-      "number_label": "第55号",
+      "number_label": "議案第43号",
       "kind": "議案",
-      "title": "令和8年度湖西市一般会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf",
+      "title": "専決処分の報告及びその承認について（伊豆市国民健康保険税条例等の一部改正）",
+      "result": "承認",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "kosai-r8-june-09",
+      "id": "izu-r8-june-09",
       "session_id": "r8-june",
-      "number_label": "第56号",
+      "number_label": "議案第44号",
       "kind": "議案",
-      "title": "令和8年度湖西市国民健康保険事業特別会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf",
+      "title": "令和8年度伊豆市一般会計補正予算（第1回）",
+      "result": "可決（賛成12・反対1）",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "kosai-r8-june-10",
+      "id": "izu-r8-june-10",
       "session_id": "r8-june",
-      "number_label": "第57号",
+      "number_label": "議案第45号",
       "kind": "議案",
-      "title": "令和8年度湖西市後期高齢者医療事業特別会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf",
+      "title": "令和8年度伊豆市一般会計補正予算（第2回）",
+      "result": "可決（賛成12・反対1）",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "kosai-r8-june-11",
+      "id": "izu-r8-june-11",
       "session_id": "r8-june",
-      "number_label": "第58号",
+      "number_label": "議案第46号",
       "kind": "議案",
-      "title": "令和8年度湖西市公共下水道事業会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf",
+      "title": "令和8年度伊豆市国民健康保険特別会計補正予算（第1回）",
+      "result": "可決",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "kosai-r8-june-12",
+      "id": "izu-r8-june-12",
       "session_id": "r8-june",
-      "number_label": "第59号",
+      "number_label": "議案第47号",
       "kind": "議案",
-      "title": "令和8年度湖西市水道事業会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf",
+      "title": "伊豆市印鑑条例及び伊豆市手数料徴収条例の一部改正について",
+      "result": "可決（賛成12・反対1）",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "kosai-r8-june-13",
+      "id": "izu-r8-june-13",
       "session_id": "r8-june",
-      "number_label": "第60号",
+      "number_label": "議案第48号",
       "kind": "議案",
-      "title": "令和8年度湖西市立岡崎中学校校舎増築他工事（建築工事）の契約締結について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf",
+      "title": "伊豆市行政手続条例の一部改正について",
+      "result": "可決",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "kosai-r8-june-14",
+      "id": "izu-r8-june-14",
       "session_id": "r8-june",
-      "number_label": "第61号",
+      "number_label": "議案第49号",
       "kind": "議案",
-      "title": "湖西市議会議員の定数を定める条例の一部を改正する条例制定について",
-      "result": "原案可決（賛成15・反対1）",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf",
+      "title": "伊豆市下水道条例等の一部改正について",
+      "result": "可決（賛成11・反対2）",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "kosai-r8-june-15",
+      "id": "izu-r8-june-15",
       "session_id": "r8-june",
-      "number_label": "第62号",
+      "number_label": "議案第50号",
       "kind": "議案",
-      "title": "湖西市議会委員会条例の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf",
+      "title": "伊豆市消防団員等公務災害補償条例の一部改正について",
+      "result": "可決",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "kosai-r8-june-16",
+      "id": "izu-r8-june-16",
       "session_id": "r8-june",
-      "number_label": "第63号",
+      "number_label": "議案第51号",
       "kind": "議案",
-      "title": "湖西市議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf",
+      "title": "伊豆市避難行動要支援者名簿情報等の提供に関する条例の制定について",
+      "result": "可決",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "kosai-r8-june-17",
+      "id": "izu-r8-june-17",
       "session_id": "r8-june",
-      "number_label": "第64号",
+      "number_label": "議案第52号",
       "kind": "議案",
-      "title": "議員派遣について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf",
+      "title": "伊豆市介護保険条例の一部改正について",
+      "result": "可決",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "kosai-r8-july-extra-01",
+      "id": "izu-r8-july-extra-01",
       "session_id": "r8-july-extra",
-      "number_label": "第65号",
+      "number_label": "議案第53号",
       "kind": "議案",
-      "title": "令和8年度湖西市一般会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R8rinnzikai_sinsakekka.pdf",
+      "title": "令和8年度伊豆市一般会計補正予算（第3回）",
+      "result": "可決",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "kosai-r8-september-01",
-      "session_id": "r8-september",
-      "number_label": "第66号",
+      "id": "izu-r8-july-extra-02",
+      "session_id": "r8-july-extra",
+      "number_label": "議案第54号",
       "kind": "議案",
-      "title": "湖西市教育委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R80901_sinngikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "kosai-r8-september-02",
-      "session_id": "r8-september",
-      "number_label": "第67号",
-      "kind": "議案",
-      "title": "地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
+      "title": "令和8年度伊豆市国民健康保険特別会計補正予算（第2回）",
+      "result": "可決",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "kosai-r8-september-03",
+      "id": "izu-r8-september-01",
       "session_id": "r8-september",
-      "number_label": "第68号",
+      "number_label": "議案第55号",
       "kind": "議案",
-      "title": "湖西市税条例の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
+      "title": "令和7年度伊豆市一般会計歳入歳出決算の認定について",
+      "result": "認定（賛成11・反対2）",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "izu-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "議案第56号",
+      "kind": "議案",
+      "title": "令和7年度伊豆市公共用地取得事業特別会計歳入歳出決算の認定について",
+      "result": "認定（賛成11・反対2）",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "izu-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "議案第57号",
+      "kind": "議案",
+      "title": "令和7年度伊豆市国民健康保険特別会計歳入歳出決算の認定について",
+      "result": "認定（賛成12・反対1）",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "kosai-r8-september-04",
+      "id": "izu-r8-september-04",
       "session_id": "r8-september",
-      "number_label": "第69号",
+      "number_label": "議案第58号",
       "kind": "議案",
-      "title": "湖西市における廃棄物の減量及び適正処理に関する条例の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
+      "title": "令和7年度伊豆市後期高齢者医療特別会計歳入歳出決算の認定について",
+      "result": "認定（賛成12・反対1）",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "kosai-r8-september-05",
+      "id": "izu-r8-september-05",
       "session_id": "r8-september",
-      "number_label": "第70号",
+      "number_label": "議案第59号",
       "kind": "議案",
-      "title": "湖西市企業立地促進条例の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
+      "title": "令和7年度伊豆市介護保険特別会計歳入歳出決算の認定について",
+      "result": "認定（賛成12・反対1）",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "kosai-r8-september-06",
+      "id": "izu-r8-september-06",
       "session_id": "r8-september",
-      "number_label": "第71号",
+      "number_label": "議案第60号",
       "kind": "議案",
-      "title": "湖西市新居関所周辺地区景観条例の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
+      "title": "令和7年度伊豆市水道事業会計決算の認定について",
+      "result": "認定（賛成12・反対1）",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "kosai-r8-september-07",
+      "id": "izu-r8-september-07",
       "session_id": "r8-september",
-      "number_label": "第72号",
+      "number_label": "議案第61号",
       "kind": "議案",
-      "title": "湖西市公共下水道の構造等の基準を定める条例の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
+      "title": "令和7年度伊豆市下水道事業会計決算の認定について",
+      "result": "認定（賛成12・反対1）",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "kosai-r8-september-08",
+      "id": "izu-r8-september-08",
       "session_id": "r8-september",
-      "number_label": "第73号",
+      "number_label": "議案第62号",
       "kind": "議案",
-      "title": "湖西市消防団員等公務災害補償条例の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
+      "title": "令和7年度伊豆市持越財産区特別会計歳入歳出決算の認定について",
+      "result": "認定（賛成12・反対1）",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "kosai-r8-september-09",
+      "id": "izu-r8-september-09",
       "session_id": "r8-september",
-      "number_label": "第74号",
+      "number_label": "議案第63号",
       "kind": "議案",
-      "title": "湖西市学校給食センター整備・運営事業の契約の一部変更について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
+      "title": "令和7年度伊豆市山田財産区特別会計歳入歳出決算の認定について",
+      "result": "認定（賛成12・反対1）",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "kosai-r8-september-10",
+      "id": "izu-r8-september-10",
       "session_id": "r8-september",
-      "number_label": "第75号",
+      "number_label": "議案第64号",
       "kind": "議案",
-      "title": "令和7年度湖西市消防防災センター第2期建設工事（解体工事）の工事請負契約の一部変更について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
+      "title": "令和7年度伊豆市門野原財産区特別会計歳入歳出決算の認定について",
+      "result": "認定（賛成12・反対1）",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "kosai-r8-september-11",
+      "id": "izu-r8-september-11",
       "session_id": "r8-september",
-      "number_label": "第76号",
+      "number_label": "議案第65号",
       "kind": "議案",
-      "title": "令和8年度湖西市消防防災センター第2期建設工事（建築工事）の工事請負契約の締結について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
+      "title": "令和7年度伊豆市吉奈財産区特別会計歳入歳出決算の認定について",
+      "result": "認定（賛成12・反対1）",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "kosai-r8-september-12",
+      "id": "izu-r8-september-12",
       "session_id": "r8-september",
-      "number_label": "第77号",
+      "number_label": "議案第66号",
       "kind": "議案",
-      "title": "公有水面埋立てに関する意見について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
+      "title": "令和7年度伊豆市月ヶ瀬財産区特別会計歳入歳出決算の認定について",
+      "result": "認定（賛成12・反対1）",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "kosai-r8-september-13",
+      "id": "izu-r8-september-13",
       "session_id": "r8-september",
-      "number_label": "第78号",
+      "number_label": "議案第67号",
       "kind": "議案",
-      "title": "令和8年度湖西市一般会計補正予算（第3号）",
-      "result": "修正可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
+      "title": "令和7年度伊豆市田沢財産区特別会計歳入歳出決算の認定について",
+      "result": "認定（賛成12・反対1）",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "kosai-r8-september-14",
+      "id": "izu-r8-september-14",
       "session_id": "r8-september",
-      "number_label": "第79号",
+      "number_label": "議案第68号",
       "kind": "議案",
-      "title": "令和8年度湖西市国民健康保険事業特別会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
+      "title": "令和7年度伊豆市矢熊財産区特別会計歳入歳出決算の認定について",
+      "result": "認定（賛成12・反対1）",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "kosai-r8-september-15",
+      "id": "izu-r8-september-15",
       "session_id": "r8-september",
-      "number_label": "第80号",
+      "number_label": "議案第69号",
       "kind": "議案",
-      "title": "令和8年度湖西市介護保険事業特別会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
+      "title": "令和8年度伊豆市一般会計補正予算（第4回）",
+      "result": "可決（賛成12・反対1）",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "kosai-r8-september-16",
+      "id": "izu-r8-september-16",
       "session_id": "r8-september",
-      "number_label": "第81号",
+      "number_label": "議案第70号",
       "kind": "議案",
-      "title": "令和8年度湖西市後期高齢者医療事業特別会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
+      "title": "令和8年度伊豆市国民健康保険特別会計補正予算（第3回）",
+      "result": "可決",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "kosai-r8-september-17",
+      "id": "izu-r8-september-17",
       "session_id": "r8-september",
-      "number_label": "第82号",
+      "number_label": "議案第71号",
       "kind": "議案",
-      "title": "令和8年度湖西市公共下水道事業会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
+      "title": "令和8年度伊豆市介護保険特別会計補正予算（第1回）",
+      "result": "可決",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "kosai-r8-september-18",
+      "id": "izu-r8-september-18",
       "session_id": "r8-september",
-      "number_label": "第83号",
+      "number_label": "議案第72号",
       "kind": "議案",
-      "title": "令和8年度湖西市病院事業会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
+      "title": "令和8年度伊豆市水道事業会計補正予算（第1回）",
+      "result": "可決（賛成12・反対1）",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "kosai-r8-september-19",
+      "id": "izu-r8-september-19",
+      "session_id": "r8-september",
+      "number_label": "議案第73号",
+      "kind": "議案",
+      "title": "令和8年度伊豆市下水道事業会計補正予算（第1回）",
+      "result": "可決（賛成12・反対1）",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "izu-r8-september-20",
+      "session_id": "r8-september",
+      "number_label": "議案第74号",
+      "kind": "議案",
+      "title": "公共施設使用料等の見直しに伴う関係条例の整備に関する条例の制定について",
+      "result": "可決（賛成11・反対2）",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "izu-r8-september-21",
+      "session_id": "r8-september",
+      "number_label": "議案第75号",
+      "kind": "議案",
+      "title": "伊豆市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例等の一部改正について",
+      "result": "可決（賛成12・反対1）",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "izu-r8-september-22",
+      "session_id": "r8-september",
+      "number_label": "議案第76号",
+      "kind": "議案",
+      "title": "伊豆市水道事業会計建設改良積立金の目的外使用について",
+      "result": "可決（賛成12・反対1）",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "izu-r8-september-23",
+      "session_id": "r8-september",
+      "number_label": "議案第77号",
+      "kind": "議案",
+      "title": "令和8年度伊豆市一般会計補正予算（第5回）",
+      "result": "可決",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "izu-r8-september-24",
+      "session_id": "r8-september",
+      "number_label": "諮問第1号",
+      "kind": "諮問",
+      "title": "人権擁護委員候補者の推薦について",
+      "result": "適任",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "izu-r8-september-25",
+      "session_id": "r8-september",
+      "number_label": "発議第1号",
+      "kind": "発議",
+      "title": "静岡県議会議員選挙における伊豆市代表性の確保を求める決議",
+      "result": "可決（賛成12・反対1）",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "izu-r8-september-26",
+      "session_id": "r8-september",
+      "number_label": "発議第2号",
+      "kind": "発議",
+      "title": "「議案第74号 公共施設使用料等の見直しに伴う関係条例の整備に関する条例の制定について」に対する附帯決議",
+      "result": "可決（賛成11・反対2）",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "izu-r8-september-27",
       "session_id": "r8-september",
       "number_label": "請願第1号",
       "kind": "請願",
-      "title": "交通事故等による被害を受けた胎児に係る法整備についての意見書の提出を求める請願",
-      "result": "不採択（第1項から第3項までいずれも賛成7・反対9）",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "kosai-r8-september-20",
-      "session_id": "r8-september",
-      "number_label": "第84号",
-      "kind": "議案",
-      "title": "令和7年度湖西市一般会計歳入歳出決算認定について",
-      "result": "認定（賛成15・反対1）",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1001_shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "kosai-r8-september-21",
-      "session_id": "r8-september",
-      "number_label": "第85号",
-      "kind": "議案",
-      "title": "令和7年度湖西市国民健康保険事業特別会計歳入歳出決算認定について",
-      "result": "認定（賛成15・反対1）",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1001_shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "kosai-r8-september-22",
-      "session_id": "r8-september",
-      "number_label": "第86号",
-      "kind": "議案",
-      "title": "令和7年度湖西市介護保険事業特別会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1001_shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 22
-    },
-    {
-      "id": "kosai-r8-september-23",
-      "session_id": "r8-september",
-      "number_label": "第87号",
-      "kind": "議案",
-      "title": "令和7年度湖西市後期高齢者医療事業特別会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1001_shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 23
-    },
-    {
-      "id": "kosai-r8-september-24",
-      "session_id": "r8-september",
-      "number_label": "第88号",
-      "kind": "議案",
-      "title": "令和7年度湖西市公共下水道事業会計決算認定について",
-      "result": "認定",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1001_shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 24
-    },
-    {
-      "id": "kosai-r8-september-25",
-      "session_id": "r8-september",
-      "number_label": "第89号",
-      "kind": "議案",
-      "title": "令和7年度湖西市水道事業会計剰余金の処分及び決算認定について",
-      "result": "認定",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1001_shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 25
-    },
-    {
-      "id": "kosai-r8-september-26",
-      "session_id": "r8-september",
-      "number_label": "第90号",
-      "kind": "議案",
-      "title": "令和7年度湖西市病院事業会計決算認定について",
-      "result": "認定",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1001_shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 26
-    },
-    {
-      "id": "kosai-r8-september-27",
-      "session_id": "r8-september",
-      "number_label": "第91号",
-      "kind": "議案",
-      "title": "令和8年度湖西市一般会計補正予算（第4号）",
-      "result": "原案可決（賛成15・反対1）",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1001_shingikekka.pdf",
+      "title": "伊豆市41公共施設料金値上げに関しての請願",
+      "result": "不採択",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
       "sort_order": 27
     },
     {
-      "id": "kosai-r8-december-01",
+      "id": "izu-r8-december-01",
       "session_id": "r8-december",
-      "number_label": "第92号",
+      "number_label": "議案第79号",
       "kind": "議案",
-      "title": "人権擁護委員の候補者の推薦につき意見を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_1127.pdf",
+      "title": "令和8年度伊豆市一般会計補正予算（第7回）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R812giannsitugituukokusho.pdf",
       "source_is_pdf": true,
       "sort_order": 1
-    },
-    {
-      "id": "kosai-r8-december-02",
-      "session_id": "r8-december",
-      "number_label": "第93号",
-      "kind": "議案",
-      "title": "湖西市学校給食センター設置条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "kosai-r8-december-03",
-      "session_id": "r8-december",
-      "number_label": "第94号",
-      "kind": "議案",
-      "title": "湖西市職員の給与に関する条例の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "kosai-r8-december-04",
-      "session_id": "r8-december",
-      "number_label": "第95号",
-      "kind": "議案",
-      "title": "湖西市一般職の任期付職員の採用及び給与の特例に関する条例の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "kosai-r8-december-05",
-      "session_id": "r8-december",
-      "number_label": "第96号",
-      "kind": "議案",
-      "title": "湖西市特別職の職員で常勤の者の給料等に関する条例の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "kosai-r8-december-06",
-      "session_id": "r8-december",
-      "number_label": "第97号",
-      "kind": "議案",
-      "title": "湖西市議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "kosai-r8-december-07",
-      "session_id": "r8-december",
-      "number_label": "第98号",
-      "kind": "議案",
-      "title": "湖西市会計年度任用職員の給与等に関する条例の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "kosai-r8-december-08",
-      "session_id": "r8-december",
-      "number_label": "第99号",
-      "kind": "議案",
-      "title": "湖西市職員の特殊勤務手当に関する条例の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "kosai-r8-december-09",
-      "session_id": "r8-december",
-      "number_label": "第100号",
-      "kind": "議案",
-      "title": "湖西市手数料徴収条例の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "kosai-r8-december-10",
-      "session_id": "r8-december",
-      "number_label": "第101号",
-      "kind": "議案",
-      "title": "湖西市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "kosai-r8-december-11",
-      "session_id": "r8-december",
-      "number_label": "第102号",
-      "kind": "議案",
-      "title": "湖西市営住宅管理条例の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "kosai-r8-december-12",
-      "session_id": "r8-december",
-      "number_label": "第103号",
-      "kind": "議案",
-      "title": "湖西市普通河川条例及び湖西市準用河川流水占用料等徴収条例の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "kosai-r8-december-13",
-      "session_id": "r8-december",
-      "number_label": "第104号",
-      "kind": "議案",
-      "title": "市立湖西病院使用料及び手数料条例の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "kosai-r8-december-14",
-      "session_id": "r8-december",
-      "number_label": "第105号",
-      "kind": "議案",
-      "title": "湖西市医学修学資金貸与条例の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "kosai-r8-december-15",
-      "session_id": "r8-december",
-      "number_label": "第106号",
-      "kind": "議案",
-      "title": "静岡地方税滞納整理機構規約の変更について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "kosai-r8-december-16",
-      "session_id": "r8-december",
-      "number_label": "第107号",
-      "kind": "議案",
-      "title": "令和7年度湖西市消防防災センター第2期建設工事（解体工事）の工事請負契約の一部変更について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "kosai-r8-december-17",
-      "session_id": "r8-december",
-      "number_label": "第108号",
-      "kind": "議案",
-      "title": "市有地の処分について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "kosai-r8-december-18",
-      "session_id": "r8-december",
-      "number_label": "第109号",
-      "kind": "議案",
-      "title": "公の施設の指定管理者の指定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "kosai-r8-december-19",
-      "session_id": "r8-december",
-      "number_label": "第110号",
-      "kind": "議案",
-      "title": "市道の路線の認定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "kosai-r8-december-20",
-      "session_id": "r8-december",
-      "number_label": "第111号",
-      "kind": "議案",
-      "title": "市道の路線の変更について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "kosai-r8-december-21",
-      "session_id": "r8-december",
-      "number_label": "第112号",
-      "kind": "議案",
-      "title": "令和8年度湖西市一般会計補正予算（第5号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "kosai-r8-december-22",
-      "session_id": "r8-december",
-      "number_label": "第113号",
-      "kind": "議案",
-      "title": "令和8年度湖西市公共下水道事業会計補正予算（第3号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 22
-    },
-    {
-      "id": "kosai-r8-december-23",
-      "session_id": "r8-december",
-      "number_label": "第114号",
-      "kind": "議案",
-      "title": "令和8年度湖西市水道事業会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 23
-    },
-    {
-      "id": "kosai-r8-december-24",
-      "session_id": "r8-december",
-      "number_label": "第115号",
-      "kind": "議案",
-      "title": "令和8年度湖西市病院事業会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 24
-    },
-    {
-      "id": "kosai-r8-december-25",
-      "session_id": "r8-december",
-      "number_label": "第116号",
-      "kind": "議案",
-      "title": "湖西市学校給食センター整備・運営事業の契約の一部変更について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 25
-    },
-    {
-      "id": "kosai-r8-december-26",
-      "session_id": "r8-december",
-      "number_label": "第117号",
-      "kind": "議案",
-      "title": "湖西市議会の個人情報の保護に関する条例の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 26
-    },
-    {
-      "id": "kosai-r8-december-27",
-      "session_id": "r8-december",
-      "number_label": "請願第2号",
-      "kind": "請願",
-      "title": "新型コロナワクチン接種後の健康状態の追跡調査の実施及び公開を求める意見書の提出を求める請願",
-      "result": "不採択（第1項・第2項とも賛成2・反対14）",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 27
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "kosai-r8-june-01",
+      "bill_id": "izu-r8-june-01",
       "level": "normal",
-      "summary": "「湖西市税条例の一部を改正する条例制定に係る専決処分の承認を求めることについて」は、令和8年6月定例会の公式資料に第48号として掲載されています。結果は「承認」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「湖西市税条例の一部を改正する条例制定に係る専決処分の承認を求めることについて」は、令和8年6月定例会の公式資料に第48号として掲載されています。結果は「承認」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/260529shinngikekka.pdf"
+      "summary": "「専決処分の報告について（物損事故に伴う和解及び損害賠償の額の決定）」は、令和8年6月定例会の公式資料に報告第5号として掲載されています。結果は「報告」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「専決処分の報告について（物損事故に伴う和解及び損害賠償の額の決定）」は、令和8年6月定例会の公式資料に報告第5号として掲載されています。結果は「報告」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
     },
     {
-      "bill_id": "kosai-r8-june-02",
+      "bill_id": "izu-r8-june-02",
       "level": "normal",
-      "summary": "「湖西市都市計画税条例の一部を改正する条例制定に係る専決処分の承認を求めることについて」は、令和8年6月定例会の公式資料に第49号として掲載されています。結果は「承認」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「湖西市都市計画税条例の一部を改正する条例制定に係る専決処分の承認を求めることについて」は、令和8年6月定例会の公式資料に第49号として掲載されています。結果は「承認」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/260529shinngikekka.pdf"
+      "summary": "「専決処分の報告について（市有財産の管理事故に伴う和解及び損害賠償の額の決定）」は、令和8年6月定例会の公式資料に報告第6号として掲載されています。結果は「報告」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「専決処分の報告について（市有財産の管理事故に伴う和解及び損害賠償の額の決定）」は、令和8年6月定例会の公式資料に報告第6号として掲載されています。結果は「報告」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
     },
     {
-      "bill_id": "kosai-r8-june-03",
+      "bill_id": "izu-r8-june-03",
       "level": "normal",
-      "summary": "「湖西市国民健康保険税条例の一部を改正する条例制定に係る専決処分の承認を求めることについて」は、令和8年6月定例会の公式資料に第50号として掲載されています。結果は「承認」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「湖西市国民健康保険税条例の一部を改正する条例制定に係る専決処分の承認を求めることについて」は、令和8年6月定例会の公式資料に第50号として掲載されています。結果は「承認」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/260529shinngikekka.pdf"
+      "summary": "「専決処分の報告について（物損事故に伴う和解及び損害賠償の額の決定）」は、令和8年6月定例会の公式資料に報告第7号として掲載されています。結果は「報告」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「専決処分の報告について（物損事故に伴う和解及び損害賠償の額の決定）」は、令和8年6月定例会の公式資料に報告第7号として掲載されています。結果は「報告」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
     },
     {
-      "bill_id": "kosai-r8-june-04",
+      "bill_id": "izu-r8-june-04",
       "level": "normal",
-      "summary": "「湖西市地区計画の区域内における建築物等の制限に関する条例の一部を改正する条例制定に係る専決処分の承認を求めることについて」は、令和8年6月定例会の公式資料に第51号として掲載されています。結果は「承認」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「湖西市地区計画の区域内における建築物等の制限に関する条例の一部を改正する条例制定に係る専決処分の承認を求めることについて」は、令和8年6月定例会の公式資料に第51号として掲載されています。結果は「承認」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/260529shinngikekka.pdf"
+      "summary": "「令和7年度伊豆市一般会計予算の繰越明許費の報告について」は、令和8年6月定例会の公式資料に報告第8号として掲載されています。結果は「報告」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和7年度伊豆市一般会計予算の繰越明許費の報告について」は、令和8年6月定例会の公式資料に報告第8号として掲載されています。結果は「報告」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
     },
     {
-      "bill_id": "kosai-r8-june-05",
+      "bill_id": "izu-r8-june-05",
       "level": "normal",
-      "summary": "「湖西市印鑑条例の一部を改正する条例制定について」は、令和8年6月定例会の公式資料に第52号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「湖西市印鑑条例の一部を改正する条例制定について」は、令和8年6月定例会の公式資料に第52号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf"
+      "summary": "「令和7年度伊豆市水道事業会計予算の繰越しの報告について」は、令和8年6月定例会の公式資料に報告第9号として掲載されています。結果は「報告」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和7年度伊豆市水道事業会計予算の繰越しの報告について」は、令和8年6月定例会の公式資料に報告第9号として掲載されています。結果は「報告」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
     },
     {
-      "bill_id": "kosai-r8-june-06",
+      "bill_id": "izu-r8-june-06",
       "level": "normal",
-      "summary": "「湖西市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例制定について」は、令和8年6月定例会の公式資料に第53号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「湖西市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例制定について」は、令和8年6月定例会の公式資料に第53号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf"
+      "summary": "「令和7年度伊豆市下水道事業会計予算の繰越しの報告について」は、令和8年6月定例会の公式資料に報告第10号として掲載されています。結果は「報告」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和7年度伊豆市下水道事業会計予算の繰越しの報告について」は、令和8年6月定例会の公式資料に報告第10号として掲載されています。結果は「報告」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
     },
     {
-      "bill_id": "kosai-r8-june-07",
+      "bill_id": "izu-r8-june-07",
       "level": "normal",
-      "summary": "「財産の取得について」は、令和8年6月定例会の公式資料に第54号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「財産の取得について」は、令和8年6月定例会の公式資料に第54号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf"
+      "summary": "「専決処分の報告及びその承認について（伊豆市税条例の一部改正）」は、令和8年6月定例会の公式資料に議案第42号として掲載されています。結果は「承認」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「専決処分の報告及びその承認について（伊豆市税条例の一部改正）」は、令和8年6月定例会の公式資料に議案第42号として掲載されています。結果は「承認」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
     },
     {
-      "bill_id": "kosai-r8-june-08",
+      "bill_id": "izu-r8-june-08",
       "level": "normal",
-      "summary": "「令和8年度湖西市一般会計補正予算（第1号）」は、令和8年6月定例会の公式資料に第55号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度湖西市一般会計補正予算（第1号）」は、令和8年6月定例会の公式資料に第55号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf"
+      "summary": "「専決処分の報告及びその承認について（伊豆市国民健康保険税条例等の一部改正）」は、令和8年6月定例会の公式資料に議案第43号として掲載されています。結果は「承認」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「専決処分の報告及びその承認について（伊豆市国民健康保険税条例等の一部改正）」は、令和8年6月定例会の公式資料に議案第43号として掲載されています。結果は「承認」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
     },
     {
-      "bill_id": "kosai-r8-june-09",
+      "bill_id": "izu-r8-june-09",
       "level": "normal",
-      "summary": "「令和8年度湖西市国民健康保険事業特別会計補正予算（第1号）」は、令和8年6月定例会の公式資料に第56号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度湖西市国民健康保険事業特別会計補正予算（第1号）」は、令和8年6月定例会の公式資料に第56号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf"
+      "summary": "「令和8年度伊豆市一般会計補正予算（第1回）」は、令和8年6月定例会の公式資料に議案第44号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和8年度伊豆市一般会計補正予算（第1回）」は、令和8年6月定例会の公式資料に議案第44号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
     },
     {
-      "bill_id": "kosai-r8-june-10",
+      "bill_id": "izu-r8-june-10",
       "level": "normal",
-      "summary": "「令和8年度湖西市後期高齢者医療事業特別会計補正予算（第1号）」は、令和8年6月定例会の公式資料に第57号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度湖西市後期高齢者医療事業特別会計補正予算（第1号）」は、令和8年6月定例会の公式資料に第57号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf"
+      "summary": "「令和8年度伊豆市一般会計補正予算（第2回）」は、令和8年6月定例会の公式資料に議案第45号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和8年度伊豆市一般会計補正予算（第2回）」は、令和8年6月定例会の公式資料に議案第45号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
     },
     {
-      "bill_id": "kosai-r8-june-11",
+      "bill_id": "izu-r8-june-11",
       "level": "normal",
-      "summary": "「令和8年度湖西市公共下水道事業会計補正予算（第1号）」は、令和8年6月定例会の公式資料に第58号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度湖西市公共下水道事業会計補正予算（第1号）」は、令和8年6月定例会の公式資料に第58号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf"
+      "summary": "「令和8年度伊豆市国民健康保険特別会計補正予算（第1回）」は、令和8年6月定例会の公式資料に議案第46号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和8年度伊豆市国民健康保険特別会計補正予算（第1回）」は、令和8年6月定例会の公式資料に議案第46号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
     },
     {
-      "bill_id": "kosai-r8-june-12",
+      "bill_id": "izu-r8-june-12",
       "level": "normal",
-      "summary": "「令和8年度湖西市水道事業会計補正予算（第1号）」は、令和8年6月定例会の公式資料に第59号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度湖西市水道事業会計補正予算（第1号）」は、令和8年6月定例会の公式資料に第59号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf"
+      "summary": "「伊豆市印鑑条例及び伊豆市手数料徴収条例の一部改正について」は、令和8年6月定例会の公式資料に議案第47号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「伊豆市印鑑条例及び伊豆市手数料徴収条例の一部改正について」は、令和8年6月定例会の公式資料に議案第47号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
     },
     {
-      "bill_id": "kosai-r8-june-13",
+      "bill_id": "izu-r8-june-13",
       "level": "normal",
-      "summary": "「令和8年度湖西市立岡崎中学校校舎増築他工事（建築工事）の契約締結について」は、令和8年6月定例会の公式資料に第60号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度湖西市立岡崎中学校校舎増築他工事（建築工事）の契約締結について」は、令和8年6月定例会の公式資料に第60号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf"
+      "summary": "「伊豆市行政手続条例の一部改正について」は、令和8年6月定例会の公式資料に議案第48号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「伊豆市行政手続条例の一部改正について」は、令和8年6月定例会の公式資料に議案第48号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
     },
     {
-      "bill_id": "kosai-r8-june-14",
+      "bill_id": "izu-r8-june-14",
       "level": "normal",
-      "summary": "「湖西市議会議員の定数を定める条例の一部を改正する条例制定について」は、令和8年6月定例会の公式資料に第61号として掲載されています。結果は「原案可決（賛成15・反対1）」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「湖西市議会議員の定数を定める条例の一部を改正する条例制定について」は、令和8年6月定例会の公式資料に第61号として掲載されています。結果は「原案可決（賛成15・反対1）」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf"
+      "summary": "「伊豆市下水道条例等の一部改正について」は、令和8年6月定例会の公式資料に議案第49号として掲載されています。結果は「可決（賛成11・反対2）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「伊豆市下水道条例等の一部改正について」は、令和8年6月定例会の公式資料に議案第49号として掲載されています。結果は「可決（賛成11・反対2）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
     },
     {
-      "bill_id": "kosai-r8-june-15",
+      "bill_id": "izu-r8-june-15",
       "level": "normal",
-      "summary": "「湖西市議会委員会条例の一部を改正する条例制定について」は、令和8年6月定例会の公式資料に第62号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「湖西市議会委員会条例の一部を改正する条例制定について」は、令和8年6月定例会の公式資料に第62号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf"
+      "summary": "「伊豆市消防団員等公務災害補償条例の一部改正について」は、令和8年6月定例会の公式資料に議案第50号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「伊豆市消防団員等公務災害補償条例の一部改正について」は、令和8年6月定例会の公式資料に議案第50号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
     },
     {
-      "bill_id": "kosai-r8-june-16",
+      "bill_id": "izu-r8-june-16",
       "level": "normal",
-      "summary": "「湖西市議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例制定について」は、令和8年6月定例会の公式資料に第63号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「湖西市議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例制定について」は、令和8年6月定例会の公式資料に第63号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf"
+      "summary": "「伊豆市避難行動要支援者名簿情報等の提供に関する条例の制定について」は、令和8年6月定例会の公式資料に議案第51号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「伊豆市避難行動要支援者名簿情報等の提供に関する条例の制定について」は、令和8年6月定例会の公式資料に議案第51号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
     },
     {
-      "bill_id": "kosai-r8-june-17",
+      "bill_id": "izu-r8-june-17",
       "level": "normal",
-      "summary": "「議員派遣について」は、令和8年6月定例会の公式資料に第64号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議員派遣について」は、令和8年6月定例会の公式資料に第64号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0612.pdf"
+      "summary": "「伊豆市介護保険条例の一部改正について」は、令和8年6月定例会の公式資料に議案第52号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「伊豆市介護保険条例の一部改正について」は、令和8年6月定例会の公式資料に議案第52号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
     },
     {
-      "bill_id": "kosai-r8-july-extra-01",
+      "bill_id": "izu-r8-july-extra-01",
       "level": "normal",
-      "summary": "「令和8年度湖西市一般会計補正予算（第2号）」は、令和8年第2回臨時会の公式資料に第65号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度湖西市一般会計補正予算（第2号）」は、令和8年第2回臨時会の公式資料に第65号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R8rinnzikai_sinsakekka.pdf"
+      "summary": "「令和8年度伊豆市一般会計補正予算（第3回）」は、令和8年7月臨時会の公式資料に議案第53号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和8年度伊豆市一般会計補正予算（第3回）」は、令和8年7月臨時会の公式資料に議案第53号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
     },
     {
-      "bill_id": "kosai-r8-september-01",
+      "bill_id": "izu-r8-july-extra-02",
       "level": "normal",
-      "summary": "「湖西市教育委員会委員の任命につき同意を求めることについて」は、令和8年9月定例会の公式資料に第66号として掲載されています。結果は「同意」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「湖西市教育委員会委員の任命につき同意を求めることについて」は、令和8年9月定例会の公式資料に第66号として掲載されています。結果は「同意」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R80901_sinngikekka.pdf"
+      "summary": "「令和8年度伊豆市国民健康保険特別会計補正予算（第2回）」は、令和8年7月臨時会の公式資料に議案第54号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和8年度伊豆市国民健康保険特別会計補正予算（第2回）」は、令和8年7月臨時会の公式資料に議案第54号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
     },
     {
-      "bill_id": "kosai-r8-september-02",
+      "bill_id": "izu-r8-september-01",
       "level": "normal",
-      "summary": "「地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例制定について」は、令和8年9月定例会の公式資料に第67号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例制定について」は、令和8年9月定例会の公式資料に第67号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
+      "summary": "「令和7年度伊豆市一般会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第55号として掲載されています。結果は「認定（賛成11・反対2）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和7年度伊豆市一般会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第55号として掲載されています。結果は「認定（賛成11・反対2）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
     },
     {
-      "bill_id": "kosai-r8-september-03",
+      "bill_id": "izu-r8-september-02",
       "level": "normal",
-      "summary": "「湖西市税条例の一部を改正する条例制定について」は、令和8年9月定例会の公式資料に第68号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「湖西市税条例の一部を改正する条例制定について」は、令和8年9月定例会の公式資料に第68号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
+      "summary": "「令和7年度伊豆市公共用地取得事業特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第56号として掲載されています。結果は「認定（賛成11・反対2）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和7年度伊豆市公共用地取得事業特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第56号として掲載されています。結果は「認定（賛成11・反対2）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
     },
     {
-      "bill_id": "kosai-r8-september-04",
+      "bill_id": "izu-r8-september-03",
       "level": "normal",
-      "summary": "「湖西市における廃棄物の減量及び適正処理に関する条例の一部を改正する条例制定について」は、令和8年9月定例会の公式資料に第69号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「湖西市における廃棄物の減量及び適正処理に関する条例の一部を改正する条例制定について」は、令和8年9月定例会の公式資料に第69号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
+      "summary": "「令和7年度伊豆市国民健康保険特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第57号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和7年度伊豆市国民健康保険特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第57号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
     },
     {
-      "bill_id": "kosai-r8-september-05",
+      "bill_id": "izu-r8-september-04",
       "level": "normal",
-      "summary": "「湖西市企業立地促進条例の一部を改正する条例制定について」は、令和8年9月定例会の公式資料に第70号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「湖西市企業立地促進条例の一部を改正する条例制定について」は、令和8年9月定例会の公式資料に第70号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
+      "summary": "「令和7年度伊豆市後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第58号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和7年度伊豆市後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第58号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
     },
     {
-      "bill_id": "kosai-r8-september-06",
+      "bill_id": "izu-r8-september-05",
       "level": "normal",
-      "summary": "「湖西市新居関所周辺地区景観条例の一部を改正する条例制定について」は、令和8年9月定例会の公式資料に第71号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「湖西市新居関所周辺地区景観条例の一部を改正する条例制定について」は、令和8年9月定例会の公式資料に第71号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
+      "summary": "「令和7年度伊豆市介護保険特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第59号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和7年度伊豆市介護保険特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第59号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
     },
     {
-      "bill_id": "kosai-r8-september-07",
+      "bill_id": "izu-r8-september-06",
       "level": "normal",
-      "summary": "「湖西市公共下水道の構造等の基準を定める条例の一部を改正する条例制定について」は、令和8年9月定例会の公式資料に第72号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「湖西市公共下水道の構造等の基準を定める条例の一部を改正する条例制定について」は、令和8年9月定例会の公式資料に第72号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
+      "summary": "「令和7年度伊豆市水道事業会計決算の認定について」は、令和8年9月定例会の公式資料に議案第60号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和7年度伊豆市水道事業会計決算の認定について」は、令和8年9月定例会の公式資料に議案第60号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
     },
     {
-      "bill_id": "kosai-r8-september-08",
+      "bill_id": "izu-r8-september-07",
       "level": "normal",
-      "summary": "「湖西市消防団員等公務災害補償条例の一部を改正する条例制定について」は、令和8年9月定例会の公式資料に第73号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「湖西市消防団員等公務災害補償条例の一部を改正する条例制定について」は、令和8年9月定例会の公式資料に第73号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
+      "summary": "「令和7年度伊豆市下水道事業会計決算の認定について」は、令和8年9月定例会の公式資料に議案第61号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和7年度伊豆市下水道事業会計決算の認定について」は、令和8年9月定例会の公式資料に議案第61号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
     },
     {
-      "bill_id": "kosai-r8-september-09",
+      "bill_id": "izu-r8-september-08",
       "level": "normal",
-      "summary": "「湖西市学校給食センター整備・運営事業の契約の一部変更について」は、令和8年9月定例会の公式資料に第74号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「湖西市学校給食センター整備・運営事業の契約の一部変更について」は、令和8年9月定例会の公式資料に第74号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
+      "summary": "「令和7年度伊豆市持越財産区特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第62号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和7年度伊豆市持越財産区特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第62号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
     },
     {
-      "bill_id": "kosai-r8-september-10",
+      "bill_id": "izu-r8-september-09",
       "level": "normal",
-      "summary": "「令和7年度湖西市消防防災センター第2期建設工事（解体工事）の工事請負契約の一部変更について」は、令和8年9月定例会の公式資料に第75号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度湖西市消防防災センター第2期建設工事（解体工事）の工事請負契約の一部変更について」は、令和8年9月定例会の公式資料に第75号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
+      "summary": "「令和7年度伊豆市山田財産区特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第63号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和7年度伊豆市山田財産区特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第63号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
     },
     {
-      "bill_id": "kosai-r8-september-11",
+      "bill_id": "izu-r8-september-10",
       "level": "normal",
-      "summary": "「令和8年度湖西市消防防災センター第2期建設工事（建築工事）の工事請負契約の締結について」は、令和8年9月定例会の公式資料に第76号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度湖西市消防防災センター第2期建設工事（建築工事）の工事請負契約の締結について」は、令和8年9月定例会の公式資料に第76号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
+      "summary": "「令和7年度伊豆市門野原財産区特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第64号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和7年度伊豆市門野原財産区特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第64号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
     },
     {
-      "bill_id": "kosai-r8-september-12",
+      "bill_id": "izu-r8-september-11",
       "level": "normal",
-      "summary": "「公有水面埋立てに関する意見について」は、令和8年9月定例会の公式資料に第77号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「公有水面埋立てに関する意見について」は、令和8年9月定例会の公式資料に第77号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
+      "summary": "「令和7年度伊豆市吉奈財産区特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第65号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和7年度伊豆市吉奈財産区特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第65号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
     },
     {
-      "bill_id": "kosai-r8-september-13",
+      "bill_id": "izu-r8-september-12",
       "level": "normal",
-      "summary": "「令和8年度湖西市一般会計補正予算（第3号）」は、令和8年9月定例会の公式資料に第78号として掲載されています。結果は「修正可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度湖西市一般会計補正予算（第3号）」は、令和8年9月定例会の公式資料に第78号として掲載されています。結果は「修正可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
+      "summary": "「令和7年度伊豆市月ヶ瀬財産区特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第66号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和7年度伊豆市月ヶ瀬財産区特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第66号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
     },
     {
-      "bill_id": "kosai-r8-september-14",
+      "bill_id": "izu-r8-september-13",
       "level": "normal",
-      "summary": "「令和8年度湖西市国民健康保険事業特別会計補正予算（第2号）」は、令和8年9月定例会の公式資料に第79号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度湖西市国民健康保険事業特別会計補正予算（第2号）」は、令和8年9月定例会の公式資料に第79号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
+      "summary": "「令和7年度伊豆市田沢財産区特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第67号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和7年度伊豆市田沢財産区特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第67号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
     },
     {
-      "bill_id": "kosai-r8-september-15",
+      "bill_id": "izu-r8-september-14",
       "level": "normal",
-      "summary": "「令和8年度湖西市介護保険事業特別会計補正予算（第1号）」は、令和8年9月定例会の公式資料に第80号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度湖西市介護保険事業特別会計補正予算（第1号）」は、令和8年9月定例会の公式資料に第80号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
+      "summary": "「令和7年度伊豆市矢熊財産区特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第68号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和7年度伊豆市矢熊財産区特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第68号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
     },
     {
-      "bill_id": "kosai-r8-september-16",
+      "bill_id": "izu-r8-september-15",
       "level": "normal",
-      "summary": "「令和8年度湖西市後期高齢者医療事業特別会計補正予算（第2号）」は、令和8年9月定例会の公式資料に第81号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度湖西市後期高齢者医療事業特別会計補正予算（第2号）」は、令和8年9月定例会の公式資料に第81号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
+      "summary": "「令和8年度伊豆市一般会計補正予算（第4回）」は、令和8年9月定例会の公式資料に議案第69号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和8年度伊豆市一般会計補正予算（第4回）」は、令和8年9月定例会の公式資料に議案第69号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
     },
     {
-      "bill_id": "kosai-r8-september-17",
+      "bill_id": "izu-r8-september-16",
       "level": "normal",
-      "summary": "「令和8年度湖西市公共下水道事業会計補正予算（第2号）」は、令和8年9月定例会の公式資料に第82号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度湖西市公共下水道事業会計補正予算（第2号）」は、令和8年9月定例会の公式資料に第82号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
+      "summary": "「令和8年度伊豆市国民健康保険特別会計補正予算（第3回）」は、令和8年9月定例会の公式資料に議案第70号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和8年度伊豆市国民健康保険特別会計補正予算（第3回）」は、令和8年9月定例会の公式資料に議案第70号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
     },
     {
-      "bill_id": "kosai-r8-september-18",
+      "bill_id": "izu-r8-september-17",
       "level": "normal",
-      "summary": "「令和8年度湖西市病院事業会計補正予算（第1号）」は、令和8年9月定例会の公式資料に第83号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度湖西市病院事業会計補正予算（第1号）」は、令和8年9月定例会の公式資料に第83号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
+      "summary": "「令和8年度伊豆市介護保険特別会計補正予算（第1回）」は、令和8年9月定例会の公式資料に議案第71号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和8年度伊豆市介護保険特別会計補正予算（第1回）」は、令和8年9月定例会の公式資料に議案第71号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
     },
     {
-      "bill_id": "kosai-r8-september-19",
+      "bill_id": "izu-r8-september-18",
       "level": "normal",
-      "summary": "「交通事故等による被害を受けた胎児に係る法整備についての意見書の提出を求める請願」は、令和8年9月定例会の公式資料に請願第1号として掲載されています。結果は「不採択（第1項から第3項までいずれも賛成7・反対9）」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「交通事故等による被害を受けた胎児に係る法整備についての意見書の提出を求める請願」は、令和8年9月定例会の公式資料に請願第1号として掲載されています。結果は「不採択（第1項から第3項までいずれも賛成7・反対9）」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_0915.pdf"
+      "summary": "「令和8年度伊豆市水道事業会計補正予算（第1回）」は、令和8年9月定例会の公式資料に議案第72号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和8年度伊豆市水道事業会計補正予算（第1回）」は、令和8年9月定例会の公式資料に議案第72号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
     },
     {
-      "bill_id": "kosai-r8-september-20",
+      "bill_id": "izu-r8-september-19",
       "level": "normal",
-      "summary": "「令和7年度湖西市一般会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に第84号として掲載されています。結果は「認定（賛成15・反対1）」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度湖西市一般会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に第84号として掲載されています。結果は「認定（賛成15・反対1）」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1001_shingikekka.pdf"
+      "summary": "「令和8年度伊豆市下水道事業会計補正予算（第1回）」は、令和8年9月定例会の公式資料に議案第73号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和8年度伊豆市下水道事業会計補正予算（第1回）」は、令和8年9月定例会の公式資料に議案第73号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
     },
     {
-      "bill_id": "kosai-r8-september-21",
+      "bill_id": "izu-r8-september-20",
       "level": "normal",
-      "summary": "「令和7年度湖西市国民健康保険事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に第85号として掲載されています。結果は「認定（賛成15・反対1）」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度湖西市国民健康保険事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に第85号として掲載されています。結果は「認定（賛成15・反対1）」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1001_shingikekka.pdf"
+      "summary": "「公共施設使用料等の見直しに伴う関係条例の整備に関する条例の制定について」は、令和8年9月定例会の公式資料に議案第74号として掲載されています。結果は「可決（賛成11・反対2）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「公共施設使用料等の見直しに伴う関係条例の整備に関する条例の制定について」は、令和8年9月定例会の公式資料に議案第74号として掲載されています。結果は「可決（賛成11・反対2）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
     },
     {
-      "bill_id": "kosai-r8-september-22",
+      "bill_id": "izu-r8-september-21",
       "level": "normal",
-      "summary": "「令和7年度湖西市介護保険事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に第86号として掲載されています。結果は「認定」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度湖西市介護保険事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に第86号として掲載されています。結果は「認定」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1001_shingikekka.pdf"
+      "summary": "「伊豆市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例等の一部改正について」は、令和8年9月定例会の公式資料に議案第75号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「伊豆市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例等の一部改正について」は、令和8年9月定例会の公式資料に議案第75号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
     },
     {
-      "bill_id": "kosai-r8-september-23",
+      "bill_id": "izu-r8-september-22",
       "level": "normal",
-      "summary": "「令和7年度湖西市後期高齢者医療事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に第87号として掲載されています。結果は「認定」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度湖西市後期高齢者医療事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に第87号として掲載されています。結果は「認定」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1001_shingikekka.pdf"
+      "summary": "「伊豆市水道事業会計建設改良積立金の目的外使用について」は、令和8年9月定例会の公式資料に議案第76号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「伊豆市水道事業会計建設改良積立金の目的外使用について」は、令和8年9月定例会の公式資料に議案第76号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
     },
     {
-      "bill_id": "kosai-r8-september-24",
+      "bill_id": "izu-r8-september-23",
       "level": "normal",
-      "summary": "「令和7年度湖西市公共下水道事業会計決算認定について」は、令和8年9月定例会の公式資料に第88号として掲載されています。結果は「認定」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度湖西市公共下水道事業会計決算認定について」は、令和8年9月定例会の公式資料に第88号として掲載されています。結果は「認定」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1001_shingikekka.pdf"
+      "summary": "「令和8年度伊豆市一般会計補正予算（第5回）」は、令和8年9月定例会の公式資料に議案第77号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和8年度伊豆市一般会計補正予算（第5回）」は、令和8年9月定例会の公式資料に議案第77号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
     },
     {
-      "bill_id": "kosai-r8-september-25",
+      "bill_id": "izu-r8-september-24",
       "level": "normal",
-      "summary": "「令和7年度湖西市水道事業会計剰余金の処分及び決算認定について」は、令和8年9月定例会の公式資料に第89号として掲載されています。結果は「認定」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度湖西市水道事業会計剰余金の処分及び決算認定について」は、令和8年9月定例会の公式資料に第89号として掲載されています。結果は「認定」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1001_shingikekka.pdf"
+      "summary": "「人権擁護委員候補者の推薦について」は、令和8年9月定例会の公式資料に諮問第1号として掲載されています。結果は「適任」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「人権擁護委員候補者の推薦について」は、令和8年9月定例会の公式資料に諮問第1号として掲載されています。結果は「適任」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
     },
     {
-      "bill_id": "kosai-r8-september-26",
+      "bill_id": "izu-r8-september-25",
       "level": "normal",
-      "summary": "「令和7年度湖西市病院事業会計決算認定について」は、令和8年9月定例会の公式資料に第90号として掲載されています。結果は「認定」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度湖西市病院事業会計決算認定について」は、令和8年9月定例会の公式資料に第90号として掲載されています。結果は「認定」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1001_shingikekka.pdf"
+      "summary": "「静岡県議会議員選挙における伊豆市代表性の確保を求める決議」は、令和8年9月定例会の公式資料に発議第1号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「静岡県議会議員選挙における伊豆市代表性の確保を求める決議」は、令和8年9月定例会の公式資料に発議第1号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
     },
     {
-      "bill_id": "kosai-r8-september-27",
+      "bill_id": "izu-r8-september-26",
       "level": "normal",
-      "summary": "「令和8年度湖西市一般会計補正予算（第4号）」は、令和8年9月定例会の公式資料に第91号として掲載されています。結果は「原案可決（賛成15・反対1）」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度湖西市一般会計補正予算（第4号）」は、令和8年9月定例会の公式資料に第91号として掲載されています。結果は「原案可決（賛成15・反対1）」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1001_shingikekka.pdf"
+      "summary": "「「議案第74号 公共施設使用料等の見直しに伴う関係条例の整備に関する条例の制定について」に対する附帯決議」は、令和8年9月定例会の公式資料に発議第2号として掲載されています。結果は「可決（賛成11・反対2）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「「議案第74号 公共施設使用料等の見直しに伴う関係条例の整備に関する条例の制定について」に対する附帯決議」は、令和8年9月定例会の公式資料に発議第2号として掲載されています。結果は「可決（賛成11・反対2）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
     },
     {
-      "bill_id": "kosai-r8-december-01",
+      "bill_id": "izu-r8-september-27",
       "level": "normal",
-      "summary": "「人権擁護委員の候補者の推薦につき意見を求めることについて」は、令和8年12月定例会の公式資料に第92号として掲載されています。結果は「同意」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「人権擁護委員の候補者の推薦につき意見を求めることについて」は、令和8年12月定例会の公式資料に第92号として掲載されています。結果は「同意」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/shinngikekka_1127.pdf"
+      "summary": "「伊豆市41公共施設料金値上げに関しての請願」は、令和8年9月定例会の公式資料に請願第1号として掲載されています。結果は「不採択」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「伊豆市41公共施設料金値上げに関しての請願」は、令和8年9月定例会の公式資料に請願第1号として掲載されています。結果は「不採択」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
     },
     {
-      "bill_id": "kosai-r8-december-02",
+      "bill_id": "izu-r8-december-01",
       "level": "normal",
-      "summary": "「湖西市学校給食センター設置条例制定について」は、令和8年12月定例会の公式資料に第93号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「湖西市学校給食センター設置条例制定について」は、令和8年12月定例会の公式資料に第93号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
-    },
-    {
-      "bill_id": "kosai-r8-december-03",
-      "level": "normal",
-      "summary": "「湖西市職員の給与に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第94号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「湖西市職員の給与に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第94号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
-    },
-    {
-      "bill_id": "kosai-r8-december-04",
-      "level": "normal",
-      "summary": "「湖西市一般職の任期付職員の採用及び給与の特例に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第95号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「湖西市一般職の任期付職員の採用及び給与の特例に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第95号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
-    },
-    {
-      "bill_id": "kosai-r8-december-05",
-      "level": "normal",
-      "summary": "「湖西市特別職の職員で常勤の者の給料等に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第96号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「湖西市特別職の職員で常勤の者の給料等に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第96号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
-    },
-    {
-      "bill_id": "kosai-r8-december-06",
-      "level": "normal",
-      "summary": "「湖西市議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第97号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「湖西市議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第97号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
-    },
-    {
-      "bill_id": "kosai-r8-december-07",
-      "level": "normal",
-      "summary": "「湖西市会計年度任用職員の給与等に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第98号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「湖西市会計年度任用職員の給与等に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第98号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
-    },
-    {
-      "bill_id": "kosai-r8-december-08",
-      "level": "normal",
-      "summary": "「湖西市職員の特殊勤務手当に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第99号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「湖西市職員の特殊勤務手当に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第99号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
-    },
-    {
-      "bill_id": "kosai-r8-december-09",
-      "level": "normal",
-      "summary": "「湖西市手数料徴収条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第100号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「湖西市手数料徴収条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第100号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
-    },
-    {
-      "bill_id": "kosai-r8-december-10",
-      "level": "normal",
-      "summary": "「湖西市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第101号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「湖西市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第101号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
-    },
-    {
-      "bill_id": "kosai-r8-december-11",
-      "level": "normal",
-      "summary": "「湖西市営住宅管理条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第102号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「湖西市営住宅管理条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第102号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
-    },
-    {
-      "bill_id": "kosai-r8-december-12",
-      "level": "normal",
-      "summary": "「湖西市普通河川条例及び湖西市準用河川流水占用料等徴収条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第103号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「湖西市普通河川条例及び湖西市準用河川流水占用料等徴収条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第103号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
-    },
-    {
-      "bill_id": "kosai-r8-december-13",
-      "level": "normal",
-      "summary": "「市立湖西病院使用料及び手数料条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第104号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「市立湖西病院使用料及び手数料条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第104号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
-    },
-    {
-      "bill_id": "kosai-r8-december-14",
-      "level": "normal",
-      "summary": "「湖西市医学修学資金貸与条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第105号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「湖西市医学修学資金貸与条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第105号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
-    },
-    {
-      "bill_id": "kosai-r8-december-15",
-      "level": "normal",
-      "summary": "「静岡地方税滞納整理機構規約の変更について」は、令和8年12月定例会の公式資料に第106号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「静岡地方税滞納整理機構規約の変更について」は、令和8年12月定例会の公式資料に第106号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
-    },
-    {
-      "bill_id": "kosai-r8-december-16",
-      "level": "normal",
-      "summary": "「令和7年度湖西市消防防災センター第2期建設工事（解体工事）の工事請負契約の一部変更について」は、令和8年12月定例会の公式資料に第107号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度湖西市消防防災センター第2期建設工事（解体工事）の工事請負契約の一部変更について」は、令和8年12月定例会の公式資料に第107号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
-    },
-    {
-      "bill_id": "kosai-r8-december-17",
-      "level": "normal",
-      "summary": "「市有地の処分について」は、令和8年12月定例会の公式資料に第108号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「市有地の処分について」は、令和8年12月定例会の公式資料に第108号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
-    },
-    {
-      "bill_id": "kosai-r8-december-18",
-      "level": "normal",
-      "summary": "「公の施設の指定管理者の指定について」は、令和8年12月定例会の公式資料に第109号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「公の施設の指定管理者の指定について」は、令和8年12月定例会の公式資料に第109号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
-    },
-    {
-      "bill_id": "kosai-r8-december-19",
-      "level": "normal",
-      "summary": "「市道の路線の認定について」は、令和8年12月定例会の公式資料に第110号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「市道の路線の認定について」は、令和8年12月定例会の公式資料に第110号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
-    },
-    {
-      "bill_id": "kosai-r8-december-20",
-      "level": "normal",
-      "summary": "「市道の路線の変更について」は、令和8年12月定例会の公式資料に第111号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「市道の路線の変更について」は、令和8年12月定例会の公式資料に第111号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
-    },
-    {
-      "bill_id": "kosai-r8-december-21",
-      "level": "normal",
-      "summary": "「令和8年度湖西市一般会計補正予算（第5号）」は、令和8年12月定例会の公式資料に第112号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度湖西市一般会計補正予算（第5号）」は、令和8年12月定例会の公式資料に第112号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
-    },
-    {
-      "bill_id": "kosai-r8-december-22",
-      "level": "normal",
-      "summary": "「令和8年度湖西市公共下水道事業会計補正予算（第3号）」は、令和8年12月定例会の公式資料に第113号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度湖西市公共下水道事業会計補正予算（第3号）」は、令和8年12月定例会の公式資料に第113号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
-    },
-    {
-      "bill_id": "kosai-r8-december-23",
-      "level": "normal",
-      "summary": "「令和8年度湖西市水道事業会計補正予算（第2号）」は、令和8年12月定例会の公式資料に第114号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度湖西市水道事業会計補正予算（第2号）」は、令和8年12月定例会の公式資料に第114号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
-    },
-    {
-      "bill_id": "kosai-r8-december-24",
-      "level": "normal",
-      "summary": "「令和8年度湖西市病院事業会計補正予算（第2号）」は、令和8年12月定例会の公式資料に第115号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度湖西市病院事業会計補正予算（第2号）」は、令和8年12月定例会の公式資料に第115号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
-    },
-    {
-      "bill_id": "kosai-r8-december-25",
-      "level": "normal",
-      "summary": "「湖西市学校給食センター整備・運営事業の契約の一部変更について」は、令和8年12月定例会の公式資料に第116号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「湖西市学校給食センター整備・運営事業の契約の一部変更について」は、令和8年12月定例会の公式資料に第116号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
-    },
-    {
-      "bill_id": "kosai-r8-december-26",
-      "level": "normal",
-      "summary": "「湖西市議会の個人情報の保護に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第117号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「湖西市議会の個人情報の保護に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に第117号として掲載されています。結果は「原案可決」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
-    },
-    {
-      "bill_id": "kosai-r8-december-27",
-      "level": "normal",
-      "summary": "「新型コロナワクチン接種後の健康状態の追跡調査の実施及び公開を求める意見書の提出を求める請願」は、令和8年12月定例会の公式資料に請願第2号として掲載されています。結果は「不採択（第1項・第2項とも賛成2・反対14）」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「新型コロナワクチン接種後の健康状態の追跡調査の実施及び公開を求める意見書の提出を求める請願」は、令和8年12月定例会の公式資料に請願第2号として掲載されています。結果は「不採択（第1項・第2項とも賛成2・反対14）」です。公式資料（湖西市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/1209_shingikekka.pdf"
+      "summary": "「令和8年度伊豆市一般会計補正予算（第7回）」は、令和8年12月定例会の公式資料に議案第79号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和8年度伊豆市一般会計補正予算（第7回）」は、令和8年12月定例会の公式資料に議案第79号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R812giannsitugituukokusho.pdf"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-june",
-      "member_name": "柴田一雄",
-      "faction": null,
+      "member_name": "三田忠男",
+      "faction": "IZU未来",
       "topics": [
-        "市内公共施設の利活用と歳入確保について"
+        "上白岩遺跡の保存と活用について",
+        "第3次伊豆市総合計画基本構想について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R8ippannsitumonntuukokuitiran.pdf",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R86ippannsitumonntuukokusho.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-june",
-      "member_name": "菅沼淳",
-      "faction": null,
+      "member_name": "青木靖",
+      "faction": "フロンティア伊豆",
       "topics": [
-        "公共施設に設置されている自動販売機の設置者について"
+        "道路等地域インフラの持続的な維持管理の中長期の考え方は"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R8ippannsitumonntuukokuitiran.pdf",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R86ippannsitumonntuukokusho.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-june",
-      "member_name": "楠浩幸",
-      "faction": null,
+      "member_name": "尾垣和則",
+      "faction": "IZU未来",
       "topics": [
-        "地域人材循環を基盤とした持続可能な産業政策について"
+        "外国人観光客及び外国人居住者への対応について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R8ippannsitumonntuukokuitiran.pdf",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R86ippannsitumonntuukokusho.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-june",
-      "member_name": "福永桂子",
-      "faction": null,
+      "member_name": "間野みどり",
+      "faction": "IZU未来",
       "topics": [
-        "高齢者のデジタル活用支援について"
+        "財産管理(仲間山等)の今後の問題点"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R8ippannsitumonntuukokuitiran.pdf",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R86ippannsitumonntuukokusho.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-june",
-      "member_name": "相曽桃子",
+      "member_name": "森良雄",
       "faction": null,
       "topics": [
-        "少子化時代における保育・教育施設のあり方について",
-        "環境基本計画に基づくごみ減量及び生物多様性保全について"
+        "修善寺駅西口の芝生広場について",
+        "狩野川の清流を守ろう",
+        "PCBについて",
+        "有機フッ素化合物PFASについて",
+        "今年もアマモの刈り取りをしますか",
+        "土肥のオレンジゾーンについて"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R8ippannsitumonntuukokuitiran.pdf",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R86ippannsitumonntuukokusho.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-june",
-      "member_name": "二橋益良",
-      "faction": null,
+      "member_name": "小長谷順二",
+      "faction": "フロンティア伊豆",
       "topics": [
-        "湖西市指定避難所の開設・運営について"
+        "上下水道事業の持続可能な運営と料金改定について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R8ippannsitumonntuukokuitiran.pdf",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R86ippannsitumonntuukokusho.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-june",
-      "member_name": "山口裕教",
-      "faction": null,
+      "member_name": "飯田大",
+      "faction": "IZU未来",
       "topics": [
-        "浜松湖西豊橋道路について"
+        "市内小学校のプールの在り方と児童の健全な発育について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R8ippannsitumonntuukokuitiran.pdf",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R86ippannsitumonntuukokusho.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-june",
-      "member_name": "佐原佳美",
-      "faction": null,
+      "member_name": "黒須淳美",
+      "faction": "フロンティア伊豆",
       "topics": [
-        "災害関連死を防ぐ事前準備について",
-        "子どもの健康管理について（給食と熱中症対策）"
+        "料金改定を踏まえた下水道事業の持続性と将来展望"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R8ippannsitumonntuukokuitiran.pdf",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R86ippannsitumonntuukokusho.pdf",
       "sort_order": 8
     },
     {
-      "session_id": "r8-june",
-      "member_name": "荻野利明",
-      "faction": null,
-      "topics": [
-        "運転免許証の自主返納促進に向けた取り組みと公共交通サービスの強化について",
-        "学校健診は役割を果たしているか"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R8ippannsitumonntuukokuitiran.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "三上元",
-      "faction": null,
-      "topics": [
-        "当市の不登校児童とフリースクールの今後の見通しについて",
-        "天竜浜名湖鉄道の実状と今後の見通しについて"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R8ippannsitumonntuukokuitiran.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "土屋和幸",
-      "faction": null,
-      "topics": [
-        "湖西市における工業用水・農業用水の水不足対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R8ippannsitumonntuukokuitiran.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "山本晃子",
-      "faction": null,
-      "topics": [
-        "公的式典における象徴の扱いと運営の統一性について",
-        "21年を生き抜いた新居漂流生還史の継承と郷土教育・観光振興への展開について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R8ippannsitumonntuukokuitiran.pdf",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "寺田悟",
-      "faction": null,
-      "topics": [
-        "独居高齢者等の孤立化防止について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R8ippannsitumonntuukokuitiran.pdf",
-      "sort_order": 13
-    },
-    {
       "session_id": "r8-september",
-      "member_name": "相曽桃子",
+      "member_name": "小川多美子",
       "faction": null,
       "topics": [
-        "台風時の小中学校、幼稚園、こども園、保育所等の対応方針について"
+        "水難事故から身を守るための着衣泳法について",
+        "ひなた公園にオアシスを"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/202609ippannsitumontuukokuitiran.pdf",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R89ippannsitumonntuukokushoitirann97hennkou.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-september",
-      "member_name": "山口裕教",
+      "member_name": "木村建一",
       "faction": null,
       "topics": [
-        "高齢者転倒・転落防止による健康寿命（お達者年齢）の更なる延伸について"
+        "公共施設使用料等の値上げについて",
+        "災害死者ゼロを目指す取り組みについて"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/202609ippannsitumontuukokuitiran.pdf",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R89ippannsitumonntuukokushoitirann97hennkou.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-september",
-      "member_name": "加藤治司",
-      "faction": null,
+      "member_name": "三田忠男",
+      "faction": "IZU未来",
       "topics": [
-        "一般廃棄物処理の現状と今後について"
+        "令和7年度に残された課題と来年度の予算編成方針について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/202609ippannsitumontuukokuitiran.pdf",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R89ippannsitumonntuukokushoitirann97hennkou.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-september",
-      "member_name": "福永桂子",
-      "faction": null,
+      "member_name": "波多野靖明",
+      "faction": "フロンティア伊豆",
       "topics": [
-        "高齢者の生きがい創出と市民主体の「地域の居場所づくり」"
+        "農作物鳥獣被害の防止対策について",
+        "公衆トイレの維持管理について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/202609ippannsitumontuukokuitiran.pdf",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R89ippannsitumonntuukokushoitirann97hennkou.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-september",
-      "member_name": "楠浩幸",
-      "faction": null,
+      "member_name": "小長谷順二",
+      "faction": "フロンティア伊豆",
       "topics": [
-        "学習面や生活面に困難さのある児童生徒への切れ目ない支援について"
+        "地域資源を活かした地方創生と、ふるさと納税・シティプロモーション戦略について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/202609ippannsitumontuukokuitiran.pdf",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R89ippannsitumonntuukokushoitirann97hennkou.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-september",
-      "member_name": "佐原佳美",
-      "faction": null,
+      "member_name": "飯田大",
+      "faction": "IZU未来",
       "topics": [
-        "郵便請求による証明書交付手数料のキャッシュレス化について",
-        "市民の終活支援と一体的な市営合葬式墓地の整備について"
+        "健康づくり施策と支援事業「伊豆市健康マイレージ」について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/202609ippannsitumontuukokuitiran.pdf",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R89ippannsitumonntuukokushoitirann97hennkou.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-september",
-      "member_name": "山本晃子",
-      "faction": null,
+      "member_name": "黒須淳美",
+      "faction": "フロンティア伊豆",
       "topics": [
-        "市民に信頼される行政組織の人材育成と組織運営について",
-        "「魅力ある湖西市を子どもたちへ」～シビックプライドの醸成について～"
+        "かかりつけ薬局を活かした健康支援の充実のために"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/202609ippannsitumontuukokuitiran.pdf",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R89ippannsitumonntuukokushoitirann97hennkou.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-september",
-      "member_name": "三上元",
+      "member_name": "森良雄",
       "faction": null,
       "topics": [
-        "職員研修費の充実",
-        "深刻な人口減少社会"
+        "修善寺駅西口の芝生広場について",
+        "狩野川の清流を守ろう"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/202609ippannsitumontuukokuitiran.pdf",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R89ippannsitumonntuukokushoitirann97hennkou.pdf",
       "sort_order": 8
     },
     {
-      "session_id": "r8-september",
-      "member_name": "寺田悟",
-      "faction": null,
-      "topics": [
-        "管理不全林等の倒木及び土砂災害の防止対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/202609ippannsitumontuukokuitiran.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "竹内祐子",
-      "faction": null,
-      "topics": [
-        "公共施設の運営の改善や再配置について",
-        "猛暑期の大規模地震に備えた災害対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/202609ippannsitumontuukokuitiran.pdf",
-      "sort_order": 10
-    },
-    {
       "session_id": "r8-december",
-      "member_name": "相曽桃子",
+      "member_name": "小川多美子",
       "faction": null,
       "topics": [
-        "体験と食でつなぐ産業振興"
+        "災害時の水の確保と井戸水利用について",
+        "子どものＳＮＳ等依存について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/0812_daihyouippannsitumonntuukokuitiran.pdf",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R812ippannsitumonntuukokusho.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-december",
-      "member_name": "山口裕教",
+      "member_name": "森良雄",
       "faction": null,
       "topics": [
-        "湖西病院が目指す「市民に寄り添う地域医療のあり方」について"
+        "修善寺駅西口の芝生広場",
+        "アマモを保護しよう",
+        "タクシー券を増やしませんか",
+        "ハザードマップ"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/0812_daihyouippannsitumonntuukokuitiran.pdf",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R812ippannsitumonntuukokusho.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-december",
-      "member_name": "二橋益良",
-      "faction": null,
+      "member_name": "尾垣和則",
+      "faction": "IZU未来",
       "topics": [
-        "人口減少社会を見据えた都市・住宅政策と空き家対策について"
+        "補聴器購入助成金の創設について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/0812_daihyouippannsitumonntuukokuitiran.pdf",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R812ippannsitumonntuukokusho.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-december",
-      "member_name": "寺田悟",
-      "faction": null,
+      "member_name": "鈴木優治",
+      "faction": "IZU未来",
       "topics": [
-        "浜名湖再生とブルーカーボンの活用について"
+        "地域連携の在り方",
+        "議会に対する考え方"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/0812_daihyouippannsitumonntuukokuitiran.pdf",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R812ippannsitumonntuukokusho.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-december",
-      "member_name": "柴田一雄",
-      "faction": null,
+      "member_name": "青木靖",
+      "faction": "フロンティア伊豆",
       "topics": [
-        "各種協定の実効性の向上と官民連携による行政課題の解決について"
+        "災害関連死を減らすためにできること"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/0812_daihyouippannsitumonntuukokuitiran.pdf",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R812ippannsitumonntuukokusho.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-december",
-      "member_name": "福永桂子",
-      "faction": null,
+      "member_name": "下山祥二",
+      "faction": "IZU未来",
       "topics": [
-        "eスポーツを活用した介護予防と地域活性化について"
+        "伊豆市の諸問題の現状とその課題解決"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/0812_daihyouippannsitumonntuukokuitiran.pdf",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R812ippannsitumonntuukokusho.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-december",
-      "member_name": "楠浩幸",
-      "faction": null,
+      "member_name": "三田忠男",
+      "faction": "IZU未来",
       "topics": [
-        "持続可能なモノづくりのまちの実現に向けた産業政策の推進について"
+        "各種分野の担い手不足と後継者育成支援事業",
+        "駿河湾フェリーの存続と伊豆市への影響"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/0812_daihyouippannsitumonntuukokuitiran.pdf",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R812ippannsitumonntuukokusho.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-december",
-      "member_name": "菅沼淳",
-      "faction": null,
+      "member_name": "浅田藤二",
+      "faction": "フロンティア伊豆",
       "topics": [
-        "市役所本庁舎及び敷地内の喫煙所の整備について"
+        "予算がないとは",
+        "災害への備え",
+        "世古峡の魅力"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/0812_daihyouippannsitumonntuukokuitiran.pdf",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R812ippannsitumonntuukokusho.pdf",
       "sort_order": 8
     },
     {
       "session_id": "r8-december",
-      "member_name": "佐原佳美",
+      "member_name": "木村建一",
       "faction": null,
       "topics": [
-        "5歳児健診の導入について",
-        "遺贈寄附の受け入れと意向に沿った運用体制の構築について"
+        "伊豆市人口ビジョンの総括と人口減少問題に向けて「SRHR」の提案",
+        "学校（教師）の働き方改革を踏まえた部活動の地域移行の取り組み状況"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/0812_daihyouippannsitumonntuukokuitiran.pdf",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R812ippannsitumonntuukokusho.pdf",
       "sort_order": 9
     },
     {
       "session_id": "r8-december",
-      "member_name": "三上元",
-      "faction": null,
+      "member_name": "黒須淳美",
+      "faction": "フロンティア伊豆",
       "topics": [
-        "コーちゃんタクシーの総括と期待",
-        "ボートレース事業からの収入の活用方針"
+        "子どもの育ちと子育て家庭を支える保育環境の充実に向けて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/0812_daihyouippannsitumonntuukokuitiran.pdf",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R812ippannsitumonntuukokusho.pdf",
       "sort_order": 10
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "滝本幸夫",
-      "faction": null,
-      "topics": [
-        "スマート農業の推進について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/0812_daihyouippannsitumonntuukokuitiran.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "土屋和幸",
-      "faction": null,
-      "topics": [
-        "学校再編への市民や地域の理解について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/0812_daihyouippannsitumonntuukokuitiran.pdf",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "荻野利明",
-      "faction": null,
-      "topics": [
-        "大地震への対応について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/0812_daihyouippannsitumonntuukokuitiran.pdf",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "山本晃子",
-      "faction": null,
-      "topics": [
-        "公園の安全確保と維持管理体制について",
-        "学校給食センターの供用開始に向けた運用体制と給食の充実について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/0812_daihyouippannsitumonntuukokuitiran.pdf",
-      "sort_order": 14
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "竹内祐子",
-      "faction": null,
-      "topics": [
-        "市長就任2年の総括と任期後半に向けて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/0812_daihyouippannsitumonntuukokuitiran.pdf",
-      "sort_order": 15
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "相曽桃子",
+      "name": "尾垣和則",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
+      "faction": "IZU未来",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R81101giinmeibo.pdf"
     },
     {
       "seat_number": 2,
-      "name": "山本晃子",
+      "name": "飯田大",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
+      "faction": "IZU未来",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R81101giinmeibo.pdf"
     },
     {
       "seat_number": 3,
-      "name": "寺田悟",
+      "name": "浅田藤二",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
+      "faction": "フロンティア伊豆",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R81101giinmeibo.pdf"
     },
     {
       "seat_number": 4,
-      "name": "山口裕教",
+      "name": "小川多美子",
       "role": null,
       "faction": null,
-      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R81101giinmeibo.pdf"
     },
     {
       "seat_number": 5,
-      "name": "柴田一雄",
+      "name": "黒須淳美",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
+      "faction": "フロンティア伊豆",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R81101giinmeibo.pdf"
     },
     {
       "seat_number": 6,
-      "name": "加藤治司",
+      "name": "鈴木優治",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
+      "faction": "IZU未来",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R81101giinmeibo.pdf"
     },
     {
       "seat_number": 7,
-      "name": "瀧本幸夫",
+      "name": "下山祥二",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
+      "faction": "IZU未来",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R81101giinmeibo.pdf"
     },
     {
       "seat_number": 8,
-      "name": "三上元",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
+      "name": "波多野靖明",
+      "role": "副議長",
+      "faction": "フロンティア伊豆",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R81101giinmeibo.pdf"
     },
     {
       "seat_number": 9,
-      "name": "福永桂子",
+      "name": "間野みどり",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
+      "faction": "IZU未来",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R81101giinmeibo.pdf"
     },
     {
       "seat_number": 10,
-      "name": "菅沼淳",
+      "name": "青木靖",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
+      "faction": "フロンティア伊豆",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R81101giinmeibo.pdf"
     },
     {
       "seat_number": 11,
-      "name": "土屋和幸",
+      "name": "三田忠男",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
+      "faction": "IZU未来",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R81101giinmeibo.pdf"
     },
     {
       "seat_number": 12,
-      "name": "楠浩幸",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
+      "name": "小長谷順二",
+      "role": "議長",
+      "faction": "フロンティア伊豆",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R81101giinmeibo.pdf"
     },
     {
       "seat_number": 13,
-      "name": "佐原佳美",
+      "name": "森良雄",
       "role": null,
       "faction": null,
-      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R81101giinmeibo.pdf"
     },
     {
       "seat_number": 14,
-      "name": "竹内祐子",
-      "role": "副議長",
-      "faction": null,
-      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
-    },
-    {
-      "seat_number": 15,
-      "name": "荻野利明",
+      "name": "木村建一",
       "role": null,
       "faction": null,
-      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
-    },
-    {
-      "seat_number": 16,
-      "name": "馬場衛",
-      "role": "議長",
-      "faction": null,
-      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
-    },
-    {
-      "seat_number": 18,
-      "name": "二橋益良",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/13087.html"
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R81101giinmeibo.pdf"
     }
   ]
 }
