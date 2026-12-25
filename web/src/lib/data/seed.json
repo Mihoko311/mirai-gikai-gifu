@@ -2,47 +2,58 @@
   "sessions": [
     {
       "id": "r8-may-extra",
-      "name": "令和8年第4回臨時会（5月）",
+      "name": "令和8年第2回臨時会（5月）",
       "kind": "臨時会",
-      "starts_on": "2026-05-07",
-      "ends_on": "2026-05-07",
+      "starts_on": "2026-05-21",
+      "ends_on": "2026-05-21",
       "status": "held",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
       "sort_order": 1,
-      "summary": "5月7日開催。役員改選で議長に中垣内敏博議員、副議長に矢野和男議員が選ばれました。諸報告1件と議決事項10件（うち閉会中審査2件）を収録。許可第2号は公式表で欠番と表示されています。"
+      "summary": "5月21日開催。専決処分の承認6件、財産の取得、工事請負契約の締結の計8件を収録。"
     },
     {
       "id": "r8-june",
-      "name": "令和8年第5回定例会（6月）",
+      "name": "令和8年第2回定例会（6月）",
       "kind": "定例会",
       "starts_on": "2026-06-08",
-      "ends_on": "2026-06-12",
+      "ends_on": "2026-06-16",
       "status": "held",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
       "sort_order": 2,
-      "summary": "6月8日から12日まで5日間の会期。諸報告3件と議決事項14件（うち閉会中審査2件）、一般質問6名を収録。"
+      "summary": "6月8日〜16日。農業委員会委員の任命同意14件を含む議案22件と発議1件の計23件、一般質問6人を収録。奈良県広域消防組合議会議員の選出（発議第2号）は否決されました。"
     },
     {
-      "id": "r8-september",
-      "name": "令和8年第6回定例会（9月）",
+      "id": "r8-july-extra",
+      "name": "令和8年第3回臨時会（7月）",
+      "kind": "臨時会",
+      "starts_on": "2026-07-22",
+      "ends_on": "2026-07-22",
+      "status": "held",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/07/%E8%AD%B0%E4%BC%9AHPR8.7.-22%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%891.pdf",
+      "sort_order": 3,
+      "summary": "7月22日開催。議案4件を収録。議案第69号は公式議決結果一覧に掲載がなく所在未確認です。"
+    },
+    {
+      "id": "r8-sept",
+      "name": "令和8年第3回定例会（9月）",
       "kind": "定例会",
       "starts_on": "2026-09-03",
-      "ends_on": "2026-09-09",
+      "ends_on": "2026-09-18",
       "status": "held",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
-      "sort_order": 3,
-      "summary": "9月3日から9日まで7日間の会期。諸報告3件と議決事項24件（うち閉会中審査2件）、一般質問6名を収録。令和7年度決算認定5件はいずれも原案認定でした。"
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "sort_order": 4,
+      "summary": "9月3日〜18日。令和7年度決算認定7件を含む議案23件、一般質問6人を収録。"
     },
     {
-      "id": "r8-december",
-      "name": "令和8年第7回定例会（12月）",
+      "id": "r8-dec",
+      "name": "令和8年第4回定例会（12月）",
       "kind": "定例会",
-      "starts_on": "2026-12-03",
-      "ends_on": "2026-12-09",
+      "starts_on": "2026-12-09",
+      "ends_on": "2026-12-17",
       "status": "held",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
-      "sort_order": 4,
-      "summary": "12月3日から9日まで7日間の会期。諸報告3件と議決事項13件（うち閉会中審査2件）、一般質問5名を収録。"
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/gikai/nittei",
+      "sort_order": 5,
+      "summary": "12月9日開会、17日再開（公式日程）。一般質問5人を収録。議案一覧・審議結果は公式サイトで未公表のため議案は0件収録です。"
     },
     {
       "id": "r9-march",
@@ -51,1584 +62,1344 @@
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.town.shimoichi.lg.jp/category/1-3-12-0-0-0-0-0-0-0.html",
-      "sort_order": 5,
-      "summary": "開催予定の会期です。日程・議案・一般質問は公式サイトで未公表のため、資料は収録していません。"
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/gikai/anken/gian/%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C%E4%B8%80%E8%A6%A7-%EF%BC%88%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%EF%BC%89",
+      "sort_order": 6,
+      "summary": "開催予定です。日程は公式サイトで未公表です。"
     }
   ],
   "bills": [
     {
-      "id": "shimoichi-r8-may-extra-01",
+      "id": "yamazoe-r8-may-extra-01",
       "session_id": "r8-may-extra",
-      "number_label": "報告",
-      "kind": "報告",
-      "title": "例月出納検査結果報告書（令和8年3月分）",
-      "result": "報告",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "shimoichi-r8-may-extra-02",
-      "session_id": "r8-may-extra",
-      "number_label": "許可第1号",
-      "kind": "許可",
-      "title": "下市町議会議長の辞職の許可について",
-      "result": "許可",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "shimoichi-r8-may-extra-03",
-      "session_id": "r8-may-extra",
-      "number_label": "選挙第1号",
-      "kind": "選挙",
-      "title": "下市町議会議長の選挙について",
-      "result": "選挙(投票)",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "shimoichi-r8-may-extra-04",
-      "session_id": "r8-may-extra",
-      "number_label": "許可第2号",
-      "kind": "許可",
-      "title": "下市町議会副議長の辞職の許可について",
-      "result": "欠番",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "shimoichi-r8-may-extra-05",
-      "session_id": "r8-may-extra",
-      "number_label": "選挙第2号",
-      "kind": "選挙",
-      "title": "下市町議会副議長の選挙について",
-      "result": "選挙(投票)",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "shimoichi-r8-may-extra-06",
-      "session_id": "r8-may-extra",
-      "number_label": "選任第1号",
-      "kind": "選任",
-      "title": "下市町議会運営委員会、常任委員会および特別委員会の委員長並びに副委員長および委員の選任について",
-      "result": "原案選任",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "shimoichi-r8-may-extra-07",
-      "session_id": "r8-may-extra",
-      "number_label": "同意第2号",
-      "kind": "同意",
-      "title": "下市町監査委員の選任につき同意を求めることについて",
-      "result": "原案同意(起立採決)",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "shimoichi-r8-may-extra-08",
-      "session_id": "r8-may-extra",
-      "number_label": "承認第1号",
-      "kind": "承認",
-      "title": "専決処分した事件の承認について (下市町税条例の一部を改正する条例)",
-      "result": "原案承認",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "shimoichi-r8-may-extra-09",
-      "session_id": "r8-may-extra",
-      "number_label": "承認第2号",
-      "kind": "承認",
-      "title": "専決処分した事件の承認について (下市町国民健康保険税条例の一部を改正する条例)",
-      "result": "原案承認",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "shimoichi-r8-may-extra-10",
-      "session_id": "r8-may-extra",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "議会運営委員会の閉会中の所掌事務の審査の件について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "shimoichi-r8-may-extra-11",
-      "session_id": "r8-may-extra",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "常任委員会および特別委員会の閉会中の所管事務の審査の件について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "shimoichi-r8-june-01",
-      "session_id": "r8-june",
-      "number_label": "報告",
-      "kind": "報告",
-      "title": "例月出納検査結果報告書（令和8年4月分）",
-      "result": "報告",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "shimoichi-r8-june-02",
-      "session_id": "r8-june",
-      "number_label": "報告",
-      "kind": "報告",
-      "title": "令和7年度下市町一般会計繰越明許費繰越計算書",
-      "result": "報告",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "shimoichi-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "報告",
-      "kind": "報告",
-      "title": "議員派遣報告書",
-      "result": "報告",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "shimoichi-r8-june-04",
-      "session_id": "r8-june",
-      "number_label": "議案第27号",
-      "kind": "議案",
-      "title": "下市町印鑑登録および証明に関する条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "shimoichi-r8-june-05",
-      "session_id": "r8-june",
-      "number_label": "議案第28号",
-      "kind": "議案",
-      "title": "下市町子ども医療費助成条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "shimoichi-r8-june-06",
-      "session_id": "r8-june",
-      "number_label": "議案第29号",
-      "kind": "議案",
-      "title": "下市町ひとり親家庭等医療費助成条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "shimoichi-r8-june-07",
-      "session_id": "r8-june",
-      "number_label": "議案第30号",
-      "kind": "議案",
-      "title": "下市町心身障害者医療費助成条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "shimoichi-r8-june-08",
-      "session_id": "r8-june",
-      "number_label": "議案第31号",
-      "kind": "議案",
-      "title": "下市町介護保険条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "shimoichi-r8-june-09",
-      "session_id": "r8-june",
-      "number_label": "議案第32号",
-      "kind": "議案",
-      "title": "下市町消防団員等公務災害補償条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "shimoichi-r8-june-10",
-      "session_id": "r8-june",
-      "number_label": "議案第33号",
-      "kind": "議案",
-      "title": "南和広域衛生組合規約の変更について",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "shimoichi-r8-june-11",
-      "session_id": "r8-june",
-      "number_label": "議案第34号",
-      "kind": "議案",
-      "title": "町立下市あきつ学園屋内運動場空調設備等整備工事に係る請負契約の締結について",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "shimoichi-r8-june-12",
-      "session_id": "r8-june",
-      "number_label": "議案第35号",
-      "kind": "議案",
-      "title": "令和8年度下市町一般会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
-      "source_is_pdf": false,
-      "sort_order": 12
-    },
-    {
-      "id": "shimoichi-r8-june-13",
-      "session_id": "r8-june",
-      "number_label": "議案第36号",
-      "kind": "議案",
-      "title": "令和8年度下市町国民健康保険特別会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
-      "source_is_pdf": false,
-      "sort_order": 13
-    },
-    {
-      "id": "shimoichi-r8-june-14",
-      "session_id": "r8-june",
-      "number_label": "議案第37号",
-      "kind": "議案",
-      "title": "令和8年度下市町後期高齢者医療保険特別会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
-      "source_is_pdf": false,
-      "sort_order": 14
-    },
-    {
-      "id": "shimoichi-r8-june-15",
-      "session_id": "r8-june",
-      "number_label": "同意第3号",
-      "kind": "同意",
-      "title": "下市町農業委員会委員の任命につき同意を求めることについて",
-      "result": "原案同意(起立採決)",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
-      "source_is_pdf": false,
-      "sort_order": 15
-    },
-    {
-      "id": "shimoichi-r8-june-16",
-      "session_id": "r8-june",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "議会運営委員会の閉会中の所掌事務の審査の件について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
-      "source_is_pdf": false,
-      "sort_order": 16
-    },
-    {
-      "id": "shimoichi-r8-june-17",
-      "session_id": "r8-june",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "常任委員会および特別委員会の閉会中の所管事務の審査の件について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
-      "source_is_pdf": false,
-      "sort_order": 17
-    },
-    {
-      "id": "shimoichi-r8-september-01",
-      "session_id": "r8-september",
-      "number_label": "報告",
-      "kind": "報告",
-      "title": "例月出納検査結果報告書（令和7年5月分・6月分・7月分）",
-      "result": "報告",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "shimoichi-r8-september-02",
-      "session_id": "r8-september",
-      "number_label": "報告",
-      "kind": "報告",
-      "title": "令和7年度財政健全化判断比率等報告書",
-      "result": "報告",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "shimoichi-r8-september-03",
-      "session_id": "r8-september",
-      "number_label": "報告",
-      "kind": "報告",
-      "title": "議員派遣報告書",
-      "result": "報告",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "shimoichi-r8-september-04",
-      "session_id": "r8-september",
-      "number_label": "選挙第3号",
-      "kind": "選挙",
-      "title": "奈良県広域水道企業団議会議員の選挙について",
-      "result": "選挙（指名推薦）",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "shimoichi-r8-september-05",
-      "session_id": "r8-september",
-      "number_label": "承認第3号",
-      "kind": "承認",
-      "title": "専決処分した事件の承認について （令和7年度下市町一般会計補正予算（第2号）について）",
-      "result": "原案承認",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "shimoichi-r8-september-06",
-      "session_id": "r8-september",
-      "number_label": "議案第38号",
-      "kind": "議案",
-      "title": "下市町議会議員の議員報酬および費用弁償等に関する条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "shimoichi-r8-september-07",
-      "session_id": "r8-september",
       "number_label": "議案第39号",
       "kind": "議案",
-      "title": "特別職の職員で非常勤のものの報酬および費用弁償に関する条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
-      "source_is_pdf": false,
+      "title": "山添村税条例の一部を改正する条例の専決処分の承認を求めることについて",
+      "result": "承認",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "yamazoe-r8-may-extra-02",
+      "session_id": "r8-may-extra",
+      "number_label": "議案第40号",
+      "kind": "議案",
+      "title": "山添村国民健康保険税条例の一部を改正する条例の専決処分の承認を求めることについて",
+      "result": "承認",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "yamazoe-r8-may-extra-03",
+      "session_id": "r8-may-extra",
+      "number_label": "議案第41号",
+      "kind": "議案",
+      "title": "令和7年度山添村一般会計補正予算（第12号）の専決処分の承認を求めることについて",
+      "result": "承認",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "yamazoe-r8-may-extra-04",
+      "session_id": "r8-may-extra",
+      "number_label": "議案第42号",
+      "kind": "議案",
+      "title": "令和7年度山添村国民健康保険特別会計補正予算（第6号）の専決処分の承認を求めることについて",
+      "result": "承認",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "yamazoe-r8-may-extra-05",
+      "session_id": "r8-may-extra",
+      "number_label": "議案第43号",
+      "kind": "議案",
+      "title": "令和7年度山添村後期高齢者医療特別会計補正予算（第2号）の専決処分の承認を求めることについて",
+      "result": "承認",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "yamazoe-r8-may-extra-06",
+      "session_id": "r8-may-extra",
+      "number_label": "議案第44号",
+      "kind": "議案",
+      "title": "令和7年度山添村介護保険特別会計補正予算（第4号）の専決処分の承認を求めることについて",
+      "result": "承認",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "yamazoe-r8-may-extra-07",
+      "session_id": "r8-may-extra",
+      "number_label": "議案第45号",
+      "kind": "議案",
+      "title": "財産の取得について",
+      "result": "可決",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "shimoichi-r8-september-08",
-      "session_id": "r8-september",
-      "number_label": "議案第40号",
+      "id": "yamazoe-r8-may-extra-08",
+      "session_id": "r8-may-extra",
+      "number_label": "議案第46号",
       "kind": "議案",
-      "title": "特別職の職員で常勤のものの給与および旅費に関する条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
-      "source_is_pdf": false,
+      "title": "工事請負契約の締結について",
+      "result": "可決",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "shimoichi-r8-september-09",
-      "session_id": "r8-september",
-      "number_label": "議案第41号",
+      "id": "yamazoe-r8-june-01",
+      "session_id": "r8-june",
+      "number_label": "議案第47号",
       "kind": "議案",
-      "title": "下市町一般職の職員等の旅費の支給に関する条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
-      "source_is_pdf": false,
+      "title": "山添村印鑑条例の一部改正について",
+      "result": "可決",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "yamazoe-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "議案第48号",
+      "kind": "議案",
+      "title": "山添村立学校設置条例等の一部改正について",
+      "result": "可決",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "yamazoe-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "議案第49号",
+      "kind": "議案",
+      "title": "山添村消防団員等公務災害補償条例の一部改正について",
+      "result": "可決",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "yamazoe-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "議案第50号",
+      "kind": "議案",
+      "title": "令和8年度一般会計補正予算（第1号）について",
+      "result": "可決",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "yamazoe-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "議案第51号",
+      "kind": "議案",
+      "title": "令和8年度国民健康保険特別会計補正予算（第1号）について",
+      "result": "可決",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "yamazoe-r8-june-06",
+      "session_id": "r8-june",
+      "number_label": "議案第52号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "yamazoe-r8-june-07",
+      "session_id": "r8-june",
+      "number_label": "議案第53号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "yamazoe-r8-june-08",
+      "session_id": "r8-june",
+      "number_label": "議案第54号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "yamazoe-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "議案第55号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "shimoichi-r8-september-10",
-      "session_id": "r8-september",
-      "number_label": "議案第42号",
+      "id": "yamazoe-r8-june-10",
+      "session_id": "r8-june",
+      "number_label": "議案第56号",
       "kind": "議案",
-      "title": "下市町税条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
-      "source_is_pdf": false,
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "shimoichi-r8-september-11",
-      "session_id": "r8-september",
-      "number_label": "議案第43号",
+      "id": "yamazoe-r8-june-11",
+      "session_id": "r8-june",
+      "number_label": "議案第57号",
       "kind": "議案",
-      "title": "南和広域衛生組合の解散について",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
-      "source_is_pdf": false,
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "shimoichi-r8-september-12",
-      "session_id": "r8-september",
-      "number_label": "議案第44号",
+      "id": "yamazoe-r8-june-12",
+      "session_id": "r8-june",
+      "number_label": "議案第58号",
       "kind": "議案",
-      "title": "南和広域衛生組合の解散に伴う財産処分について",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
-      "source_is_pdf": false,
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "shimoichi-r8-september-13",
-      "session_id": "r8-september",
-      "number_label": "議案第45号",
+      "id": "yamazoe-r8-june-13",
+      "session_id": "r8-june",
+      "number_label": "議案第59号",
       "kind": "議案",
-      "title": "椿橋 橋梁補修工事に係る請負契約の締結について",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
-      "source_is_pdf": false,
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "shimoichi-r8-september-14",
-      "session_id": "r8-september",
-      "number_label": "議案第46号",
+      "id": "yamazoe-r8-june-14",
+      "session_id": "r8-june",
+      "number_label": "議案第60号",
       "kind": "議案",
-      "title": "下市町新火葬場建設工事に係る請負契約の締結について",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
-      "source_is_pdf": false,
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "shimoichi-r8-september-15",
-      "session_id": "r8-september",
-      "number_label": "議案第47号",
+      "id": "yamazoe-r8-june-15",
+      "session_id": "r8-june",
+      "number_label": "議案第61号",
       "kind": "議案",
-      "title": "下市町新火葬場火葬炉整備工事に係る請負契約の締結について",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
-      "source_is_pdf": false,
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "shimoichi-r8-september-16",
-      "session_id": "r8-september",
-      "number_label": "議案第48号",
+      "id": "yamazoe-r8-june-16",
+      "session_id": "r8-june",
+      "number_label": "議案第62号",
       "kind": "議案",
-      "title": "令和8年度下市町一般会計補正予算（第3号）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
-      "source_is_pdf": false,
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "shimoichi-r8-september-17",
-      "session_id": "r8-september",
-      "number_label": "議案第49号",
+      "id": "yamazoe-r8-june-17",
+      "session_id": "r8-june",
+      "number_label": "議案第63号",
       "kind": "議案",
-      "title": "令和8年度下市町国民健康保険特別会計補正予算（第2号）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
-      "source_is_pdf": false,
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "shimoichi-r8-september-18",
-      "session_id": "r8-september",
-      "number_label": "議案第50号",
+      "id": "yamazoe-r8-june-18",
+      "session_id": "r8-june",
+      "number_label": "議案第64号",
       "kind": "議案",
-      "title": "令和8年度下市町介護保険特別会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
-      "source_is_pdf": false,
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "shimoichi-r8-september-19",
-      "session_id": "r8-september",
-      "number_label": "認定第1号",
-      "kind": "認定",
-      "title": "令和7年度下市町一般会計歳入歳出決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
-      "source_is_pdf": false,
+      "id": "yamazoe-r8-june-19",
+      "session_id": "r8-june",
+      "number_label": "議案第65号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "shimoichi-r8-september-20",
-      "session_id": "r8-september",
-      "number_label": "認定第2号",
-      "kind": "認定",
-      "title": "令和7年度下市町国民健康保険特別会計歳入歳出決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
-      "source_is_pdf": false,
+      "id": "yamazoe-r8-june-20",
+      "session_id": "r8-june",
+      "number_label": "議案第66号",
+      "kind": "議案",
+      "title": "公の施設の指定管理者の指定について",
+      "result": "可決",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "shimoichi-r8-september-21",
-      "session_id": "r8-september",
-      "number_label": "認定第3号",
-      "kind": "認定",
-      "title": "令和7年度下市町後期高齢者医療保険特別会計歳入歳出決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
-      "source_is_pdf": false,
+      "id": "yamazoe-r8-june-21",
+      "session_id": "r8-june",
+      "number_label": "議案第67号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について",
+      "result": "可決",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "shimoichi-r8-september-22",
-      "session_id": "r8-september",
-      "number_label": "認定第4号",
-      "kind": "認定",
-      "title": "令和7年度下市町介護保険特別会計歳入歳出決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
-      "source_is_pdf": false,
+      "id": "yamazoe-r8-june-22",
+      "session_id": "r8-june",
+      "number_label": "議案第68号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について",
+      "result": "可決",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
       "sort_order": 22
     },
     {
-      "id": "shimoichi-r8-september-23",
-      "session_id": "r8-september",
-      "number_label": "認定第5号",
-      "kind": "認定",
-      "title": "令和7年度下市町下水道事業会計決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
-      "source_is_pdf": false,
+      "id": "yamazoe-r8-june-23",
+      "session_id": "r8-june",
+      "number_label": "発議第2号",
+      "kind": "発議",
+      "title": "奈良県広域消防組合議会議員の選出について",
+      "result": "否決",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
       "sort_order": 23
     },
     {
-      "id": "shimoichi-r8-september-24",
-      "session_id": "r8-september",
-      "number_label": "同意第4号",
-      "kind": "同意",
-      "title": "下市町教育委員会委員の任命につき同意を求めることについて",
-      "result": "原案同意(起立採決)",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
-      "source_is_pdf": false,
-      "sort_order": 24
-    },
-    {
-      "id": "shimoichi-r8-september-25",
-      "session_id": "r8-september",
-      "number_label": "諮問第1号",
-      "kind": "諮問",
-      "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
-      "result": "原案適任(起立採決)",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
-      "source_is_pdf": false,
-      "sort_order": 25
-    },
-    {
-      "id": "shimoichi-r8-september-26",
-      "session_id": "r8-september",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "議会運営委員会の閉会中の所掌事務の審査の件について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
-      "source_is_pdf": false,
-      "sort_order": 26
-    },
-    {
-      "id": "shimoichi-r8-september-27",
-      "session_id": "r8-september",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "常任委員会および特別委員会の閉会中の所管事務の審査の件について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
-      "source_is_pdf": false,
-      "sort_order": 27
-    },
-    {
-      "id": "shimoichi-r8-december-01",
-      "session_id": "r8-december",
-      "number_label": "報告",
-      "kind": "報告",
-      "title": "例月出納検査結果報告書（令和8年8月分・9月分・10月分）",
-      "result": "報告",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
-      "source_is_pdf": false,
+      "id": "yamazoe-r8-july-extra-01",
+      "session_id": "r8-july-extra",
+      "number_label": "議案第70号",
+      "kind": "議案",
+      "title": "山添村国民健康保険税条例の一部を改正する条例の専決処分の承認を求めることについて",
+      "result": "承認",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/07/%E8%AD%B0%E4%BC%9AHPR8.7.-22%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%891.pdf",
+      "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "shimoichi-r8-december-02",
-      "session_id": "r8-december",
-      "number_label": "報告",
-      "kind": "報告",
-      "title": "令和8年度定期監査報告書",
-      "result": "報告",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
-      "source_is_pdf": false,
+      "id": "yamazoe-r8-july-extra-02",
+      "session_id": "r8-july-extra",
+      "number_label": "議案第71号",
+      "kind": "議案",
+      "title": "令和8年度山添村一般会計補正予算（第2号）について",
+      "result": "可決",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/07/%E8%AD%B0%E4%BC%9AHPR8.7.-22%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%891.pdf",
+      "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "shimoichi-r8-december-03",
-      "session_id": "r8-december",
-      "number_label": "報告",
-      "kind": "報告",
-      "title": "議員派遣報告書",
-      "result": "報告",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
-      "source_is_pdf": false,
+      "id": "yamazoe-r8-july-extra-03",
+      "session_id": "r8-july-extra",
+      "number_label": "議案第72号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について",
+      "result": "可決",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/07/%E8%AD%B0%E4%BC%9AHPR8.7.-22%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%891.pdf",
+      "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "shimoichi-r8-december-04",
-      "session_id": "r8-december",
-      "number_label": "議案第51号",
+      "id": "yamazoe-r8-july-extra-04",
+      "session_id": "r8-july-extra",
+      "number_label": "議案第73号",
       "kind": "議案",
-      "title": "下市町議会の個人情報の保護に関する条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
-      "source_is_pdf": false,
+      "title": "財産の取得について",
+      "result": "可決",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/07/%E8%AD%B0%E4%BC%9AHPR8.7.-22%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%891.pdf",
+      "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "shimoichi-r8-december-05",
-      "session_id": "r8-december",
-      "number_label": "議案第52号",
+      "id": "yamazoe-r8-sept-01",
+      "session_id": "r8-sept",
+      "number_label": "議案第74号",
       "kind": "議案",
-      "title": "下市町議会議員の議員報酬および費用弁償等に関する条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
-      "source_is_pdf": false,
+      "title": "山添村認可地縁団体印鑑の登録及び証明に関する条例の一部改正について",
+      "result": "可決",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "yamazoe-r8-sept-02",
+      "session_id": "r8-sept",
+      "number_label": "議案第75号",
+      "kind": "議案",
+      "title": "山添村子ども・次世代応援医療費助成条例の一部改正について",
+      "result": "可決",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "yamazoe-r8-sept-03",
+      "session_id": "r8-sept",
+      "number_label": "議案第76号",
+      "kind": "議案",
+      "title": "山添村ひとり親家庭等医療費助成の一部改正について",
+      "result": "可決",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "yamazoe-r8-sept-04",
+      "session_id": "r8-sept",
+      "number_label": "議案第77号",
+      "kind": "議案",
+      "title": "山添村心身障害者医療費助成条例の一部改正について",
+      "result": "可決",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "yamazoe-r8-sept-05",
+      "session_id": "r8-sept",
+      "number_label": "議案第78号",
+      "kind": "議案",
+      "title": "令和8年度山添村一般会計補正予算（第3号）について",
+      "result": "可決",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "shimoichi-r8-december-06",
-      "session_id": "r8-december",
-      "number_label": "議案第53号",
+      "id": "yamazoe-r8-sept-06",
+      "session_id": "r8-sept",
+      "number_label": "議案第79号",
       "kind": "議案",
-      "title": "特別職の職員で常勤のものの給与および旅費に関する条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
-      "source_is_pdf": false,
+      "title": "令和8年度山添村国民健康保険特別会計補正予算（第2号）について",
+      "result": "可決",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "shimoichi-r8-december-07",
-      "session_id": "r8-december",
-      "number_label": "議案第54号",
+      "id": "yamazoe-r8-sept-07",
+      "session_id": "r8-sept",
+      "number_label": "議案第80号",
       "kind": "議案",
-      "title": "一般職の職員の給与に関する条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
-      "source_is_pdf": false,
+      "title": "令和8年度山添村後期高齢者医療特別会計補正予算（第1号）について",
+      "result": "可決",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "shimoichi-r8-december-08",
-      "session_id": "r8-december",
-      "number_label": "議案第55号",
+      "id": "yamazoe-r8-sept-08",
+      "session_id": "r8-sept",
+      "number_label": "議案第81号",
       "kind": "議案",
-      "title": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少および奈良県市町村総合事務組合規約の変更について",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
-      "source_is_pdf": false,
+      "title": "令和8年度山添村介護保険特別会計補正予算（第1号）について",
+      "result": "可決",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "shimoichi-r8-december-09",
-      "session_id": "r8-december",
-      "number_label": "議案第56号",
+      "id": "yamazoe-r8-sept-09",
+      "session_id": "r8-sept",
+      "number_label": "議案第82号",
       "kind": "議案",
-      "title": "下市町災害情報伝達手段整備事業に係る請負契約の締結について",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
-      "source_is_pdf": false,
+      "title": "令和8年度山添村簡易水道事業会計補正予算（第1号）について",
+      "result": "可決",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "shimoichi-r8-december-10",
-      "session_id": "r8-december",
-      "number_label": "議案第57号",
+      "id": "yamazoe-r8-sept-10",
+      "session_id": "r8-sept",
+      "number_label": "議案第83号",
       "kind": "議案",
-      "title": "町立下市あきつ学園屋内運動場空調設備等整備工事に係る請負契約の変更について",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
-      "source_is_pdf": false,
+      "title": "令和7年度山添村一般会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "shimoichi-r8-december-11",
-      "session_id": "r8-december",
-      "number_label": "議案第58号",
+      "id": "yamazoe-r8-sept-11",
+      "session_id": "r8-sept",
+      "number_label": "議案第84号",
       "kind": "議案",
-      "title": "令和8年度下市町一般会計補正予算（第4号）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
-      "source_is_pdf": false,
+      "title": "令和7年度山添村国民健康保険特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "shimoichi-r8-december-12",
-      "session_id": "r8-december",
-      "number_label": "議案第59号",
+      "id": "yamazoe-r8-sept-12",
+      "session_id": "r8-sept",
+      "number_label": "議案第85号",
       "kind": "議案",
-      "title": "令和8年度下市町介護保険特別会計補正予算（第2号）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
-      "source_is_pdf": false,
+      "title": "令和7年度山添村後期高齢者医療特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "shimoichi-r8-december-13",
-      "session_id": "r8-december",
-      "number_label": "議案第60号",
+      "id": "yamazoe-r8-sept-13",
+      "session_id": "r8-sept",
+      "number_label": "議案第86号",
       "kind": "議案",
-      "title": "令和8年度下市町下水道事業会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
-      "source_is_pdf": false,
+      "title": "令和7年度山添村介護保険特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "shimoichi-r8-december-14",
-      "session_id": "r8-december",
-      "number_label": "同意第5号",
-      "kind": "同意",
-      "title": "下市町固定資産評価審査委員会委員の選任につき同意を求めることについて",
-      "result": "原案同意(起立採決)",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
-      "source_is_pdf": false,
+      "id": "yamazoe-r8-sept-14",
+      "session_id": "r8-sept",
+      "number_label": "議案第87号",
+      "kind": "議案",
+      "title": "令和7年度山添村大和高原北部地区基幹水利施設管理特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "shimoichi-r8-december-15",
-      "session_id": "r8-december",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "議会運営委員会の閉会中の所掌事務の審査の件について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
-      "source_is_pdf": false,
+      "id": "yamazoe-r8-sept-15",
+      "session_id": "r8-sept",
+      "number_label": "議案第88号",
+      "kind": "議案",
+      "title": "令和7年度山添村簡易水道事業会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "shimoichi-r8-december-16",
-      "session_id": "r8-december",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "常任委員会および特別委員会の閉会中の所管事務の審査の件について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
-      "source_is_pdf": false,
+      "id": "yamazoe-r8-sept-16",
+      "session_id": "r8-sept",
+      "number_label": "議案第89号",
+      "kind": "議案",
+      "title": "令和7年度山添村下水道事業会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
       "sort_order": 16
+    },
+    {
+      "id": "yamazoe-r8-sept-17",
+      "session_id": "r8-sept",
+      "number_label": "議案第90号",
+      "kind": "議案",
+      "title": "人権擁護委員の推薦につき意見を求めることについて",
+      "result": "適任",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "yamazoe-r8-sept-18",
+      "session_id": "r8-sept",
+      "number_label": "議案第91号",
+      "kind": "議案",
+      "title": "人権擁護委員の推薦につき意見を求めることについて",
+      "result": "適任",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "yamazoe-r8-sept-19",
+      "session_id": "r8-sept",
+      "number_label": "議案第92号",
+      "kind": "議案",
+      "title": "教育委員会委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "yamazoe-r8-sept-20",
+      "session_id": "r8-sept",
+      "number_label": "議案第93号",
+      "kind": "議案",
+      "title": "公平委員会委員の選任につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "yamazoe-r8-sept-21",
+      "session_id": "r8-sept",
+      "number_label": "議案第94号",
+      "kind": "議案",
+      "title": "固定資産評価審査委員会委員の選任につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "yamazoe-r8-sept-22",
+      "session_id": "r8-sept",
+      "number_label": "議案第95号",
+      "kind": "議案",
+      "title": "令和8年度山添村一般会計補正予算（第4号）について",
+      "result": "可決",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "yamazoe-r8-sept-23",
+      "session_id": "r8-sept",
+      "number_label": "議案第96号",
+      "kind": "議案",
+      "title": "監査委員の選任につき同意を求めることついて",
+      "result": "同意",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "shimoichi-r8-may-extra-01",
+      "bill_id": "yamazoe-r8-may-extra-01",
       "level": "normal",
-      "summary": "「例月出納検査結果報告書（令和8年3月分）」は、令和8年第4回臨時会（5月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「例月出納検査結果報告書（令和8年3月分）」は、令和8年第4回臨時会（5月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html"
+      "summary": "「山添村税条例の一部を改正する条例の専決処分の承認を求めることについて」（議案第39号）は、令和8年第2回臨時会（5月）の公式議案・議決結果一覧表に掲載されています。結果は「承認」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「山添村税条例の一部を改正する条例の専決処分の承認を求めることについて」（議案第39号）は、令和8年第2回臨時会（5月）の公式議案・議決結果一覧表に掲載されています。結果は「承認」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-may-extra-02",
+      "bill_id": "yamazoe-r8-may-extra-02",
       "level": "normal",
-      "summary": "「下市町議会議長の辞職の許可について」は、令和8年第4回臨時会（5月）の公式町議会だよりページに許可第1号として掲載されています。結果は「許可」です。提出者は副議長です。議決月日は5月7日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「下市町議会議長の辞職の許可について」は、令和8年第4回臨時会（5月）の公式町議会だよりページに許可第1号として掲載されています。結果は「許可」です。提出者は副議長です。議決月日は5月7日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html"
+      "summary": "「山添村国民健康保険税条例の一部を改正する条例の専決処分の承認を求めることについて」（議案第40号）は、令和8年第2回臨時会（5月）の公式議案・議決結果一覧表に掲載されています。結果は「承認」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「山添村国民健康保険税条例の一部を改正する条例の専決処分の承認を求めることについて」（議案第40号）は、令和8年第2回臨時会（5月）の公式議案・議決結果一覧表に掲載されています。結果は「承認」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-may-extra-03",
+      "bill_id": "yamazoe-r8-may-extra-03",
       "level": "normal",
-      "summary": "「下市町議会議長の選挙について」は、令和8年第4回臨時会（5月）の公式町議会だよりページに選挙第1号として掲載されています。結果は「選挙(投票)」です。提出者は副議長です。議決月日は5月7日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「下市町議会議長の選挙について」は、令和8年第4回臨時会（5月）の公式町議会だよりページに選挙第1号として掲載されています。結果は「選挙(投票)」です。提出者は副議長です。議決月日は5月7日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html"
+      "summary": "「令和7年度山添村一般会計補正予算（第12号）の専決処分の承認を求めることについて」（議案第41号）は、令和8年第2回臨時会（5月）の公式議案・議決結果一覧表に掲載されています。結果は「承認」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「令和7年度山添村一般会計補正予算（第12号）の専決処分の承認を求めることについて」（議案第41号）は、令和8年第2回臨時会（5月）の公式議案・議決結果一覧表に掲載されています。結果は「承認」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-may-extra-04",
+      "bill_id": "yamazoe-r8-may-extra-04",
       "level": "normal",
-      "summary": "「下市町議会副議長の辞職の許可について」は、令和8年第4回臨時会（5月）の公式町議会だよりページに許可第2号として掲載されています。結果は「欠番」です。提出者は議長です。備考は「欠 番」と表示されています。公式表では欠番と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「下市町議会副議長の辞職の許可について」は、令和8年第4回臨時会（5月）の公式町議会だよりページに許可第2号として掲載されています。結果は「欠番」です。提出者は議長です。備考は「欠 番」と表示されています。公式表では欠番と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html"
+      "summary": "「令和7年度山添村国民健康保険特別会計補正予算（第6号）の専決処分の承認を求めることについて」（議案第42号）は、令和8年第2回臨時会（5月）の公式議案・議決結果一覧表に掲載されています。結果は「承認」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「令和7年度山添村国民健康保険特別会計補正予算（第6号）の専決処分の承認を求めることについて」（議案第42号）は、令和8年第2回臨時会（5月）の公式議案・議決結果一覧表に掲載されています。結果は「承認」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-may-extra-05",
+      "bill_id": "yamazoe-r8-may-extra-05",
       "level": "normal",
-      "summary": "「下市町議会副議長の選挙について」は、令和8年第4回臨時会（5月）の公式町議会だよりページに選挙第2号として掲載されています。結果は「選挙(投票)」です。提出者は議員です。議決月日は5月7日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「下市町議会副議長の選挙について」は、令和8年第4回臨時会（5月）の公式町議会だよりページに選挙第2号として掲載されています。結果は「選挙(投票)」です。提出者は議員です。議決月日は5月7日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html"
+      "summary": "「令和7年度山添村後期高齢者医療特別会計補正予算（第2号）の専決処分の承認を求めることについて」（議案第43号）は、令和8年第2回臨時会（5月）の公式議案・議決結果一覧表に掲載されています。結果は「承認」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「令和7年度山添村後期高齢者医療特別会計補正予算（第2号）の専決処分の承認を求めることについて」（議案第43号）は、令和8年第2回臨時会（5月）の公式議案・議決結果一覧表に掲載されています。結果は「承認」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-may-extra-06",
+      "bill_id": "yamazoe-r8-may-extra-06",
       "level": "normal",
-      "summary": "「下市町議会運営委員会、常任委員会および特別委員会の委員長並びに副委員長および委員の選任について」は、令和8年第4回臨時会（5月）の公式町議会だよりページに選任第1号として掲載されています。結果は「原案選任」です。提出者は議長です。議決月日は5月7日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「下市町議会運営委員会、常任委員会および特別委員会の委員長並びに副委員長および委員の選任について」は、令和8年第4回臨時会（5月）の公式町議会だよりページに選任第1号として掲載されています。結果は「原案選任」です。提出者は議長です。議決月日は5月7日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html"
+      "summary": "「令和7年度山添村介護保険特別会計補正予算（第4号）の専決処分の承認を求めることについて」（議案第44号）は、令和8年第2回臨時会（5月）の公式議案・議決結果一覧表に掲載されています。結果は「承認」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「令和7年度山添村介護保険特別会計補正予算（第4号）の専決処分の承認を求めることについて」（議案第44号）は、令和8年第2回臨時会（5月）の公式議案・議決結果一覧表に掲載されています。結果は「承認」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-may-extra-07",
+      "bill_id": "yamazoe-r8-may-extra-07",
       "level": "normal",
-      "summary": "「下市町監査委員の選任につき同意を求めることについて」は、令和8年第4回臨時会（5月）の公式町議会だよりページに同意第2号として掲載されています。結果は「原案同意(起立採決)」です。提出者は町長です。議決月日は5月7日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「下市町監査委員の選任につき同意を求めることについて」は、令和8年第4回臨時会（5月）の公式町議会だよりページに同意第2号として掲載されています。結果は「原案同意(起立採決)」です。提出者は町長です。議決月日は5月7日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html"
+      "summary": "「財産の取得について」（議案第45号）は、令和8年第2回臨時会（5月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「財産の取得について」（議案第45号）は、令和8年第2回臨時会（5月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-may-extra-08",
+      "bill_id": "yamazoe-r8-may-extra-08",
       "level": "normal",
-      "summary": "「専決処分した事件の承認について (下市町税条例の一部を改正する条例)」は、令和8年第4回臨時会（5月）の公式町議会だよりページに承認第1号として掲載されています。結果は「原案承認」です。提出者は町長です。議決月日は5月7日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「専決処分した事件の承認について (下市町税条例の一部を改正する条例)」は、令和8年第4回臨時会（5月）の公式町議会だよりページに承認第1号として掲載されています。結果は「原案承認」です。提出者は町長です。議決月日は5月7日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html"
+      "summary": "「工事請負契約の締結について」（議案第46号）は、令和8年第2回臨時会（5月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「工事請負契約の締結について」（議案第46号）は、令和8年第2回臨時会（5月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-may-extra-09",
+      "bill_id": "yamazoe-r8-june-01",
       "level": "normal",
-      "summary": "「専決処分した事件の承認について (下市町国民健康保険税条例の一部を改正する条例)」は、令和8年第4回臨時会（5月）の公式町議会だよりページに承認第2号として掲載されています。結果は「原案承認」です。提出者は町長です。議決月日は5月7日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「専決処分した事件の承認について (下市町国民健康保険税条例の一部を改正する条例)」は、令和8年第4回臨時会（5月）の公式町議会だよりページに承認第2号として掲載されています。結果は「原案承認」です。提出者は町長です。議決月日は5月7日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html"
+      "summary": "「山添村印鑑条例の一部改正について」（議案第47号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「山添村印鑑条例の一部改正について」（議案第47号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-may-extra-10",
+      "bill_id": "yamazoe-r8-june-02",
       "level": "normal",
-      "summary": "「議会運営委員会の閉会中の所掌事務の審査の件について」は、令和8年第4回臨時会（5月）の公式町議会だよりページにその他として掲載されています。結果は「結果は公式サイトで未公表」です。公式表では議案番号・議決結果とも空欄のため、結果は公式サイトで未公表と記録しています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「議会運営委員会の閉会中の所掌事務の審査の件について」は、令和8年第4回臨時会（5月）の公式町議会だよりページにその他として掲載されています。結果は「結果は公式サイトで未公表」です。公式表では議案番号・議決結果とも空欄のため、結果は公式サイトで未公表と記録しています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html"
+      "summary": "「山添村立学校設置条例等の一部改正について」（議案第48号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「山添村立学校設置条例等の一部改正について」（議案第48号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-may-extra-11",
+      "bill_id": "yamazoe-r8-june-03",
       "level": "normal",
-      "summary": "「常任委員会および特別委員会の閉会中の所管事務の審査の件について」は、令和8年第4回臨時会（5月）の公式町議会だよりページにその他として掲載されています。結果は「結果は公式サイトで未公表」です。公式表では議案番号・議決結果とも空欄のため、結果は公式サイトで未公表と記録しています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「常任委員会および特別委員会の閉会中の所管事務の審査の件について」は、令和8年第4回臨時会（5月）の公式町議会だよりページにその他として掲載されています。結果は「結果は公式サイトで未公表」です。公式表では議案番号・議決結果とも空欄のため、結果は公式サイトで未公表と記録しています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html"
+      "summary": "「山添村消防団員等公務災害補償条例の一部改正について」（議案第49号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「山添村消防団員等公務災害補償条例の一部改正について」（議案第49号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-june-01",
+      "bill_id": "yamazoe-r8-june-04",
       "level": "normal",
-      "summary": "「例月出納検査結果報告書（令和8年4月分）」は、令和8年第5回定例会（6月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「例月出納検査結果報告書（令和8年4月分）」は、令和8年第5回定例会（6月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+      "summary": "「令和8年度一般会計補正予算（第1号）について」（議案第50号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「令和8年度一般会計補正予算（第1号）について」（議案第50号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-june-02",
+      "bill_id": "yamazoe-r8-june-05",
       "level": "normal",
-      "summary": "「令和7年度下市町一般会計繰越明許費繰越計算書」は、令和8年第5回定例会（6月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「令和7年度下市町一般会計繰越明許費繰越計算書」は、令和8年第5回定例会（6月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+      "summary": "「令和8年度国民健康保険特別会計補正予算（第1号）について」（議案第51号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「令和8年度国民健康保険特別会計補正予算（第1号）について」（議案第51号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-june-03",
+      "bill_id": "yamazoe-r8-june-06",
       "level": "normal",
-      "summary": "「議員派遣報告書」は、令和8年第5回定例会（6月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「議員派遣報告書」は、令和8年第5回定例会（6月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+      "summary": "「農業委員会委員の任命につき同意を求めることについて」（議案第52号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「農業委員会委員の任命につき同意を求めることについて」（議案第52号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-june-04",
+      "bill_id": "yamazoe-r8-june-07",
       "level": "normal",
-      "summary": "「下市町印鑑登録および証明に関する条例の一部を改正する条例」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第27号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「下市町印鑑登録および証明に関する条例の一部を改正する条例」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第27号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+      "summary": "「農業委員会委員の任命につき同意を求めることについて」（議案第53号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「農業委員会委員の任命につき同意を求めることについて」（議案第53号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-june-05",
+      "bill_id": "yamazoe-r8-june-08",
       "level": "normal",
-      "summary": "「下市町子ども医療費助成条例の一部を改正する条例」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第28号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「下市町子ども医療費助成条例の一部を改正する条例」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第28号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+      "summary": "「農業委員会委員の任命につき同意を求めることについて」（議案第54号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「農業委員会委員の任命につき同意を求めることについて」（議案第54号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-june-06",
+      "bill_id": "yamazoe-r8-june-09",
       "level": "normal",
-      "summary": "「下市町ひとり親家庭等医療費助成条例の一部を改正する条例」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第29号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「下市町ひとり親家庭等医療費助成条例の一部を改正する条例」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第29号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+      "summary": "「農業委員会委員の任命につき同意を求めることについて」（議案第55号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「農業委員会委員の任命につき同意を求めることについて」（議案第55号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-june-07",
+      "bill_id": "yamazoe-r8-june-10",
       "level": "normal",
-      "summary": "「下市町心身障害者医療費助成条例の一部を改正する条例」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第30号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「下市町心身障害者医療費助成条例の一部を改正する条例」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第30号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+      "summary": "「農業委員会委員の任命につき同意を求めることについて」（議案第56号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「農業委員会委員の任命につき同意を求めることについて」（議案第56号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-june-08",
+      "bill_id": "yamazoe-r8-june-11",
       "level": "normal",
-      "summary": "「下市町介護保険条例の一部を改正する条例」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第31号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「下市町介護保険条例の一部を改正する条例」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第31号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+      "summary": "「農業委員会委員の任命につき同意を求めることについて」（議案第57号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「農業委員会委員の任命につき同意を求めることについて」（議案第57号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-june-09",
+      "bill_id": "yamazoe-r8-june-12",
       "level": "normal",
-      "summary": "「下市町消防団員等公務災害補償条例の一部を改正する条例」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第32号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「下市町消防団員等公務災害補償条例の一部を改正する条例」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第32号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+      "summary": "「農業委員会委員の任命につき同意を求めることについて」（議案第58号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「農業委員会委員の任命につき同意を求めることについて」（議案第58号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-june-10",
+      "bill_id": "yamazoe-r8-june-13",
       "level": "normal",
-      "summary": "「南和広域衛生組合規約の変更について」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第33号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「南和広域衛生組合規約の変更について」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第33号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+      "summary": "「農業委員会委員の任命につき同意を求めることについて」（議案第59号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「農業委員会委員の任命につき同意を求めることについて」（議案第59号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-june-11",
+      "bill_id": "yamazoe-r8-june-14",
       "level": "normal",
-      "summary": "「町立下市あきつ学園屋内運動場空調設備等整備工事に係る請負契約の締結について」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第34号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「建設経済委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「町立下市あきつ学園屋内運動場空調設備等整備工事に係る請負契約の締結について」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第34号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「建設経済委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+      "summary": "「農業委員会委員の任命につき同意を求めることについて」（議案第60号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「農業委員会委員の任命につき同意を求めることについて」（議案第60号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-june-12",
+      "bill_id": "yamazoe-r8-june-15",
       "level": "normal",
-      "summary": "「令和8年度下市町一般会計補正予算（第1号）について」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第35号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「予算特別委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「令和8年度下市町一般会計補正予算（第1号）について」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第35号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「予算特別委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+      "summary": "「農業委員会委員の任命につき同意を求めることについて」（議案第61号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「農業委員会委員の任命につき同意を求めることについて」（議案第61号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-june-13",
+      "bill_id": "yamazoe-r8-june-16",
       "level": "normal",
-      "summary": "「令和8年度下市町国民健康保険特別会計補正予算（第1号）について」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第36号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「予算特別委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「令和8年度下市町国民健康保険特別会計補正予算（第1号）について」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第36号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「予算特別委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+      "summary": "「農業委員会委員の任命につき同意を求めることについて」（議案第62号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「農業委員会委員の任命につき同意を求めることについて」（議案第62号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-june-14",
+      "bill_id": "yamazoe-r8-june-17",
       "level": "normal",
-      "summary": "「令和8年度下市町後期高齢者医療保険特別会計補正予算（第1号）について」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第37号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「予算特別委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「令和8年度下市町後期高齢者医療保険特別会計補正予算（第1号）について」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第37号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「予算特別委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+      "summary": "「農業委員会委員の任命につき同意を求めることについて」（議案第63号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「農業委員会委員の任命につき同意を求めることについて」（議案第63号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-june-15",
+      "bill_id": "yamazoe-r8-june-18",
       "level": "normal",
-      "summary": "「下市町農業委員会委員の任命につき同意を求めることについて」は、令和8年第5回定例会（6月）の公式町議会だよりページに同意第3号として掲載されています。結果は「原案同意(起立採決)」です。提出者は町長です。議決月日は6月8日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「下市町農業委員会委員の任命につき同意を求めることについて」は、令和8年第5回定例会（6月）の公式町議会だよりページに同意第3号として掲載されています。結果は「原案同意(起立採決)」です。提出者は町長です。議決月日は6月8日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+      "summary": "「農業委員会委員の任命につき同意を求めることについて」（議案第64号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「農業委員会委員の任命につき同意を求めることについて」（議案第64号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-june-16",
+      "bill_id": "yamazoe-r8-june-19",
       "level": "normal",
-      "summary": "「議会運営委員会の閉会中の所掌事務の審査の件について」は、令和8年第5回定例会（6月）の公式町議会だよりページにその他として掲載されています。結果は「結果は公式サイトで未公表」です。公式表では議案番号・議決結果とも空欄のため、結果は公式サイトで未公表と記録しています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「議会運営委員会の閉会中の所掌事務の審査の件について」は、令和8年第5回定例会（6月）の公式町議会だよりページにその他として掲載されています。結果は「結果は公式サイトで未公表」です。公式表では議案番号・議決結果とも空欄のため、結果は公式サイトで未公表と記録しています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+      "summary": "「農業委員会委員の任命につき同意を求めることについて」（議案第65号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「農業委員会委員の任命につき同意を求めることについて」（議案第65号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-june-17",
+      "bill_id": "yamazoe-r8-june-20",
       "level": "normal",
-      "summary": "「常任委員会および特別委員会の閉会中の所管事務の審査の件について」は、令和8年第5回定例会（6月）の公式町議会だよりページにその他として掲載されています。結果は「結果は公式サイトで未公表」です。公式表では議案番号・議決結果とも空欄のため、結果は公式サイトで未公表と記録しています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「常任委員会および特別委員会の閉会中の所管事務の審査の件について」は、令和8年第5回定例会（6月）の公式町議会だよりページにその他として掲載されています。結果は「結果は公式サイトで未公表」です。公式表では議案番号・議決結果とも空欄のため、結果は公式サイトで未公表と記録しています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+      "summary": "「公の施設の指定管理者の指定について」（議案第66号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「公の施設の指定管理者の指定について」（議案第66号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-september-01",
+      "bill_id": "yamazoe-r8-june-21",
       "level": "normal",
-      "summary": "「例月出納検査結果報告書（令和7年5月分・6月分・7月分）」は、令和8年第6回定例会（9月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「例月出納検査結果報告書（令和7年5月分・6月分・7月分）」は、令和8年第6回定例会（9月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+      "summary": "「工事請負契約の締結について」（議案第67号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「工事請負契約の締結について」（議案第67号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-september-02",
+      "bill_id": "yamazoe-r8-june-22",
       "level": "normal",
-      "summary": "「令和7年度財政健全化判断比率等報告書」は、令和8年第6回定例会（9月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「令和7年度財政健全化判断比率等報告書」は、令和8年第6回定例会（9月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+      "summary": "「工事請負契約の締結について」（議案第68号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「工事請負契約の締結について」（議案第68号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-september-03",
+      "bill_id": "yamazoe-r8-june-23",
       "level": "normal",
-      "summary": "「議員派遣報告書」は、令和8年第6回定例会（9月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「議員派遣報告書」は、令和8年第6回定例会（9月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+      "summary": "「奈良県広域消防組合議会議員の選出について」（発議第2号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「否決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「奈良県広域消防組合議会議員の選出について」（発議第2号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「否決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-september-04",
+      "bill_id": "yamazoe-r8-july-extra-01",
       "level": "normal",
-      "summary": "「奈良県広域水道企業団議会議員の選挙について」は、令和8年第6回定例会（9月）の公式町議会だよりページに選挙第3号として掲載されています。結果は「選挙（指名推薦）」です。提出者は議長です。議決月日は9月3日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「奈良県広域水道企業団議会議員の選挙について」は、令和8年第6回定例会（9月）の公式町議会だよりページに選挙第3号として掲載されています。結果は「選挙（指名推薦）」です。提出者は議長です。議決月日は9月3日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+      "summary": "「山添村国民健康保険税条例の一部を改正する条例の専決処分の承認を求めることについて」（議案第70号）は、令和8年第3回臨時会（7月）の公式議案・議決結果一覧表に掲載されています。結果は「承認」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「山添村国民健康保険税条例の一部を改正する条例の専決処分の承認を求めることについて」（議案第70号）は、令和8年第3回臨時会（7月）の公式議案・議決結果一覧表に掲載されています。結果は「承認」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/07/%E8%AD%B0%E4%BC%9AHPR8.7.-22%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%891.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-september-05",
+      "bill_id": "yamazoe-r8-july-extra-02",
       "level": "normal",
-      "summary": "「専決処分した事件の承認について （令和7年度下市町一般会計補正予算（第2号）について）」は、令和8年第6回定例会（9月）の公式町議会だよりページに承認第3号として掲載されています。結果は「原案承認」です。提出者は町長です。議決月日は9月3日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「専決処分した事件の承認について （令和7年度下市町一般会計補正予算（第2号）について）」は、令和8年第6回定例会（9月）の公式町議会だよりページに承認第3号として掲載されています。結果は「原案承認」です。提出者は町長です。議決月日は9月3日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+      "summary": "「令和8年度山添村一般会計補正予算（第2号）について」（議案第71号）は、令和8年第3回臨時会（7月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「令和8年度山添村一般会計補正予算（第2号）について」（議案第71号）は、令和8年第3回臨時会（7月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/07/%E8%AD%B0%E4%BC%9AHPR8.7.-22%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%891.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-september-06",
+      "bill_id": "yamazoe-r8-july-extra-03",
       "level": "normal",
-      "summary": "「下市町議会議員の議員報酬および費用弁償等に関する条例の一部を改正する条例」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第38号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「下市町議会議員の議員報酬および費用弁償等に関する条例の一部を改正する条例」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第38号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+      "summary": "「工事請負契約の締結について」（議案第72号）は、令和8年第3回臨時会（7月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「工事請負契約の締結について」（議案第72号）は、令和8年第3回臨時会（7月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/07/%E8%AD%B0%E4%BC%9AHPR8.7.-22%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%891.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-september-07",
+      "bill_id": "yamazoe-r8-july-extra-04",
       "level": "normal",
-      "summary": "「特別職の職員で非常勤のものの報酬および費用弁償に関する条例の一部を改正する条例」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第39号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「特別職の職員で非常勤のものの報酬および費用弁償に関する条例の一部を改正する条例」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第39号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+      "summary": "「財産の取得について」（議案第73号）は、令和8年第3回臨時会（7月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「財産の取得について」（議案第73号）は、令和8年第3回臨時会（7月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/07/%E8%AD%B0%E4%BC%9AHPR8.7.-22%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%891.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-september-08",
+      "bill_id": "yamazoe-r8-sept-01",
       "level": "normal",
-      "summary": "「特別職の職員で常勤のものの給与および旅費に関する条例の一部を改正する条例」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第40号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「特別職の職員で常勤のものの給与および旅費に関する条例の一部を改正する条例」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第40号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+      "summary": "「山添村認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第74号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「山添村認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第74号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-september-09",
+      "bill_id": "yamazoe-r8-sept-02",
       "level": "normal",
-      "summary": "「下市町一般職の職員等の旅費の支給に関する条例の一部を改正する条例」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第41号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「下市町一般職の職員等の旅費の支給に関する条例の一部を改正する条例」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第41号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+      "summary": "「山添村子ども・次世代応援医療費助成条例の一部改正について」（議案第75号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「山添村子ども・次世代応援医療費助成条例の一部改正について」（議案第75号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-september-10",
+      "bill_id": "yamazoe-r8-sept-03",
       "level": "normal",
-      "summary": "「下市町税条例の一部を改正する条例」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第42号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「下市町税条例の一部を改正する条例」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第42号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+      "summary": "「山添村ひとり親家庭等医療費助成の一部改正について」（議案第76号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「山添村ひとり親家庭等医療費助成の一部改正について」（議案第76号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-september-11",
+      "bill_id": "yamazoe-r8-sept-04",
       "level": "normal",
-      "summary": "「南和広域衛生組合の解散について」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第43号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「南和広域衛生組合の解散について」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第43号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+      "summary": "「山添村心身障害者医療費助成条例の一部改正について」（議案第77号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「山添村心身障害者医療費助成条例の一部改正について」（議案第77号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-september-12",
+      "bill_id": "yamazoe-r8-sept-05",
       "level": "normal",
-      "summary": "「南和広域衛生組合の解散に伴う財産処分について」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第44号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「南和広域衛生組合の解散に伴う財産処分について」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第44号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+      "summary": "「令和8年度山添村一般会計補正予算（第3号）について」（議案第78号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「令和8年度山添村一般会計補正予算（第3号）について」（議案第78号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-september-13",
+      "bill_id": "yamazoe-r8-sept-06",
       "level": "normal",
-      "summary": "「椿橋 橋梁補修工事に係る請負契約の締結について」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第45号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「建設経済委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「椿橋 橋梁補修工事に係る請負契約の締結について」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第45号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「建設経済委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+      "summary": "「令和8年度山添村国民健康保険特別会計補正予算（第2号）について」（議案第79号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「令和8年度山添村国民健康保険特別会計補正予算（第2号）について」（議案第79号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-september-14",
+      "bill_id": "yamazoe-r8-sept-07",
       "level": "normal",
-      "summary": "「下市町新火葬場建設工事に係る請負契約の締結について」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第46号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「建設経済委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「下市町新火葬場建設工事に係る請負契約の締結について」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第46号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「建設経済委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+      "summary": "「令和8年度山添村後期高齢者医療特別会計補正予算（第1号）について」（議案第80号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「令和8年度山添村後期高齢者医療特別会計補正予算（第1号）について」（議案第80号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-september-15",
+      "bill_id": "yamazoe-r8-sept-08",
       "level": "normal",
-      "summary": "「下市町新火葬場火葬炉整備工事に係る請負契約の締結について」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第47号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「建設経済委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「下市町新火葬場火葬炉整備工事に係る請負契約の締結について」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第47号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「建設経済委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+      "summary": "「令和8年度山添村介護保険特別会計補正予算（第1号）について」（議案第81号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「令和8年度山添村介護保険特別会計補正予算（第1号）について」（議案第81号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-september-16",
+      "bill_id": "yamazoe-r8-sept-09",
       "level": "normal",
-      "summary": "「令和8年度下市町一般会計補正予算（第3号）について」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第48号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「予算決算 特別委員会 付託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「令和8年度下市町一般会計補正予算（第3号）について」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第48号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「予算決算 特別委員会 付託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+      "summary": "「令和8年度山添村簡易水道事業会計補正予算（第1号）について」（議案第82号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「令和8年度山添村簡易水道事業会計補正予算（第1号）について」（議案第82号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-september-17",
+      "bill_id": "yamazoe-r8-sept-10",
       "level": "normal",
-      "summary": "「令和8年度下市町国民健康保険特別会計補正予算（第2号）について」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第49号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「予算決算 特別委員会 付託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「令和8年度下市町国民健康保険特別会計補正予算（第2号）について」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第49号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「予算決算 特別委員会 付託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+      "summary": "「令和7年度山添村一般会計歳入歳出決算の認定について」（議案第83号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「認定」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「令和7年度山添村一般会計歳入歳出決算の認定について」（議案第83号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「認定」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-september-18",
+      "bill_id": "yamazoe-r8-sept-11",
       "level": "normal",
-      "summary": "「令和8年度下市町介護保険特別会計補正予算（第1号）について」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第50号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「予算決算 特別委員会 付託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「令和8年度下市町介護保険特別会計補正予算（第1号）について」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第50号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「予算決算 特別委員会 付託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+      "summary": "「令和7年度山添村国民健康保険特別会計歳入歳出決算の認定について」（議案第84号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「認定」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「令和7年度山添村国民健康保険特別会計歳入歳出決算の認定について」（議案第84号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「認定」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-september-19",
+      "bill_id": "yamazoe-r8-sept-12",
       "level": "normal",
-      "summary": "「令和7年度下市町一般会計歳入歳出決算認定について」は、令和8年第6回定例会（9月）の公式町議会だよりページに認定第1号として掲載されています。結果は「原案認定」です。提出者は町長です。議決月日は9月9日です。備考は「予算決算 特別委員会 付託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「令和7年度下市町一般会計歳入歳出決算認定について」は、令和8年第6回定例会（9月）の公式町議会だよりページに認定第1号として掲載されています。結果は「原案認定」です。提出者は町長です。議決月日は9月9日です。備考は「予算決算 特別委員会 付託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+      "summary": "「令和7年度山添村後期高齢者医療特別会計歳入歳出決算の認定について」（議案第85号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「認定」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「令和7年度山添村後期高齢者医療特別会計歳入歳出決算の認定について」（議案第85号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「認定」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-september-20",
+      "bill_id": "yamazoe-r8-sept-13",
       "level": "normal",
-      "summary": "「令和7年度下市町国民健康保険特別会計歳入歳出決算認定について」は、令和8年第6回定例会（9月）の公式町議会だよりページに認定第2号として掲載されています。結果は「原案認定」です。提出者は町長です。議決月日は9月9日です。備考は「予算決算 特別委員会 付託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「令和7年度下市町国民健康保険特別会計歳入歳出決算認定について」は、令和8年第6回定例会（9月）の公式町議会だよりページに認定第2号として掲載されています。結果は「原案認定」です。提出者は町長です。議決月日は9月9日です。備考は「予算決算 特別委員会 付託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+      "summary": "「令和7年度山添村介護保険特別会計歳入歳出決算の認定について」（議案第86号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「認定」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「令和7年度山添村介護保険特別会計歳入歳出決算の認定について」（議案第86号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「認定」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-september-21",
+      "bill_id": "yamazoe-r8-sept-14",
       "level": "normal",
-      "summary": "「令和7年度下市町後期高齢者医療保険特別会計歳入歳出決算認定について」は、令和8年第6回定例会（9月）の公式町議会だよりページに認定第3号として掲載されています。結果は「原案認定」です。提出者は町長です。議決月日は9月9日です。備考は「予算決算 特別委員会 付託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「令和7年度下市町後期高齢者医療保険特別会計歳入歳出決算認定について」は、令和8年第6回定例会（9月）の公式町議会だよりページに認定第3号として掲載されています。結果は「原案認定」です。提出者は町長です。議決月日は9月9日です。備考は「予算決算 特別委員会 付託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+      "summary": "「令和7年度山添村大和高原北部地区基幹水利施設管理特別会計歳入歳出決算の認定について」（議案第87号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「認定」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「令和7年度山添村大和高原北部地区基幹水利施設管理特別会計歳入歳出決算の認定について」（議案第87号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「認定」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-september-22",
+      "bill_id": "yamazoe-r8-sept-15",
       "level": "normal",
-      "summary": "「令和7年度下市町介護保険特別会計歳入歳出決算認定について」は、令和8年第6回定例会（9月）の公式町議会だよりページに認定第4号として掲載されています。結果は「原案認定」です。提出者は町長です。議決月日は9月9日です。備考は「予算決算 特別委員会 付託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「令和7年度下市町介護保険特別会計歳入歳出決算認定について」は、令和8年第6回定例会（9月）の公式町議会だよりページに認定第4号として掲載されています。結果は「原案認定」です。提出者は町長です。議決月日は9月9日です。備考は「予算決算 特別委員会 付託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+      "summary": "「令和7年度山添村簡易水道事業会計歳入歳出決算の認定について」（議案第88号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「認定」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「令和7年度山添村簡易水道事業会計歳入歳出決算の認定について」（議案第88号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「認定」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-september-23",
+      "bill_id": "yamazoe-r8-sept-16",
       "level": "normal",
-      "summary": "「令和7年度下市町下水道事業会計決算認定について」は、令和8年第6回定例会（9月）の公式町議会だよりページに認定第5号として掲載されています。結果は「原案認定」です。提出者は町長です。議決月日は9月9日です。備考は「予算決算 特別委員会 付託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「令和7年度下市町下水道事業会計決算認定について」は、令和8年第6回定例会（9月）の公式町議会だよりページに認定第5号として掲載されています。結果は「原案認定」です。提出者は町長です。議決月日は9月9日です。備考は「予算決算 特別委員会 付託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+      "summary": "「令和7年度山添村下水道事業会計歳入歳出決算の認定について」（議案第89号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「認定」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「令和7年度山添村下水道事業会計歳入歳出決算の認定について」（議案第89号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「認定」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-september-24",
+      "bill_id": "yamazoe-r8-sept-17",
       "level": "normal",
-      "summary": "「下市町教育委員会委員の任命につき同意を求めることについて」は、令和8年第6回定例会（9月）の公式町議会だよりページに同意第4号として掲載されています。結果は「原案同意(起立採決)」です。提出者は町長です。議決月日は9月3日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「下市町教育委員会委員の任命につき同意を求めることについて」は、令和8年第6回定例会（9月）の公式町議会だよりページに同意第4号として掲載されています。結果は「原案同意(起立採決)」です。提出者は町長です。議決月日は9月3日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+      "summary": "「人権擁護委員の推薦につき意見を求めることについて」（議案第90号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「適任」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「人権擁護委員の推薦につき意見を求めることについて」（議案第90号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「適任」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-september-25",
+      "bill_id": "yamazoe-r8-sept-18",
       "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第6回定例会（9月）の公式町議会だよりページに諮問第1号として掲載されています。結果は「原案適任(起立採決)」です。提出者は町長です。議決月日は9月3日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第6回定例会（9月）の公式町議会だよりページに諮問第1号として掲載されています。結果は「原案適任(起立採決)」です。提出者は町長です。議決月日は9月3日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+      "summary": "「人権擁護委員の推薦につき意見を求めることについて」（議案第91号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「適任」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「人権擁護委員の推薦につき意見を求めることについて」（議案第91号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「適任」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-september-26",
+      "bill_id": "yamazoe-r8-sept-19",
       "level": "normal",
-      "summary": "「議会運営委員会の閉会中の所掌事務の審査の件について」は、令和8年第6回定例会（9月）の公式町議会だよりページにその他として掲載されています。結果は「結果は公式サイトで未公表」です。公式表では議案番号・議決結果とも空欄のため、結果は公式サイトで未公表と記録しています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「議会運営委員会の閉会中の所掌事務の審査の件について」は、令和8年第6回定例会（9月）の公式町議会だよりページにその他として掲載されています。結果は「結果は公式サイトで未公表」です。公式表では議案番号・議決結果とも空欄のため、結果は公式サイトで未公表と記録しています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+      "summary": "「教育委員会委員の任命につき同意を求めることについて」（議案第92号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「教育委員会委員の任命につき同意を求めることについて」（議案第92号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-september-27",
+      "bill_id": "yamazoe-r8-sept-20",
       "level": "normal",
-      "summary": "「常任委員会および特別委員会の閉会中の所管事務の審査の件について」は、令和8年第6回定例会（9月）の公式町議会だよりページにその他として掲載されています。結果は「結果は公式サイトで未公表」です。公式表では議案番号・議決結果とも空欄のため、結果は公式サイトで未公表と記録しています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「常任委員会および特別委員会の閉会中の所管事務の審査の件について」は、令和8年第6回定例会（9月）の公式町議会だよりページにその他として掲載されています。結果は「結果は公式サイトで未公表」です。公式表では議案番号・議決結果とも空欄のため、結果は公式サイトで未公表と記録しています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+      "summary": "「公平委員会委員の選任につき同意を求めることについて」（議案第93号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「公平委員会委員の選任につき同意を求めることについて」（議案第93号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-december-01",
+      "bill_id": "yamazoe-r8-sept-21",
       "level": "normal",
-      "summary": "「例月出納検査結果報告書（令和8年8月分・9月分・10月分）」は、令和8年第7回定例会（12月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「例月出納検査結果報告書（令和8年8月分・9月分・10月分）」は、令和8年第7回定例会（12月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html"
+      "summary": "「固定資産評価審査委員会委員の選任につき同意を求めることについて」（議案第94号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「固定資産評価審査委員会委員の選任につき同意を求めることについて」（議案第94号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-december-02",
+      "bill_id": "yamazoe-r8-sept-22",
       "level": "normal",
-      "summary": "「令和8年度定期監査報告書」は、令和8年第7回定例会（12月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「令和8年度定期監査報告書」は、令和8年第7回定例会（12月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html"
+      "summary": "「令和8年度山添村一般会計補正予算（第4号）について」（議案第95号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "body": "「令和8年度山添村一般会計補正予算（第4号）について」（議案第95号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     },
     {
-      "bill_id": "shimoichi-r8-december-03",
+      "bill_id": "yamazoe-r8-sept-23",
       "level": "normal",
-      "summary": "「議員派遣報告書」は、令和8年第7回定例会（12月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「議員派遣報告書」は、令和8年第7回定例会（12月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html"
-    },
-    {
-      "bill_id": "shimoichi-r8-december-04",
-      "level": "normal",
-      "summary": "「下市町議会の個人情報の保護に関する条例の一部を改正する条例」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第51号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「下市町議会の個人情報の保護に関する条例の一部を改正する条例」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第51号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html"
-    },
-    {
-      "bill_id": "shimoichi-r8-december-05",
-      "level": "normal",
-      "summary": "「下市町議会議員の議員報酬および費用弁償等に関する条例の一部を改正する条例」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第52号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「下市町議会議員の議員報酬および費用弁償等に関する条例の一部を改正する条例」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第52号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html"
-    },
-    {
-      "bill_id": "shimoichi-r8-december-06",
-      "level": "normal",
-      "summary": "「特別職の職員で常勤のものの給与および旅費に関する条例の一部を改正する条例」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第53号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「特別職の職員で常勤のものの給与および旅費に関する条例の一部を改正する条例」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第53号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html"
-    },
-    {
-      "bill_id": "shimoichi-r8-december-07",
-      "level": "normal",
-      "summary": "「一般職の職員の給与に関する条例の一部を改正する条例」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第54号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「一般職の職員の給与に関する条例の一部を改正する条例」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第54号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html"
-    },
-    {
-      "bill_id": "shimoichi-r8-december-08",
-      "level": "normal",
-      "summary": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少および奈良県市町村総合事務組合規約の変更について」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第55号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少および奈良県市町村総合事務組合規約の変更について」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第55号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html"
-    },
-    {
-      "bill_id": "shimoichi-r8-december-09",
-      "level": "normal",
-      "summary": "「下市町災害情報伝達手段整備事業に係る請負契約の締結について」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第56号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「建設経済委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「下市町災害情報伝達手段整備事業に係る請負契約の締結について」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第56号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「建設経済委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html"
-    },
-    {
-      "bill_id": "shimoichi-r8-december-10",
-      "level": "normal",
-      "summary": "「町立下市あきつ学園屋内運動場空調設備等整備工事に係る請負契約の変更について」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第57号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「建設経済委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「町立下市あきつ学園屋内運動場空調設備等整備工事に係る請負契約の変更について」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第57号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「建設経済委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html"
-    },
-    {
-      "bill_id": "shimoichi-r8-december-11",
-      "level": "normal",
-      "summary": "「令和8年度下市町一般会計補正予算（第4号）について」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第58号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「予算特別委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「令和8年度下市町一般会計補正予算（第4号）について」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第58号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「予算特別委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html"
-    },
-    {
-      "bill_id": "shimoichi-r8-december-12",
-      "level": "normal",
-      "summary": "「令和8年度下市町介護保険特別会計補正予算（第2号）について」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第59号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「予算特別委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「令和8年度下市町介護保険特別会計補正予算（第2号）について」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第59号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「予算特別委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html"
-    },
-    {
-      "bill_id": "shimoichi-r8-december-13",
-      "level": "normal",
-      "summary": "「令和8年度下市町下水道事業会計補正予算（第1号）について」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第60号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「予算特別委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「令和8年度下市町下水道事業会計補正予算（第1号）について」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第60号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「予算特別委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html"
-    },
-    {
-      "bill_id": "shimoichi-r8-december-14",
-      "level": "normal",
-      "summary": "「下市町固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年第7回定例会（12月）の公式町議会だよりページに同意第5号として掲載されています。結果は「原案同意(起立採決)」です。提出者は町長です。議決月日は12月3日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「下市町固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年第7回定例会（12月）の公式町議会だよりページに同意第5号として掲載されています。結果は「原案同意(起立採決)」です。提出者は町長です。議決月日は12月3日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html"
-    },
-    {
-      "bill_id": "shimoichi-r8-december-15",
-      "level": "normal",
-      "summary": "「議会運営委員会の閉会中の所掌事務の審査の件について」は、令和8年第7回定例会（12月）の公式町議会だよりページにその他として掲載されています。結果は「結果は公式サイトで未公表」です。公式表では議案番号・議決結果とも空欄のため、結果は公式サイトで未公表と記録しています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「議会運営委員会の閉会中の所掌事務の審査の件について」は、令和8年第7回定例会（12月）の公式町議会だよりページにその他として掲載されています。結果は「結果は公式サイトで未公表」です。公式表では議案番号・議決結果とも空欄のため、結果は公式サイトで未公表と記録しています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html"
-    },
-    {
-      "bill_id": "shimoichi-r8-december-16",
-      "level": "normal",
-      "summary": "「常任委員会および特別委員会の閉会中の所管事務の審査の件について」は、令和8年第7回定例会（12月）の公式町議会だよりページにその他として掲載されています。結果は「結果は公式サイトで未公表」です。公式表では議案番号・議決結果とも空欄のため、結果は公式サイトで未公表と記録しています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "body": "「常任委員会および特別委員会の閉会中の所管事務の審査の件について」は、令和8年第7回定例会（12月）の公式町議会だよりページにその他として掲載されています。結果は「結果は公式サイトで未公表」です。公式表では議案番号・議決結果とも空欄のため、結果は公式サイトで未公表と記録しています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html"
+      "summary": "「監査委員の選任につき同意を求めることついて」（議案第96号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。 件名は公式一覧の表示どおり「ことついて」と記録しています。",
+      "body": "「監査委員の選任につき同意を求めることついて」（議案第96号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。 件名は公式一覧の表示どおり「ことついて」と記録しています。",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-june",
-      "member_name": "楳北資郞",
+      "member_name": "德谷嘉三",
       "faction": null,
       "topics": [
-        "外出支援タクシー券の利用状況と利用範囲の拡充について",
-        "デジタル教育に関する取り組みについて",
-        "熊被害の防止策について"
+        "関係人口について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.8%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-june",
-      "member_name": "矢野和男",
+      "member_name": "大屋戸伸之",
       "faction": null,
       "topics": [
-        "防災に関して",
-        "水害防止の観点から",
-        "熊に対する被害防止策について",
-        "下市温泉について"
+        "①各種政策の周知について",
+        "②公民館の施設管理について",
+        "③地域力の維持について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.8%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-june",
-      "member_name": "尾上治吉",
+      "member_name": "奥谷和夫",
       "faction": null,
       "topics": [
-        "新規職員の採用について",
-        "高齢者対象イベント等の会場までの移動手段について（観光文化センター）",
-        "人口減少対策について"
+        "国際情勢の深刻な影響から、村民の暮らしと営業を守る対策について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.8%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-june",
-      "member_name": "米田圭一郎",
+      "member_name": "三宅正行",
       "faction": null,
       "topics": [
-        "第3期下市町教育大綱制定にあたり、現状の成果と課題について",
-        "下市町における救急・防災ヘリ運用体制について"
+        "①役場職員数について",
+        "②上津ダムの水利用について",
+        "③義務業育学校の年間経費について",
+        "④通学バスの安全運行について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.8%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-june",
-      "member_name": "榎悦子",
+      "member_name": "野村信介",
       "faction": null,
       "topics": [
-        "高齢者が住み慣れた地域で暮らし続けるための支援について",
-        "5年後・10年後を見据えた移動支援施策について"
+        "①山添中学校のクラブ活動について",
+        "②暮らし応援ギフト券配布事業について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.8%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-june",
-      "member_name": "前垣昇司",
+      "member_name": "大谷敏治",
       "faction": null,
       "topics": [
-        "下市町での自転車を活用した周遊観光を促す計画の策定を伺う",
-        "入浴着を着用した入浴施設の利用とそのアピアランスケア支援事業を伺う"
+        "未来を切り拓くむらづくりについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.8%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
       "sort_order": 6
     },
     {
-      "session_id": "r8-september",
-      "member_name": "矢野和男",
+      "session_id": "r8-sept",
+      "member_name": "植田誠輝",
       "faction": null,
       "topics": [
-        "買い物支援について",
-        "高齢者外出支援事業について",
-        "避難所のエアコン整備について",
-        "下市温泉の開業日について"
+        "村長選挙で掲げられた喫緊の課題の取組状況及び持続可能な新たな医療体制の取組について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.3%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
       "sort_order": 1
     },
     {
-      "session_id": "r8-september",
-      "member_name": "楳北資郞",
+      "session_id": "r8-sept",
+      "member_name": "南克典",
       "faction": null,
       "topics": [
-        "仲嶋町長に問う、就任後の成果と今後の目標について"
+        "村内道路の整備及び維持管理について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.3%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
       "sort_order": 2
     },
     {
-      "session_id": "r8-september",
-      "member_name": "榎悦子",
+      "session_id": "r8-sept",
+      "member_name": "大谷敏治",
       "faction": null,
       "topics": [
-        "町内の買い物施設や町外への買い物支援について",
-        "外出支援の昨年度の利用状況や改善点などについて"
+        "防災行政について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.3%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
       "sort_order": 3
     },
     {
-      "session_id": "r8-september",
-      "member_name": "米田圭一郎",
+      "session_id": "r8-sept",
+      "member_name": "奥谷和夫",
       "faction": null,
       "topics": [
-        "下市町の移住施策について",
-        "下市総合体育館の改修について",
-        "買い物困難者対策について"
+        "介護保険第10期計画について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.3%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
       "sort_order": 4
     },
     {
-      "session_id": "r8-september",
-      "member_name": "尾上治吉",
+      "session_id": "r8-sept",
+      "member_name": "大屋戸伸之",
       "faction": null,
       "topics": [
-        "クビアカツヤカミキリの駆除対策について",
-        "100歳サロン体操の強化について",
-        "町民の買い物について"
+        "村道における「支障木・危険木伐採負担金補助」の検討について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.3%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
       "sort_order": 5
     },
     {
-      "session_id": "r8-september",
-      "member_name": "前垣昇司",
+      "session_id": "r8-sept",
+      "member_name": "野村信介",
       "faction": null,
       "topics": [
-        "町営住宅における高齢者の住環境・介護・防災防犯対策を伺う",
-        "下市町における観光振興の今とその将来を伺う"
+        "①やまぞえ中学校のクラブ活動について",
+        "②小学生の置き去り事故について",
+        "③山添村に相応しい教育とは"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.3%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
       "sort_order": 6
     },
     {
-      "session_id": "r8-december",
-      "member_name": "楳北資郞",
+      "session_id": "r8-dec",
+      "member_name": "徳谷嘉三",
       "faction": null,
       "topics": [
-        "秋野川の河川改修について",
-        "熊出没時の住民の安全対策と諸課題について"
+        "集落内環境保全（助成金）補助制度の創設について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/12/%E8%AD%B0%E4%BC%9AHPR8.12.9%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
       "sort_order": 1
     },
     {
-      "session_id": "r8-december",
-      "member_name": "矢野和男",
+      "session_id": "r8-dec",
+      "member_name": "奥谷和夫",
       "faction": null,
       "topics": [
-        "熊対策について",
-        "外出支援について",
-        "防災について",
-        "道路環境整備について",
-        "町内の休廃学校幼稚園、校舎、園舎について",
-        "特殊詐欺について"
+        "個人情報の漏洩から村民を守るための本村の対応について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/12/%E8%AD%B0%E4%BC%9AHPR8.12.9%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
       "sort_order": 2
     },
     {
-      "session_id": "r8-december",
-      "member_name": "米田圭一郎",
+      "session_id": "r8-dec",
+      "member_name": "今本俊二",
       "faction": null,
       "topics": [
-        "ローカルウェルネスを核とした下市温泉の再整備について",
-        "下市あきつ学園の教育における下市あきつ学園の教育における生成AIの活用と、児童生徒のAIのかかわり方について",
-        "下市町内における道路の整備について"
+        "①消防署における小型救急車について",
+        "②支障木伐採負担制度の活用と伐採木の一時保管場所等の確保について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/12/%E8%AD%B0%E4%BC%9AHPR8.12.9%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
       "sort_order": 3
     },
     {
-      "session_id": "r8-december",
-      "member_name": "榎悦子",
+      "session_id": "r8-dec",
+      "member_name": "大谷敏治",
       "faction": null,
       "topics": [
-        "あきつ学園後期課程の部活動についてお伺いいたします",
-        "可燃ごみ収集日の公平性についてお伺いいたします"
+        "災害の対応と対策について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/12/%E8%AD%B0%E4%BC%9AHPR8.12.9%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
       "sort_order": 4
     },
     {
-      "session_id": "r8-december",
-      "member_name": "尾上治吉",
+      "session_id": "r8-dec",
+      "member_name": "野村信介",
       "faction": null,
       "topics": [
-        "旧下市温泉秋津荘と関係施設の今後について",
-        "いずれ来るであろう東南海トラフ地震の想定と対策を、大きな枠組みでお聞きします。"
+        "固定資産税および地籍調査について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/12/%E8%AD%B0%E4%BC%9AHPR8.12.9%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
       "sort_order": 5
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "辻本光雄",
+      "name": "植田誠輝",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.shimoichi.lg.jp/0000000061.html"
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/gikai/kousei"
     },
     {
       "seat_number": 2,
-      "name": "米田圭一郎",
+      "name": "德谷嘉三",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.shimoichi.lg.jp/0000000061.html"
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/gikai/kousei"
     },
     {
       "seat_number": 3,
-      "name": "前垣昇司",
+      "name": "大屋戸伸之",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.shimoichi.lg.jp/0000000061.html"
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/gikai/kousei"
     },
     {
       "seat_number": 4,
-      "name": "榎悦子",
-      "role": null,
+      "name": "今本俊二",
+      "role": "副議長",
       "faction": null,
-      "source_url": "https://www.town.shimoichi.lg.jp/0000000061.html"
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/gikai/kousei"
     },
     {
       "seat_number": 5,
-      "name": "中垣内敏博",
-      "role": "議長",
+      "name": "窪田尚二",
+      "role": null,
       "faction": null,
-      "source_url": "https://www.town.shimoichi.lg.jp/0000000061.html"
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/gikai/kousei"
     },
     {
       "seat_number": 6,
-      "name": "楳北資郎",
+      "name": "野村信介",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.shimoichi.lg.jp/0000000061.html"
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/gikai/kousei"
     },
     {
       "seat_number": 7,
-      "name": "矢野和男",
-      "role": "副議長",
+      "name": "南克典",
+      "role": "議長",
       "faction": null,
-      "source_url": "https://www.town.shimoichi.lg.jp/0000000061.html"
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/gikai/kousei"
     },
     {
       "seat_number": 8,
-      "name": "尾上治吉",
+      "name": "大谷敏治",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.shimoichi.lg.jp/0000000061.html"
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/gikai/kousei"
+    },
+    {
+      "seat_number": 9,
+      "name": "三宅正行",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/gikai/kousei"
+    },
+    {
+      "seat_number": 10,
+      "name": "奥谷和夫",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.vill.yamazoe.nara.jp/life/gikai/kousei"
     }
   ]
 }
