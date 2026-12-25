@@ -2,58 +2,58 @@
   "sessions": [
     {
       "id": "r8-may-extra",
-      "name": "令和8年第2回臨時会（5月）",
+      "name": "令和8年第1回臨時会",
       "kind": "臨時会",
-      "starts_on": "2026-05-21",
-      "ends_on": "2026-05-21",
+      "starts_on": "2026-05-15",
+      "ends_on": "2026-05-15",
       "status": "held",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R806.pdf",
       "sort_order": 1,
-      "summary": "5月21日開催。専決処分の承認6件、財産の取得、工事請負契約の締結の計8件を収録。"
+      "summary": "5月15日に開会し同日閉会。専決処分の承認3件、一般会計補正予算、奈良県広域消防組合議会議員の選挙の計5件を収録。審議された議案はすべて承認・可決されました（広報曽爾令和8年6月号）。議決結果一覧は公式サイトで未公表のため、広報掲載分のみ収録しています。"
     },
     {
       "id": "r8-june",
-      "name": "令和8年第2回定例会（6月）",
+      "name": "令和8年第2回定例会",
       "kind": "定例会",
-      "starts_on": "2026-06-08",
-      "ends_on": "2026-06-16",
+      "starts_on": "2026-06-11",
+      "ends_on": "2026-06-19",
       "status": "held",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R807.pdf",
       "sort_order": 2,
-      "summary": "6月8日〜16日。農業委員会委員の任命同意14件を含む議案22件と発議1件の計23件、一般質問6人を収録。奈良県広域消防組合議会議員の選出（発議第2号）は否決されました。"
+      "summary": "6月11日から19日までの9日間の会期。行政報告4件、条例改正3件、補正予算3件、同意案件3件の計13件と一般質問4名を収録。条例案件・補正予算・同意案件などは原案のとおり可決・同意されました（広報曽爾令和8年7月号「主な議案と審議結果」）。議決結果一覧は公式サイトで未公表のため、広報掲載分のみ収録しています。"
     },
     {
-      "id": "r8-july-extra",
-      "name": "令和8年第3回臨時会（7月）",
+      "id": "r8-aug-extra",
+      "name": "令和8年第2回臨時会",
       "kind": "臨時会",
-      "starts_on": "2026-07-22",
-      "ends_on": "2026-07-22",
+      "starts_on": "2026-08-19",
+      "ends_on": "2026-08-19",
       "status": "held",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/07/%E8%AD%B0%E4%BC%9AHPR8.7.-22%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%891.pdf",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R809.pdf",
       "sort_order": 3,
-      "summary": "7月22日開催。議案4件を収録。議案第69号は公式議決結果一覧に掲載がなく所在未確認です。"
+      "summary": "8月19日に開会し同日閉会。工事請負契約・変更契約3件を収録。審議された議案はすべて可決されました（広報曽爾令和8年9月号）。"
     },
     {
       "id": "r8-sept",
-      "name": "令和8年第3回定例会（9月）",
+      "name": "令和8年第3回定例会",
       "kind": "定例会",
-      "starts_on": "2026-09-03",
+      "starts_on": "2026-09-09",
       "ends_on": "2026-09-18",
       "status": "held",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R810.pdf",
       "sort_order": 4,
-      "summary": "9月3日〜18日。令和7年度決算認定7件を含む議案23件、一般質問6人を収録。"
+      "summary": "9月9日から18日までの10日間の会期。行政報告1件、令和7年度決算認定（5会計）、条例改正等6件、補正予算1件、工事請負契約1件、教育委員会委員の任命同意1件の計11件と一般質問2名を収録。提案された内容は原案のとおりすべて認定・可決されました（広報曽爾令和8年10月号「主な議案と審議結果」）。議決結果一覧は公式サイトで未公表のため、広報掲載分のみ収録しています。"
     },
     {
       "id": "r8-dec",
-      "name": "令和8年第4回定例会（12月）",
+      "name": "令和8年第4回定例会",
       "kind": "定例会",
-      "starts_on": "2026-12-09",
-      "ends_on": "2026-12-17",
+      "starts_on": "2026-12-10",
+      "ends_on": "2026-12-18",
       "status": "held",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/gikai/nittei",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R812.pdf",
       "sort_order": 5,
-      "summary": "12月9日開会、17日再開（公式日程）。一般質問5人を収録。議案一覧・審議結果は公式サイトで未公表のため議案は0件収録です。"
+      "summary": "12月10日開会（一般質問・議案上程）、18日に質疑・採決の日程が広報曽爾令和8年12月号で公表されています。議案一覧・審議結果・一般質問は公式サイトで未公表のため、収録していません。"
     },
     {
       "id": "r9-march",
@@ -62,1344 +62,718 @@
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/gikai/anken/gian/%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C%E4%B8%80%E8%A6%A7-%EF%BC%88%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%EF%BC%89",
+      "source_url": "https://www.vill.soni.nara.jp/info/632",
       "sort_order": 6,
       "summary": "開催予定です。日程は公式サイトで未公表です。"
     }
   ],
   "bills": [
     {
-      "id": "yamazoe-r8-may-extra-01",
+      "id": "soni-r8-may-extra-01",
       "session_id": "r8-may-extra",
-      "number_label": "議案第39号",
-      "kind": "議案",
-      "title": "山添村税条例の一部を改正する条例の専決処分の承認を求めることについて",
+      "number_label": "承認",
+      "kind": "承認",
+      "title": "専決処分の承認について「曽爾村税条例の一部を改正する条例」",
       "result": "承認",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R806.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "yamazoe-r8-may-extra-02",
+      "id": "soni-r8-may-extra-02",
       "session_id": "r8-may-extra",
-      "number_label": "議案第40号",
-      "kind": "議案",
-      "title": "山添村国民健康保険税条例の一部を改正する条例の専決処分の承認を求めることについて",
+      "number_label": "承認",
+      "kind": "承認",
+      "title": "専決処分の承認について「曽爾村国民健康保険税条例の一部を改正する条例」",
       "result": "承認",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R806.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "yamazoe-r8-may-extra-03",
+      "id": "soni-r8-may-extra-03",
       "session_id": "r8-may-extra",
-      "number_label": "議案第41号",
-      "kind": "議案",
-      "title": "令和7年度山添村一般会計補正予算（第12号）の専決処分の承認を求めることについて",
+      "number_label": "承認",
+      "kind": "承認",
+      "title": "専決処分の承認について「曽爾村特別職報酬審議会条例等の一部を改正する条例」",
       "result": "承認",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R806.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "yamazoe-r8-may-extra-04",
+      "id": "soni-r8-may-extra-04",
       "session_id": "r8-may-extra",
-      "number_label": "議案第42号",
+      "number_label": "議案",
       "kind": "議案",
-      "title": "令和7年度山添村国民健康保険特別会計補正予算（第6号）の専決処分の承認を求めることについて",
-      "result": "承認",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "title": "曽爾村一般会計補正予算（第1号）",
+      "result": "可決",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R806.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "yamazoe-r8-may-extra-05",
+      "id": "soni-r8-may-extra-05",
       "session_id": "r8-may-extra",
-      "number_label": "議案第43号",
-      "kind": "議案",
-      "title": "令和7年度山添村後期高齢者医療特別会計補正予算（第2号）の専決処分の承認を求めることについて",
-      "result": "承認",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "number_label": "選挙",
+      "kind": "選挙",
+      "title": "奈良県広域消防組合議会議員の選挙",
+      "result": "当選",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R806.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "yamazoe-r8-may-extra-06",
-      "session_id": "r8-may-extra",
-      "number_label": "議案第44号",
-      "kind": "議案",
-      "title": "令和7年度山添村介護保険特別会計補正予算（第4号）の専決処分の承認を求めることについて",
-      "result": "承認",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "yamazoe-r8-may-extra-07",
-      "session_id": "r8-may-extra",
-      "number_label": "議案第45号",
-      "kind": "議案",
-      "title": "財産の取得について",
-      "result": "可決",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "yamazoe-r8-may-extra-08",
-      "session_id": "r8-may-extra",
-      "number_label": "議案第46号",
-      "kind": "議案",
-      "title": "工事請負契約の締結について",
-      "result": "可決",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "yamazoe-r8-june-01",
+      "id": "soni-r8-june-01",
       "session_id": "r8-june",
-      "number_label": "議案第47号",
-      "kind": "議案",
-      "title": "山添村印鑑条例の一部改正について",
-      "result": "可決",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "一般財団法人曽爾村土地開発公社の令和7年度決算及び令和8年度予算について",
+      "result": "議決なし",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R807.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "yamazoe-r8-june-02",
+      "id": "soni-r8-june-02",
       "session_id": "r8-june",
-      "number_label": "議案第48号",
-      "kind": "議案",
-      "title": "山添村立学校設置条例等の一部改正について",
-      "result": "可決",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "令和7年度曽爾村一般会計繰越明許費繰越計算書の報告について",
+      "result": "議決なし",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R807.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "yamazoe-r8-june-03",
+      "id": "soni-r8-june-03",
       "session_id": "r8-june",
-      "number_label": "議案第49号",
-      "kind": "議案",
-      "title": "山添村消防団員等公務災害補償条例の一部改正について",
-      "result": "可決",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "令和7年度曽爾村教育委員会の権限に属する事務の管理及び執行の状況の点検及び評価の報告について",
+      "result": "議決なし",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R807.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "yamazoe-r8-june-04",
+      "id": "soni-r8-june-04",
       "session_id": "r8-june",
-      "number_label": "議案第50号",
-      "kind": "議案",
-      "title": "令和8年度一般会計補正予算（第1号）について",
-      "result": "可決",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "曽爾村新型インフルエンザ等対策行動計画の変更について",
+      "result": "議決なし",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R807.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "yamazoe-r8-june-05",
+      "id": "soni-r8-june-05",
       "session_id": "r8-june",
-      "number_label": "議案第51号",
+      "number_label": "議案",
       "kind": "議案",
-      "title": "令和8年度国民健康保険特別会計補正予算（第1号）について",
+      "title": "曽爾村の一般職の職員の給与に関する条例の一部を改正する条例",
       "result": "可決",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R807.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "yamazoe-r8-june-06",
+      "id": "soni-r8-june-06",
       "session_id": "r8-june",
-      "number_label": "議案第52号",
+      "number_label": "議案",
       "kind": "議案",
-      "title": "農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "title": "曽爾村福祉作業所設置条例の一部を改正する条例",
+      "result": "可決",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R807.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "yamazoe-r8-june-07",
+      "id": "soni-r8-june-07",
       "session_id": "r8-june",
-      "number_label": "議案第53号",
+      "number_label": "議案",
       "kind": "議案",
-      "title": "農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "title": "曽爾村火入れに関する条例の一部を改正する条例",
+      "result": "可決",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R807.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "yamazoe-r8-june-08",
+      "id": "soni-r8-june-08",
       "session_id": "r8-june",
-      "number_label": "議案第54号",
+      "number_label": "議案",
       "kind": "議案",
-      "title": "農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "title": "令和8年度曽爾村一般会計補正予算（第2号）",
+      "result": "可決",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R807.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "yamazoe-r8-june-09",
+      "id": "soni-r8-june-09",
       "session_id": "r8-june",
-      "number_label": "議案第55号",
+      "number_label": "議案",
       "kind": "議案",
-      "title": "農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "title": "令和8年度曽爾村介護保険特別会計補正予算（第1号）",
+      "result": "可決",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R807.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "yamazoe-r8-june-10",
+      "id": "soni-r8-june-10",
       "session_id": "r8-june",
-      "number_label": "議案第56号",
+      "number_label": "議案",
       "kind": "議案",
-      "title": "農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "title": "令和8年度曽爾村国民健康保険特別会計補正予算（第1号）",
+      "result": "可決",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R807.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "yamazoe-r8-june-11",
+      "id": "soni-r8-june-11",
       "session_id": "r8-june",
-      "number_label": "議案第57号",
-      "kind": "議案",
-      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "number_label": "同意",
+      "kind": "同意",
+      "title": "固定資産評価審査委員会委員の選任について（3名）",
       "result": "同意",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R807.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "yamazoe-r8-june-12",
+      "id": "soni-r8-june-12",
       "session_id": "r8-june",
-      "number_label": "議案第58号",
-      "kind": "議案",
-      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "number_label": "同意",
+      "kind": "同意",
+      "title": "曽爾村農業委員会委員に占める認定農業者等またはこれらに準ずる者の割合を4分の1とすることについて",
       "result": "同意",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R807.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "yamazoe-r8-june-13",
+      "id": "soni-r8-june-13",
       "session_id": "r8-june",
-      "number_label": "議案第59号",
-      "kind": "議案",
-      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "number_label": "同意",
+      "kind": "同意",
+      "title": "農業委員会委員の任命について（11名）",
       "result": "同意",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R807.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "yamazoe-r8-june-14",
-      "session_id": "r8-june",
-      "number_label": "議案第60号",
+      "id": "soni-r8-aug-extra-01",
+      "session_id": "r8-aug-extra",
+      "number_label": "議案",
       "kind": "議案",
-      "title": "農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "yamazoe-r8-june-15",
-      "session_id": "r8-june",
-      "number_label": "議案第61号",
-      "kind": "議案",
-      "title": "農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "yamazoe-r8-june-16",
-      "session_id": "r8-june",
-      "number_label": "議案第62号",
-      "kind": "議案",
-      "title": "農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "yamazoe-r8-june-17",
-      "session_id": "r8-june",
-      "number_label": "議案第63号",
-      "kind": "議案",
-      "title": "農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "yamazoe-r8-june-18",
-      "session_id": "r8-june",
-      "number_label": "議案第64号",
-      "kind": "議案",
-      "title": "農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "yamazoe-r8-june-19",
-      "session_id": "r8-june",
-      "number_label": "議案第65号",
-      "kind": "議案",
-      "title": "農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "yamazoe-r8-june-20",
-      "session_id": "r8-june",
-      "number_label": "議案第66号",
-      "kind": "議案",
-      "title": "公の施設の指定管理者の指定について",
+      "title": "工事請負変更契約の締結について「村道新亀山線改良工事」",
       "result": "可決",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "yamazoe-r8-june-21",
-      "session_id": "r8-june",
-      "number_label": "議案第67号",
-      "kind": "議案",
-      "title": "工事請負契約の締結について",
-      "result": "可決",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "yamazoe-r8-june-22",
-      "session_id": "r8-june",
-      "number_label": "議案第68号",
-      "kind": "議案",
-      "title": "工事請負契約の締結について",
-      "result": "可決",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 22
-    },
-    {
-      "id": "yamazoe-r8-june-23",
-      "session_id": "r8-june",
-      "number_label": "発議第2号",
-      "kind": "発議",
-      "title": "奈良県広域消防組合議会議員の選出について",
-      "result": "否決",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 23
-    },
-    {
-      "id": "yamazoe-r8-july-extra-01",
-      "session_id": "r8-july-extra",
-      "number_label": "議案第70号",
-      "kind": "議案",
-      "title": "山添村国民健康保険税条例の一部を改正する条例の専決処分の承認を求めることについて",
-      "result": "承認",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/07/%E8%AD%B0%E4%BC%9AHPR8.7.-22%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%891.pdf",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R809.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "yamazoe-r8-july-extra-02",
-      "session_id": "r8-july-extra",
-      "number_label": "議案第71号",
+      "id": "soni-r8-aug-extra-02",
+      "session_id": "r8-aug-extra",
+      "number_label": "議案",
       "kind": "議案",
-      "title": "令和8年度山添村一般会計補正予算（第2号）について",
+      "title": "工事請負契約の締結について「曽爾村B＆G海洋センター改修工事」",
       "result": "可決",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/07/%E8%AD%B0%E4%BC%9AHPR8.7.-22%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%891.pdf",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R809.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "yamazoe-r8-july-extra-03",
-      "session_id": "r8-july-extra",
-      "number_label": "議案第72号",
+      "id": "soni-r8-aug-extra-03",
+      "session_id": "r8-aug-extra",
+      "number_label": "議案",
       "kind": "議案",
-      "title": "工事請負契約の締結について",
+      "title": "工事請負契約の締結について「曽爾村庁舎照明設備LED化・空調設備更新工事」",
       "result": "可決",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/07/%E8%AD%B0%E4%BC%9AHPR8.7.-22%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%891.pdf",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R809.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "yamazoe-r8-july-extra-04",
-      "session_id": "r8-july-extra",
-      "number_label": "議案第73号",
-      "kind": "議案",
-      "title": "財産の取得について",
-      "result": "可決",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/07/%E8%AD%B0%E4%BC%9AHPR8.7.-22%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%891.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "yamazoe-r8-sept-01",
+      "id": "soni-r8-sept-01",
       "session_id": "r8-sept",
-      "number_label": "議案第74号",
-      "kind": "議案",
-      "title": "山添村認可地縁団体印鑑の登録及び証明に関する条例の一部改正について",
-      "result": "可決",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "令和7年度財政健全化判断比率及び資金不足比率の報告",
+      "result": "議決なし",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R810.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "yamazoe-r8-sept-02",
+      "id": "soni-r8-sept-02",
       "session_id": "r8-sept",
-      "number_label": "議案第75号",
-      "kind": "議案",
-      "title": "山添村子ども・次世代応援医療費助成条例の一部改正について",
-      "result": "可決",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "number_label": "認定",
+      "kind": "認定",
+      "title": "令和7年度曽爾村歳入歳出決算の認定について（5会計）",
+      "result": "認定",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R810.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "yamazoe-r8-sept-03",
+      "id": "soni-r8-sept-03",
       "session_id": "r8-sept",
-      "number_label": "議案第76号",
+      "number_label": "議案",
       "kind": "議案",
-      "title": "山添村ひとり親家庭等医療費助成の一部改正について",
+      "title": "曽爾村印鑑登録及び証明に関する条例の一部を改正する条例について",
       "result": "可決",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R810.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "yamazoe-r8-sept-04",
+      "id": "soni-r8-sept-04",
       "session_id": "r8-sept",
-      "number_label": "議案第77号",
+      "number_label": "議案",
       "kind": "議案",
-      "title": "山添村心身障害者医療費助成条例の一部改正について",
+      "title": "曽爾村ひとり親家庭等医療費助成条例の一部を改正する条例について",
       "result": "可決",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R810.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "yamazoe-r8-sept-05",
+      "id": "soni-r8-sept-05",
       "session_id": "r8-sept",
-      "number_label": "議案第78号",
+      "number_label": "議案",
       "kind": "議案",
-      "title": "令和8年度山添村一般会計補正予算（第3号）について",
+      "title": "曽爾村子ども医療費助成条例の一部を改正する条例について",
       "result": "可決",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R810.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "yamazoe-r8-sept-06",
+      "id": "soni-r8-sept-06",
       "session_id": "r8-sept",
-      "number_label": "議案第79号",
+      "number_label": "議案",
       "kind": "議案",
-      "title": "令和8年度山添村国民健康保険特別会計補正予算（第2号）について",
+      "title": "曽爾村心身障害者医療費助成条例の一部を改正する条例について",
       "result": "可決",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R810.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "yamazoe-r8-sept-07",
+      "id": "soni-r8-sept-07",
       "session_id": "r8-sept",
-      "number_label": "議案第80号",
+      "number_label": "議案",
       "kind": "議案",
-      "title": "令和8年度山添村後期高齢者医療特別会計補正予算（第1号）について",
+      "title": "曽爾村消防団員等公務災害補償条例の一部を改正する条例について",
       "result": "可決",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R810.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "yamazoe-r8-sept-08",
+      "id": "soni-r8-sept-08",
       "session_id": "r8-sept",
-      "number_label": "議案第81号",
+      "number_label": "議案",
       "kind": "議案",
-      "title": "令和8年度山添村介護保険特別会計補正予算（第1号）について",
+      "title": "東宇陀環境衛生組合規約の一部を変更する規約について",
       "result": "可決",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R810.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "yamazoe-r8-sept-09",
+      "id": "soni-r8-sept-09",
       "session_id": "r8-sept",
-      "number_label": "議案第82号",
+      "number_label": "議案",
       "kind": "議案",
-      "title": "令和8年度山添村簡易水道事業会計補正予算（第1号）について",
+      "title": "令和8年度曽爾村一般会計補正予算（第3号）",
       "result": "可決",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R810.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "yamazoe-r8-sept-10",
+      "id": "soni-r8-sept-10",
       "session_id": "r8-sept",
-      "number_label": "議案第83号",
+      "number_label": "議案",
       "kind": "議案",
-      "title": "令和7年度山添村一般会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "title": "工事請負契約の締結について「道路災害復旧工事」",
+      "result": "可決",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R810.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "yamazoe-r8-sept-11",
+      "id": "soni-r8-sept-11",
       "session_id": "r8-sept",
-      "number_label": "議案第84号",
-      "kind": "議案",
-      "title": "令和7年度山添村国民健康保険特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
+      "number_label": "同意",
+      "kind": "同意",
+      "title": "教育委員会委員の任命同意について",
+      "result": "同意",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R810.pdf",
       "source_is_pdf": true,
       "sort_order": 11
-    },
-    {
-      "id": "yamazoe-r8-sept-12",
-      "session_id": "r8-sept",
-      "number_label": "議案第85号",
-      "kind": "議案",
-      "title": "令和7年度山添村後期高齢者医療特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "yamazoe-r8-sept-13",
-      "session_id": "r8-sept",
-      "number_label": "議案第86号",
-      "kind": "議案",
-      "title": "令和7年度山添村介護保険特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "yamazoe-r8-sept-14",
-      "session_id": "r8-sept",
-      "number_label": "議案第87号",
-      "kind": "議案",
-      "title": "令和7年度山添村大和高原北部地区基幹水利施設管理特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "yamazoe-r8-sept-15",
-      "session_id": "r8-sept",
-      "number_label": "議案第88号",
-      "kind": "議案",
-      "title": "令和7年度山添村簡易水道事業会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "yamazoe-r8-sept-16",
-      "session_id": "r8-sept",
-      "number_label": "議案第89号",
-      "kind": "議案",
-      "title": "令和7年度山添村下水道事業会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "yamazoe-r8-sept-17",
-      "session_id": "r8-sept",
-      "number_label": "議案第90号",
-      "kind": "議案",
-      "title": "人権擁護委員の推薦につき意見を求めることについて",
-      "result": "適任",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "yamazoe-r8-sept-18",
-      "session_id": "r8-sept",
-      "number_label": "議案第91号",
-      "kind": "議案",
-      "title": "人権擁護委員の推薦につき意見を求めることについて",
-      "result": "適任",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "yamazoe-r8-sept-19",
-      "session_id": "r8-sept",
-      "number_label": "議案第92号",
-      "kind": "議案",
-      "title": "教育委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "yamazoe-r8-sept-20",
-      "session_id": "r8-sept",
-      "number_label": "議案第93号",
-      "kind": "議案",
-      "title": "公平委員会委員の選任につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "yamazoe-r8-sept-21",
-      "session_id": "r8-sept",
-      "number_label": "議案第94号",
-      "kind": "議案",
-      "title": "固定資産評価審査委員会委員の選任につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "yamazoe-r8-sept-22",
-      "session_id": "r8-sept",
-      "number_label": "議案第95号",
-      "kind": "議案",
-      "title": "令和8年度山添村一般会計補正予算（第4号）について",
-      "result": "可決",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 22
-    },
-    {
-      "id": "yamazoe-r8-sept-23",
-      "session_id": "r8-sept",
-      "number_label": "議案第96号",
-      "kind": "議案",
-      "title": "監査委員の選任につき同意を求めることついて",
-      "result": "同意",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf",
-      "source_is_pdf": true,
-      "sort_order": 23
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "yamazoe-r8-may-extra-01",
+      "bill_id": "soni-r8-may-extra-01",
       "level": "normal",
-      "summary": "「山添村税条例の一部を改正する条例の専決処分の承認を求めることについて」（議案第39号）は、令和8年第2回臨時会（5月）の公式議案・議決結果一覧表に掲載されています。結果は「承認」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「山添村税条例の一部を改正する条例の専決処分の承認を求めることについて」（議案第39号）は、令和8年第2回臨時会（5月）の公式議案・議決結果一覧表に掲載されています。結果は「承認」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
+      "summary": "「専決処分の承認について「曽爾村税条例の一部を改正する条例」」は、令和8年第1回臨時会の広報曽爾「議会だより」に掲載されています。結果は「承認」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "body": "「専決処分の承認について「曽爾村税条例の一部を改正する条例」」は、令和8年第1回臨時会の広報曽爾「議会だより」に掲載されています。結果は「承認」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R806.pdf"
     },
     {
-      "bill_id": "yamazoe-r8-may-extra-02",
+      "bill_id": "soni-r8-may-extra-02",
       "level": "normal",
-      "summary": "「山添村国民健康保険税条例の一部を改正する条例の専決処分の承認を求めることについて」（議案第40号）は、令和8年第2回臨時会（5月）の公式議案・議決結果一覧表に掲載されています。結果は「承認」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「山添村国民健康保険税条例の一部を改正する条例の専決処分の承認を求めることについて」（議案第40号）は、令和8年第2回臨時会（5月）の公式議案・議決結果一覧表に掲載されています。結果は「承認」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
+      "summary": "「専決処分の承認について「曽爾村国民健康保険税条例の一部を改正する条例」」は、令和8年第1回臨時会の広報曽爾「議会だより」に掲載されています。結果は「承認」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "body": "「専決処分の承認について「曽爾村国民健康保険税条例の一部を改正する条例」」は、令和8年第1回臨時会の広報曽爾「議会だより」に掲載されています。結果は「承認」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R806.pdf"
     },
     {
-      "bill_id": "yamazoe-r8-may-extra-03",
+      "bill_id": "soni-r8-may-extra-03",
       "level": "normal",
-      "summary": "「令和7年度山添村一般会計補正予算（第12号）の専決処分の承認を求めることについて」（議案第41号）は、令和8年第2回臨時会（5月）の公式議案・議決結果一覧表に掲載されています。結果は「承認」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「令和7年度山添村一般会計補正予算（第12号）の専決処分の承認を求めることについて」（議案第41号）は、令和8年第2回臨時会（5月）の公式議案・議決結果一覧表に掲載されています。結果は「承認」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
+      "summary": "「専決処分の承認について「曽爾村特別職報酬審議会条例等の一部を改正する条例」」は、令和8年第1回臨時会の広報曽爾「議会だより」に掲載されています。結果は「承認」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "body": "「専決処分の承認について「曽爾村特別職報酬審議会条例等の一部を改正する条例」」は、令和8年第1回臨時会の広報曽爾「議会だより」に掲載されています。結果は「承認」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R806.pdf"
     },
     {
-      "bill_id": "yamazoe-r8-may-extra-04",
+      "bill_id": "soni-r8-may-extra-04",
       "level": "normal",
-      "summary": "「令和7年度山添村国民健康保険特別会計補正予算（第6号）の専決処分の承認を求めることについて」（議案第42号）は、令和8年第2回臨時会（5月）の公式議案・議決結果一覧表に掲載されています。結果は「承認」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「令和7年度山添村国民健康保険特別会計補正予算（第6号）の専決処分の承認を求めることについて」（議案第42号）は、令和8年第2回臨時会（5月）の公式議案・議決結果一覧表に掲載されています。結果は「承認」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
+      "summary": "「曽爾村一般会計補正予算（第1号）」は、令和8年第1回臨時会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。全員賛成で原案のとおり可決されました。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "body": "「曽爾村一般会計補正予算（第1号）」は、令和8年第1回臨時会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。全員賛成で原案のとおり可決されました。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R806.pdf"
     },
     {
-      "bill_id": "yamazoe-r8-may-extra-05",
+      "bill_id": "soni-r8-may-extra-05",
       "level": "normal",
-      "summary": "「令和7年度山添村後期高齢者医療特別会計補正予算（第2号）の専決処分の承認を求めることについて」（議案第43号）は、令和8年第2回臨時会（5月）の公式議案・議決結果一覧表に掲載されています。結果は「承認」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「令和7年度山添村後期高齢者医療特別会計補正予算（第2号）の専決処分の承認を求めることについて」（議案第43号）は、令和8年第2回臨時会（5月）の公式議案・議決結果一覧表に掲載されています。結果は「承認」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
+      "summary": "「奈良県広域消防組合議会議員の選挙」は、令和8年第1回臨時会の広報曽爾「議会だより」に掲載されています。結果は「当選」です。宇山充志議員が当選しました。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "body": "「奈良県広域消防組合議会議員の選挙」は、令和8年第1回臨時会の広報曽爾「議会だより」に掲載されています。結果は「当選」です。宇山充志議員が当選しました。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R806.pdf"
     },
     {
-      "bill_id": "yamazoe-r8-may-extra-06",
+      "bill_id": "soni-r8-june-01",
       "level": "normal",
-      "summary": "「令和7年度山添村介護保険特別会計補正予算（第4号）の専決処分の承認を求めることについて」（議案第44号）は、令和8年第2回臨時会（5月）の公式議案・議決結果一覧表に掲載されています。結果は「承認」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「令和7年度山添村介護保険特別会計補正予算（第4号）の専決処分の承認を求めることについて」（議案第44号）は、令和8年第2回臨時会（5月）の公式議案・議決結果一覧表に掲載されています。結果は「承認」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
+      "summary": "「一般財団法人曽爾村土地開発公社の令和7年度決算及び令和8年度予算について」は、令和8年第2回定例会の広報曽爾「議会だより」に掲載されています。結果は「議決なし」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "body": "「一般財団法人曽爾村土地開発公社の令和7年度決算及び令和8年度予算について」は、令和8年第2回定例会の広報曽爾「議会だより」に掲載されています。結果は「議決なし」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R807.pdf"
     },
     {
-      "bill_id": "yamazoe-r8-may-extra-07",
+      "bill_id": "soni-r8-june-02",
       "level": "normal",
-      "summary": "「財産の取得について」（議案第45号）は、令和8年第2回臨時会（5月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「財産の取得について」（議案第45号）は、令和8年第2回臨時会（5月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
+      "summary": "「令和7年度曽爾村一般会計繰越明許費繰越計算書の報告について」は、令和8年第2回定例会の広報曽爾「議会だより」に掲載されています。結果は「議決なし」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "body": "「令和7年度曽爾村一般会計繰越明許費繰越計算書の報告について」は、令和8年第2回定例会の広報曽爾「議会だより」に掲載されています。結果は「議決なし」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R807.pdf"
     },
     {
-      "bill_id": "yamazoe-r8-may-extra-08",
+      "bill_id": "soni-r8-june-03",
       "level": "normal",
-      "summary": "「工事請負契約の締結について」（議案第46号）は、令和8年第2回臨時会（5月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「工事請負契約の締結について」（議案第46号）は、令和8年第2回臨時会（5月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.5.-21%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
+      "summary": "「令和7年度曽爾村教育委員会の権限に属する事務の管理及び執行の状況の点検及び評価の報告について」は、令和8年第2回定例会の広報曽爾「議会だより」に掲載されています。結果は「議決なし」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "body": "「令和7年度曽爾村教育委員会の権限に属する事務の管理及び執行の状況の点検及び評価の報告について」は、令和8年第2回定例会の広報曽爾「議会だより」に掲載されています。結果は「議決なし」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R807.pdf"
     },
     {
-      "bill_id": "yamazoe-r8-june-01",
+      "bill_id": "soni-r8-june-04",
       "level": "normal",
-      "summary": "「山添村印鑑条例の一部改正について」（議案第47号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「山添村印鑑条例の一部改正について」（議案第47号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
+      "summary": "「曽爾村新型インフルエンザ等対策行動計画の変更について」は、令和8年第2回定例会の広報曽爾「議会だより」に掲載されています。結果は「議決なし」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "body": "「曽爾村新型インフルエンザ等対策行動計画の変更について」は、令和8年第2回定例会の広報曽爾「議会だより」に掲載されています。結果は「議決なし」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R807.pdf"
     },
     {
-      "bill_id": "yamazoe-r8-june-02",
+      "bill_id": "soni-r8-june-05",
       "level": "normal",
-      "summary": "「山添村立学校設置条例等の一部改正について」（議案第48号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「山添村立学校設置条例等の一部改正について」（議案第48号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
+      "summary": "「曽爾村の一般職の職員の給与に関する条例の一部を改正する条例」は、令和8年第2回定例会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "body": "「曽爾村の一般職の職員の給与に関する条例の一部を改正する条例」は、令和8年第2回定例会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R807.pdf"
     },
     {
-      "bill_id": "yamazoe-r8-june-03",
+      "bill_id": "soni-r8-june-06",
       "level": "normal",
-      "summary": "「山添村消防団員等公務災害補償条例の一部改正について」（議案第49号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「山添村消防団員等公務災害補償条例の一部改正について」（議案第49号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
+      "summary": "「曽爾村福祉作業所設置条例の一部を改正する条例」は、令和8年第2回定例会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "body": "「曽爾村福祉作業所設置条例の一部を改正する条例」は、令和8年第2回定例会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R807.pdf"
     },
     {
-      "bill_id": "yamazoe-r8-june-04",
+      "bill_id": "soni-r8-june-07",
       "level": "normal",
-      "summary": "「令和8年度一般会計補正予算（第1号）について」（議案第50号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「令和8年度一般会計補正予算（第1号）について」（議案第50号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
+      "summary": "「曽爾村火入れに関する条例の一部を改正する条例」は、令和8年第2回定例会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "body": "「曽爾村火入れに関する条例の一部を改正する条例」は、令和8年第2回定例会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R807.pdf"
     },
     {
-      "bill_id": "yamazoe-r8-june-05",
+      "bill_id": "soni-r8-june-08",
       "level": "normal",
-      "summary": "「令和8年度国民健康保険特別会計補正予算（第1号）について」（議案第51号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「令和8年度国民健康保険特別会計補正予算（第1号）について」（議案第51号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
+      "summary": "「令和8年度曽爾村一般会計補正予算（第2号）」は、令和8年第2回定例会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "body": "「令和8年度曽爾村一般会計補正予算（第2号）」は、令和8年第2回定例会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R807.pdf"
     },
     {
-      "bill_id": "yamazoe-r8-june-06",
+      "bill_id": "soni-r8-june-09",
       "level": "normal",
-      "summary": "「農業委員会委員の任命につき同意を求めることについて」（議案第52号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「農業委員会委員の任命につき同意を求めることについて」（議案第52号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
+      "summary": "「令和8年度曽爾村介護保険特別会計補正予算（第1号）」は、令和8年第2回定例会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "body": "「令和8年度曽爾村介護保険特別会計補正予算（第1号）」は、令和8年第2回定例会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R807.pdf"
     },
     {
-      "bill_id": "yamazoe-r8-june-07",
+      "bill_id": "soni-r8-june-10",
       "level": "normal",
-      "summary": "「農業委員会委員の任命につき同意を求めることについて」（議案第53号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「農業委員会委員の任命につき同意を求めることについて」（議案第53号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
+      "summary": "「令和8年度曽爾村国民健康保険特別会計補正予算（第1号）」は、令和8年第2回定例会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "body": "「令和8年度曽爾村国民健康保険特別会計補正予算（第1号）」は、令和8年第2回定例会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R807.pdf"
     },
     {
-      "bill_id": "yamazoe-r8-june-08",
+      "bill_id": "soni-r8-june-11",
       "level": "normal",
-      "summary": "「農業委員会委員の任命につき同意を求めることについて」（議案第54号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「農業委員会委員の任命につき同意を求めることについて」（議案第54号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
+      "summary": "「固定資産評価審査委員会委員の選任について（3名）」は、令和8年第2回定例会の広報曽爾「議会だより」に掲載されています。結果は「同意」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "body": "「固定資産評価審査委員会委員の選任について（3名）」は、令和8年第2回定例会の広報曽爾「議会だより」に掲載されています。結果は「同意」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R807.pdf"
     },
     {
-      "bill_id": "yamazoe-r8-june-09",
+      "bill_id": "soni-r8-june-12",
       "level": "normal",
-      "summary": "「農業委員会委員の任命につき同意を求めることについて」（議案第55号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「農業委員会委員の任命につき同意を求めることについて」（議案第55号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
+      "summary": "「曽爾村農業委員会委員に占める認定農業者等またはこれらに準ずる者の割合を4分の1とすることについて」は、令和8年第2回定例会の広報曽爾「議会だより」に掲載されています。結果は「同意」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "body": "「曽爾村農業委員会委員に占める認定農業者等またはこれらに準ずる者の割合を4分の1とすることについて」は、令和8年第2回定例会の広報曽爾「議会だより」に掲載されています。結果は「同意」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R807.pdf"
     },
     {
-      "bill_id": "yamazoe-r8-june-10",
+      "bill_id": "soni-r8-june-13",
       "level": "normal",
-      "summary": "「農業委員会委員の任命につき同意を求めることについて」（議案第56号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「農業委員会委員の任命につき同意を求めることについて」（議案第56号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
+      "summary": "「農業委員会委員の任命について（11名）」は、令和8年第2回定例会の広報曽爾「議会だより」に掲載されています。結果は「同意」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "body": "「農業委員会委員の任命について（11名）」は、令和8年第2回定例会の広報曽爾「議会だより」に掲載されています。結果は「同意」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R807.pdf"
     },
     {
-      "bill_id": "yamazoe-r8-june-11",
+      "bill_id": "soni-r8-aug-extra-01",
       "level": "normal",
-      "summary": "「農業委員会委員の任命につき同意を求めることについて」（議案第57号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「農業委員会委員の任命につき同意を求めることについて」（議案第57号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
+      "summary": "「工事請負変更契約の締結について「村道新亀山線改良工事」」は、令和8年第2回臨時会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "body": "「工事請負変更契約の締結について「村道新亀山線改良工事」」は、令和8年第2回臨時会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R809.pdf"
     },
     {
-      "bill_id": "yamazoe-r8-june-12",
+      "bill_id": "soni-r8-aug-extra-02",
       "level": "normal",
-      "summary": "「農業委員会委員の任命につき同意を求めることについて」（議案第58号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「農業委員会委員の任命につき同意を求めることについて」（議案第58号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
+      "summary": "「工事請負契約の締結について「曽爾村B＆G海洋センター改修工事」」は、令和8年第2回臨時会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "body": "「工事請負契約の締結について「曽爾村B＆G海洋センター改修工事」」は、令和8年第2回臨時会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R809.pdf"
     },
     {
-      "bill_id": "yamazoe-r8-june-13",
+      "bill_id": "soni-r8-aug-extra-03",
       "level": "normal",
-      "summary": "「農業委員会委員の任命につき同意を求めることについて」（議案第59号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「農業委員会委員の任命につき同意を求めることについて」（議案第59号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
+      "summary": "「工事請負契約の締結について「曽爾村庁舎照明設備LED化・空調設備更新工事」」は、令和8年第2回臨時会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "body": "「工事請負契約の締結について「曽爾村庁舎照明設備LED化・空調設備更新工事」」は、令和8年第2回臨時会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R809.pdf"
     },
     {
-      "bill_id": "yamazoe-r8-june-14",
+      "bill_id": "soni-r8-sept-01",
       "level": "normal",
-      "summary": "「農業委員会委員の任命につき同意を求めることについて」（議案第60号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「農業委員会委員の任命につき同意を求めることについて」（議案第60号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
+      "summary": "「令和7年度財政健全化判断比率及び資金不足比率の報告」は、令和8年第3回定例会の広報曽爾「議会だより」に掲載されています。結果は「議決なし」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "body": "「令和7年度財政健全化判断比率及び資金不足比率の報告」は、令和8年第3回定例会の広報曽爾「議会だより」に掲載されています。結果は「議決なし」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R810.pdf"
     },
     {
-      "bill_id": "yamazoe-r8-june-15",
+      "bill_id": "soni-r8-sept-02",
       "level": "normal",
-      "summary": "「農業委員会委員の任命につき同意を求めることについて」（議案第61号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「農業委員会委員の任命につき同意を求めることについて」（議案第61号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
+      "summary": "「令和7年度曽爾村歳入歳出決算の認定について（5会計）」は、令和8年第3回定例会の広報曽爾「議会だより」に掲載されています。結果は「認定」です。一般会計、国民健康保険特別会計、介護保険特別会計、後期高齢者医療特別会計、簡易水道事業会計の5会計。広報ではまとめて掲載されています。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "body": "「令和7年度曽爾村歳入歳出決算の認定について（5会計）」は、令和8年第3回定例会の広報曽爾「議会だより」に掲載されています。結果は「認定」です。一般会計、国民健康保険特別会計、介護保険特別会計、後期高齢者医療特別会計、簡易水道事業会計の5会計。広報ではまとめて掲載されています。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R810.pdf"
     },
     {
-      "bill_id": "yamazoe-r8-june-16",
+      "bill_id": "soni-r8-sept-03",
       "level": "normal",
-      "summary": "「農業委員会委員の任命につき同意を求めることについて」（議案第62号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「農業委員会委員の任命につき同意を求めることについて」（議案第62号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
+      "summary": "「曽爾村印鑑登録及び証明に関する条例の一部を改正する条例について」は、令和8年第3回定例会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "body": "「曽爾村印鑑登録及び証明に関する条例の一部を改正する条例について」は、令和8年第3回定例会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R810.pdf"
     },
     {
-      "bill_id": "yamazoe-r8-june-17",
+      "bill_id": "soni-r8-sept-04",
       "level": "normal",
-      "summary": "「農業委員会委員の任命につき同意を求めることについて」（議案第63号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「農業委員会委員の任命につき同意を求めることについて」（議案第63号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
+      "summary": "「曽爾村ひとり親家庭等医療費助成条例の一部を改正する条例について」は、令和8年第3回定例会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "body": "「曽爾村ひとり親家庭等医療費助成条例の一部を改正する条例について」は、令和8年第3回定例会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R810.pdf"
     },
     {
-      "bill_id": "yamazoe-r8-june-18",
+      "bill_id": "soni-r8-sept-05",
       "level": "normal",
-      "summary": "「農業委員会委員の任命につき同意を求めることについて」（議案第64号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「農業委員会委員の任命につき同意を求めることについて」（議案第64号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
+      "summary": "「曽爾村子ども医療費助成条例の一部を改正する条例について」は、令和8年第3回定例会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "body": "「曽爾村子ども医療費助成条例の一部を改正する条例について」は、令和8年第3回定例会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R810.pdf"
     },
     {
-      "bill_id": "yamazoe-r8-june-19",
+      "bill_id": "soni-r8-sept-06",
       "level": "normal",
-      "summary": "「農業委員会委員の任命につき同意を求めることについて」（議案第65号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「農業委員会委員の任命につき同意を求めることについて」（議案第65号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
+      "summary": "「曽爾村心身障害者医療費助成条例の一部を改正する条例について」は、令和8年第3回定例会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "body": "「曽爾村心身障害者医療費助成条例の一部を改正する条例について」は、令和8年第3回定例会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R810.pdf"
     },
     {
-      "bill_id": "yamazoe-r8-june-20",
+      "bill_id": "soni-r8-sept-07",
       "level": "normal",
-      "summary": "「公の施設の指定管理者の指定について」（議案第66号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「公の施設の指定管理者の指定について」（議案第66号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
+      "summary": "「曽爾村消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第3回定例会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "body": "「曽爾村消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第3回定例会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R810.pdf"
     },
     {
-      "bill_id": "yamazoe-r8-june-21",
+      "bill_id": "soni-r8-sept-08",
       "level": "normal",
-      "summary": "「工事請負契約の締結について」（議案第67号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「工事請負契約の締結について」（議案第67号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
+      "summary": "「東宇陀環境衛生組合規約の一部を変更する規約について」は、令和8年第3回定例会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "body": "「東宇陀環境衛生組合規約の一部を変更する規約について」は、令和8年第3回定例会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R810.pdf"
     },
     {
-      "bill_id": "yamazoe-r8-june-22",
+      "bill_id": "soni-r8-sept-09",
       "level": "normal",
-      "summary": "「工事請負契約の締結について」（議案第68号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「工事請負契約の締結について」（議案第68号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
+      "summary": "「令和8年度曽爾村一般会計補正予算（第3号）」は、令和8年第3回定例会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "body": "「令和8年度曽爾村一般会計補正予算（第3号）」は、令和8年第3回定例会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R810.pdf"
     },
     {
-      "bill_id": "yamazoe-r8-june-23",
+      "bill_id": "soni-r8-sept-10",
       "level": "normal",
-      "summary": "「奈良県広域消防組合議会議員の選出について」（発議第2号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「否決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「奈良県広域消防組合議会議員の選出について」（発議第2号）は、令和8年第2回定例会（6月）の公式議案・議決結果一覧表に掲載されています。結果は「否決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.16%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
+      "summary": "「工事請負契約の締結について「道路災害復旧工事」」は、令和8年第3回定例会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。9月9日の本会議において即日議決されました。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "body": "「工事請負契約の締結について「道路災害復旧工事」」は、令和8年第3回定例会の広報曽爾「議会だより」に掲載されています。結果は「可決」です。9月9日の本会議において即日議決されました。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R810.pdf"
     },
     {
-      "bill_id": "yamazoe-r8-july-extra-01",
+      "bill_id": "soni-r8-sept-11",
       "level": "normal",
-      "summary": "「山添村国民健康保険税条例の一部を改正する条例の専決処分の承認を求めることについて」（議案第70号）は、令和8年第3回臨時会（7月）の公式議案・議決結果一覧表に掲載されています。結果は「承認」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「山添村国民健康保険税条例の一部を改正する条例の専決処分の承認を求めることについて」（議案第70号）は、令和8年第3回臨時会（7月）の公式議案・議決結果一覧表に掲載されています。結果は「承認」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/07/%E8%AD%B0%E4%BC%9AHPR8.7.-22%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%891.pdf"
-    },
-    {
-      "bill_id": "yamazoe-r8-july-extra-02",
-      "level": "normal",
-      "summary": "「令和8年度山添村一般会計補正予算（第2号）について」（議案第71号）は、令和8年第3回臨時会（7月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「令和8年度山添村一般会計補正予算（第2号）について」（議案第71号）は、令和8年第3回臨時会（7月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/07/%E8%AD%B0%E4%BC%9AHPR8.7.-22%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%891.pdf"
-    },
-    {
-      "bill_id": "yamazoe-r8-july-extra-03",
-      "level": "normal",
-      "summary": "「工事請負契約の締結について」（議案第72号）は、令和8年第3回臨時会（7月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「工事請負契約の締結について」（議案第72号）は、令和8年第3回臨時会（7月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/07/%E8%AD%B0%E4%BC%9AHPR8.7.-22%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%891.pdf"
-    },
-    {
-      "bill_id": "yamazoe-r8-july-extra-04",
-      "level": "normal",
-      "summary": "「財産の取得について」（議案第73号）は、令和8年第3回臨時会（7月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「財産の取得について」（議案第73号）は、令和8年第3回臨時会（7月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/07/%E8%AD%B0%E4%BC%9AHPR8.7.-22%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%891.pdf"
-    },
-    {
-      "bill_id": "yamazoe-r8-sept-01",
-      "level": "normal",
-      "summary": "「山添村認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第74号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「山添村認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第74号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
-    },
-    {
-      "bill_id": "yamazoe-r8-sept-02",
-      "level": "normal",
-      "summary": "「山添村子ども・次世代応援医療費助成条例の一部改正について」（議案第75号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「山添村子ども・次世代応援医療費助成条例の一部改正について」（議案第75号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
-    },
-    {
-      "bill_id": "yamazoe-r8-sept-03",
-      "level": "normal",
-      "summary": "「山添村ひとり親家庭等医療費助成の一部改正について」（議案第76号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「山添村ひとり親家庭等医療費助成の一部改正について」（議案第76号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
-    },
-    {
-      "bill_id": "yamazoe-r8-sept-04",
-      "level": "normal",
-      "summary": "「山添村心身障害者医療費助成条例の一部改正について」（議案第77号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「山添村心身障害者医療費助成条例の一部改正について」（議案第77号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
-    },
-    {
-      "bill_id": "yamazoe-r8-sept-05",
-      "level": "normal",
-      "summary": "「令和8年度山添村一般会計補正予算（第3号）について」（議案第78号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「令和8年度山添村一般会計補正予算（第3号）について」（議案第78号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
-    },
-    {
-      "bill_id": "yamazoe-r8-sept-06",
-      "level": "normal",
-      "summary": "「令和8年度山添村国民健康保険特別会計補正予算（第2号）について」（議案第79号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「令和8年度山添村国民健康保険特別会計補正予算（第2号）について」（議案第79号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
-    },
-    {
-      "bill_id": "yamazoe-r8-sept-07",
-      "level": "normal",
-      "summary": "「令和8年度山添村後期高齢者医療特別会計補正予算（第1号）について」（議案第80号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「令和8年度山添村後期高齢者医療特別会計補正予算（第1号）について」（議案第80号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
-    },
-    {
-      "bill_id": "yamazoe-r8-sept-08",
-      "level": "normal",
-      "summary": "「令和8年度山添村介護保険特別会計補正予算（第1号）について」（議案第81号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「令和8年度山添村介護保険特別会計補正予算（第1号）について」（議案第81号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
-    },
-    {
-      "bill_id": "yamazoe-r8-sept-09",
-      "level": "normal",
-      "summary": "「令和8年度山添村簡易水道事業会計補正予算（第1号）について」（議案第82号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「令和8年度山添村簡易水道事業会計補正予算（第1号）について」（議案第82号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
-    },
-    {
-      "bill_id": "yamazoe-r8-sept-10",
-      "level": "normal",
-      "summary": "「令和7年度山添村一般会計歳入歳出決算の認定について」（議案第83号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「認定」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「令和7年度山添村一般会計歳入歳出決算の認定について」（議案第83号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「認定」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
-    },
-    {
-      "bill_id": "yamazoe-r8-sept-11",
-      "level": "normal",
-      "summary": "「令和7年度山添村国民健康保険特別会計歳入歳出決算の認定について」（議案第84号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「認定」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「令和7年度山添村国民健康保険特別会計歳入歳出決算の認定について」（議案第84号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「認定」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
-    },
-    {
-      "bill_id": "yamazoe-r8-sept-12",
-      "level": "normal",
-      "summary": "「令和7年度山添村後期高齢者医療特別会計歳入歳出決算の認定について」（議案第85号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「認定」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「令和7年度山添村後期高齢者医療特別会計歳入歳出決算の認定について」（議案第85号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「認定」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
-    },
-    {
-      "bill_id": "yamazoe-r8-sept-13",
-      "level": "normal",
-      "summary": "「令和7年度山添村介護保険特別会計歳入歳出決算の認定について」（議案第86号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「認定」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「令和7年度山添村介護保険特別会計歳入歳出決算の認定について」（議案第86号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「認定」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
-    },
-    {
-      "bill_id": "yamazoe-r8-sept-14",
-      "level": "normal",
-      "summary": "「令和7年度山添村大和高原北部地区基幹水利施設管理特別会計歳入歳出決算の認定について」（議案第87号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「認定」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「令和7年度山添村大和高原北部地区基幹水利施設管理特別会計歳入歳出決算の認定について」（議案第87号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「認定」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
-    },
-    {
-      "bill_id": "yamazoe-r8-sept-15",
-      "level": "normal",
-      "summary": "「令和7年度山添村簡易水道事業会計歳入歳出決算の認定について」（議案第88号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「認定」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「令和7年度山添村簡易水道事業会計歳入歳出決算の認定について」（議案第88号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「認定」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
-    },
-    {
-      "bill_id": "yamazoe-r8-sept-16",
-      "level": "normal",
-      "summary": "「令和7年度山添村下水道事業会計歳入歳出決算の認定について」（議案第89号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「認定」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「令和7年度山添村下水道事業会計歳入歳出決算の認定について」（議案第89号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「認定」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
-    },
-    {
-      "bill_id": "yamazoe-r8-sept-17",
-      "level": "normal",
-      "summary": "「人権擁護委員の推薦につき意見を求めることについて」（議案第90号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「適任」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「人権擁護委員の推薦につき意見を求めることについて」（議案第90号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「適任」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
-    },
-    {
-      "bill_id": "yamazoe-r8-sept-18",
-      "level": "normal",
-      "summary": "「人権擁護委員の推薦につき意見を求めることについて」（議案第91号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「適任」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「人権擁護委員の推薦につき意見を求めることについて」（議案第91号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「適任」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
-    },
-    {
-      "bill_id": "yamazoe-r8-sept-19",
-      "level": "normal",
-      "summary": "「教育委員会委員の任命につき同意を求めることについて」（議案第92号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「教育委員会委員の任命につき同意を求めることについて」（議案第92号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
-    },
-    {
-      "bill_id": "yamazoe-r8-sept-20",
-      "level": "normal",
-      "summary": "「公平委員会委員の選任につき同意を求めることについて」（議案第93号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「公平委員会委員の選任につき同意を求めることについて」（議案第93号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
-    },
-    {
-      "bill_id": "yamazoe-r8-sept-21",
-      "level": "normal",
-      "summary": "「固定資産評価審査委員会委員の選任につき同意を求めることについて」（議案第94号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「固定資産評価審査委員会委員の選任につき同意を求めることについて」（議案第94号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
-    },
-    {
-      "bill_id": "yamazoe-r8-sept-22",
-      "level": "normal",
-      "summary": "「令和8年度山添村一般会計補正予算（第4号）について」（議案第95号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "body": "「令和8年度山添村一般会計補正予算（第4号）について」（議案第95号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「可決」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
-    },
-    {
-      "bill_id": "yamazoe-r8-sept-23",
-      "level": "normal",
-      "summary": "「監査委員の選任につき同意を求めることついて」（議案第96号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。 件名は公式一覧の表示どおり「ことついて」と記録しています。",
-      "body": "「監査委員の選任につき同意を求めることついて」（議案第96号）は、令和8年第3回定例会（9月）の公式議案・議決結果一覧表に掲載されています。結果は「同意」です。公式資料（山添村公式ウェブサイト議案・議決結果一覧）に基づきます。 件名は公式一覧の表示どおり「ことついて」と記録しています。",
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.18%EF%BC%88%E8%AD%B0%E6%A1%88%E3%83%BB%E8%AD%B0%E6%B1%BA%EF%BC%89.pdf"
+      "summary": "「教育委員会委員の任命同意について」は、令和8年第3回定例会の広報曽爾「議会だより」に掲載されています。結果は「同意」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "body": "「教育委員会委員の任命同意について」は、令和8年第3回定例会の広報曽爾「議会だより」に掲載されています。結果は「同意」です。議案番号は広報に掲載がないため、種別のみ表示しています。公式資料（曽爾村公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R810.pdf"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-june",
-      "member_name": "德谷嘉三",
+      "member_name": "宇山充志",
       "faction": null,
       "topics": [
-        "関係人口について"
+        "ノッカルおくうだの今後の運用について",
+        "曽爾高原への観光客の踏み入れ規制について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.8%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R807.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-june",
-      "member_name": "大屋戸伸之",
+      "member_name": "松本喬",
       "faction": null,
       "topics": [
-        "①各種政策の周知について",
-        "②公民館の施設管理について",
-        "③地域力の維持について"
+        "健民グランドの今後の方針について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.8%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R807.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-june",
-      "member_name": "奥谷和夫",
+      "member_name": "東口敏哉",
       "faction": null,
       "topics": [
-        "国際情勢の深刻な影響から、村民の暮らしと営業を守る対策について"
+        "今井公園に簡易トイレの設置について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.8%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R807.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-june",
-      "member_name": "三宅正行",
+      "member_name": "木治正人",
       "faction": null,
       "topics": [
-        "①役場職員数について",
-        "②上津ダムの水利用について",
-        "③義務業育学校の年間経費について",
-        "④通学バスの安全運行について"
+        "村政運営の提案再考について",
+        "携帯電話通信不能問題解消について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.8%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R807.pdf",
       "sort_order": 4
     },
     {
-      "session_id": "r8-june",
-      "member_name": "野村信介",
+      "session_id": "r8-sept",
+      "member_name": "岡本久光",
       "faction": null,
       "topics": [
-        "①山添中学校のクラブ活動について",
-        "②暮らし応援ギフト券配布事業について"
+        "屏風岩公苑内の整備について",
+        "空き家の対策について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.8%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R810.pdf",
       "sort_order": 5
     },
     {
-      "session_id": "r8-june",
-      "member_name": "大谷敏治",
+      "session_id": "r8-sept",
+      "member_name": "佐治貴章",
       "faction": null,
       "topics": [
-        "未来を切り拓くむらづくりについて"
+        "地域総合センターの運営及び活用について",
+        "みんなの食堂に対しての支援"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/06/%E8%AD%B0%E4%BC%9AHPR8.6.8%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
+      "source_url": "https://www.vill.soni.nara.jp/div/kouhou/pdf/R8/R810.pdf",
       "sort_order": 6
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "植田誠輝",
-      "faction": null,
-      "topics": [
-        "村長選挙で掲げられた喫緊の課題の取組状況及び持続可能な新たな医療体制の取組について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.3%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "南克典",
-      "faction": null,
-      "topics": [
-        "村内道路の整備及び維持管理について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.3%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "大谷敏治",
-      "faction": null,
-      "topics": [
-        "防災行政について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.3%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "奥谷和夫",
-      "faction": null,
-      "topics": [
-        "介護保険第10期計画について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.3%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "大屋戸伸之",
-      "faction": null,
-      "topics": [
-        "村道における「支障木・危険木伐採負担金補助」の検討について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.3%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "野村信介",
-      "faction": null,
-      "topics": [
-        "①やまぞえ中学校のクラブ活動について",
-        "②小学生の置き去り事故について",
-        "③山添村に相応しい教育とは"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/10/%E8%AD%B0%E4%BC%9AHPR8.9.3%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "徳谷嘉三",
-      "faction": null,
-      "topics": [
-        "集落内環境保全（助成金）補助制度の創設について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/12/%E8%AD%B0%E4%BC%9AHPR8.12.9%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "奥谷和夫",
-      "faction": null,
-      "topics": [
-        "個人情報の漏洩から村民を守るための本村の対応について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/12/%E8%AD%B0%E4%BC%9AHPR8.12.9%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "今本俊二",
-      "faction": null,
-      "topics": [
-        "①消防署における小型救急車について",
-        "②支障木伐採負担制度の活用と伐採木の一時保管場所等の確保について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/12/%E8%AD%B0%E4%BC%9AHPR8.12.9%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "大谷敏治",
-      "faction": null,
-      "topics": [
-        "災害の対応と対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/12/%E8%AD%B0%E4%BC%9AHPR8.12.9%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "野村信介",
-      "faction": null,
-      "topics": [
-        "固定資産税および地籍調査について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/12/%E8%AD%B0%E4%BC%9AHPR8.12.9%EF%BC%88%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%EF%BC%89.pdf",
-      "sort_order": 5
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "植田誠輝",
+      "name": "宇山充志",
       "role": null,
       "faction": null,
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/gikai/kousei"
+      "source_url": "https://www.vill.soni.nara.jp/info/161"
     },
     {
       "seat_number": 2,
-      "name": "德谷嘉三",
+      "name": "佐治貴章",
       "role": null,
       "faction": null,
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/gikai/kousei"
+      "source_url": "https://www.vill.soni.nara.jp/info/161"
     },
     {
       "seat_number": 3,
-      "name": "大屋戸伸之",
+      "name": "岡本久光",
       "role": null,
       "faction": null,
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/gikai/kousei"
+      "source_url": "https://www.vill.soni.nara.jp/info/161"
     },
     {
       "seat_number": 4,
-      "name": "今本俊二",
-      "role": "副議長",
+      "name": "東口敏哉",
+      "role": null,
       "faction": null,
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/gikai/kousei"
+      "source_url": "https://www.vill.soni.nara.jp/info/161"
     },
     {
       "seat_number": 5,
-      "name": "窪田尚二",
-      "role": null,
+      "name": "大向實",
+      "role": "議長",
       "faction": null,
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/gikai/kousei"
+      "source_url": "https://www.vill.soni.nara.jp/info/161"
     },
     {
       "seat_number": 6,
-      "name": "野村信介",
+      "name": "松本喬",
       "role": null,
       "faction": null,
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/gikai/kousei"
+      "source_url": "https://www.vill.soni.nara.jp/info/161"
     },
     {
       "seat_number": 7,
-      "name": "南克典",
-      "role": "議長",
+      "name": "木治正人",
+      "role": "副議長",
       "faction": null,
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/gikai/kousei"
-    },
-    {
-      "seat_number": 8,
-      "name": "大谷敏治",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/gikai/kousei"
-    },
-    {
-      "seat_number": 9,
-      "name": "三宅正行",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/gikai/kousei"
-    },
-    {
-      "seat_number": 10,
-      "name": "奥谷和夫",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.vill.yamazoe.nara.jp/life/gikai/kousei"
+      "source_url": "https://www.vill.soni.nara.jp/info/161"
     }
   ]
 }
