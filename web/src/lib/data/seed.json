@@ -1,1367 +1,870 @@
 {
   "sessions": [
     {
-      "id": "r8-april-extra",
-      "name": "令和8年第1回安堵町議会臨時会",
+      "id": "r8-may-extra",
+      "name": "令和8年第2回川西町議会臨時会",
       "kind": "臨時会",
-      "starts_on": "2026-04-30",
-      "ends_on": "2026-04-30",
+      "starts_on": "2026-05-08",
+      "ends_on": "2026-05-08",
       "status": "held",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000004/4062/R8.4.30rinjikai.pdf",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf",
       "sort_order": 1,
-      "summary": "報告3件・議案1件、議長・副議長の辞職と選挙、委員会選任、継続調査の計11件を収録。近藤晃一議長が辞職し、森田瞳議員が議長、淺野勉議員が副議長に当選しました。"
+      "summary": "承認案2件・同意案1件の計3件を収録。いずれも原案どおり可決等されました。議長に寺澤秀和議員、副議長に齋藤麻由議員が決まりました。"
     },
     {
       "id": "r8-june",
-      "name": "令和8年第2回安堵町議会定例会",
+      "name": "令和8年第2回川西町議会定例会",
       "kind": "定例会",
-      "starts_on": "2026-06-04",
-      "ends_on": "2026-06-16",
+      "starts_on": "2026-06-03",
+      "ends_on": "2026-06-12",
       "status": "held",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf",
       "sort_order": 2,
-      "summary": "報告5件・議案18件の計23件を収録。一般質問は6名です。農業委員会委員の任命同意1件は賛成多数でした。"
-    },
-    {
-      "id": "r8-july-extra",
-      "name": "令和8年第2回安堵町議会臨時会",
-      "kind": "臨時会",
-      "starts_on": "2026-07-02",
-      "ends_on": "2026-07-02",
-      "status": "held",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf",
-      "sort_order": 3,
-      "summary": "契約案件2件を収録。いずれも満場一致で可決されました。"
+      "summary": "承認案2件・議案5件・諮問1件・同意案2件の計10件を収録。すべて原案どおり可決等されました。一般質問の質問者・質問事項は公式資料で未公表です。"
     },
     {
       "id": "r8-september",
-      "name": "令和8年第3回安堵町議会定例会",
+      "name": "令和8年第3回川西町議会定例会",
       "kind": "定例会",
-      "starts_on": "2026-09-03",
+      "starts_on": "2026-09-04",
       "ends_on": "2026-09-18",
       "status": "held",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf",
-      "sort_order": 4,
-      "summary": "報告3件・議案10件・認定5件・発議1件の計19件を収録。一般質問は6名です。令和7年度決算5件は満場一致で認定されました。"
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
+      "sort_order": 3,
+      "summary": "認定案7件・議案15件・同意案2件・発議案3件の計27件を収録（議会だより本文は28案件としていますが、表に掲載された27件を収録しています）。すべて原案どおり可決等されました。一般会計決算認定への付帯決議と女性差別撤廃条約選択議定書の批准を求める意見書が可決・採択されました。一般質問の質問者・質問事項は公式資料で未公表です。"
     },
     {
       "id": "r8-december",
-      "name": "令和8年第4回安堵町議会定例会",
+      "name": "令和8年第4回川西町議会定例会",
       "kind": "定例会",
       "starts_on": "2026-12-04",
-      "ends_on": "2026-12-18",
+      "ends_on": "2026-12-16",
       "status": "held",
-      "source_url": "https://www.town.ando.nara.jp/0000003948.html",
-      "sort_order": 5,
-      "summary": "一般質問6名を収録。議案一覧・審議結果は公式サイトで未公表のため未収録です。"
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9097/202612koho.pdf",
+      "sort_order": 4,
+      "summary": "12月4日開会、12月8日一般質問、12月16日再開の日程が広報「川西」12月号で公表されています。議案一覧・審議結果・一般質問の質問者は公式サイトで未公表のため収録していません。"
     },
     {
       "id": "r9-march",
-      "name": "令和9年第1回安堵町議会定例会（予定）",
+      "name": "令和9年第1回川西町議会定例会（予定）",
       "kind": "定例会",
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.town.ando.nara.jp/category/10-0-0-0-0-0-0-0-0-0.html",
-      "sort_order": 6,
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/",
+      "sort_order": 5,
       "summary": "令和9年3月定例会は開催予定です。資料は未公表のため掲載していません。"
     }
   ],
   "bills": [
     {
-      "id": "ando-r8-april-extra-01",
-      "session_id": "r8-april-extra",
-      "number_label": "報告第1号",
-      "kind": "報告",
-      "title": "専決処分の承認を求めることについて（安堵町税条例の一部を改正する条例について）",
-      "result": "承認",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000004/4062/R8.4.30rinjikai.pdf",
+      "id": "kawanishi-r8-may-extra-01",
+      "session_id": "r8-may-extra",
+      "number_label": "承認第2号",
+      "kind": "承認",
+      "title": "川西町税条例の一部を改正する条例の専決処分",
+      "result": "原案承認",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "ando-r8-april-extra-02",
-      "session_id": "r8-april-extra",
-      "number_label": "報告第2号",
-      "kind": "報告",
-      "title": "専決処分の承認を求めることについて（安堵町国民健康保険税条例の一部を改正する条例について）",
-      "result": "承認",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000004/4062/R8.4.30rinjikai.pdf",
+      "id": "kawanishi-r8-may-extra-02",
+      "session_id": "r8-may-extra",
+      "number_label": "承認第3号",
+      "kind": "承認",
+      "title": "川西町国民健康保険税条例の一部を改正する条例の専決処分",
+      "result": "原案承認",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "ando-r8-april-extra-03",
-      "session_id": "r8-april-extra",
-      "number_label": "報告第3号",
-      "kind": "報告",
-      "title": "専決処分の承認を求めることについて（安堵町介護保険条例の一部を改正する条例について）",
-      "result": "承認",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000004/4062/R8.4.30rinjikai.pdf",
+      "id": "kawanishi-r8-may-extra-03",
+      "session_id": "r8-may-extra",
+      "number_label": "同意第1号",
+      "kind": "同意",
+      "title": "川西町監査委員の選任につき同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "ando-r8-april-extra-04",
-      "session_id": "r8-april-extra",
-      "number_label": "議案第1号",
-      "kind": "議案",
-      "title": "安堵町教育委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000004/4062/R8.4.30rinjikai.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "ando-r8-april-extra-05",
-      "session_id": "r8-april-extra",
-      "number_label": "辞職",
-      "kind": "辞職",
-      "title": "議長辞職について",
-      "result": "許可",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000004/4062/R8.4.30rinjikai.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "ando-r8-april-extra-06",
-      "session_id": "r8-april-extra",
-      "number_label": "選挙",
-      "kind": "選挙",
-      "title": "議長選挙",
-      "result": "当選",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000004/4062/R8.4.30rinjikai.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "ando-r8-april-extra-07",
-      "session_id": "r8-april-extra",
-      "number_label": "辞職",
-      "kind": "辞職",
-      "title": "副議長辞職について",
-      "result": "許可",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000004/4062/R8.4.30rinjikai.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "ando-r8-april-extra-08",
-      "session_id": "r8-april-extra",
-      "number_label": "選挙",
-      "kind": "選挙",
-      "title": "副議長選挙",
-      "result": "当選",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000004/4062/R8.4.30rinjikai.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "ando-r8-april-extra-09",
-      "session_id": "r8-april-extra",
-      "number_label": "選任",
-      "kind": "選任",
-      "title": "常任委員会委員の選任について",
-      "result": "決定",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000004/4062/R8.4.30rinjikai.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "ando-r8-april-extra-10",
-      "session_id": "r8-april-extra",
-      "number_label": "選任",
-      "kind": "選任",
-      "title": "議会運営委員会委員の選任について",
-      "result": "決定",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000004/4062/R8.4.30rinjikai.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "ando-r8-april-extra-11",
-      "session_id": "r8-april-extra",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "議会運営委員会の閉会中の継続調査について",
-      "result": "決定",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000004/4062/R8.4.30rinjikai.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "ando-r8-june-01",
+      "id": "kawanishi-r8-june-01",
       "session_id": "r8-june",
-      "number_label": "報告第1号",
-      "kind": "報告",
-      "title": "令和7年度安堵町一般会計繰越明許費繰越計算書",
-      "result": "報告",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf",
+      "number_label": "承認第4号",
+      "kind": "承認",
+      "title": "令和7年度川西町一般会計補正予算の専決処分",
+      "result": "原案承認",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "ando-r8-june-02",
+      "id": "kawanishi-r8-june-02",
       "session_id": "r8-june",
-      "number_label": "報告第2号",
-      "kind": "報告",
-      "title": "専決処分の承認を求めること（令和8年度安堵町一般会計補正予算（補正第1号））",
-      "result": "承認",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf",
+      "number_label": "承認第5号",
+      "kind": "承認",
+      "title": "令和7年度川西町介護保険事業勘定特別会計補正予算の専決処分",
+      "result": "原案承認",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "ando-r8-june-03",
+      "id": "kawanishi-r8-june-03",
       "session_id": "r8-june",
-      "number_label": "議案第1号",
+      "number_label": "議案第35号",
       "kind": "議案",
-      "title": "安堵町農業委員会委員の任命につき同意を求めること",
-      "result": "同意",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf",
+      "title": "令和8年度川西町一般会計補正予算",
+      "result": "原案可決",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "ando-r8-june-04",
+      "id": "kawanishi-r8-june-04",
       "session_id": "r8-june",
-      "number_label": "議案第2号",
+      "number_label": "議案第36号",
       "kind": "議案",
-      "title": "安堵町農業委員会委員の任命につき同意を求めること",
-      "result": "同意",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf",
+      "title": "令和8年度川西町国民健康保険特別会計補正予算",
+      "result": "原案可決",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "ando-r8-june-05",
+      "id": "kawanishi-r8-june-05",
       "session_id": "r8-june",
-      "number_label": "議案第3号",
+      "number_label": "議案第37号",
       "kind": "議案",
-      "title": "安堵町農業委員会委員の任命につき同意を求めること",
-      "result": "同意",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf",
+      "title": "令和8年度川西町後期高齢者医療特別会計補正予算",
+      "result": "原案可決",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "ando-r8-june-06",
+      "id": "kawanishi-r8-june-06",
       "session_id": "r8-june",
-      "number_label": "議案第4号",
+      "number_label": "議案第38号",
       "kind": "議案",
-      "title": "安堵町農業委員会委員の任命につき同意を求めること",
-      "result": "同意",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf",
+      "title": "令和8年度川西町介護保険事業勘定特別会計補正予算",
+      "result": "原案可決",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "ando-r8-june-07",
+      "id": "kawanishi-r8-june-07",
       "session_id": "r8-june",
-      "number_label": "議案第5号",
+      "number_label": "議案第39号",
       "kind": "議案",
-      "title": "安堵町農業委員会委員の任命につき同意を求めること",
-      "result": "同意",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf",
+      "title": "川西町長等の損害賠償責任の一部免責に関する条例の制定",
+      "result": "原案可決",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "ando-r8-june-08",
+      "id": "kawanishi-r8-june-08",
       "session_id": "r8-june",
-      "number_label": "議案第6号",
-      "kind": "議案",
-      "title": "安堵町農業委員会委員の任命につき同意を求めること",
-      "result": "同意",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf",
+      "number_label": "諮問第1号",
+      "kind": "諮問",
+      "title": "人権擁護委員候補者の推薦",
+      "result": "原案推薦",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "ando-r8-june-09",
+      "id": "kawanishi-r8-june-09",
       "session_id": "r8-june",
-      "number_label": "議案第7号",
-      "kind": "議案",
-      "title": "安堵町農業委員会委員の任命につき同意を求めること",
-      "result": "同意",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf",
+      "number_label": "同意第3号",
+      "kind": "同意",
+      "title": "固定資産評価審査委員会委員の選任",
+      "result": "原案同意",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "ando-r8-june-10",
+      "id": "kawanishi-r8-june-10",
       "session_id": "r8-june",
-      "number_label": "議案第8号",
-      "kind": "議案",
-      "title": "安堵町農業委員会委員の任命につき同意を求めること",
-      "result": "同意",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf",
+      "number_label": "同意第4号",
+      "kind": "同意",
+      "title": "川西町農業委員会委員の任命",
+      "result": "原案同意",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "ando-r8-june-11",
-      "session_id": "r8-june",
-      "number_label": "議案第9号",
+      "id": "kawanishi-r8-september-01",
+      "session_id": "r8-september",
+      "number_label": "認定第1号",
+      "kind": "認定",
+      "title": "令和7年度川西町一般会計決算",
+      "result": "原案認定",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "kawanishi-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "認定第2号",
+      "kind": "認定",
+      "title": "令和7年度川西町国民健康保険特別会計決算",
+      "result": "原案認定",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "kawanishi-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "認定第3号",
+      "kind": "認定",
+      "title": "令和7年度川西町後期高齢者医療特別会計決算",
+      "result": "原案認定",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "kawanishi-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "認定第4号",
+      "kind": "認定",
+      "title": "令和7年度川西町介護保険事業勘定特別会計決算",
+      "result": "原案認定",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "kawanishi-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "認定第5号",
+      "kind": "認定",
+      "title": "令和7年度川西町介護保険介護サービス事業勘定特別会計決算",
+      "result": "原案認定",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "kawanishi-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "認定第6号",
+      "kind": "認定",
+      "title": "令和7年度川西町住宅新築資金等貸付事業特別会計決算",
+      "result": "原案認定",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "kawanishi-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "認定第7号",
+      "kind": "認定",
+      "title": "令和7年度川西町下水道事業会計決算",
+      "result": "原案認定",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "kawanishi-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "議案第40号",
       "kind": "議案",
-      "title": "安堵町農業委員会委員の任命につき同意を求めること",
-      "result": "同意",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf",
+      "title": "令和8年度川西町一般会計補正予算",
+      "result": "原案可決",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "kawanishi-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "議案第41号",
+      "kind": "議案",
+      "title": "令和8年度川西町国民健康保険特別会計補正予算",
+      "result": "原案可決",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "kawanishi-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "議案第42号",
+      "kind": "議案",
+      "title": "令和8年度川西町後期高齢者医療特別会計補正予算",
+      "result": "原案可決",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "kawanishi-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "議案第43号",
+      "kind": "議案",
+      "title": "令和8年度川西町介護保険事業勘定特別会計補正予算",
+      "result": "原案可決",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "ando-r8-june-12",
-      "session_id": "r8-june",
-      "number_label": "議案第10号",
+      "id": "kawanishi-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "議案第44号",
       "kind": "議案",
-      "title": "安堵町農業委員会委員の任命につき同意を求めること",
-      "result": "同意",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf",
+      "title": "川西町印鑑条例の一部改正",
+      "result": "原案可決",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "ando-r8-june-13",
-      "session_id": "r8-june",
-      "number_label": "議案第11号",
+      "id": "kawanishi-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "議案第45号",
       "kind": "議案",
-      "title": "安堵町農業委員会委員の任命につき同意を求めること",
-      "result": "同意",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf",
+      "title": "川西町会計年度任用職員の給与及び費用弁償に関する条例の一部改正",
+      "result": "原案可決",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "ando-r8-june-14",
-      "session_id": "r8-june",
-      "number_label": "議案第12号",
+      "id": "kawanishi-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "議案第46号",
       "kind": "議案",
-      "title": "安堵町農業委員会委員の任命につき同意を求めること",
-      "result": "同意",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf",
+      "title": "川西町税条例の一部改正",
+      "result": "原案可決",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "ando-r8-june-15",
-      "session_id": "r8-june",
-      "number_label": "議案第13号",
+      "id": "kawanishi-r8-september-15",
+      "session_id": "r8-september",
+      "number_label": "議案第47号",
       "kind": "議案",
-      "title": "安堵町農業委員会委員の任命につき同意を求めること",
-      "result": "同意",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf",
+      "title": "川西町子ども医療費助成条例の一部改正",
+      "result": "原案可決",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "ando-r8-june-16",
-      "session_id": "r8-june",
-      "number_label": "議案第14号",
+      "id": "kawanishi-r8-september-16",
+      "session_id": "r8-september",
+      "number_label": "議案第48号",
       "kind": "議案",
-      "title": "安堵町消防団員等公務災害補償条例の一部改正",
-      "result": "可決",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf",
+      "title": "川西町ひとり親家庭等医療費助成条例の一部改正",
+      "result": "原案可決",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "ando-r8-june-17",
-      "session_id": "r8-june",
-      "number_label": "議案第15号",
+      "id": "kawanishi-r8-september-17",
+      "session_id": "r8-september",
+      "number_label": "議案第49号",
       "kind": "議案",
-      "title": "令和8年度安堵町一般会計補正予算（補正第2号）",
-      "result": "可決",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf",
+      "title": "川西町心身障害者医療費助成条例の一部改正",
+      "result": "原案可決",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "ando-r8-june-18",
-      "session_id": "r8-june",
-      "number_label": "議案第16号",
+      "id": "kawanishi-r8-september-18",
+      "session_id": "r8-september",
+      "number_label": "議案第50号",
       "kind": "議案",
-      "title": "令和8年度安堵町介護保険特別会計（保険事業勘定）補正予算（補正第1号）",
-      "result": "可決",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf",
+      "title": "企業職員の給与の種類及び基準に関する条例の一部改正",
+      "result": "原案可決",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "ando-r8-june-19",
-      "session_id": "r8-june",
-      "number_label": "報告第3号",
-      "kind": "報告",
-      "title": "安堵町土地開発公社事業報告及び決算報告",
-      "result": "報告",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf",
+      "id": "kawanishi-r8-september-19",
+      "session_id": "r8-september",
+      "number_label": "議案第51号",
+      "kind": "議案",
+      "title": "川西町消防団員等公務災害補償条例の一部改正",
+      "result": "原案可決",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "ando-r8-june-20",
-      "session_id": "r8-june",
-      "number_label": "報告第4号",
-      "kind": "報告",
-      "title": "議会の委任による町長専決処分の報告（損害賠償額の決定）",
-      "result": "報告",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf",
+      "id": "kawanishi-r8-september-20",
+      "session_id": "r8-september",
+      "number_label": "議案第52号",
+      "kind": "議案",
+      "title": "梅戸体育館屋根改修他工事請負契約の締結",
+      "result": "原案可決",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
       "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "ando-r8-june-21",
-      "session_id": "r8-june",
-      "number_label": "報告第5号",
-      "kind": "報告",
-      "title": "議会の委任による町長専決処分の報告（損害賠償額の決定）",
-      "result": "報告",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf",
+      "id": "kawanishi-r8-september-21",
+      "session_id": "r8-september",
+      "number_label": "議案第53号",
+      "kind": "議案",
+      "title": "財産の取得",
+      "result": "原案可決",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
       "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "ando-r8-june-22",
-      "session_id": "r8-june",
-      "number_label": "議案第17号",
+      "id": "kawanishi-r8-september-22",
+      "session_id": "r8-september",
+      "number_label": "議案第54号",
       "kind": "議案",
-      "title": "令和8年度安堵町一般会計補正予算（補正第3号）",
-      "result": "可決",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf",
+      "title": "町道下永84号線道路新設工事（南工区・南側）請負契約の締結",
+      "result": "原案可決",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
       "source_is_pdf": true,
       "sort_order": 22
     },
     {
-      "id": "ando-r8-june-23",
-      "session_id": "r8-june",
-      "number_label": "議案第18号",
-      "kind": "議案",
-      "title": "安堵町立安堵小中学校屋内運動場空調設備設置工事の契約の締結",
-      "result": "可決",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf",
+      "id": "kawanishi-r8-september-23",
+      "session_id": "r8-september",
+      "number_label": "同意第5号",
+      "kind": "同意",
+      "title": "川西町公平委員会委員の選任",
+      "result": "原案同意",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
       "source_is_pdf": true,
       "sort_order": 23
     },
     {
-      "id": "ando-r8-july-extra-01",
-      "session_id": "r8-july-extra",
-      "number_label": "議案第1号",
-      "kind": "議案",
-      "title": "避難所環境改善資機材の購入契約の締結",
-      "result": "可決",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "ando-r8-july-extra-02",
-      "session_id": "r8-july-extra",
-      "number_label": "議案第2号",
-      "kind": "議案",
-      "title": "安堵こども園南館外壁改修、トイレ乾式化及び洋式化改修工事の契約の締結",
-      "result": "可決",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "ando-r8-september-01",
+      "id": "kawanishi-r8-september-24",
       "session_id": "r8-september",
-      "number_label": "報告第1号",
-      "kind": "報告",
-      "title": "専決処分の承認を求めること（令和8年度安堵町一般会計補正予算（補正第4号））",
-      "result": "承認",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf",
+      "number_label": "同意第6号",
+      "kind": "同意",
+      "title": "川西町教育委員会委員の任命",
+      "result": "原案同意",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
       "source_is_pdf": true,
-      "sort_order": 1
+      "sort_order": 24
     },
     {
-      "id": "ando-r8-september-02",
+      "id": "kawanishi-r8-september-25",
       "session_id": "r8-september",
-      "number_label": "議案第1号",
-      "kind": "議案",
-      "title": "安堵町副町長の選任につき同意を求めること",
-      "result": "同意",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "ando-r8-september-03",
-      "session_id": "r8-september",
-      "number_label": "議案第2号",
-      "kind": "議案",
-      "title": "安堵町公平委員会委員の選任につき同意を求めること",
-      "result": "同意",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "ando-r8-september-04",
-      "session_id": "r8-september",
-      "number_label": "議案第3号",
-      "kind": "議案",
-      "title": "安堵町教育委員会委員の任命につき同意を求めること",
-      "result": "同意",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "ando-r8-september-05",
-      "session_id": "r8-september",
-      "number_label": "議案第4号",
-      "kind": "議案",
-      "title": "安堵町税条例の一部を改正する条例",
-      "result": "可決",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "ando-r8-september-06",
-      "session_id": "r8-september",
-      "number_label": "議案第5号",
-      "kind": "議案",
-      "title": "安堵町子ども医療費助成条例の一部を改正する条例",
-      "result": "可決",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "ando-r8-september-07",
-      "session_id": "r8-september",
-      "number_label": "議案第6号",
-      "kind": "議案",
-      "title": "安堵町ひとり親家庭等医療費助成条例の一部を改正する条例",
-      "result": "可決",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "ando-r8-september-08",
-      "session_id": "r8-september",
-      "number_label": "議案第7号",
-      "kind": "議案",
-      "title": "安堵町心身障害者医療費助成条例の一部を改正する条例",
-      "result": "可決",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "ando-r8-september-09",
-      "session_id": "r8-september",
-      "number_label": "議案第8号",
-      "kind": "議案",
-      "title": "令和8年度安堵町一般会計補正予算（補正第5号）",
-      "result": "可決",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "ando-r8-september-10",
-      "session_id": "r8-september",
-      "number_label": "議案第9号",
-      "kind": "議案",
-      "title": "令和8年度安堵町介護保険特別会計（保険事業勘定）補正予算（補正第2号）",
-      "result": "可決",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "ando-r8-september-11",
-      "session_id": "r8-september",
-      "number_label": "議案第10号",
-      "kind": "議案",
-      "title": "安堵町人権擁護委員の推薦につき意見を求めること",
-      "result": "適任",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "ando-r8-september-12",
-      "session_id": "r8-september",
-      "number_label": "認定第1号",
-      "kind": "認定",
-      "title": "令和7年度安堵町一般会計歳入歳出決算の認定",
-      "result": "認定",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "ando-r8-september-13",
-      "session_id": "r8-september",
-      "number_label": "認定第2号",
-      "kind": "認定",
-      "title": "令和7年度安堵町国民健康保険特別会計歳入歳出決算の認定",
-      "result": "認定",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "ando-r8-september-14",
-      "session_id": "r8-september",
-      "number_label": "認定第3号",
-      "kind": "認定",
-      "title": "令和7年度安堵町介護保険特別会計（保険事業勘定）歳入歳出決算の認定",
-      "result": "認定",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "ando-r8-september-15",
-      "session_id": "r8-september",
-      "number_label": "認定第4号",
-      "kind": "認定",
-      "title": "令和7年度安堵町後期高齢者医療特別会計歳入歳出決算の認定",
-      "result": "認定",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "ando-r8-september-16",
-      "session_id": "r8-september",
-      "number_label": "認定第5号",
-      "kind": "認定",
-      "title": "令和7年度安堵町下水道事業会計決算の認定",
-      "result": "認定",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "ando-r8-september-17",
-      "session_id": "r8-september",
-      "number_label": "報告第2号",
-      "kind": "報告",
-      "title": "令和7年度決算に係る健全化判断比率報告書",
-      "result": "報告",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "ando-r8-september-18",
-      "session_id": "r8-september",
-      "number_label": "報告第3号",
-      "kind": "報告",
-      "title": "令和7年度決算に係る資金不足比率報告書",
-      "result": "報告",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "ando-r8-september-19",
-      "session_id": "r8-september",
-      "number_label": "発議第1号",
+      "number_label": "発議第3号",
       "kind": "発議",
-      "title": "女性差別撤廃条約選択議定書の速やかな批准を求める意見書",
-      "result": "可決",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf",
+      "title": "川西町議会会議規則の一部改正",
+      "result": "原案可決",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
       "source_is_pdf": true,
-      "sort_order": 19
+      "sort_order": 25
+    },
+    {
+      "id": "kawanishi-r8-september-26",
+      "session_id": "r8-september",
+      "number_label": "発議第4号",
+      "kind": "発議",
+      "title": "認定第1号令和7年度川西町一般会計決算認定に対する付帯決議",
+      "result": "原案可決",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "kawanishi-r8-september-27",
+      "session_id": "r8-september",
+      "number_label": "発議第5号",
+      "kind": "発議",
+      "title": "女性差別撤廃条約選択議定書の批准を求める意見書",
+      "result": "原案採択",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "ando-r8-april-extra-01",
+      "bill_id": "kawanishi-r8-may-extra-01",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（安堵町税条例の一部を改正する条例について）」は、令和8年第1回安堵町議会臨時会の公式資料に報告第1号として掲載されています。結果は「承認」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認を求めることについて（安堵町税条例の一部を改正する条例について）」は、令和8年第1回安堵町議会臨時会の公式資料に報告第1号として掲載されています。結果は「承認」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000004/4062/R8.4.30rinjikai.pdf"
+      "summary": "「川西町税条例の一部を改正する条例の専決処分」は、令和8年第2回川西町議会臨時会の議会だより（広報「川西」掲載）に承認第2号として掲載されています。結果は「原案承認」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「川西町税条例の一部を改正する条例の専決処分」は、令和8年第2回川西町議会臨時会の議会だより（広報「川西」掲載）に承認第2号として掲載されています。結果は「原案承認」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf"
     },
     {
-      "bill_id": "ando-r8-april-extra-02",
+      "bill_id": "kawanishi-r8-may-extra-02",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（安堵町国民健康保険税条例の一部を改正する条例について）」は、令和8年第1回安堵町議会臨時会の公式資料に報告第2号として掲載されています。結果は「承認」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認を求めることについて（安堵町国民健康保険税条例の一部を改正する条例について）」は、令和8年第1回安堵町議会臨時会の公式資料に報告第2号として掲載されています。結果は「承認」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000004/4062/R8.4.30rinjikai.pdf"
+      "summary": "「川西町国民健康保険税条例の一部を改正する条例の専決処分」は、令和8年第2回川西町議会臨時会の議会だより（広報「川西」掲載）に承認第3号として掲載されています。結果は「原案承認」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「川西町国民健康保険税条例の一部を改正する条例の専決処分」は、令和8年第2回川西町議会臨時会の議会だより（広報「川西」掲載）に承認第3号として掲載されています。結果は「原案承認」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf"
     },
     {
-      "bill_id": "ando-r8-april-extra-03",
+      "bill_id": "kawanishi-r8-may-extra-03",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（安堵町介護保険条例の一部を改正する条例について）」は、令和8年第1回安堵町議会臨時会の公式資料に報告第3号として掲載されています。結果は「承認」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認を求めることについて（安堵町介護保険条例の一部を改正する条例について）」は、令和8年第1回安堵町議会臨時会の公式資料に報告第3号として掲載されています。結果は「承認」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000004/4062/R8.4.30rinjikai.pdf"
+      "summary": "「川西町監査委員の選任につき同意を求めることについて」は、令和8年第2回川西町議会臨時会の議会だより（広報「川西」掲載）に同意第1号として掲載されています。結果は「原案同意」です。賛成全員。阪本学氏の選任。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「川西町監査委員の選任につき同意を求めることについて」は、令和8年第2回川西町議会臨時会の議会だより（広報「川西」掲載）に同意第1号として掲載されています。結果は「原案同意」です。賛成全員。阪本学氏の選任。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf"
     },
     {
-      "bill_id": "ando-r8-april-extra-04",
+      "bill_id": "kawanishi-r8-june-01",
       "level": "normal",
-      "summary": "「安堵町教育委員会委員の任命につき同意を求めることについて」は、令和8年第1回安堵町議会臨時会の公式資料に議案第1号として掲載されています。結果は「同意」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「安堵町教育委員会委員の任命につき同意を求めることについて」は、令和8年第1回安堵町議会臨時会の公式資料に議案第1号として掲載されています。結果は「同意」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000004/4062/R8.4.30rinjikai.pdf"
+      "summary": "「令和7年度川西町一般会計補正予算の専決処分」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に承認第4号として掲載されています。結果は「原案承認」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「令和7年度川西町一般会計補正予算の専決処分」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に承認第4号として掲載されています。結果は「原案承認」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf"
     },
     {
-      "bill_id": "ando-r8-april-extra-05",
+      "bill_id": "kawanishi-r8-june-02",
       "level": "normal",
-      "summary": "「議長辞職について」は、令和8年第1回安堵町議会臨時会の公式資料に辞職として掲載されています。結果は「許可」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議長辞職について」は、令和8年第1回安堵町議会臨時会の公式資料に辞職として掲載されています。結果は「許可」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000004/4062/R8.4.30rinjikai.pdf"
+      "summary": "「令和7年度川西町介護保険事業勘定特別会計補正予算の専決処分」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に承認第5号として掲載されています。結果は「原案承認」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「令和7年度川西町介護保険事業勘定特別会計補正予算の専決処分」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に承認第5号として掲載されています。結果は「原案承認」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf"
     },
     {
-      "bill_id": "ando-r8-april-extra-06",
+      "bill_id": "kawanishi-r8-june-03",
       "level": "normal",
-      "summary": "「議長選挙」は、令和8年第1回安堵町議会臨時会の公式資料に選挙として掲載されています。結果は「当選」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議長選挙」は、令和8年第1回安堵町議会臨時会の公式資料に選挙として掲載されています。結果は「当選」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000004/4062/R8.4.30rinjikai.pdf"
+      "summary": "「令和8年度川西町一般会計補正予算」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に議案第35号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「令和8年度川西町一般会計補正予算」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に議案第35号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf"
     },
     {
-      "bill_id": "ando-r8-april-extra-07",
+      "bill_id": "kawanishi-r8-june-04",
       "level": "normal",
-      "summary": "「副議長辞職について」は、令和8年第1回安堵町議会臨時会の公式資料に辞職として掲載されています。結果は「許可」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「副議長辞職について」は、令和8年第1回安堵町議会臨時会の公式資料に辞職として掲載されています。結果は「許可」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000004/4062/R8.4.30rinjikai.pdf"
+      "summary": "「令和8年度川西町国民健康保険特別会計補正予算」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に議案第36号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「令和8年度川西町国民健康保険特別会計補正予算」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に議案第36号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf"
     },
     {
-      "bill_id": "ando-r8-april-extra-08",
+      "bill_id": "kawanishi-r8-june-05",
       "level": "normal",
-      "summary": "「副議長選挙」は、令和8年第1回安堵町議会臨時会の公式資料に選挙として掲載されています。結果は「当選」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「副議長選挙」は、令和8年第1回安堵町議会臨時会の公式資料に選挙として掲載されています。結果は「当選」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000004/4062/R8.4.30rinjikai.pdf"
+      "summary": "「令和8年度川西町後期高齢者医療特別会計補正予算」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に議案第37号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「令和8年度川西町後期高齢者医療特別会計補正予算」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に議案第37号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf"
     },
     {
-      "bill_id": "ando-r8-april-extra-09",
+      "bill_id": "kawanishi-r8-june-06",
       "level": "normal",
-      "summary": "「常任委員会委員の選任について」は、令和8年第1回安堵町議会臨時会の公式資料に選任として掲載されています。結果は「決定」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「常任委員会委員の選任について」は、令和8年第1回安堵町議会臨時会の公式資料に選任として掲載されています。結果は「決定」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000004/4062/R8.4.30rinjikai.pdf"
+      "summary": "「令和8年度川西町介護保険事業勘定特別会計補正予算」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に議案第38号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「令和8年度川西町介護保険事業勘定特別会計補正予算」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に議案第38号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf"
     },
     {
-      "bill_id": "ando-r8-april-extra-10",
+      "bill_id": "kawanishi-r8-june-07",
       "level": "normal",
-      "summary": "「議会運営委員会委員の選任について」は、令和8年第1回安堵町議会臨時会の公式資料に選任として掲載されています。結果は「決定」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議会運営委員会委員の選任について」は、令和8年第1回安堵町議会臨時会の公式資料に選任として掲載されています。結果は「決定」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000004/4062/R8.4.30rinjikai.pdf"
+      "summary": "「川西町長等の損害賠償責任の一部免責に関する条例の制定」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に議案第39号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「川西町長等の損害賠償責任の一部免責に関する条例の制定」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に議案第39号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf"
     },
     {
-      "bill_id": "ando-r8-april-extra-11",
+      "bill_id": "kawanishi-r8-june-08",
       "level": "normal",
-      "summary": "「議会運営委員会の閉会中の継続調査について」は、令和8年第1回安堵町議会臨時会の公式資料にその他として掲載されています。結果は「決定」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議会運営委員会の閉会中の継続調査について」は、令和8年第1回安堵町議会臨時会の公式資料にその他として掲載されています。結果は「決定」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000004/4062/R8.4.30rinjikai.pdf"
+      "summary": "「人権擁護委員候補者の推薦」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に諮問第1号として掲載されています。結果は「原案推薦」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「人権擁護委員候補者の推薦」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に諮問第1号として掲載されています。結果は「原案推薦」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf"
     },
     {
-      "bill_id": "ando-r8-june-01",
+      "bill_id": "kawanishi-r8-june-09",
       "level": "normal",
-      "summary": "「令和7年度安堵町一般会計繰越明許費繰越計算書」は、令和8年第2回安堵町議会定例会の公式資料に報告第1号として掲載されています。結果は「報告」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度安堵町一般会計繰越明許費繰越計算書」は、令和8年第2回安堵町議会定例会の公式資料に報告第1号として掲載されています。結果は「報告」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf"
+      "summary": "「固定資産評価審査委員会委員の選任」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に同意第3号として掲載されています。結果は「原案同意」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「固定資産評価審査委員会委員の選任」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に同意第3号として掲載されています。結果は「原案同意」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf"
     },
     {
-      "bill_id": "ando-r8-june-02",
+      "bill_id": "kawanishi-r8-june-10",
       "level": "normal",
-      "summary": "「専決処分の承認を求めること（令和8年度安堵町一般会計補正予算（補正第1号））」は、令和8年第2回安堵町議会定例会の公式資料に報告第2号として掲載されています。結果は「承認」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認を求めること（令和8年度安堵町一般会計補正予算（補正第1号））」は、令和8年第2回安堵町議会定例会の公式資料に報告第2号として掲載されています。結果は「承認」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf"
+      "summary": "「川西町農業委員会委員の任命」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に同意第4号として掲載されています。結果は「原案同意」です。賛成全員。候補者14名。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「川西町農業委員会委員の任命」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に同意第4号として掲載されています。結果は「原案同意」です。賛成全員。候補者14名。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf"
     },
     {
-      "bill_id": "ando-r8-june-03",
+      "bill_id": "kawanishi-r8-september-01",
       "level": "normal",
-      "summary": "「安堵町農業委員会委員の任命につき同意を求めること」は、令和8年第2回安堵町議会定例会の公式資料に議案第1号として掲載されています。結果は「同意」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「安堵町農業委員会委員の任命につき同意を求めること」は、令和8年第2回安堵町議会定例会の公式資料に議案第1号として掲載されています。結果は「同意」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf"
+      "summary": "「令和7年度川西町一般会計決算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に認定第1号として掲載されています。結果は「原案認定」です。賛成9・反対1（議会だより賛否表より。副議長は表決に加わらず、議長欠席）。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「令和7年度川西町一般会計決算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に認定第1号として掲載されています。結果は「原案認定」です。賛成9・反対1（議会だより賛否表より。副議長は表決に加わらず、議長欠席）。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
     },
     {
-      "bill_id": "ando-r8-june-04",
+      "bill_id": "kawanishi-r8-september-02",
       "level": "normal",
-      "summary": "「安堵町農業委員会委員の任命につき同意を求めること」は、令和8年第2回安堵町議会定例会の公式資料に議案第2号として掲載されています。結果は「同意」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「安堵町農業委員会委員の任命につき同意を求めること」は、令和8年第2回安堵町議会定例会の公式資料に議案第2号として掲載されています。結果は「同意」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf"
+      "summary": "「令和7年度川西町国民健康保険特別会計決算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に認定第2号として掲載されています。結果は「原案認定」です。賛成9・反対1（議会だより賛否表より）。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「令和7年度川西町国民健康保険特別会計決算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に認定第2号として掲載されています。結果は「原案認定」です。賛成9・反対1（議会だより賛否表より）。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
     },
     {
-      "bill_id": "ando-r8-june-05",
+      "bill_id": "kawanishi-r8-september-03",
       "level": "normal",
-      "summary": "「安堵町農業委員会委員の任命につき同意を求めること」は、令和8年第2回安堵町議会定例会の公式資料に議案第3号として掲載されています。結果は「同意」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「安堵町農業委員会委員の任命につき同意を求めること」は、令和8年第2回安堵町議会定例会の公式資料に議案第3号として掲載されています。結果は「同意」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf"
+      "summary": "「令和7年度川西町後期高齢者医療特別会計決算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に認定第3号として掲載されています。結果は「原案認定」です。賛成9・反対1（議会だより賛否表より）。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「令和7年度川西町後期高齢者医療特別会計決算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に認定第3号として掲載されています。結果は「原案認定」です。賛成9・反対1（議会だより賛否表より）。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
     },
     {
-      "bill_id": "ando-r8-june-06",
+      "bill_id": "kawanishi-r8-september-04",
       "level": "normal",
-      "summary": "「安堵町農業委員会委員の任命につき同意を求めること」は、令和8年第2回安堵町議会定例会の公式資料に議案第4号として掲載されています。結果は「同意」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「安堵町農業委員会委員の任命につき同意を求めること」は、令和8年第2回安堵町議会定例会の公式資料に議案第4号として掲載されています。結果は「同意」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf"
+      "summary": "「令和7年度川西町介護保険事業勘定特別会計決算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に認定第4号として掲載されています。結果は「原案認定」です。賛成9・反対1（議会だより賛否表より）。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「令和7年度川西町介護保険事業勘定特別会計決算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に認定第4号として掲載されています。結果は「原案認定」です。賛成9・反対1（議会だより賛否表より）。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
     },
     {
-      "bill_id": "ando-r8-june-07",
+      "bill_id": "kawanishi-r8-september-05",
       "level": "normal",
-      "summary": "「安堵町農業委員会委員の任命につき同意を求めること」は、令和8年第2回安堵町議会定例会の公式資料に議案第5号として掲載されています。結果は「同意」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「安堵町農業委員会委員の任命につき同意を求めること」は、令和8年第2回安堵町議会定例会の公式資料に議案第5号として掲載されています。結果は「同意」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf"
+      "summary": "「令和7年度川西町介護保険介護サービス事業勘定特別会計決算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に認定第5号として掲載されています。結果は「原案認定」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「令和7年度川西町介護保険介護サービス事業勘定特別会計決算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に認定第5号として掲載されています。結果は「原案認定」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
     },
     {
-      "bill_id": "ando-r8-june-08",
+      "bill_id": "kawanishi-r8-september-06",
       "level": "normal",
-      "summary": "「安堵町農業委員会委員の任命につき同意を求めること」は、令和8年第2回安堵町議会定例会の公式資料に議案第6号として掲載されています。結果は「同意」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「安堵町農業委員会委員の任命につき同意を求めること」は、令和8年第2回安堵町議会定例会の公式資料に議案第6号として掲載されています。結果は「同意」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf"
+      "summary": "「令和7年度川西町住宅新築資金等貸付事業特別会計決算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に認定第6号として掲載されています。結果は「原案認定」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「令和7年度川西町住宅新築資金等貸付事業特別会計決算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に認定第6号として掲載されています。結果は「原案認定」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
     },
     {
-      "bill_id": "ando-r8-june-09",
+      "bill_id": "kawanishi-r8-september-07",
       "level": "normal",
-      "summary": "「安堵町農業委員会委員の任命につき同意を求めること」は、令和8年第2回安堵町議会定例会の公式資料に議案第7号として掲載されています。結果は「同意」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「安堵町農業委員会委員の任命につき同意を求めること」は、令和8年第2回安堵町議会定例会の公式資料に議案第7号として掲載されています。結果は「同意」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf"
+      "summary": "「令和7年度川西町下水道事業会計決算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に認定第7号として掲載されています。結果は「原案認定」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「令和7年度川西町下水道事業会計決算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に認定第7号として掲載されています。結果は「原案認定」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
     },
     {
-      "bill_id": "ando-r8-june-10",
+      "bill_id": "kawanishi-r8-september-08",
       "level": "normal",
-      "summary": "「安堵町農業委員会委員の任命につき同意を求めること」は、令和8年第2回安堵町議会定例会の公式資料に議案第8号として掲載されています。結果は「同意」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「安堵町農業委員会委員の任命につき同意を求めること」は、令和8年第2回安堵町議会定例会の公式資料に議案第8号として掲載されています。結果は「同意」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf"
+      "summary": "「令和8年度川西町一般会計補正予算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第40号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「令和8年度川西町一般会計補正予算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第40号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
     },
     {
-      "bill_id": "ando-r8-june-11",
+      "bill_id": "kawanishi-r8-september-09",
       "level": "normal",
-      "summary": "「安堵町農業委員会委員の任命につき同意を求めること」は、令和8年第2回安堵町議会定例会の公式資料に議案第9号として掲載されています。結果は「同意」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「安堵町農業委員会委員の任命につき同意を求めること」は、令和8年第2回安堵町議会定例会の公式資料に議案第9号として掲載されています。結果は「同意」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf"
+      "summary": "「令和8年度川西町国民健康保険特別会計補正予算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第41号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「令和8年度川西町国民健康保険特別会計補正予算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第41号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
     },
     {
-      "bill_id": "ando-r8-june-12",
+      "bill_id": "kawanishi-r8-september-10",
       "level": "normal",
-      "summary": "「安堵町農業委員会委員の任命につき同意を求めること」は、令和8年第2回安堵町議会定例会の公式資料に議案第10号として掲載されています。結果は「同意」です。賛成多数で同意されました。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「安堵町農業委員会委員の任命につき同意を求めること」は、令和8年第2回安堵町議会定例会の公式資料に議案第10号として掲載されています。結果は「同意」です。賛成多数で同意されました。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf"
+      "summary": "「令和8年度川西町後期高齢者医療特別会計補正予算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第42号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「令和8年度川西町後期高齢者医療特別会計補正予算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第42号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
     },
     {
-      "bill_id": "ando-r8-june-13",
+      "bill_id": "kawanishi-r8-september-11",
       "level": "normal",
-      "summary": "「安堵町農業委員会委員の任命につき同意を求めること」は、令和8年第2回安堵町議会定例会の公式資料に議案第11号として掲載されています。結果は「同意」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「安堵町農業委員会委員の任命につき同意を求めること」は、令和8年第2回安堵町議会定例会の公式資料に議案第11号として掲載されています。結果は「同意」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf"
+      "summary": "「令和8年度川西町介護保険事業勘定特別会計補正予算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第43号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「令和8年度川西町介護保険事業勘定特別会計補正予算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第43号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
     },
     {
-      "bill_id": "ando-r8-june-14",
+      "bill_id": "kawanishi-r8-september-12",
       "level": "normal",
-      "summary": "「安堵町農業委員会委員の任命につき同意を求めること」は、令和8年第2回安堵町議会定例会の公式資料に議案第12号として掲載されています。結果は「同意」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「安堵町農業委員会委員の任命につき同意を求めること」は、令和8年第2回安堵町議会定例会の公式資料に議案第12号として掲載されています。結果は「同意」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf"
+      "summary": "「川西町印鑑条例の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第44号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「川西町印鑑条例の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第44号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
     },
     {
-      "bill_id": "ando-r8-june-15",
+      "bill_id": "kawanishi-r8-september-13",
       "level": "normal",
-      "summary": "「安堵町農業委員会委員の任命につき同意を求めること」は、令和8年第2回安堵町議会定例会の公式資料に議案第13号として掲載されています。結果は「同意」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「安堵町農業委員会委員の任命につき同意を求めること」は、令和8年第2回安堵町議会定例会の公式資料に議案第13号として掲載されています。結果は「同意」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf"
+      "summary": "「川西町会計年度任用職員の給与及び費用弁償に関する条例の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第45号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「川西町会計年度任用職員の給与及び費用弁償に関する条例の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第45号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
     },
     {
-      "bill_id": "ando-r8-june-16",
+      "bill_id": "kawanishi-r8-september-14",
       "level": "normal",
-      "summary": "「安堵町消防団員等公務災害補償条例の一部改正」は、令和8年第2回安堵町議会定例会の公式資料に議案第14号として掲載されています。結果は「可決」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「安堵町消防団員等公務災害補償条例の一部改正」は、令和8年第2回安堵町議会定例会の公式資料に議案第14号として掲載されています。結果は「可決」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf"
+      "summary": "「川西町税条例の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第46号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「川西町税条例の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第46号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
     },
     {
-      "bill_id": "ando-r8-june-17",
+      "bill_id": "kawanishi-r8-september-15",
       "level": "normal",
-      "summary": "「令和8年度安堵町一般会計補正予算（補正第2号）」は、令和8年第2回安堵町議会定例会の公式資料に議案第15号として掲載されています。結果は「可決」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度安堵町一般会計補正予算（補正第2号）」は、令和8年第2回安堵町議会定例会の公式資料に議案第15号として掲載されています。結果は「可決」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf"
+      "summary": "「川西町子ども医療費助成条例の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第47号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「川西町子ども医療費助成条例の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第47号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
     },
     {
-      "bill_id": "ando-r8-june-18",
+      "bill_id": "kawanishi-r8-september-16",
       "level": "normal",
-      "summary": "「令和8年度安堵町介護保険特別会計（保険事業勘定）補正予算（補正第1号）」は、令和8年第2回安堵町議会定例会の公式資料に議案第16号として掲載されています。結果は「可決」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度安堵町介護保険特別会計（保険事業勘定）補正予算（補正第1号）」は、令和8年第2回安堵町議会定例会の公式資料に議案第16号として掲載されています。結果は「可決」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf"
+      "summary": "「川西町ひとり親家庭等医療費助成条例の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第48号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「川西町ひとり親家庭等医療費助成条例の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第48号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
     },
     {
-      "bill_id": "ando-r8-june-19",
+      "bill_id": "kawanishi-r8-september-17",
       "level": "normal",
-      "summary": "「安堵町土地開発公社事業報告及び決算報告」は、令和8年第2回安堵町議会定例会の公式資料に報告第3号として掲載されています。結果は「報告」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「安堵町土地開発公社事業報告及び決算報告」は、令和8年第2回安堵町議会定例会の公式資料に報告第3号として掲載されています。結果は「報告」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf"
+      "summary": "「川西町心身障害者医療費助成条例の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第49号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「川西町心身障害者医療費助成条例の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第49号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
     },
     {
-      "bill_id": "ando-r8-june-20",
+      "bill_id": "kawanishi-r8-september-18",
       "level": "normal",
-      "summary": "「議会の委任による町長専決処分の報告（損害賠償額の決定）」は、令和8年第2回安堵町議会定例会の公式資料に報告第4号として掲載されています。結果は「報告」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議会の委任による町長専決処分の報告（損害賠償額の決定）」は、令和8年第2回安堵町議会定例会の公式資料に報告第4号として掲載されています。結果は「報告」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf"
+      "summary": "「企業職員の給与の種類及び基準に関する条例の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第50号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「企業職員の給与の種類及び基準に関する条例の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第50号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
     },
     {
-      "bill_id": "ando-r8-june-21",
+      "bill_id": "kawanishi-r8-september-19",
       "level": "normal",
-      "summary": "「議会の委任による町長専決処分の報告（損害賠償額の決定）」は、令和8年第2回安堵町議会定例会の公式資料に報告第5号として掲載されています。結果は「報告」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議会の委任による町長専決処分の報告（損害賠償額の決定）」は、令和8年第2回安堵町議会定例会の公式資料に報告第5号として掲載されています。結果は「報告」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf"
+      "summary": "「川西町消防団員等公務災害補償条例の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第51号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「川西町消防団員等公務災害補償条例の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第51号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
     },
     {
-      "bill_id": "ando-r8-june-22",
+      "bill_id": "kawanishi-r8-september-20",
       "level": "normal",
-      "summary": "「令和8年度安堵町一般会計補正予算（補正第3号）」は、令和8年第2回安堵町議会定例会の公式資料に議案第17号として掲載されています。結果は「可決」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度安堵町一般会計補正予算（補正第3号）」は、令和8年第2回安堵町議会定例会の公式資料に議案第17号として掲載されています。結果は「可決」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf"
+      "summary": "「梅戸体育館屋根改修他工事請負契約の締結」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第52号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「梅戸体育館屋根改修他工事請負契約の締結」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第52号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
     },
     {
-      "bill_id": "ando-r8-june-23",
+      "bill_id": "kawanishi-r8-september-21",
       "level": "normal",
-      "summary": "「安堵町立安堵小中学校屋内運動場空調設備設置工事の契約の締結」は、令和8年第2回安堵町議会定例会の公式資料に議案第18号として掲載されています。結果は「可決」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「安堵町立安堵小中学校屋内運動場空調設備設置工事の契約の締結」は、令和8年第2回安堵町議会定例会の公式資料に議案第18号として掲載されています。結果は「可決」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf"
+      "summary": "「財産の取得」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第53号として掲載されています。結果は「原案可決」です。賛成全員。コミュニティバス車両の更新。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「財産の取得」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第53号として掲載されています。結果は「原案可決」です。賛成全員。コミュニティバス車両の更新。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
     },
     {
-      "bill_id": "ando-r8-july-extra-01",
+      "bill_id": "kawanishi-r8-september-22",
       "level": "normal",
-      "summary": "「避難所環境改善資機材の購入契約の締結」は、令和8年第2回安堵町議会臨時会の公式資料に議案第1号として掲載されています。結果は「可決」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「避難所環境改善資機材の購入契約の締結」は、令和8年第2回安堵町議会臨時会の公式資料に議案第1号として掲載されています。結果は「可決」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf"
+      "summary": "「町道下永84号線道路新設工事（南工区・南側）請負契約の締結」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第54号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「町道下永84号線道路新設工事（南工区・南側）請負契約の締結」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第54号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
     },
     {
-      "bill_id": "ando-r8-july-extra-02",
+      "bill_id": "kawanishi-r8-september-23",
       "level": "normal",
-      "summary": "「安堵こども園南館外壁改修、トイレ乾式化及び洋式化改修工事の契約の締結」は、令和8年第2回安堵町議会臨時会の公式資料に議案第2号として掲載されています。結果は「可決」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「安堵こども園南館外壁改修、トイレ乾式化及び洋式化改修工事の契約の締結」は、令和8年第2回安堵町議会臨時会の公式資料に議案第2号として掲載されています。結果は「可決」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori58.pdf"
+      "summary": "「川西町公平委員会委員の選任」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に同意第5号として掲載されています。結果は「原案同意」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「川西町公平委員会委員の選任」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に同意第5号として掲載されています。結果は「原案同意」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
     },
     {
-      "bill_id": "ando-r8-september-01",
+      "bill_id": "kawanishi-r8-september-24",
       "level": "normal",
-      "summary": "「専決処分の承認を求めること（令和8年度安堵町一般会計補正予算（補正第4号））」は、令和8年第3回安堵町議会定例会の公式資料に報告第1号として掲載されています。結果は「承認」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認を求めること（令和8年度安堵町一般会計補正予算（補正第4号））」は、令和8年第3回安堵町議会定例会の公式資料に報告第1号として掲載されています。結果は「承認」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf"
+      "summary": "「川西町教育委員会委員の任命」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に同意第6号として掲載されています。結果は「原案同意」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「川西町教育委員会委員の任命」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に同意第6号として掲載されています。結果は「原案同意」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
     },
     {
-      "bill_id": "ando-r8-september-02",
+      "bill_id": "kawanishi-r8-september-25",
       "level": "normal",
-      "summary": "「安堵町副町長の選任につき同意を求めること」は、令和8年第3回安堵町議会定例会の公式資料に議案第1号として掲載されています。結果は「同意」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「安堵町副町長の選任につき同意を求めること」は、令和8年第3回安堵町議会定例会の公式資料に議案第1号として掲載されています。結果は「同意」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf"
+      "summary": "「川西町議会会議規則の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に発議第3号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「川西町議会会議規則の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に発議第3号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
     },
     {
-      "bill_id": "ando-r8-september-03",
+      "bill_id": "kawanishi-r8-september-26",
       "level": "normal",
-      "summary": "「安堵町公平委員会委員の選任につき同意を求めること」は、令和8年第3回安堵町議会定例会の公式資料に議案第2号として掲載されています。結果は「同意」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「安堵町公平委員会委員の選任につき同意を求めること」は、令和8年第3回安堵町議会定例会の公式資料に議案第2号として掲載されています。結果は「同意」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf"
+      "summary": "「認定第1号令和7年度川西町一般会計決算認定に対する付帯決議」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に発議第4号として掲載されています。結果は「原案可決」です。賛成9・反対1（議会だより賛否表より）。不適切な財務処理について原因の究明と管理監督責任の明確化などを求めるもの。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「認定第1号令和7年度川西町一般会計決算認定に対する付帯決議」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に発議第4号として掲載されています。結果は「原案可決」です。賛成9・反対1（議会だより賛否表より）。不適切な財務処理について原因の究明と管理監督責任の明確化などを求めるもの。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
     },
     {
-      "bill_id": "ando-r8-september-04",
+      "bill_id": "kawanishi-r8-september-27",
       "level": "normal",
-      "summary": "「安堵町教育委員会委員の任命につき同意を求めること」は、令和8年第3回安堵町議会定例会の公式資料に議案第3号として掲載されています。結果は「同意」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「安堵町教育委員会委員の任命につき同意を求めること」は、令和8年第3回安堵町議会定例会の公式資料に議案第3号として掲載されています。結果は「同意」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf"
-    },
-    {
-      "bill_id": "ando-r8-september-05",
-      "level": "normal",
-      "summary": "「安堵町税条例の一部を改正する条例」は、令和8年第3回安堵町議会定例会の公式資料に議案第4号として掲載されています。結果は「可決」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「安堵町税条例の一部を改正する条例」は、令和8年第3回安堵町議会定例会の公式資料に議案第4号として掲載されています。結果は「可決」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf"
-    },
-    {
-      "bill_id": "ando-r8-september-06",
-      "level": "normal",
-      "summary": "「安堵町子ども医療費助成条例の一部を改正する条例」は、令和8年第3回安堵町議会定例会の公式資料に議案第5号として掲載されています。結果は「可決」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「安堵町子ども医療費助成条例の一部を改正する条例」は、令和8年第3回安堵町議会定例会の公式資料に議案第5号として掲載されています。結果は「可決」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf"
-    },
-    {
-      "bill_id": "ando-r8-september-07",
-      "level": "normal",
-      "summary": "「安堵町ひとり親家庭等医療費助成条例の一部を改正する条例」は、令和8年第3回安堵町議会定例会の公式資料に議案第6号として掲載されています。結果は「可決」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「安堵町ひとり親家庭等医療費助成条例の一部を改正する条例」は、令和8年第3回安堵町議会定例会の公式資料に議案第6号として掲載されています。結果は「可決」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf"
-    },
-    {
-      "bill_id": "ando-r8-september-08",
-      "level": "normal",
-      "summary": "「安堵町心身障害者医療費助成条例の一部を改正する条例」は、令和8年第3回安堵町議会定例会の公式資料に議案第7号として掲載されています。結果は「可決」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「安堵町心身障害者医療費助成条例の一部を改正する条例」は、令和8年第3回安堵町議会定例会の公式資料に議案第7号として掲載されています。結果は「可決」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf"
-    },
-    {
-      "bill_id": "ando-r8-september-09",
-      "level": "normal",
-      "summary": "「令和8年度安堵町一般会計補正予算（補正第5号）」は、令和8年第3回安堵町議会定例会の公式資料に議案第8号として掲載されています。結果は「可決」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度安堵町一般会計補正予算（補正第5号）」は、令和8年第3回安堵町議会定例会の公式資料に議案第8号として掲載されています。結果は「可決」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf"
-    },
-    {
-      "bill_id": "ando-r8-september-10",
-      "level": "normal",
-      "summary": "「令和8年度安堵町介護保険特別会計（保険事業勘定）補正予算（補正第2号）」は、令和8年第3回安堵町議会定例会の公式資料に議案第9号として掲載されています。結果は「可決」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度安堵町介護保険特別会計（保険事業勘定）補正予算（補正第2号）」は、令和8年第3回安堵町議会定例会の公式資料に議案第9号として掲載されています。結果は「可決」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf"
-    },
-    {
-      "bill_id": "ando-r8-september-11",
-      "level": "normal",
-      "summary": "「安堵町人権擁護委員の推薦につき意見を求めること」は、令和8年第3回安堵町議会定例会の公式資料に議案第10号として掲載されています。結果は「適任」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「安堵町人権擁護委員の推薦につき意見を求めること」は、令和8年第3回安堵町議会定例会の公式資料に議案第10号として掲載されています。結果は「適任」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf"
-    },
-    {
-      "bill_id": "ando-r8-september-12",
-      "level": "normal",
-      "summary": "「令和7年度安堵町一般会計歳入歳出決算の認定」は、令和8年第3回安堵町議会定例会の公式資料に認定第1号として掲載されています。結果は「認定」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度安堵町一般会計歳入歳出決算の認定」は、令和8年第3回安堵町議会定例会の公式資料に認定第1号として掲載されています。結果は「認定」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf"
-    },
-    {
-      "bill_id": "ando-r8-september-13",
-      "level": "normal",
-      "summary": "「令和7年度安堵町国民健康保険特別会計歳入歳出決算の認定」は、令和8年第3回安堵町議会定例会の公式資料に認定第2号として掲載されています。結果は「認定」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度安堵町国民健康保険特別会計歳入歳出決算の認定」は、令和8年第3回安堵町議会定例会の公式資料に認定第2号として掲載されています。結果は「認定」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf"
-    },
-    {
-      "bill_id": "ando-r8-september-14",
-      "level": "normal",
-      "summary": "「令和7年度安堵町介護保険特別会計（保険事業勘定）歳入歳出決算の認定」は、令和8年第3回安堵町議会定例会の公式資料に認定第3号として掲載されています。結果は「認定」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度安堵町介護保険特別会計（保険事業勘定）歳入歳出決算の認定」は、令和8年第3回安堵町議会定例会の公式資料に認定第3号として掲載されています。結果は「認定」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf"
-    },
-    {
-      "bill_id": "ando-r8-september-15",
-      "level": "normal",
-      "summary": "「令和7年度安堵町後期高齢者医療特別会計歳入歳出決算の認定」は、令和8年第3回安堵町議会定例会の公式資料に認定第4号として掲載されています。結果は「認定」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度安堵町後期高齢者医療特別会計歳入歳出決算の認定」は、令和8年第3回安堵町議会定例会の公式資料に認定第4号として掲載されています。結果は「認定」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf"
-    },
-    {
-      "bill_id": "ando-r8-september-16",
-      "level": "normal",
-      "summary": "「令和7年度安堵町下水道事業会計決算の認定」は、令和8年第3回安堵町議会定例会の公式資料に認定第5号として掲載されています。結果は「認定」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度安堵町下水道事業会計決算の認定」は、令和8年第3回安堵町議会定例会の公式資料に認定第5号として掲載されています。結果は「認定」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf"
-    },
-    {
-      "bill_id": "ando-r8-september-17",
-      "level": "normal",
-      "summary": "「令和7年度決算に係る健全化判断比率報告書」は、令和8年第3回安堵町議会定例会の公式資料に報告第2号として掲載されています。結果は「報告」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度決算に係る健全化判断比率報告書」は、令和8年第3回安堵町議会定例会の公式資料に報告第2号として掲載されています。結果は「報告」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf"
-    },
-    {
-      "bill_id": "ando-r8-september-18",
-      "level": "normal",
-      "summary": "「令和7年度決算に係る資金不足比率報告書」は、令和8年第3回安堵町議会定例会の公式資料に報告第3号として掲載されています。結果は「報告」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度決算に係る資金不足比率報告書」は、令和8年第3回安堵町議会定例会の公式資料に報告第3号として掲載されています。結果は「報告」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf"
-    },
-    {
-      "bill_id": "ando-r8-september-19",
-      "level": "normal",
-      "summary": "「女性差別撤廃条約選択議定書の速やかな批准を求める意見書」は、令和8年第3回安堵町議会定例会の公式資料に発議第1号として掲載されています。結果は「可決」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「女性差別撤廃条約選択議定書の速やかな批准を求める意見書」は、令和8年第3回安堵町議会定例会の公式資料に発議第1号として掲載されています。結果は「可決」です。公式資料（安堵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3930/gikaidayori59.pdf"
+      "summary": "「女性差別撤廃条約選択議定書の批准を求める意見書」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に発議第5号として掲載されています。結果は「原案採択」です。賛成8・反対2（議会だより賛否表より）。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "body": "「女性差別撤廃条約選択議定書の批准を求める意見書」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に発議第5号として掲載されています。結果は「原案採択」です。賛成8・反対2（議会だより賛否表より）。公式資料（川西町公式ウェブサイト）に基づきます。",
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
     }
   ],
-  "general_questions": [
-    {
-      "session_id": "r8-june",
-      "member_name": "福井保夫",
-      "faction": null,
-      "topics": [
-        "えーまちあんどメール配信サービスについて",
-        "中学校部活動について",
-        "防犯見守りの現状について",
-        "ゴミ有料化後の現状について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3108/R8.6-1.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "増井敬史",
-      "faction": null,
-      "topics": [
-        "個別避難計画の作成について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3108/R8.6-1.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "松田勝",
-      "faction": null,
-      "topics": [
-        "役場職員の働き方改革について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3108/R8.6-1.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "森田裕康",
-      "faction": null,
-      "topics": [
-        "総務防災課の職務について",
-        "井戸の登録募集の進捗状況について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3108/R8.6-1.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "上林勝美",
-      "faction": null,
-      "topics": [
-        "身近で安心な公園の整備について",
-        "高齢者等のごみ出し支援について",
-        "小泉苑の溢水対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3108/R8.6-1.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "淺野勉",
-      "faction": null,
-      "topics": [
-        "防災情報伝達方法等の強化対策について",
-        "全県的な渇水状況における町立学校のプール管理と運営について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3108/R8.6-1.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "福井保夫",
-      "faction": null,
-      "topics": [
-        "マスコミへの広報について",
-        "ガバメントハンターについて",
-        "安堵こども園・小・中学校の火災避難訓練について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3108/shitsumonR8.9.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "増井敬史",
-      "faction": null,
-      "topics": [
-        "感震ブレーカーの設置の補助金制度の創設について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3108/shitsumonR8.9.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "森田裕康",
-      "faction": null,
-      "topics": [
-        "生ゴミからの堆肥づくりについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3108/shitsumonR8.9.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "松田勝",
-      "faction": null,
-      "topics": [
-        "遺族会解散後の安堵町の取り組みについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3108/shitsumonR8.9.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "上林勝美",
-      "faction": null,
-      "topics": [
-        "就学援助について",
-        "生活保護世帯のエアコン設置について",
-        "窪田遊水地の底面利活用について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3108/shitsumonR8.9.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "淺野勉",
-      "faction": null,
-      "topics": [
-        "2026年度の全国学力テストの結果及び今後の対策について",
-        "児童生徒の体力づくりの現状と工夫について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3108/shitsumonR8.9.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "福井保夫",
-      "faction": null,
-      "topics": [
-        "資源循環推進について",
-        "新企業の住民の雇用について",
-        "かしの木台農業公園について",
-        "安堵町ゲートボールクラブについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3108/R8.12.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "増井敬史",
-      "faction": null,
-      "topics": [
-        "災害時における外国人に対する対応について",
-        "災害時のペット同伴者に対する対応について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3108/R8.12.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "谷野守弘",
-      "faction": null,
-      "topics": [
-        "農業政策について",
-        "安堵町のイメージアップ戦略について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3108/R8.12.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "森田裕康",
-      "faction": null,
-      "topics": [
-        "高塚交差点道路工事中の通学路の安全対策について",
-        "高齢者への振り込め詐欺防止方策について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3108/R8.12.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "淺野勉",
-      "faction": null,
-      "topics": [
-        "安堵町の空き家・空き地（農地を含む）の適正管理について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3108/R8.12.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "上林勝美",
-      "faction": null,
-      "topics": [
-        "空家の適正な管理について",
-        "迅速な避難所の開設について",
-        "大規模災害時の避難所について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3108/R8.12.pdf",
-      "sort_order": 6
-    }
-  ],
+  "general_questions": [],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "松田勝",
+      "name": "松波芳子",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.ando.nara.jp/0000001851.html"
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf"
     },
     {
       "seat_number": 2,
-      "name": "谷野守弘",
-      "role": null,
+      "name": "齋藤麻由",
+      "role": "副議長",
       "faction": null,
-      "source_url": "https://www.town.ando.nara.jp/0000001851.html"
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf"
     },
     {
       "seat_number": 3,
-      "name": "森田裕康",
+      "name": "安達憲太郎",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.ando.nara.jp/0000001851.html"
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf"
     },
     {
       "seat_number": 4,
-      "name": "福井保夫",
+      "name": "阪本学",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.ando.nara.jp/0000001851.html"
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf"
     },
     {
       "seat_number": 5,
-      "name": "淺野勉",
-      "role": "副議長",
+      "name": "弓仲利博",
+      "role": null,
       "faction": null,
-      "source_url": "https://www.town.ando.nara.jp/0000001851.html"
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf"
     },
     {
       "seat_number": 6,
-      "name": "上林勝美",
+      "name": "福山臣尾",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.ando.nara.jp/0000001851.html"
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf"
     },
     {
       "seat_number": 7,
-      "name": "山岡敏",
+      "name": "堀格",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.ando.nara.jp/0000001851.html"
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf"
     },
     {
       "seat_number": 8,
-      "name": "増井敬史",
+      "name": "安井知子",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.ando.nara.jp/0000001851.html"
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf"
     },
     {
       "seat_number": 9,
-      "name": "森田瞳",
+      "name": "伊藤彰夫",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf"
+    },
+    {
+      "seat_number": 10,
+      "name": "石田三郎",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf"
+    },
+    {
+      "seat_number": 11,
+      "name": "寺澤秀和",
       "role": "議長",
       "faction": null,
-      "source_url": "https://www.town.ando.nara.jp/0000001851.html"
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf"
+    },
+    {
+      "seat_number": 12,
+      "name": "芝和也",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf"
     }
   ]
 }
