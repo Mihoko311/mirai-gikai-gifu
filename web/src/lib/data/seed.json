@@ -2,337 +2,716 @@
   "sessions": [
     {
       "id": "r8-june",
-      "name": "令和8年6月第2回議会定例会",
+      "name": "令和8年6月第2回定例議会",
       "kind": "定例会",
-      "starts_on": "2026-06-08",
-      "ends_on": null,
       "status": "held",
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf",
+      "starts_on": "2026-06-11",
+      "ends_on": "2026-06-18",
       "sort_order": 1,
-      "summary": "2026年6月8日開会。議会だより第15号（2026年7月31日発行）掲載の13件を収録し、繰越明許費報告は報告受理、その他12件は可決されました。一般質問の掲載はありません。会期は「6月11日までの4日間」「6月11日本会議再開」と「12日の再開日には計12件を可決して閉会」の表記が併記され食い違うため、閉会日は未確定として記録しています。"
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_08_no580.pdf",
+      "summary": "6月11日に召集され、18日に報告5件・議案5件が議決されました（広報のせがわ令和8年8月号No.580）。個別の議決結果・賛否数は公式資料に掲載がありません。一般質問1人。"
     },
     {
       "id": "r8-september",
-      "name": "令和8年9月議会定例会",
+      "name": "令和8年9月第3回定例議会",
       "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
       "status": "held",
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/",
+      "starts_on": "2026-09-10",
+      "ends_on": "2026-09-17",
       "sort_order": 2,
-      "summary": "2026年12月25日確認時点で、会期日程・議案一覧・審議結果・一般質問は公式サイトで未公表です。公式資料が公表され次第、全件を収録します。"
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf",
+      "summary": "9月10日に召集され、17日に報告2件・議案19件・諮問1件・同意1件が議決されました（広報のせがわ令和8年10月号No.582）。令和7年度決算認定8件を含みます。個別の議決結果・賛否数は公式資料に掲載がありません。一般質問1人。"
     },
     {
       "id": "r8-december",
-      "name": "令和8年12月議会定例会",
+      "name": "令和8年12月定例議会",
       "kind": "定例会",
+      "status": "held",
       "starts_on": null,
       "ends_on": null,
-      "status": "held",
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/",
       "sort_order": 3,
-      "summary": "2026年12月25日確認時点で、会期日程・議案一覧・審議結果・一般質問は公式サイトで未公表です。公式資料が公表され次第、全件を収録します。"
+      "source_url": "https://www.vill.nosegawa.nara.jp/top/village_government/pr/267.html",
+      "summary": "議案一覧・審議結果・一般質問は公式サイトで未公表です（広報のせがわ最新号は令和8年12月号No.584で、12月定例会の掲載はまだありません）。"
     },
     {
       "id": "r9-march",
-      "name": "令和9年3月議会定例会",
+      "name": "令和9年3月定例議会",
       "kind": "定例会",
+      "status": "scheduled",
       "starts_on": null,
       "ends_on": null,
-      "status": "scheduled",
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/",
       "sort_order": 4,
-      "summary": "開催予定です。日程・議案・質問者は公式サイトで未公表です。"
+      "source_url": "https://www.vill.nosegawa.nara.jp/top/village_government/parliament/index.html",
+      "summary": "開催予定です。日程・議案は公式サイトで未公表です。"
     }
   ],
   "bills": [
     {
-      "id": "r8-june-item-1",
+      "id": "nosegawa-r8-june-01",
       "session_id": "r8-june",
+      "kind": "報告",
       "number_label": "報告第4号",
-      "kind": "報告",
-      "title": "令和7年度天川村一般会計補正予算（第6号）の専決処分の承認を求めることについて",
-      "result": "承認",
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
+      "title": "専決処分の承認を求めることについて（野迫川村税条例の一部を改正する条例）",
+      "result": "議決",
+      "sort_order": 1,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_08_no580.pdf",
+      "source_is_pdf": true
     },
     {
-      "id": "r8-june-item-2",
+      "id": "nosegawa-r8-june-02",
       "session_id": "r8-june",
+      "kind": "報告",
       "number_label": "報告第5号",
-      "kind": "報告",
-      "title": "令和7年度天川村国民健康保険事業勘定特別会計補正予算（第1号）の専決処分の承認を求めることについて",
-      "result": "承認",
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
+      "title": "専決処分の承認を求めることについて（野迫川村国民健康保険税条例の一部を改正する条例）",
+      "result": "議決",
+      "sort_order": 2,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_08_no580.pdf",
+      "source_is_pdf": true
     },
     {
-      "id": "r8-june-item-3",
+      "id": "nosegawa-r8-june-03",
       "session_id": "r8-june",
+      "kind": "報告",
       "number_label": "報告第6号",
-      "kind": "報告",
-      "title": "令和7年度天川村国民健康保険直診勘定特別会計補正予算（第3号）の専決処分の承認を求めることについて",
-      "result": "承認",
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
+      "title": "野迫川村簡易水道事業会計　繰越明許費繰越計算書について",
+      "result": "議決",
+      "sort_order": 3,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_08_no580.pdf",
+      "source_is_pdf": true
     },
     {
-      "id": "r8-june-item-4",
+      "id": "nosegawa-r8-june-04",
       "session_id": "r8-june",
+      "kind": "報告",
       "number_label": "報告第7号",
-      "kind": "報告",
-      "title": "天川村税条例の一部を改正する条例の専決処分の承認を求めることについて",
-      "result": "承認",
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
+      "title": "野迫川村分収造林事業特別会計　繰越明許費繰越計算書について",
+      "result": "議決",
+      "sort_order": 4,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_08_no580.pdf",
+      "source_is_pdf": true
     },
     {
-      "id": "r8-june-item-5",
+      "id": "nosegawa-r8-june-05",
       "session_id": "r8-june",
+      "kind": "報告",
       "number_label": "報告第8号",
+      "title": "野迫川村一般会計　繰越明許費繰越計算書について",
+      "result": "議決",
+      "sort_order": 5,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_08_no580.pdf",
+      "source_is_pdf": true
+    },
+    {
+      "id": "nosegawa-r8-june-06",
+      "session_id": "r8-june",
+      "kind": "議案",
+      "number_label": "議案第30号",
+      "title": "野迫川村社会教育・福祉関係・危機管理等施設設置条例の一部を改正する条例について",
+      "result": "議決",
+      "sort_order": 6,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_08_no580.pdf",
+      "source_is_pdf": true
+    },
+    {
+      "id": "nosegawa-r8-june-07",
+      "session_id": "r8-june",
+      "kind": "議案",
+      "number_label": "議案第31号",
+      "title": "令和8年度野迫川村国民健康保険事業特別会計歳入歳出補正予算（第1号）",
+      "result": "議決",
+      "sort_order": 7,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_08_no580.pdf",
+      "source_is_pdf": true
+    },
+    {
+      "id": "nosegawa-r8-june-08",
+      "session_id": "r8-june",
+      "kind": "議案",
+      "number_label": "議案第32号",
+      "title": "令和8年度野迫川村介護保険事業特別会計歳入歳出補正予算（第1号）",
+      "result": "議決",
+      "sort_order": 8,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_08_no580.pdf",
+      "source_is_pdf": true
+    },
+    {
+      "id": "nosegawa-r8-june-09",
+      "session_id": "r8-june",
+      "kind": "議案",
+      "number_label": "議案第33号",
+      "title": "令和8年度野迫川村代替バス事業特別会計歳入歳出補正予算（第1号）",
+      "result": "議決",
+      "sort_order": 9,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_08_no580.pdf",
+      "source_is_pdf": true
+    },
+    {
+      "id": "nosegawa-r8-june-10",
+      "session_id": "r8-june",
+      "kind": "議案",
+      "number_label": "議案第34号",
+      "title": "令和8年度野迫川村一般会計歳入歳出補正予算（第1号）",
+      "result": "議決",
+      "sort_order": 10,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_08_no580.pdf",
+      "source_is_pdf": true
+    },
+    {
+      "id": "nosegawa-r8-september-01",
+      "session_id": "r8-september",
       "kind": "報告",
-      "title": "天川村国民健康保険税条例の一部を改正する条例の専決処分の承認を求めることについて",
-      "result": "承認",
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
+      "number_label": "報告第9号",
+      "title": "専決処分の承認を求めることについて（令和8年度野迫川村一般会計歳入歳出補正予算（第2号））",
+      "result": "議決",
+      "sort_order": 1,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf",
+      "source_is_pdf": true
     },
     {
-      "id": "r8-june-item-6",
-      "session_id": "r8-june",
-      "number_label": "報告",
+      "id": "nosegawa-r8-september-02",
+      "session_id": "r8-september",
       "kind": "報告",
-      "title": "令和7年度天川村一般会計繰越明許費繰越計算書の報告について",
-      "result": "報告受理",
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
+      "number_label": "報告第10号",
+      "title": "財政健全化判断比率について",
+      "result": "議決",
+      "sort_order": 2,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf",
+      "source_is_pdf": true
     },
     {
-      "id": "r8-june-item-7",
-      "session_id": "r8-june",
-      "number_label": "議案第18号",
+      "id": "nosegawa-r8-september-03",
+      "session_id": "r8-september",
       "kind": "議案",
-      "title": "天川村消防団員等公務災害補償条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
+      "number_label": "議案第35号",
+      "title": "過疎地域持続的発展市町村計画（変更）について",
+      "result": "議決",
+      "sort_order": 3,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf",
+      "source_is_pdf": true
     },
     {
-      "id": "r8-june-item-8",
-      "session_id": "r8-june",
-      "number_label": "議案第19号",
+      "id": "nosegawa-r8-september-04",
+      "session_id": "r8-september",
       "kind": "議案",
-      "title": "令和8年度天川村一般会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
+      "number_label": "議案第36号",
+      "title": "野迫川村子ども医療費助成条例の一部を改正する条例について",
+      "result": "議決",
+      "sort_order": 4,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf",
+      "source_is_pdf": true
     },
     {
-      "id": "r8-june-item-9",
-      "session_id": "r8-june",
-      "number_label": "議案第20号",
+      "id": "nosegawa-r8-september-05",
+      "session_id": "r8-september",
       "kind": "議案",
-      "title": "南和広域衛生組合規約の変更について",
-      "result": "原案可決",
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
+      "number_label": "議案第37号",
+      "title": "野迫川村ひとり親家庭等医療費助成条例の一部を改正する条例について",
+      "result": "議決",
+      "sort_order": 5,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf",
+      "source_is_pdf": true
     },
     {
-      "id": "r8-june-item-10",
-      "session_id": "r8-june",
-      "number_label": "同意",
+      "id": "nosegawa-r8-september-06",
+      "session_id": "r8-september",
+      "kind": "議案",
+      "number_label": "議案第38号",
+      "title": "野迫川村心身障害者医療費助成条例の一部を改正する条例について",
+      "result": "議決",
+      "sort_order": 6,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf",
+      "source_is_pdf": true
+    },
+    {
+      "id": "nosegawa-r8-september-07",
+      "session_id": "r8-september",
+      "kind": "議案",
+      "number_label": "議案第39号",
+      "title": "令和7年度野迫川村簡易水道事業会計決算認定について",
+      "result": "議決",
+      "sort_order": 7,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf",
+      "source_is_pdf": true
+    },
+    {
+      "id": "nosegawa-r8-september-08",
+      "session_id": "r8-september",
+      "kind": "議案",
+      "number_label": "議案第40号",
+      "title": "令和7年度野迫川村国民健康保険事業特別会計歳入歳出決算認定について",
+      "result": "議決",
+      "sort_order": 8,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf",
+      "source_is_pdf": true
+    },
+    {
+      "id": "nosegawa-r8-september-09",
+      "session_id": "r8-september",
+      "kind": "議案",
+      "number_label": "議案第41号",
+      "title": "令和7年度野迫川村後期高齢者医療事業特別会計歳入歳出決算認定について",
+      "result": "議決",
+      "sort_order": 9,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf",
+      "source_is_pdf": true
+    },
+    {
+      "id": "nosegawa-r8-september-10",
+      "session_id": "r8-september",
+      "kind": "議案",
+      "number_label": "議案第42号",
+      "title": "令和7年度野迫川村介護保険事業特別会計歳入歳出決算認定について",
+      "result": "議決",
+      "sort_order": 10,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf",
+      "source_is_pdf": true
+    },
+    {
+      "id": "nosegawa-r8-september-11",
+      "session_id": "r8-september",
+      "kind": "議案",
+      "number_label": "議案第43号",
+      "title": "令和7年度野迫川村代替バス事業特別会計歳入歳出決算認定について",
+      "result": "議決",
+      "sort_order": 11,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf",
+      "source_is_pdf": true
+    },
+    {
+      "id": "nosegawa-r8-september-12",
+      "session_id": "r8-september",
+      "kind": "議案",
+      "number_label": "議案第44号",
+      "title": "令和7年度野迫川村温泉事業特別会計歳入歳出決算認定について",
+      "result": "議決",
+      "sort_order": 12,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf",
+      "source_is_pdf": true
+    },
+    {
+      "id": "nosegawa-r8-september-13",
+      "session_id": "r8-september",
+      "kind": "議案",
+      "number_label": "議案第45号",
+      "title": "令和7年度野迫川村分収造林事業特別会計歳入歳出決算認定について",
+      "result": "議決",
+      "sort_order": 13,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf",
+      "source_is_pdf": true
+    },
+    {
+      "id": "nosegawa-r8-september-14",
+      "session_id": "r8-september",
+      "kind": "議案",
+      "number_label": "議案第46号",
+      "title": "令和7年度野迫川村一般会計歳入歳出決算認定について",
+      "result": "議決",
+      "sort_order": 14,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf",
+      "source_is_pdf": true
+    },
+    {
+      "id": "nosegawa-r8-september-15",
+      "session_id": "r8-september",
+      "kind": "議案",
+      "number_label": "議案第47号",
+      "title": "令和8年度野迫川村国民健康保険事業特別会計歳入歳出補正予算（第2号）",
+      "result": "議決",
+      "sort_order": 15,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf",
+      "source_is_pdf": true
+    },
+    {
+      "id": "nosegawa-r8-september-16",
+      "session_id": "r8-september",
+      "kind": "議案",
+      "number_label": "議案第48号",
+      "title": "令和8年度野迫川村後期高齢者医療事業特別会計歳入歳出補正予算（第1号）",
+      "result": "議決",
+      "sort_order": 16,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf",
+      "source_is_pdf": true
+    },
+    {
+      "id": "nosegawa-r8-september-17",
+      "session_id": "r8-september",
+      "kind": "議案",
+      "number_label": "議案第49号",
+      "title": "令和8年度野迫川村介護保険事業特別会計歳入歳出補正予算（第2号）",
+      "result": "議決",
+      "sort_order": 17,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf",
+      "source_is_pdf": true
+    },
+    {
+      "id": "nosegawa-r8-september-18",
+      "session_id": "r8-september",
+      "kind": "議案",
+      "number_label": "議案第50号",
+      "title": "令和8年度野迫川村一般会計歳入歳出補正予算（第3号）",
+      "result": "議決",
+      "sort_order": 18,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf",
+      "source_is_pdf": true
+    },
+    {
+      "id": "nosegawa-r8-september-19",
+      "session_id": "r8-september",
+      "kind": "議案",
+      "number_label": "議案第51号",
+      "title": "固定資産評価審査委員の選任について",
+      "result": "議決",
+      "sort_order": 19,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf",
+      "source_is_pdf": true
+    },
+    {
+      "id": "nosegawa-r8-september-20",
+      "session_id": "r8-september",
+      "kind": "議案",
+      "number_label": "議案第52号",
+      "title": "村道路線の認定について",
+      "result": "議決",
+      "sort_order": 20,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf",
+      "source_is_pdf": true
+    },
+    {
+      "id": "nosegawa-r8-september-21",
+      "session_id": "r8-september",
+      "kind": "議案",
+      "number_label": "議案第53号",
+      "title": "令和8年度野迫川村一般会計歳入歳出補正予算（第4号）",
+      "result": "議決",
+      "sort_order": 21,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf",
+      "source_is_pdf": true
+    },
+    {
+      "id": "nosegawa-r8-september-22",
+      "session_id": "r8-september",
+      "kind": "諮問",
+      "number_label": "諮問第2号",
+      "title": "人権擁護委員候補者の推薦について",
+      "result": "議決",
+      "sort_order": 22,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf",
+      "source_is_pdf": true
+    },
+    {
+      "id": "nosegawa-r8-september-23",
+      "session_id": "r8-september",
       "kind": "同意",
-      "title": "天川村固定資産評価審査委員会の委員の選任につき同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "r8-june-item-11",
-      "session_id": "r8-june",
-      "number_label": "同意",
-      "kind": "同意",
-      "title": "天川村農業委員会の委員の任命につき同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "r8-june-item-12",
-      "session_id": "r8-june",
-      "number_label": "選挙",
-      "kind": "選挙",
-      "title": "奈良県広域消防組合議会議員の選挙について",
-      "result": "選出",
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "r8-june-item-13",
-      "session_id": "r8-june",
-      "number_label": "発議",
-      "kind": "発議",
-      "title": "天川村議会基本条例の制定について",
-      "result": "原案可決",
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
+      "number_label": "同意第1号",
+      "title": "野迫川村教育委員会教育長の任命について",
+      "result": "議決",
+      "sort_order": 23,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf",
+      "source_is_pdf": true
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "r8-june-item-1",
+      "bill_id": "nosegawa-r8-june-01",
       "level": "normal",
-      "summary": "令和8年6月第2回議会定例会で審議された報告第4号「令和7年度天川村一般会計補正予算（第6号）の専決処分の承認を求めることについて」です。結果は承認です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
-      "body": "令和8年6月第2回議会定例会で審議された報告第4号「令和7年度天川村一般会計補正予算（第6号）の専決処分の承認を求めることについて」です。結果は承認です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf"
+      "summary": "「専決処分の承認を求めることについて（野迫川村税条例の一部を改正する条例）」は、令和8年6月第2回定例議会の公式資料（広報のせがわ議会の動き）に報告第4号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "body": "「専決処分の承認を求めることについて（野迫川村税条例の一部を改正する条例）」は、令和8年6月第2回定例議会の公式資料（広報のせがわ議会の動き）に報告第4号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_08_no580.pdf"
     },
     {
-      "bill_id": "r8-june-item-2",
+      "bill_id": "nosegawa-r8-june-02",
       "level": "normal",
-      "summary": "令和8年6月第2回議会定例会で審議された報告第5号「令和7年度天川村国民健康保険事業勘定特別会計補正予算（第1号）の専決処分の承認を求めることについて」です。結果は承認です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
-      "body": "令和8年6月第2回議会定例会で審議された報告第5号「令和7年度天川村国民健康保険事業勘定特別会計補正予算（第1号）の専決処分の承認を求めることについて」です。結果は承認です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf"
+      "summary": "「専決処分の承認を求めることについて（野迫川村国民健康保険税条例の一部を改正する条例）」は、令和8年6月第2回定例議会の公式資料（広報のせがわ議会の動き）に報告第5号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "body": "「専決処分の承認を求めることについて（野迫川村国民健康保険税条例の一部を改正する条例）」は、令和8年6月第2回定例議会の公式資料（広報のせがわ議会の動き）に報告第5号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_08_no580.pdf"
     },
     {
-      "bill_id": "r8-june-item-3",
+      "bill_id": "nosegawa-r8-june-03",
       "level": "normal",
-      "summary": "令和8年6月第2回議会定例会で審議された報告第6号「令和7年度天川村国民健康保険直診勘定特別会計補正予算（第3号）の専決処分の承認を求めることについて」です。結果は承認です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
-      "body": "令和8年6月第2回議会定例会で審議された報告第6号「令和7年度天川村国民健康保険直診勘定特別会計補正予算（第3号）の専決処分の承認を求めることについて」です。結果は承認です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf"
+      "summary": "「野迫川村簡易水道事業会計　繰越明許費繰越計算書について」は、令和8年6月第2回定例議会の公式資料（広報のせがわ議会の動き）に報告第6号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "body": "「野迫川村簡易水道事業会計　繰越明許費繰越計算書について」は、令和8年6月第2回定例議会の公式資料（広報のせがわ議会の動き）に報告第6号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_08_no580.pdf"
     },
     {
-      "bill_id": "r8-june-item-4",
+      "bill_id": "nosegawa-r8-june-04",
       "level": "normal",
-      "summary": "令和8年6月第2回議会定例会で審議された報告第7号「天川村税条例の一部を改正する条例の専決処分の承認を求めることについて」です。結果は承認です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
-      "body": "令和8年6月第2回議会定例会で審議された報告第7号「天川村税条例の一部を改正する条例の専決処分の承認を求めることについて」です。結果は承認です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf"
+      "summary": "「野迫川村分収造林事業特別会計　繰越明許費繰越計算書について」は、令和8年6月第2回定例議会の公式資料（広報のせがわ議会の動き）に報告第7号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "body": "「野迫川村分収造林事業特別会計　繰越明許費繰越計算書について」は、令和8年6月第2回定例議会の公式資料（広報のせがわ議会の動き）に報告第7号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_08_no580.pdf"
     },
     {
-      "bill_id": "r8-june-item-5",
+      "bill_id": "nosegawa-r8-june-05",
       "level": "normal",
-      "summary": "令和8年6月第2回議会定例会で審議された報告第8号「天川村国民健康保険税条例の一部を改正する条例の専決処分の承認を求めることについて」です。結果は承認です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
-      "body": "令和8年6月第2回議会定例会で審議された報告第8号「天川村国民健康保険税条例の一部を改正する条例の専決処分の承認を求めることについて」です。結果は承認です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf"
+      "summary": "「野迫川村一般会計　繰越明許費繰越計算書について」は、令和8年6月第2回定例議会の公式資料（広報のせがわ議会の動き）に報告第8号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "body": "「野迫川村一般会計　繰越明許費繰越計算書について」は、令和8年6月第2回定例議会の公式資料（広報のせがわ議会の動き）に報告第8号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_08_no580.pdf"
     },
     {
-      "bill_id": "r8-june-item-6",
+      "bill_id": "nosegawa-r8-june-06",
       "level": "normal",
-      "summary": "令和8年6月第2回議会定例会で審議された報告「令和7年度天川村一般会計繰越明許費繰越計算書の報告について」です。結果は報告受理です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
-      "body": "令和8年6月第2回議会定例会で審議された報告「令和7年度天川村一般会計繰越明許費繰越計算書の報告について」です。結果は報告受理です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf"
+      "summary": "「野迫川村社会教育・福祉関係・危機管理等施設設置条例の一部を改正する条例について」は、令和8年6月第2回定例議会の公式資料（広報のせがわ議会の動き）に議案第30号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "body": "「野迫川村社会教育・福祉関係・危機管理等施設設置条例の一部を改正する条例について」は、令和8年6月第2回定例議会の公式資料（広報のせがわ議会の動き）に議案第30号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_08_no580.pdf"
     },
     {
-      "bill_id": "r8-june-item-7",
+      "bill_id": "nosegawa-r8-june-07",
       "level": "normal",
-      "summary": "令和8年6月第2回議会定例会で審議された議案第18号「天川村消防団員等公務災害補償条例の一部を改正する条例について」です。結果は原案可決です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
-      "body": "令和8年6月第2回議会定例会で審議された議案第18号「天川村消防団員等公務災害補償条例の一部を改正する条例について」です。結果は原案可決です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf"
+      "summary": "「令和8年度野迫川村国民健康保険事業特別会計歳入歳出補正予算（第1号）」は、令和8年6月第2回定例議会の公式資料（広報のせがわ議会の動き）に議案第31号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "body": "「令和8年度野迫川村国民健康保険事業特別会計歳入歳出補正予算（第1号）」は、令和8年6月第2回定例議会の公式資料（広報のせがわ議会の動き）に議案第31号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_08_no580.pdf"
     },
     {
-      "bill_id": "r8-june-item-8",
+      "bill_id": "nosegawa-r8-june-08",
       "level": "normal",
-      "summary": "令和8年6月第2回議会定例会で審議された議案第19号「令和8年度天川村一般会計補正予算（第1号）について」です。結果は原案可決です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
-      "body": "令和8年6月第2回議会定例会で審議された議案第19号「令和8年度天川村一般会計補正予算（第1号）について」です。結果は原案可決です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf"
+      "summary": "「令和8年度野迫川村介護保険事業特別会計歳入歳出補正予算（第1号）」は、令和8年6月第2回定例議会の公式資料（広報のせがわ議会の動き）に議案第32号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "body": "「令和8年度野迫川村介護保険事業特別会計歳入歳出補正予算（第1号）」は、令和8年6月第2回定例議会の公式資料（広報のせがわ議会の動き）に議案第32号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_08_no580.pdf"
     },
     {
-      "bill_id": "r8-june-item-9",
+      "bill_id": "nosegawa-r8-june-09",
       "level": "normal",
-      "summary": "令和8年6月第2回議会定例会で審議された議案第20号「南和広域衛生組合規約の変更について」です。結果は原案可決です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
-      "body": "令和8年6月第2回議会定例会で審議された議案第20号「南和広域衛生組合規約の変更について」です。結果は原案可決です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf"
+      "summary": "「令和8年度野迫川村代替バス事業特別会計歳入歳出補正予算（第1号）」は、令和8年6月第2回定例議会の公式資料（広報のせがわ議会の動き）に議案第33号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "body": "「令和8年度野迫川村代替バス事業特別会計歳入歳出補正予算（第1号）」は、令和8年6月第2回定例議会の公式資料（広報のせがわ議会の動き）に議案第33号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_08_no580.pdf"
     },
     {
-      "bill_id": "r8-june-item-10",
+      "bill_id": "nosegawa-r8-june-10",
       "level": "normal",
-      "summary": "令和8年6月第2回議会定例会で審議された同意「天川村固定資産評価審査委員会の委員の選任につき同意を求めることについて」です。結果は原案同意です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
-      "body": "令和8年6月第2回議会定例会で審議された同意「天川村固定資産評価審査委員会の委員の選任につき同意を求めることについて」です。結果は原案同意です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf"
+      "summary": "「令和8年度野迫川村一般会計歳入歳出補正予算（第1号）」は、令和8年6月第2回定例議会の公式資料（広報のせがわ議会の動き）に議案第34号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "body": "「令和8年度野迫川村一般会計歳入歳出補正予算（第1号）」は、令和8年6月第2回定例議会の公式資料（広報のせがわ議会の動き）に議案第34号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_08_no580.pdf"
     },
     {
-      "bill_id": "r8-june-item-11",
+      "bill_id": "nosegawa-r8-september-01",
       "level": "normal",
-      "summary": "令和8年6月第2回議会定例会で審議された同意「天川村農業委員会の委員の任命につき同意を求めることについて」です。結果は原案同意です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
-      "body": "令和8年6月第2回議会定例会で審議された同意「天川村農業委員会の委員の任命につき同意を求めることについて」です。結果は原案同意です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf"
+      "summary": "「専決処分の承認を求めることについて（令和8年度野迫川村一般会計歳入歳出補正予算（第2号））」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に報告第9号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "body": "「専決処分の承認を求めることについて（令和8年度野迫川村一般会計歳入歳出補正予算（第2号））」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に報告第9号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf"
     },
     {
-      "bill_id": "r8-june-item-12",
+      "bill_id": "nosegawa-r8-september-02",
       "level": "normal",
-      "summary": "令和8年6月第2回議会定例会で審議された選挙「奈良県広域消防組合議会議員の選挙について」です。結果は選出です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
-      "body": "令和8年6月第2回議会定例会で審議された選挙「奈良県広域消防組合議会議員の選挙について」です。結果は選出です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf"
+      "summary": "「財政健全化判断比率について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に報告第10号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "body": "「財政健全化判断比率について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に報告第10号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf"
     },
     {
-      "bill_id": "r8-june-item-13",
+      "bill_id": "nosegawa-r8-september-03",
       "level": "normal",
-      "summary": "令和8年6月第2回議会定例会で審議された発議「天川村議会基本条例の制定について」です。結果は原案可決です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
-      "body": "令和8年6月第2回議会定例会で審議された発議「天川村議会基本条例の制定について」です。結果は原案可決です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf"
+      "summary": "「過疎地域持続的発展市町村計画（変更）について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第35号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "body": "「過疎地域持続的発展市町村計画（変更）について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第35号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf"
+    },
+    {
+      "bill_id": "nosegawa-r8-september-04",
+      "level": "normal",
+      "summary": "「野迫川村子ども医療費助成条例の一部を改正する条例について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第36号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "body": "「野迫川村子ども医療費助成条例の一部を改正する条例について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第36号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf"
+    },
+    {
+      "bill_id": "nosegawa-r8-september-05",
+      "level": "normal",
+      "summary": "「野迫川村ひとり親家庭等医療費助成条例の一部を改正する条例について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第37号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "body": "「野迫川村ひとり親家庭等医療費助成条例の一部を改正する条例について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第37号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf"
+    },
+    {
+      "bill_id": "nosegawa-r8-september-06",
+      "level": "normal",
+      "summary": "「野迫川村心身障害者医療費助成条例の一部を改正する条例について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第38号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "body": "「野迫川村心身障害者医療費助成条例の一部を改正する条例について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第38号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf"
+    },
+    {
+      "bill_id": "nosegawa-r8-september-07",
+      "level": "normal",
+      "summary": "「令和7年度野迫川村簡易水道事業会計決算認定について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第39号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "body": "「令和7年度野迫川村簡易水道事業会計決算認定について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第39号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf"
+    },
+    {
+      "bill_id": "nosegawa-r8-september-08",
+      "level": "normal",
+      "summary": "「令和7年度野迫川村国民健康保険事業特別会計歳入歳出決算認定について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第40号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "body": "「令和7年度野迫川村国民健康保険事業特別会計歳入歳出決算認定について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第40号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf"
+    },
+    {
+      "bill_id": "nosegawa-r8-september-09",
+      "level": "normal",
+      "summary": "「令和7年度野迫川村後期高齢者医療事業特別会計歳入歳出決算認定について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第41号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "body": "「令和7年度野迫川村後期高齢者医療事業特別会計歳入歳出決算認定について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第41号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf"
+    },
+    {
+      "bill_id": "nosegawa-r8-september-10",
+      "level": "normal",
+      "summary": "「令和7年度野迫川村介護保険事業特別会計歳入歳出決算認定について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第42号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "body": "「令和7年度野迫川村介護保険事業特別会計歳入歳出決算認定について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第42号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf"
+    },
+    {
+      "bill_id": "nosegawa-r8-september-11",
+      "level": "normal",
+      "summary": "「令和7年度野迫川村代替バス事業特別会計歳入歳出決算認定について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第43号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "body": "「令和7年度野迫川村代替バス事業特別会計歳入歳出決算認定について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第43号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf"
+    },
+    {
+      "bill_id": "nosegawa-r8-september-12",
+      "level": "normal",
+      "summary": "「令和7年度野迫川村温泉事業特別会計歳入歳出決算認定について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第44号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "body": "「令和7年度野迫川村温泉事業特別会計歳入歳出決算認定について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第44号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf"
+    },
+    {
+      "bill_id": "nosegawa-r8-september-13",
+      "level": "normal",
+      "summary": "「令和7年度野迫川村分収造林事業特別会計歳入歳出決算認定について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第45号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "body": "「令和7年度野迫川村分収造林事業特別会計歳入歳出決算認定について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第45号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf"
+    },
+    {
+      "bill_id": "nosegawa-r8-september-14",
+      "level": "normal",
+      "summary": "「令和7年度野迫川村一般会計歳入歳出決算認定について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第46号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "body": "「令和7年度野迫川村一般会計歳入歳出決算認定について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第46号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf"
+    },
+    {
+      "bill_id": "nosegawa-r8-september-15",
+      "level": "normal",
+      "summary": "「令和8年度野迫川村国民健康保険事業特別会計歳入歳出補正予算（第2号）」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第47号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "body": "「令和8年度野迫川村国民健康保険事業特別会計歳入歳出補正予算（第2号）」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第47号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf"
+    },
+    {
+      "bill_id": "nosegawa-r8-september-16",
+      "level": "normal",
+      "summary": "「令和8年度野迫川村後期高齢者医療事業特別会計歳入歳出補正予算（第1号）」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第48号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "body": "「令和8年度野迫川村後期高齢者医療事業特別会計歳入歳出補正予算（第1号）」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第48号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf"
+    },
+    {
+      "bill_id": "nosegawa-r8-september-17",
+      "level": "normal",
+      "summary": "「令和8年度野迫川村介護保険事業特別会計歳入歳出補正予算（第2号）」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第49号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "body": "「令和8年度野迫川村介護保険事業特別会計歳入歳出補正予算（第2号）」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第49号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf"
+    },
+    {
+      "bill_id": "nosegawa-r8-september-18",
+      "level": "normal",
+      "summary": "「令和8年度野迫川村一般会計歳入歳出補正予算（第3号）」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第50号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "body": "「令和8年度野迫川村一般会計歳入歳出補正予算（第3号）」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第50号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf"
+    },
+    {
+      "bill_id": "nosegawa-r8-september-19",
+      "level": "normal",
+      "summary": "「固定資産評価審査委員の選任について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第51号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "body": "「固定資産評価審査委員の選任について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第51号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf"
+    },
+    {
+      "bill_id": "nosegawa-r8-september-20",
+      "level": "normal",
+      "summary": "「村道路線の認定について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第52号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "body": "「村道路線の認定について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第52号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf"
+    },
+    {
+      "bill_id": "nosegawa-r8-september-21",
+      "level": "normal",
+      "summary": "「令和8年度野迫川村一般会計歳入歳出補正予算（第4号）」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第53号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "body": "「令和8年度野迫川村一般会計歳入歳出補正予算（第4号）」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に議案第53号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf"
+    },
+    {
+      "bill_id": "nosegawa-r8-september-22",
+      "level": "normal",
+      "summary": "「人権擁護委員候補者の推薦について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に諮問第2号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "body": "「人権擁護委員候補者の推薦について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に諮問第2号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf"
+    },
+    {
+      "bill_id": "nosegawa-r8-september-23",
+      "level": "normal",
+      "summary": "「野迫川村教育委員会教育長の任命について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に同意第1号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "body": "「野迫川村教育委員会教育長の任命について」は、令和8年9月第3回定例議会の公式資料（広報のせがわ議会の動き）に同意第1号として掲載されています。同号では会期全体について「議決されました」とされており、個別の議決結果・賛否数は掲載がありません。",
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf"
     }
   ],
-  "general_questions": [],
+  "general_questions": [
+    {
+      "session_id": "r8-june",
+      "member_name": "鈴木信義",
+      "faction": null,
+      "topics": [
+        "施政方針の第二の基本目標中の『職員一人ひとりが自ら考え、行動する組織』という目標について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_08_no580.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "鈴木信義",
+      "faction": null,
+      "topics": [
+        "商工事業所の継続・承継の支援について",
+        "野迫川村本庁舎等活用検討委員会の活動状況について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.vill.nosegawa.nara.jp/material/files/group/2/2026_10_no582.pdf",
+      "sort_order": 1
+    }
+  ],
   "councilors": [
     {
+      "name": "津田一馬",
       "seat_number": 1,
-      "name": "今西勉",
       "role": null,
       "faction": null,
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/administration/parliament/roster"
+      "source_url": "https://www.vill.nosegawa.nara.jp/top/village_government/parliament/316.html"
     },
     {
+      "name": "鈴木信義",
       "seat_number": 2,
-      "name": "銭谷春樹",
-      "role": "議長",
+      "role": null,
       "faction": null,
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/administration/parliament/roster"
+      "source_url": "https://www.vill.nosegawa.nara.jp/top/village_government/parliament/316.html"
     },
     {
+      "name": "別所誠司",
       "seat_number": 3,
-      "name": "銭谷欣吾",
       "role": null,
       "faction": null,
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/administration/parliament/roster"
+      "source_url": "https://www.vill.nosegawa.nara.jp/top/village_government/parliament/316.html"
     },
     {
+      "name": "小倉金治",
       "seat_number": 4,
-      "name": "堀井義信",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/administration/parliament/roster"
-    },
-    {
-      "seat_number": 5,
-      "name": "水口大介",
       "role": "副議長",
       "faction": null,
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/administration/parliament/roster"
+      "source_url": "https://www.vill.nosegawa.nara.jp/top/village_government/parliament/316.html"
     },
     {
+      "name": "南谷俊廣",
+      "seat_number": 5,
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.vill.nosegawa.nara.jp/top/village_government/parliament/316.html"
+    },
+    {
+      "name": "西田邦夫",
       "seat_number": 6,
-      "name": "玉井賢司",
-      "role": null,
+      "role": "議長",
       "faction": null,
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/administration/parliament/roster"
-    },
-    {
-      "seat_number": 7,
-      "name": "山端聡",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.vill.tenkawa.nara.jp/office/administration/parliament/roster"
+      "source_url": "https://www.vill.nosegawa.nara.jp/top/village_government/parliament/316.html"
     }
   ]
 }
