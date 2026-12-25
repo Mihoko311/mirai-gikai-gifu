@@ -1,1182 +1,338 @@
 {
   "sessions": [
     {
-      "id": "r8-may-extra",
-      "name": "令和8年第3回議会臨時会",
-      "kind": "臨時会",
-      "starts_on": "2026-05-11",
-      "ends_on": "2026-05-11",
-      "status": "held",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/05/kohokurotaki202606.pdf",
-      "sort_order": 1,
-      "summary": "6議案を収録。議長・副議長・常任委員が選出されました。"
-    },
-    {
       "id": "r8-june",
-      "name": "令和8年第4回議会定例会",
+      "name": "令和8年6月第2回議会定例会",
       "kind": "定例会",
-      "starts_on": "2026-06-05",
-      "ends_on": "2026-06-19",
+      "starts_on": "2026-06-08",
+      "ends_on": null,
       "status": "held",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
-      "sort_order": 2,
-      "summary": "19議案と報告1件・請願1件を収録。一般質問2人。請願は会期を9日間延長して審査され採択されました。"
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf",
+      "sort_order": 1,
+      "summary": "2026年6月8日開会。議会だより第15号（2026年7月31日発行）掲載の13件を収録し、繰越明許費報告は報告受理、その他12件は可決されました。一般質問の掲載はありません。会期は「6月11日までの4日間」「6月11日本会議再開」と「12日の再開日には計12件を可決して閉会」の表記が併記され食い違うため、閉会日は未確定として記録しています。"
     },
     {
       "id": "r8-september",
-      "name": "令和8年第5回議会定例会",
+      "name": "令和8年9月議会定例会",
       "kind": "定例会",
-      "starts_on": "2026-09-04",
-      "ends_on": "2026-09-10",
+      "starts_on": null,
+      "ends_on": null,
       "status": "held",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
-      "sort_order": 3,
-      "summary": "27議案と報告1件を収録。一般質問1人。"
-    },
-    {
-      "id": "r8-november-extra",
-      "name": "令和8年第6回議会臨時会",
-      "kind": "臨時会",
-      "starts_on": "2026-11-06",
-      "ends_on": "2026-11-06",
-      "status": "held",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/11/kohokurotaki202612.pdf",
-      "sort_order": 4,
-      "summary": "2議案を収録。"
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/",
+      "sort_order": 2,
+      "summary": "2026年12月25日確認時点で、会期日程・議案一覧・審議結果・一般質問は公式サイトで未公表です。公式資料が公表され次第、全件を収録します。"
     },
     {
       "id": "r8-december",
-      "name": "令和8年第7回議会定例会",
+      "name": "令和8年12月議会定例会",
       "kind": "定例会",
-      "starts_on": "2026-11-30",
+      "starts_on": null,
       "ends_on": null,
       "status": "held",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/11/kohokurotaki202612.pdf",
-      "sort_order": 5,
-      "summary": "11月30日開会が議会活動状況に掲載されていますが、議案一覧・審議結果・一般質問は公式サイトで未公表のため収録していません。"
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/",
+      "sort_order": 3,
+      "summary": "2026年12月25日確認時点で、会期日程・議案一覧・審議結果・一般質問は公式サイトで未公表です。公式資料が公表され次第、全件を収録します。"
     },
     {
       "id": "r9-march",
-      "name": "令和9年3月定例会",
+      "name": "令和9年3月議会定例会",
       "kind": "定例会",
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.vill.kurotaki.nara.jp/gyosei/village_council/",
-      "sort_order": 6,
-      "summary": "開催予定です。日程は公式サイトで未公表です。"
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/",
+      "sort_order": 4,
+      "summary": "開催予定です。日程・議案・質問者は公式サイトで未公表です。"
     }
   ],
   "bills": [
     {
-      "id": "kurotaki-r8-may-extra-01",
-      "session_id": "r8-may-extra",
-      "number_label": "議案第1号",
-      "kind": "承認",
-      "title": "黒滝村税条例の一部を改正する条例について",
+      "id": "r8-june-item-1",
+      "session_id": "r8-june",
+      "number_label": "報告第4号",
+      "kind": "報告",
+      "title": "令和7年度天川村一般会計補正予算（第6号）の専決処分の承認を求めることについて",
       "result": "承認",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/05/kohokurotaki202606.pdf",
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "kurotaki-r8-may-extra-02",
-      "session_id": "r8-may-extra",
-      "number_label": "議案第2号",
-      "kind": "承認",
-      "title": "黒滝村国民健康保険税条例の一部を改正する条例について",
+      "id": "r8-june-item-2",
+      "session_id": "r8-june",
+      "number_label": "報告第5号",
+      "kind": "報告",
+      "title": "令和7年度天川村国民健康保険事業勘定特別会計補正予算（第1号）の専決処分の承認を求めることについて",
       "result": "承認",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/05/kohokurotaki202606.pdf",
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "kurotaki-r8-may-extra-03",
-      "session_id": "r8-may-extra",
-      "number_label": "議案第3号",
-      "kind": "承認",
-      "title": "令和7年度黒滝村一般会計補正予算（第9号）について",
+      "id": "r8-june-item-3",
+      "session_id": "r8-june",
+      "number_label": "報告第6号",
+      "kind": "報告",
+      "title": "令和7年度天川村国民健康保険直診勘定特別会計補正予算（第3号）の専決処分の承認を求めることについて",
       "result": "承認",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/05/kohokurotaki202606.pdf",
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "kurotaki-r8-may-extra-04",
-      "session_id": "r8-may-extra",
-      "number_label": "議案第4号",
-      "kind": "議案",
-      "title": "令和8年度黒滝村一般会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/05/kohokurotaki202606.pdf",
+      "id": "r8-june-item-4",
+      "session_id": "r8-june",
+      "number_label": "報告第7号",
+      "kind": "報告",
+      "title": "天川村税条例の一部を改正する条例の専決処分の承認を求めることについて",
+      "result": "承認",
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "kurotaki-r8-may-extra-05",
-      "session_id": "r8-may-extra",
-      "number_label": "議案第5号",
-      "kind": "議案",
-      "title": "工事請負契約の締結について（黒滝村学校給食調理室改修工事）",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/05/kohokurotaki202606.pdf",
+      "id": "r8-june-item-5",
+      "session_id": "r8-june",
+      "number_label": "報告第8号",
+      "kind": "報告",
+      "title": "天川村国民健康保険税条例の一部を改正する条例の専決処分の承認を求めることについて",
+      "result": "承認",
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "kurotaki-r8-may-extra-06",
-      "session_id": "r8-may-extra",
-      "number_label": "議案第6号",
-      "kind": "同意",
-      "title": "監査委員の選任につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/05/kohokurotaki202606.pdf",
+      "id": "r8-june-item-6",
+      "session_id": "r8-june",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "令和7年度天川村一般会計繰越明許費繰越計算書の報告について",
+      "result": "報告受理",
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "kurotaki-r8-june-01",
-      "session_id": "r8-june",
-      "number_label": "議案第1号",
-      "kind": "同意",
-      "title": "黒滝村農業委員会の委員の選任つき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "kurotaki-r8-june-02",
-      "session_id": "r8-june",
-      "number_label": "議案第2号",
-      "kind": "議案",
-      "title": "南和広域衛生組合規約の変更について",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "kurotaki-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "議案第3号",
-      "kind": "議案",
-      "title": "黒滝村印鑑条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "kurotaki-r8-june-04",
-      "session_id": "r8-june",
-      "number_label": "議案第4号",
-      "kind": "議案",
-      "title": "黒滝村議会議員及び黒滝村長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "kurotaki-r8-june-05",
-      "session_id": "r8-june",
-      "number_label": "議案第5号",
-      "kind": "議案",
-      "title": "固定資産評価審査委員会条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "kurotaki-r8-june-06",
-      "session_id": "r8-june",
-      "number_label": "議案第6号",
-      "kind": "議案",
-      "title": "職員の勤務時間、休暇等に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "kurotaki-r8-june-07",
-      "session_id": "r8-june",
-      "number_label": "議案第7号",
-      "kind": "議案",
-      "title": "過疎地域の持続的発展の支援に関する特別措置法に係る村税の特別措置条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "kurotaki-r8-june-08",
-      "session_id": "r8-june",
-      "number_label": "議案第8号",
-      "kind": "議案",
-      "title": "黒滝村手数料徴収条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "kurotaki-r8-june-09",
-      "session_id": "r8-june",
-      "number_label": "議案第9号",
-      "kind": "議案",
-      "title": "黒滝村放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "kurotaki-r8-june-10",
-      "session_id": "r8-june",
-      "number_label": "議案第10号",
-      "kind": "議案",
-      "title": "黒滝村家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "kurotaki-r8-june-11",
-      "session_id": "r8-june",
-      "number_label": "議案第11号",
-      "kind": "議案",
-      "title": "黒滝村特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "kurotaki-r8-june-12",
-      "session_id": "r8-june",
-      "number_label": "議案第12号",
-      "kind": "議案",
-      "title": "黒滝村ひとり親家庭等医療費助成条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "kurotaki-r8-june-13",
-      "session_id": "r8-june",
-      "number_label": "議案第13号",
-      "kind": "議案",
-      "title": "黒滝村後期高齢者医療に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "kurotaki-r8-june-14",
-      "session_id": "r8-june",
-      "number_label": "議案第14号",
-      "kind": "議案",
-      "title": "黒滝村介護保険条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "kurotaki-r8-june-15",
-      "session_id": "r8-june",
-      "number_label": "議案第15号",
-      "kind": "議案",
-      "title": "黒滝村指定居宅介護支援等の事業の人員及び運営の基準等に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "kurotaki-r8-june-16",
-      "session_id": "r8-june",
-      "number_label": "議案第16号",
-      "kind": "議案",
-      "title": "黒滝村指定地域密着型介護予防サービスの事業の人員、設備及び運営並びに指定地域密着型介護予防サービスに係る介護予防のための効果的な支援の方法の基準に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "kurotaki-r8-june-17",
-      "session_id": "r8-june",
-      "number_label": "議案第17号",
-      "kind": "議案",
-      "title": "黒滝村消防団員等公務災害補償条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "kurotaki-r8-june-18",
+      "id": "r8-june-item-7",
       "session_id": "r8-june",
       "number_label": "議案第18号",
       "kind": "議案",
-      "title": "令和8年度黒滝村一般会計補正予算（第2号）について",
+      "title": "天川村消防団員等公務災害補償条例の一部を改正する条例について",
       "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "kurotaki-r8-june-19",
-      "session_id": "r8-june",
-      "number_label": "議案第19号",
-      "kind": "議案",
-      "title": "令和8年度黒滝村国民健康保険事業特別会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "kurotaki-r8-june-20",
-      "session_id": "r8-june",
-      "number_label": "報告第1号",
-      "kind": "報告",
-      "title": "繰越明許費繰越計算書の報告について（令和7年度黒滝村一般会計）",
-      "result": "報告",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "kurotaki-r8-june-21",
-      "session_id": "r8-june",
-      "number_label": "請願第1号",
-      "kind": "請願",
-      "title": "くろたきテレビ放送に関する請願書について",
-      "result": "採択",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "kurotaki-r8-september-01",
-      "session_id": "r8-september",
-      "number_label": "専決処分",
-      "kind": "承認",
-      "title": "黒滝村固定資産評価員の選任",
-      "result": "承認",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "kurotaki-r8-september-02",
-      "session_id": "r8-september",
-      "number_label": "専決処分",
-      "kind": "承認",
-      "title": "令和8年度黒滝村一般会計補正予算（第3号）",
-      "result": "承認",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "kurotaki-r8-september-03",
-      "session_id": "r8-september",
-      "number_label": "規約変更",
-      "kind": "議案",
-      "title": "南和広域衛生組合の解散",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "kurotaki-r8-september-04",
-      "session_id": "r8-september",
-      "number_label": "規約変更",
-      "kind": "議案",
-      "title": "南和広域衛生組合の解散に伴う財産処分",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "kurotaki-r8-september-05",
-      "session_id": "r8-september",
-      "number_label": "条例制定・改正",
-      "kind": "議案",
-      "title": "黒滝村水源地域の保全に関する条例の制定",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "kurotaki-r8-september-06",
-      "session_id": "r8-september",
-      "number_label": "条例制定・改正",
-      "kind": "議案",
-      "title": "黒滝村認可地縁団体印鑑登録及び証明に関する条例の制定",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "kurotaki-r8-september-07",
-      "session_id": "r8-september",
-      "number_label": "条例制定・改正",
-      "kind": "議案",
-      "title": "黒滝村空家等の適正管理に関する条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "kurotaki-r8-september-08",
-      "session_id": "r8-september",
-      "number_label": "条例制定・改正",
+      "id": "r8-june-item-8",
+      "session_id": "r8-june",
+      "number_label": "議案第19号",
       "kind": "議案",
-      "title": "黒滝村防災会議条例の一部を改正する条例",
+      "title": "令和8年度天川村一般会計補正予算（第1号）について",
       "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "kurotaki-r8-september-09",
-      "session_id": "r8-september",
-      "number_label": "条例制定・改正",
+      "id": "r8-june-item-9",
+      "session_id": "r8-june",
+      "number_label": "議案第20号",
       "kind": "議案",
-      "title": "黒滝村監査委員に関する条例の一部を改正する条例",
+      "title": "南和広域衛生組合規約の変更について",
       "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "kurotaki-r8-september-10",
-      "session_id": "r8-september",
-      "number_label": "条例制定・改正",
-      "kind": "議案",
-      "title": "一般職の職員の給与に関する条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "id": "r8-june-item-10",
+      "session_id": "r8-june",
+      "number_label": "同意",
+      "kind": "同意",
+      "title": "天川村固定資産評価審査委員会の委員の選任につき同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "kurotaki-r8-september-11",
-      "session_id": "r8-september",
-      "number_label": "条例制定・改正",
-      "kind": "議案",
-      "title": "黒滝村第1号会計年度任用職員の報酬、期末手当及び費用弁償に関する条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "id": "r8-june-item-11",
+      "session_id": "r8-june",
+      "number_label": "同意",
+      "kind": "同意",
+      "title": "天川村農業委員会の委員の任命につき同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "kurotaki-r8-september-12",
-      "session_id": "r8-september",
-      "number_label": "条例制定・改正",
-      "kind": "議案",
-      "title": "黒滝村村道の構造基準に関する条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "id": "r8-june-item-12",
+      "session_id": "r8-june",
+      "number_label": "選挙",
+      "kind": "選挙",
+      "title": "奈良県広域消防組合議会議員の選挙について",
+      "result": "選出",
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "kurotaki-r8-september-13",
-      "session_id": "r8-september",
-      "number_label": "条例制定・改正",
-      "kind": "議案",
-      "title": "黒滝村消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例",
+      "id": "r8-june-item-13",
+      "session_id": "r8-june",
+      "number_label": "発議",
+      "kind": "発議",
+      "title": "天川村議会基本条例の制定について",
       "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf",
       "source_is_pdf": true,
       "sort_order": 13
-    },
-    {
-      "id": "kurotaki-r8-september-14",
-      "session_id": "r8-september",
-      "number_label": "条例制定・改正",
-      "kind": "議案",
-      "title": "黒滝村簡易水道事業及び下水道事業の設置等に関する条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "kurotaki-r8-september-15",
-      "session_id": "r8-september",
-      "number_label": "補正予算",
-      "kind": "議案",
-      "title": "令和8年度黒滝村一般会計補正予算（第4号）",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "kurotaki-r8-september-16",
-      "session_id": "r8-september",
-      "number_label": "補正予算",
-      "kind": "議案",
-      "title": "令和8年度黒滝村国民健康保険事業特別会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "kurotaki-r8-september-17",
-      "session_id": "r8-september",
-      "number_label": "補正予算",
-      "kind": "議案",
-      "title": "令和8年度黒滝村介護保険特別会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "kurotaki-r8-september-18",
-      "session_id": "r8-september",
-      "number_label": "補正予算",
-      "kind": "議案",
-      "title": "令和8年度黒滝村簡易水道事業会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "kurotaki-r8-september-19",
-      "session_id": "r8-september",
-      "number_label": "補正予算",
-      "kind": "議案",
-      "title": "令和8年度黒滝村下水道事業会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "kurotaki-r8-september-20",
-      "session_id": "r8-september",
-      "number_label": "決算認定",
-      "kind": "認定",
-      "title": "令和7年度黒滝村一般会計歳入歳出決算の認定",
-      "result": "認定",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "kurotaki-r8-september-21",
-      "session_id": "r8-september",
-      "number_label": "決算認定",
-      "kind": "認定",
-      "title": "令和7年度黒滝村国民健康保険事業特別会計歳入歳出決算の認定",
-      "result": "認定",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "kurotaki-r8-september-22",
-      "session_id": "r8-september",
-      "number_label": "決算認定",
-      "kind": "認定",
-      "title": "令和7年度黒滝村介護保険特別会計歳入歳出決算の認定",
-      "result": "認定",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
-      "source_is_pdf": true,
-      "sort_order": 22
-    },
-    {
-      "id": "kurotaki-r8-september-23",
-      "session_id": "r8-september",
-      "number_label": "決算認定",
-      "kind": "認定",
-      "title": "令和7年度黒滝村後期高齢者医療特別会計歳入歳出決算の認定",
-      "result": "認定",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
-      "source_is_pdf": true,
-      "sort_order": 23
-    },
-    {
-      "id": "kurotaki-r8-september-24",
-      "session_id": "r8-september",
-      "number_label": "決算認定",
-      "kind": "認定",
-      "title": "令和7年度黒滝村簡易水道事業会計決算の認定",
-      "result": "認定",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
-      "source_is_pdf": true,
-      "sort_order": 24
-    },
-    {
-      "id": "kurotaki-r8-september-25",
-      "session_id": "r8-september",
-      "number_label": "決算認定",
-      "kind": "認定",
-      "title": "令和7年度黒滝村下水道事業会計決算の認定",
-      "result": "認定",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
-      "source_is_pdf": true,
-      "sort_order": 25
-    },
-    {
-      "id": "kurotaki-r8-september-26",
-      "session_id": "r8-september",
-      "number_label": "その他",
-      "kind": "議案",
-      "title": "黒滝村過疎地域持続的発展計画の変更",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
-      "source_is_pdf": true,
-      "sort_order": 26
-    },
-    {
-      "id": "kurotaki-r8-september-27",
-      "session_id": "r8-september",
-      "number_label": "その他",
-      "kind": "議案",
-      "title": "工事請負契約の締結（観光施設（黒滝森物語村）電気設備改修工事）",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
-      "source_is_pdf": true,
-      "sort_order": 27
-    },
-    {
-      "id": "kurotaki-r8-september-28",
-      "session_id": "r8-september",
-      "number_label": "その他",
-      "kind": "報告",
-      "title": "令和7年度財政健全化判断比率の報告",
-      "result": "報告",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
-      "source_is_pdf": true,
-      "sort_order": 28
-    },
-    {
-      "id": "kurotaki-r8-november-extra-01",
-      "session_id": "r8-november-extra",
-      "number_label": "補正予算",
-      "kind": "議案",
-      "title": "令和8年度黒滝村一般会計補正予算（第5号）",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/11/kohokurotaki202612.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "kurotaki-r8-november-extra-02",
-      "session_id": "r8-november-extra",
-      "number_label": "その他",
-      "kind": "議案",
-      "title": "工事請負変更契約の締結について（黒滝村学校給食調理室改修工事）",
-      "result": "原案可決",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/11/kohokurotaki202612.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "kurotaki-r8-may-extra-01",
+      "bill_id": "r8-june-item-1",
       "level": "normal",
-      "summary": "「黒滝村税条例の一部を改正する条例について」は、令和8年第3回議会臨時会の公式資料（広報くろたき議会だより）に議案第1号として掲載されています。結果は「承認」でした。",
-      "body": "「黒滝村税条例の一部を改正する条例について」は、令和8年第3回議会臨時会の公式資料（広報くろたき議会だより）に議案第1号として掲載されています。結果は「承認」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/05/kohokurotaki202606.pdf"
+      "summary": "令和8年6月第2回議会定例会で審議された報告第4号「令和7年度天川村一般会計補正予算（第6号）の専決処分の承認を求めることについて」です。結果は承認です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
+      "body": "令和8年6月第2回議会定例会で審議された報告第4号「令和7年度天川村一般会計補正予算（第6号）の専決処分の承認を求めることについて」です。結果は承認です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf"
     },
     {
-      "bill_id": "kurotaki-r8-may-extra-02",
+      "bill_id": "r8-june-item-2",
       "level": "normal",
-      "summary": "「黒滝村国民健康保険税条例の一部を改正する条例について」は、令和8年第3回議会臨時会の公式資料（広報くろたき議会だより）に議案第2号として掲載されています。結果は「承認」でした。",
-      "body": "「黒滝村国民健康保険税条例の一部を改正する条例について」は、令和8年第3回議会臨時会の公式資料（広報くろたき議会だより）に議案第2号として掲載されています。結果は「承認」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/05/kohokurotaki202606.pdf"
+      "summary": "令和8年6月第2回議会定例会で審議された報告第5号「令和7年度天川村国民健康保険事業勘定特別会計補正予算（第1号）の専決処分の承認を求めることについて」です。結果は承認です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
+      "body": "令和8年6月第2回議会定例会で審議された報告第5号「令和7年度天川村国民健康保険事業勘定特別会計補正予算（第1号）の専決処分の承認を求めることについて」です。結果は承認です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf"
     },
     {
-      "bill_id": "kurotaki-r8-may-extra-03",
+      "bill_id": "r8-june-item-3",
       "level": "normal",
-      "summary": "「令和7年度黒滝村一般会計補正予算（第9号）について」は、令和8年第3回議会臨時会の公式資料（広報くろたき議会だより）に議案第3号として掲載されています。結果は「承認」でした。",
-      "body": "「令和7年度黒滝村一般会計補正予算（第9号）について」は、令和8年第3回議会臨時会の公式資料（広報くろたき議会だより）に議案第3号として掲載されています。結果は「承認」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/05/kohokurotaki202606.pdf"
+      "summary": "令和8年6月第2回議会定例会で審議された報告第6号「令和7年度天川村国民健康保険直診勘定特別会計補正予算（第3号）の専決処分の承認を求めることについて」です。結果は承認です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
+      "body": "令和8年6月第2回議会定例会で審議された報告第6号「令和7年度天川村国民健康保険直診勘定特別会計補正予算（第3号）の専決処分の承認を求めることについて」です。結果は承認です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf"
     },
     {
-      "bill_id": "kurotaki-r8-may-extra-04",
+      "bill_id": "r8-june-item-4",
       "level": "normal",
-      "summary": "「令和8年度黒滝村一般会計補正予算（第1号）について」は、令和8年第3回議会臨時会の公式資料（広報くろたき議会だより）に議案第4号として掲載されています。結果は「原案可決」でした。",
-      "body": "「令和8年度黒滝村一般会計補正予算（第1号）について」は、令和8年第3回議会臨時会の公式資料（広報くろたき議会だより）に議案第4号として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/05/kohokurotaki202606.pdf"
+      "summary": "令和8年6月第2回議会定例会で審議された報告第7号「天川村税条例の一部を改正する条例の専決処分の承認を求めることについて」です。結果は承認です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
+      "body": "令和8年6月第2回議会定例会で審議された報告第7号「天川村税条例の一部を改正する条例の専決処分の承認を求めることについて」です。結果は承認です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf"
     },
     {
-      "bill_id": "kurotaki-r8-may-extra-05",
+      "bill_id": "r8-june-item-5",
       "level": "normal",
-      "summary": "「工事請負契約の締結について（黒滝村学校給食調理室改修工事）」は、令和8年第3回議会臨時会の公式資料（広報くろたき議会だより）に議案第5号として掲載されています。結果は「原案可決」でした。",
-      "body": "「工事請負契約の締結について（黒滝村学校給食調理室改修工事）」は、令和8年第3回議会臨時会の公式資料（広報くろたき議会だより）に議案第5号として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/05/kohokurotaki202606.pdf"
+      "summary": "令和8年6月第2回議会定例会で審議された報告第8号「天川村国民健康保険税条例の一部を改正する条例の専決処分の承認を求めることについて」です。結果は承認です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
+      "body": "令和8年6月第2回議会定例会で審議された報告第8号「天川村国民健康保険税条例の一部を改正する条例の専決処分の承認を求めることについて」です。結果は承認です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf"
     },
     {
-      "bill_id": "kurotaki-r8-may-extra-06",
+      "bill_id": "r8-june-item-6",
       "level": "normal",
-      "summary": "「監査委員の選任につき同意を求めることについて」は、令和8年第3回議会臨時会の公式資料（広報くろたき議会だより）に議案第6号として掲載されています。結果は「同意」でした。",
-      "body": "「監査委員の選任につき同意を求めることについて」は、令和8年第3回議会臨時会の公式資料（広報くろたき議会だより）に議案第6号として掲載されています。結果は「同意」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/05/kohokurotaki202606.pdf"
+      "summary": "令和8年6月第2回議会定例会で審議された報告「令和7年度天川村一般会計繰越明許費繰越計算書の報告について」です。結果は報告受理です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
+      "body": "令和8年6月第2回議会定例会で審議された報告「令和7年度天川村一般会計繰越明許費繰越計算書の報告について」です。結果は報告受理です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf"
     },
     {
-      "bill_id": "kurotaki-r8-june-01",
+      "bill_id": "r8-june-item-7",
       "level": "normal",
-      "summary": "「黒滝村農業委員会の委員の選任つき同意を求めることについて」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第1号として掲載されています。結果は「同意」でした。",
-      "body": "「黒滝村農業委員会の委員の選任つき同意を求めることについて」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第1号として掲載されています。結果は「同意」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
+      "summary": "令和8年6月第2回議会定例会で審議された議案第18号「天川村消防団員等公務災害補償条例の一部を改正する条例について」です。結果は原案可決です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
+      "body": "令和8年6月第2回議会定例会で審議された議案第18号「天川村消防団員等公務災害補償条例の一部を改正する条例について」です。結果は原案可決です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf"
     },
     {
-      "bill_id": "kurotaki-r8-june-02",
+      "bill_id": "r8-june-item-8",
       "level": "normal",
-      "summary": "「南和広域衛生組合規約の変更について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第2号として掲載されています。結果は「原案可決」でした。",
-      "body": "「南和広域衛生組合規約の変更について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第2号として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
+      "summary": "令和8年6月第2回議会定例会で審議された議案第19号「令和8年度天川村一般会計補正予算（第1号）について」です。結果は原案可決です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
+      "body": "令和8年6月第2回議会定例会で審議された議案第19号「令和8年度天川村一般会計補正予算（第1号）について」です。結果は原案可決です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf"
     },
     {
-      "bill_id": "kurotaki-r8-june-03",
+      "bill_id": "r8-june-item-9",
       "level": "normal",
-      "summary": "「黒滝村印鑑条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第3号として掲載されています。結果は「原案可決」でした。",
-      "body": "「黒滝村印鑑条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第3号として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
+      "summary": "令和8年6月第2回議会定例会で審議された議案第20号「南和広域衛生組合規約の変更について」です。結果は原案可決です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
+      "body": "令和8年6月第2回議会定例会で審議された議案第20号「南和広域衛生組合規約の変更について」です。結果は原案可決です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf"
     },
     {
-      "bill_id": "kurotaki-r8-june-04",
+      "bill_id": "r8-june-item-10",
       "level": "normal",
-      "summary": "「黒滝村議会議員及び黒滝村長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第4号として掲載されています。結果は「原案可決」でした。",
-      "body": "「黒滝村議会議員及び黒滝村長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第4号として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
+      "summary": "令和8年6月第2回議会定例会で審議された同意「天川村固定資産評価審査委員会の委員の選任につき同意を求めることについて」です。結果は原案同意です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
+      "body": "令和8年6月第2回議会定例会で審議された同意「天川村固定資産評価審査委員会の委員の選任につき同意を求めることについて」です。結果は原案同意です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf"
     },
     {
-      "bill_id": "kurotaki-r8-june-05",
+      "bill_id": "r8-june-item-11",
       "level": "normal",
-      "summary": "「固定資産評価審査委員会条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第5号として掲載されています。結果は「原案可決」でした。",
-      "body": "「固定資産評価審査委員会条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第5号として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
+      "summary": "令和8年6月第2回議会定例会で審議された同意「天川村農業委員会の委員の任命につき同意を求めることについて」です。結果は原案同意です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
+      "body": "令和8年6月第2回議会定例会で審議された同意「天川村農業委員会の委員の任命につき同意を求めることについて」です。結果は原案同意です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf"
     },
     {
-      "bill_id": "kurotaki-r8-june-06",
+      "bill_id": "r8-june-item-12",
       "level": "normal",
-      "summary": "「職員の勤務時間、休暇等に関する条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第6号として掲載されています。結果は「原案可決」でした。",
-      "body": "「職員の勤務時間、休暇等に関する条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第6号として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
+      "summary": "令和8年6月第2回議会定例会で審議された選挙「奈良県広域消防組合議会議員の選挙について」です。結果は選出です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
+      "body": "令和8年6月第2回議会定例会で審議された選挙「奈良県広域消防組合議会議員の選挙について」です。結果は選出です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf"
     },
     {
-      "bill_id": "kurotaki-r8-june-07",
+      "bill_id": "r8-june-item-13",
       "level": "normal",
-      "summary": "「過疎地域の持続的発展の支援に関する特別措置法に係る村税の特別措置条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第7号として掲載されています。結果は「原案可決」でした。",
-      "body": "「過疎地域の持続的発展の支援に関する特別措置法に係る村税の特別措置条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第7号として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-june-08",
-      "level": "normal",
-      "summary": "「黒滝村手数料徴収条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第8号として掲載されています。結果は「原案可決」でした。",
-      "body": "「黒滝村手数料徴収条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第8号として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-june-09",
-      "level": "normal",
-      "summary": "「黒滝村放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第9号として掲載されています。結果は「原案可決」でした。",
-      "body": "「黒滝村放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第9号として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-june-10",
-      "level": "normal",
-      "summary": "「黒滝村家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第10号として掲載されています。結果は「原案可決」でした。",
-      "body": "「黒滝村家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第10号として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-june-11",
-      "level": "normal",
-      "summary": "「黒滝村特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第11号として掲載されています。結果は「原案可決」でした。",
-      "body": "「黒滝村特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第11号として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-june-12",
-      "level": "normal",
-      "summary": "「黒滝村ひとり親家庭等医療費助成条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第12号として掲載されています。結果は「原案可決」でした。",
-      "body": "「黒滝村ひとり親家庭等医療費助成条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第12号として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-june-13",
-      "level": "normal",
-      "summary": "「黒滝村後期高齢者医療に関する条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第13号として掲載されています。結果は「原案可決」でした。",
-      "body": "「黒滝村後期高齢者医療に関する条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第13号として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-june-14",
-      "level": "normal",
-      "summary": "「黒滝村介護保険条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第14号として掲載されています。結果は「原案可決」でした。",
-      "body": "「黒滝村介護保険条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第14号として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-june-15",
-      "level": "normal",
-      "summary": "「黒滝村指定居宅介護支援等の事業の人員及び運営の基準等に関する条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第15号として掲載されています。結果は「原案可決」でした。",
-      "body": "「黒滝村指定居宅介護支援等の事業の人員及び運営の基準等に関する条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第15号として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-june-16",
-      "level": "normal",
-      "summary": "「黒滝村指定地域密着型介護予防サービスの事業の人員、設備及び運営並びに指定地域密着型介護予防サービスに係る介護予防のための効果的な支援の方法の基準に関する条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第16号として掲載されています。結果は「原案可決」でした。",
-      "body": "「黒滝村指定地域密着型介護予防サービスの事業の人員、設備及び運営並びに指定地域密着型介護予防サービスに係る介護予防のための効果的な支援の方法の基準に関する条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第16号として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-june-17",
-      "level": "normal",
-      "summary": "「黒滝村消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第17号として掲載されています。結果は「原案可決」でした。",
-      "body": "「黒滝村消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第17号として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-june-18",
-      "level": "normal",
-      "summary": "「令和8年度黒滝村一般会計補正予算（第2号）について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第18号として掲載されています。結果は「原案可決」でした。",
-      "body": "「令和8年度黒滝村一般会計補正予算（第2号）について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第18号として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-june-19",
-      "level": "normal",
-      "summary": "「令和8年度黒滝村国民健康保険事業特別会計補正予算（第1号）について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第19号として掲載されています。結果は「原案可決」でした。",
-      "body": "「令和8年度黒滝村国民健康保険事業特別会計補正予算（第1号）について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第19号として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-june-20",
-      "level": "normal",
-      "summary": "「繰越明許費繰越計算書の報告について（令和7年度黒滝村一般会計）」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に報告第1号として掲載されています。結果は「報告」でした。",
-      "body": "「繰越明許費繰越計算書の報告について（令和7年度黒滝村一般会計）」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に報告第1号として掲載されています。結果は「報告」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-june-21",
-      "level": "normal",
-      "summary": "「くろたきテレビ放送に関する請願書について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に請願第1号として掲載されています。結果は「採択」でした。",
-      "body": "「くろたきテレビ放送に関する請願書について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に請願第1号として掲載されています。結果は「採択」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-september-01",
-      "level": "normal",
-      "summary": "「黒滝村固定資産評価員の選任」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に専決処分として掲載されています。結果は「承認」でした。",
-      "body": "「黒滝村固定資産評価員の選任」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に専決処分として掲載されています。結果は「承認」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-september-02",
-      "level": "normal",
-      "summary": "「令和8年度黒滝村一般会計補正予算（第3号）」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に専決処分として掲載されています。結果は「承認」でした。",
-      "body": "「令和8年度黒滝村一般会計補正予算（第3号）」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に専決処分として掲載されています。結果は「承認」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-september-03",
-      "level": "normal",
-      "summary": "「南和広域衛生組合の解散」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に規約変更として掲載されています。結果は「原案可決」でした。",
-      "body": "「南和広域衛生組合の解散」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に規約変更として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-september-04",
-      "level": "normal",
-      "summary": "「南和広域衛生組合の解散に伴う財産処分」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に規約変更として掲載されています。結果は「原案可決」でした。",
-      "body": "「南和広域衛生組合の解散に伴う財産処分」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に規約変更として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-september-05",
-      "level": "normal",
-      "summary": "「黒滝村水源地域の保全に関する条例の制定」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
-      "body": "「黒滝村水源地域の保全に関する条例の制定」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-september-06",
-      "level": "normal",
-      "summary": "「黒滝村認可地縁団体印鑑登録及び証明に関する条例の制定」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
-      "body": "「黒滝村認可地縁団体印鑑登録及び証明に関する条例の制定」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-september-07",
-      "level": "normal",
-      "summary": "「黒滝村空家等の適正管理に関する条例の一部を改正する条例」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
-      "body": "「黒滝村空家等の適正管理に関する条例の一部を改正する条例」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-september-08",
-      "level": "normal",
-      "summary": "「黒滝村防災会議条例の一部を改正する条例」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
-      "body": "「黒滝村防災会議条例の一部を改正する条例」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-september-09",
-      "level": "normal",
-      "summary": "「黒滝村監査委員に関する条例の一部を改正する条例」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
-      "body": "「黒滝村監査委員に関する条例の一部を改正する条例」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-september-10",
-      "level": "normal",
-      "summary": "「一般職の職員の給与に関する条例の一部を改正する条例」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
-      "body": "「一般職の職員の給与に関する条例の一部を改正する条例」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-september-11",
-      "level": "normal",
-      "summary": "「黒滝村第1号会計年度任用職員の報酬、期末手当及び費用弁償に関する条例の一部を改正する条例」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
-      "body": "「黒滝村第1号会計年度任用職員の報酬、期末手当及び費用弁償に関する条例の一部を改正する条例」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-september-12",
-      "level": "normal",
-      "summary": "「黒滝村村道の構造基準に関する条例の一部を改正する条例」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
-      "body": "「黒滝村村道の構造基準に関する条例の一部を改正する条例」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-september-13",
-      "level": "normal",
-      "summary": "「黒滝村消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
-      "body": "「黒滝村消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-september-14",
-      "level": "normal",
-      "summary": "「黒滝村簡易水道事業及び下水道事業の設置等に関する条例の一部を改正する条例」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
-      "body": "「黒滝村簡易水道事業及び下水道事業の設置等に関する条例の一部を改正する条例」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-september-15",
-      "level": "normal",
-      "summary": "「令和8年度黒滝村一般会計補正予算（第4号）」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に補正予算として掲載されています。結果は「原案可決」でした。",
-      "body": "「令和8年度黒滝村一般会計補正予算（第4号）」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に補正予算として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-september-16",
-      "level": "normal",
-      "summary": "「令和8年度黒滝村国民健康保険事業特別会計補正予算（第2号）」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に補正予算として掲載されています。結果は「原案可決」でした。",
-      "body": "「令和8年度黒滝村国民健康保険事業特別会計補正予算（第2号）」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に補正予算として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-september-17",
-      "level": "normal",
-      "summary": "「令和8年度黒滝村介護保険特別会計補正予算（第1号）」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に補正予算として掲載されています。結果は「原案可決」でした。",
-      "body": "「令和8年度黒滝村介護保険特別会計補正予算（第1号）」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に補正予算として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-september-18",
-      "level": "normal",
-      "summary": "「令和8年度黒滝村簡易水道事業会計補正予算（第1号）」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に補正予算として掲載されています。結果は「原案可決」でした。",
-      "body": "「令和8年度黒滝村簡易水道事業会計補正予算（第1号）」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に補正予算として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-september-19",
-      "level": "normal",
-      "summary": "「令和8年度黒滝村下水道事業会計補正予算（第1号）」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に補正予算として掲載されています。結果は「原案可決」でした。",
-      "body": "「令和8年度黒滝村下水道事業会計補正予算（第1号）」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に補正予算として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-september-20",
-      "level": "normal",
-      "summary": "「令和7年度黒滝村一般会計歳入歳出決算の認定」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に決算認定として掲載されています。結果は「認定」でした。",
-      "body": "「令和7年度黒滝村一般会計歳入歳出決算の認定」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に決算認定として掲載されています。結果は「認定」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-september-21",
-      "level": "normal",
-      "summary": "「令和7年度黒滝村国民健康保険事業特別会計歳入歳出決算の認定」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に決算認定として掲載されています。結果は「認定」でした。",
-      "body": "「令和7年度黒滝村国民健康保険事業特別会計歳入歳出決算の認定」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に決算認定として掲載されています。結果は「認定」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-september-22",
-      "level": "normal",
-      "summary": "「令和7年度黒滝村介護保険特別会計歳入歳出決算の認定」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に決算認定として掲載されています。結果は「認定」でした。",
-      "body": "「令和7年度黒滝村介護保険特別会計歳入歳出決算の認定」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に決算認定として掲載されています。結果は「認定」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-september-23",
-      "level": "normal",
-      "summary": "「令和7年度黒滝村後期高齢者医療特別会計歳入歳出決算の認定」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に決算認定として掲載されています。結果は「認定」でした。",
-      "body": "「令和7年度黒滝村後期高齢者医療特別会計歳入歳出決算の認定」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に決算認定として掲載されています。結果は「認定」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-september-24",
-      "level": "normal",
-      "summary": "「令和7年度黒滝村簡易水道事業会計決算の認定」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に決算認定として掲載されています。結果は「認定」でした。",
-      "body": "「令和7年度黒滝村簡易水道事業会計決算の認定」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に決算認定として掲載されています。結果は「認定」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-september-25",
-      "level": "normal",
-      "summary": "「令和7年度黒滝村下水道事業会計決算の認定」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に決算認定として掲載されています。結果は「認定」でした。",
-      "body": "「令和7年度黒滝村下水道事業会計決算の認定」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に決算認定として掲載されています。結果は「認定」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-september-26",
-      "level": "normal",
-      "summary": "「黒滝村過疎地域持続的発展計画の変更」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）にその他として掲載されています。結果は「原案可決」でした。",
-      "body": "「黒滝村過疎地域持続的発展計画の変更」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）にその他として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-september-27",
-      "level": "normal",
-      "summary": "「工事請負契約の締結（観光施設（黒滝森物語村）電気設備改修工事）」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）にその他として掲載されています。結果は「原案可決」でした。",
-      "body": "「工事請負契約の締結（観光施設（黒滝森物語村）電気設備改修工事）」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）にその他として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-september-28",
-      "level": "normal",
-      "summary": "「令和7年度財政健全化判断比率の報告」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）にその他として掲載されています。結果は「報告」でした。",
-      "body": "「令和7年度財政健全化判断比率の報告」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）にその他として掲載されています。結果は「報告」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-november-extra-01",
-      "level": "normal",
-      "summary": "「令和8年度黒滝村一般会計補正予算（第5号）」は、令和8年第6回議会臨時会の公式資料（広報くろたき議会だより）に補正予算として掲載されています。結果は「原案可決」でした。",
-      "body": "「令和8年度黒滝村一般会計補正予算（第5号）」は、令和8年第6回議会臨時会の公式資料（広報くろたき議会だより）に補正予算として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/11/kohokurotaki202612.pdf"
-    },
-    {
-      "bill_id": "kurotaki-r8-november-extra-02",
-      "level": "normal",
-      "summary": "「工事請負変更契約の締結について（黒滝村学校給食調理室改修工事）」は、令和8年第6回議会臨時会の公式資料（広報くろたき議会だより）にその他として掲載されています。結果は「原案可決」でした。",
-      "body": "「工事請負変更契約の締結について（黒滝村学校給食調理室改修工事）」は、令和8年第6回議会臨時会の公式資料（広報くろたき議会だより）にその他として掲載されています。結果は「原案可決」でした。",
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/11/kohokurotaki202612.pdf"
+      "summary": "令和8年6月第2回議会定例会で審議された発議「天川村議会基本条例の制定について」です。結果は原案可決です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
+      "body": "令和8年6月第2回議会定例会で審議された発議「天川村議会基本条例の制定について」です。結果は原案可決です。詳しい審議の経過は、公式の議会だより第15号で確認できます。",
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2026/09/gikaidayori_260731.pdf"
     }
   ],
-  "general_questions": [
-    {
-      "session_id": "r8-june",
-      "member_name": "岡﨑しのぶ",
-      "faction": null,
-      "topics": [
-        "新校『黒滝やまなみ小中学校』図書室の木質化について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "前田剛宏",
-      "faction": null,
-      "topics": [
-        "カスタマーハラスメント対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "岡﨑しのぶ",
-      "faction": null,
-      "topics": [
-        "「若者に選ばれる村・黒滝村」の実現に向けた三本柱の政策について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
-      "sort_order": 1
-    }
-  ],
+  "general_questions": [],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "阪中隆一",
-      "role": "議長",
+      "name": "今西勉",
+      "role": null,
       "faction": null,
-      "source_url": "https://www.vill.kurotaki.nara.jp/gyosei/village_council/"
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/administration/parliament/roster"
     },
     {
       "seat_number": 2,
-      "name": "岡﨑しのぶ",
-      "role": null,
+      "name": "銭谷春樹",
+      "role": "議長",
       "faction": null,
-      "source_url": "https://www.vill.kurotaki.nara.jp/gyosei/village_council/"
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/administration/parliament/roster"
     },
     {
       "seat_number": 3,
-      "name": "前田剛宏",
-      "role": "副議長",
+      "name": "銭谷欣吾",
+      "role": null,
       "faction": null,
-      "source_url": "https://www.vill.kurotaki.nara.jp/gyosei/village_council/"
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/administration/parliament/roster"
     },
     {
       "seat_number": 4,
-      "name": "中勝洋",
+      "name": "堀井義信",
       "role": null,
       "faction": null,
-      "source_url": "https://www.vill.kurotaki.nara.jp/gyosei/village_council/"
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/administration/parliament/roster"
     },
     {
       "seat_number": 5,
-      "name": "脇坂博",
-      "role": null,
+      "name": "水口大介",
+      "role": "副議長",
       "faction": null,
-      "source_url": "https://www.vill.kurotaki.nara.jp/gyosei/village_council/"
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/administration/parliament/roster"
     },
     {
       "seat_number": 6,
-      "name": "九鬼良三",
+      "name": "玉井賢司",
       "role": null,
       "faction": null,
-      "source_url": "https://www.vill.kurotaki.nara.jp/gyosei/village_council/"
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/administration/parliament/roster"
+    },
+    {
+      "seat_number": 7,
+      "name": "山端聡",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.vill.tenkawa.nara.jp/office/administration/parliament/roster"
     }
   ]
 }
