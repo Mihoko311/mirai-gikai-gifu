@@ -1,1191 +1,1634 @@
 {
- "sessions": [
-  {
-   "id": "r8-june",
-   "name": "令和8年第2回定例会（6月）",
-   "kind": "定例会",
-   "starts_on": "2026-06-05",
-   "ends_on": "2026-06-12",
-   "status": "held",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html",
-   "sort_order": 1,
-   "summary": "報告6件・議案7件・同意1件と議長・副議長改選等の選挙3件、計17件を収録。一般質問6人。議長に水本昭博議員、副議長に森口孝議員が選出されました。"
-  },
-  {
-   "id": "r8-sept",
-   "name": "令和8年第3回定例会（9月）",
-   "kind": "定例会",
-   "starts_on": "2026-09-04",
-   "ends_on": "2026-09-17",
-   "status": "held",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html",
-   "sort_order": 2,
-   "summary": "令和7年度決算認定8件を含む計18件を収録。一般質問6人。否決・不認定・不採択はありません。"
-  },
-  {
-   "id": "r8-dec",
-   "name": "令和8年第4回定例会（12月）",
-   "kind": "定例会",
-   "starts_on": "2026-12-04",
-   "ends_on": "2026-12-11",
-   "status": "held",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002070.html",
-   "sort_order": 3,
-   "summary": "議案9件・同意1件と奈良県広域水道企業団議会議員選挙1件、計11件を収録。一般質問5人。議員定数を12人から11人に改める条例改正（議第45号、令和9年4月30日の任期満了に伴う選挙から適用）と議員報酬改定が可決されました。"
-  },
-  {
-   "id": "r9-march",
-   "name": "令和9年3月定例会",
-   "kind": "定例会",
-   "starts_on": null,
-   "ends_on": null,
-   "status": "scheduled",
-   "source_url": "https://www.town.oyodo.lg.jp/category/3-0-0-0-0-0-0-0-0-0.html",
-   "sort_order": 4,
-   "summary": "開催予定です。日程・議案は公式サイトで未公表です。"
-  }
- ],
- "bills": [
-  {
-   "id": "oyodo-r8-june-01",
-   "session_id": "r8-june",
-   "number_label": "報第4号",
-   "kind": "報告",
-   "title": "専決処分の承認を求めることについて（大淀町税条例の一部を改正する条例）",
-   "result": "承認",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html",
-   "source_is_pdf": false,
-   "sort_order": 1
-  },
-  {
-   "id": "oyodo-r8-june-02",
-   "session_id": "r8-june",
-   "number_label": "報第5号",
-   "kind": "報告",
-   "title": "専決処分の承認を求めることについて（大淀町国民健康保険税条例の一部を改正する条例）",
-   "result": "承認",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html",
-   "source_is_pdf": false,
-   "sort_order": 2
-  },
-  {
-   "id": "oyodo-r8-june-03",
-   "session_id": "r8-june",
-   "number_label": "報第6号",
-   "kind": "報告",
-   "title": "令和7年度大淀町一般会計繰越明許費繰越計算書の報告について",
-   "result": "報告",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html",
-   "source_is_pdf": false,
-   "sort_order": 3
-  },
-  {
-   "id": "oyodo-r8-june-04",
-   "session_id": "r8-june",
-   "number_label": "報第7号",
-   "kind": "報告",
-   "title": "令和7年度大淀町下水道事業会計予算繰越計算書の報告について",
-   "result": "報告",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html",
-   "source_is_pdf": false,
-   "sort_order": 4
-  },
-  {
-   "id": "oyodo-r8-june-05",
-   "session_id": "r8-june",
-   "number_label": "報第8号",
-   "kind": "報告",
-   "title": "令和7年度大淀町土地開発公社決算書および令和8年度大淀町土地開発公社計画書の報告について",
-   "result": "報告",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html",
-   "source_is_pdf": false,
-   "sort_order": 5
-  },
-  {
-   "id": "oyodo-r8-june-06",
-   "session_id": "r8-june",
-   "number_label": "報第9号",
-   "kind": "報告",
-   "title": "令和7年度有限会社吉野路大淀振興センター決算書および令和8年度有限会社吉野路大淀振興センター予算書の報告について",
-   "result": "報告",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html",
-   "source_is_pdf": false,
-   "sort_order": 6
-  },
-  {
-   "id": "oyodo-r8-june-07",
-   "session_id": "r8-june",
-   "number_label": "議第22号",
-   "kind": "議案",
-   "title": "大淀町消防団員等公務災害補償条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html",
-   "source_is_pdf": false,
-   "sort_order": 7
-  },
-  {
-   "id": "oyodo-r8-june-08",
-   "session_id": "r8-june",
-   "number_label": "議第23号",
-   "kind": "議案",
-   "title": "令和8年度大淀町一般会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html",
-   "source_is_pdf": false,
-   "sort_order": 8
-  },
-  {
-   "id": "oyodo-r8-june-09",
-   "session_id": "r8-june",
-   "number_label": "議第24号",
-   "kind": "議案",
-   "title": "工事請負契約の締結について（大淀町文化会館受変電設備改修工事）",
-   "result": "可決",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html",
-   "source_is_pdf": false,
-   "sort_order": 9
-  },
-  {
-   "id": "oyodo-r8-june-10",
-   "session_id": "r8-june",
-   "number_label": "議第25号",
-   "kind": "議案",
-   "title": "工事請負契約の締結について（大淀町文化会館舞台吊物機構設備改修工事（第2期））",
-   "result": "可決",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html",
-   "source_is_pdf": false,
-   "sort_order": 10
-  },
-  {
-   "id": "oyodo-r8-june-11",
-   "session_id": "r8-june",
-   "number_label": "議第26号",
-   "kind": "議案",
-   "title": "財産の取得について（内容：公共施設LED照明設備の賃貸借業務）",
-   "result": "可決",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html",
-   "source_is_pdf": false,
-   "sort_order": 11
-  },
-  {
-   "id": "oyodo-r8-june-12",
-   "session_id": "r8-june",
-   "number_label": "議第27号",
-   "kind": "議案",
-   "title": "動産の買入れに係る財産の取得について（内容：大淀町油圧ショベル購入事業）",
-   "result": "可決",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html",
-   "source_is_pdf": false,
-   "sort_order": 12
-  },
-  {
-   "id": "oyodo-r8-june-13",
-   "session_id": "r8-june",
-   "number_label": "議第28号",
-   "kind": "議案",
-   "title": "南和広域衛生組合規約の変更について",
-   "result": "可決",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html",
-   "source_is_pdf": false,
-   "sort_order": 13
-  },
-  {
-   "id": "oyodo-r8-june-14",
-   "session_id": "r8-june",
-   "number_label": "同第2号",
-   "kind": "同意",
-   "title": "大淀町農業委員会の委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html",
-   "source_is_pdf": false,
-   "sort_order": 14
-  },
-  {
-   "id": "oyodo-r8-june-15",
-   "session_id": "r8-june",
-   "number_label": "選挙",
-   "kind": "選挙",
-   "title": "議長選挙（水本昭博議員選出）",
-   "result": "選出",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html",
-   "source_is_pdf": false,
-   "sort_order": 15
-  },
-  {
-   "id": "oyodo-r8-june-16",
-   "session_id": "r8-june",
-   "number_label": "選挙",
-   "kind": "選挙",
-   "title": "副議長選挙（森口孝議員選出）",
-   "result": "選出",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html",
-   "source_is_pdf": false,
-   "sort_order": 16
-  },
-  {
-   "id": "oyodo-r8-june-17",
-   "session_id": "r8-june",
-   "number_label": "選挙",
-   "kind": "選挙",
-   "title": "奈良県広域消防組合議会議員選挙（竹内元章議員選出）",
-   "result": "選出",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html",
-   "source_is_pdf": false,
-   "sort_order": 17
-  },
-  {
-   "id": "oyodo-r8-sept-01",
-   "session_id": "r8-sept",
-   "number_label": "認第1号",
-   "kind": "認定",
-   "title": "令和7年度大淀町一般会計決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html",
-   "source_is_pdf": false,
-   "sort_order": 1
-  },
-  {
-   "id": "oyodo-r8-sept-02",
-   "session_id": "r8-sept",
-   "number_label": "認第2号",
-   "kind": "認定",
-   "title": "令和7年度大淀町住宅改修資金等貸付金特別会計決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html",
-   "source_is_pdf": false,
-   "sort_order": 2
-  },
-  {
-   "id": "oyodo-r8-sept-03",
-   "session_id": "r8-sept",
-   "number_label": "認第3号",
-   "kind": "認定",
-   "title": "令和7年度大淀町国民健康保険事業特別会計決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html",
-   "source_is_pdf": false,
-   "sort_order": 3
-  },
-  {
-   "id": "oyodo-r8-sept-04",
-   "session_id": "r8-sept",
-   "number_label": "認第4号",
-   "kind": "認定",
-   "title": "令和7年度大淀町後期高齢者医療特別会計決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html",
-   "source_is_pdf": false,
-   "sort_order": 4
-  },
-  {
-   "id": "oyodo-r8-sept-05",
-   "session_id": "r8-sept",
-   "number_label": "認第5号",
-   "kind": "認定",
-   "title": "令和7年度大淀町介護保険特別会計決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html",
-   "source_is_pdf": false,
-   "sort_order": 5
-  },
-  {
-   "id": "oyodo-r8-sept-06",
-   "session_id": "r8-sept",
-   "number_label": "認第6号",
-   "kind": "認定",
-   "title": "令和7年度大淀町公園墓地事業特別会計決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html",
-   "source_is_pdf": false,
-   "sort_order": 6
-  },
-  {
-   "id": "oyodo-r8-sept-07",
-   "session_id": "r8-sept",
-   "number_label": "認第7号",
-   "kind": "認定",
-   "title": "令和7年度大淀町病院事業清算特別会計決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html",
-   "source_is_pdf": false,
-   "sort_order": 7
-  },
-  {
-   "id": "oyodo-r8-sept-08",
-   "session_id": "r8-sept",
-   "number_label": "認第8号",
-   "kind": "認定",
-   "title": "令和7年度大淀町下水道事業会計決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html",
-   "source_is_pdf": false,
-   "sort_order": 8
-  },
-  {
-   "id": "oyodo-r8-sept-09",
-   "session_id": "r8-sept",
-   "number_label": "議第29号",
-   "kind": "議案",
-   "title": "大淀町公の施設に係る指定管理者の指定手続等に関する条例",
-   "result": "可決",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html",
-   "source_is_pdf": false,
-   "sort_order": 9
-  },
-  {
-   "id": "oyodo-r8-sept-10",
-   "session_id": "r8-sept",
-   "number_label": "議第30号",
-   "kind": "議案",
-   "title": "大淀町税条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html",
-   "source_is_pdf": false,
-   "sort_order": 10
-  },
-  {
-   "id": "oyodo-r8-sept-11",
-   "session_id": "r8-sept",
-   "number_label": "議第31号",
-   "kind": "議案",
-   "title": "大淀町子ども医療費助成条例等の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html",
-   "source_is_pdf": false,
-   "sort_order": 11
-  },
-  {
-   "id": "oyodo-r8-sept-12",
-   "session_id": "r8-sept",
-   "number_label": "議第32号",
-   "kind": "議案",
-   "title": "大淀町健康づくりセンター条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html",
-   "source_is_pdf": false,
-   "sort_order": 12
-  },
-  {
-   "id": "oyodo-r8-sept-13",
-   "session_id": "r8-sept",
-   "number_label": "議第33号",
-   "kind": "議案",
-   "title": "令和8年度大淀町一般会計補正予算（第2号）",
-   "result": "可決",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html",
-   "source_is_pdf": false,
-   "sort_order": 13
-  },
-  {
-   "id": "oyodo-r8-sept-14",
-   "session_id": "r8-sept",
-   "number_label": "議第34号",
-   "kind": "議案",
-   "title": "令和8年度大淀町介護保険特別会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html",
-   "source_is_pdf": false,
-   "sort_order": 14
-  },
-  {
-   "id": "oyodo-r8-sept-15",
-   "session_id": "r8-sept",
-   "number_label": "議第35号",
-   "kind": "議案",
-   "title": "南和広域衛生組合の解散について",
-   "result": "可決",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html",
-   "source_is_pdf": false,
-   "sort_order": 15
-  },
-  {
-   "id": "oyodo-r8-sept-16",
-   "session_id": "r8-sept",
-   "number_label": "議第36号",
-   "kind": "議案",
-   "title": "南和広域衛生組合の解散に伴う財産処分について",
-   "result": "可決",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html",
-   "source_is_pdf": false,
-   "sort_order": 16
-  },
-  {
-   "id": "oyodo-r8-sept-17",
-   "session_id": "r8-sept",
-   "number_label": "議第37号",
-   "kind": "議案",
-   "title": "動産の買入れに係る財産の取得について（内容　大淀町コミュニティバス車両購入事業）",
-   "result": "可決",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html",
-   "source_is_pdf": false,
-   "sort_order": 17
-  },
-  {
-   "id": "oyodo-r8-sept-18",
-   "session_id": "r8-sept",
-   "number_label": "同第3号",
-   "kind": "同意",
-   "title": "大淀町固定資産評価審査委員会の委員の選任について",
-   "result": "同意",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html",
-   "source_is_pdf": false,
-   "sort_order": 18
-  },
-  {
-   "id": "oyodo-r8-dec-01",
-   "session_id": "r8-dec",
-   "number_label": "議第38号",
-   "kind": "議案",
-   "title": "大淀町人権及び多様性を尊重しともに支え合うまちづくり条例",
-   "result": "可決",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002070.html",
-   "source_is_pdf": false,
-   "sort_order": 1
-  },
-  {
-   "id": "oyodo-r8-dec-02",
-   "session_id": "r8-dec",
-   "number_label": "議第39号",
-   "kind": "議案",
-   "title": "大淀町議会議員の議員報酬等に関する条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002070.html",
-   "source_is_pdf": false,
-   "sort_order": 2
-  },
-  {
-   "id": "oyodo-r8-dec-03",
-   "session_id": "r8-dec",
-   "number_label": "議第40号",
-   "kind": "議案",
-   "title": "一般職の職員の給与に関する条例等の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002070.html",
-   "source_is_pdf": false,
-   "sort_order": 3
-  },
-  {
-   "id": "oyodo-r8-dec-04",
-   "session_id": "r8-dec",
-   "number_label": "議第41号",
-   "kind": "議案",
-   "title": "大淀町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002070.html",
-   "source_is_pdf": false,
-   "sort_order": 4
-  },
-  {
-   "id": "oyodo-r8-dec-05",
-   "session_id": "r8-dec",
-   "number_label": "議第42号",
-   "kind": "議案",
-   "title": "令和8年度大淀町一般会計補正予算（第3号）",
-   "result": "可決",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002070.html",
-   "source_is_pdf": false,
-   "sort_order": 5
-  },
-  {
-   "id": "oyodo-r8-dec-06",
-   "session_id": "r8-dec",
-   "number_label": "議第43号",
-   "kind": "議案",
-   "title": "令和8年度大淀町国民健康保険事業特別会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002070.html",
-   "source_is_pdf": false,
-   "sort_order": 6
-  },
-  {
-   "id": "oyodo-r8-dec-07",
-   "session_id": "r8-dec",
-   "number_label": "議第44号",
-   "kind": "議案",
-   "title": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について",
-   "result": "可決",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002070.html",
-   "source_is_pdf": false,
-   "sort_order": 7
-  },
-  {
-   "id": "oyodo-r8-dec-08",
-   "session_id": "r8-dec",
-   "number_label": "議第45号",
-   "kind": "議案",
-   "title": "大淀町議会の議員の定数を定める条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002070.html",
-   "source_is_pdf": false,
-   "sort_order": 8
-  },
-  {
-   "id": "oyodo-r8-dec-09",
-   "session_id": "r8-dec",
-   "number_label": "議第46号",
-   "kind": "議案",
-   "title": "大淀町議会の個人情報の保護に関する条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002070.html",
-   "source_is_pdf": false,
-   "sort_order": 9
-  },
-  {
-   "id": "oyodo-r8-dec-10",
-   "session_id": "r8-dec",
-   "number_label": "同第4号",
-   "kind": "同意",
-   "title": "大淀町教育委員会の委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002070.html",
-   "source_is_pdf": false,
-   "sort_order": 10
-  },
-  {
-   "id": "oyodo-r8-dec-11",
-   "session_id": "r8-dec",
-   "number_label": "選挙",
-   "kind": "選挙",
-   "title": "奈良県広域水道企業団議会議員選挙（水本昭博議員再選）",
-   "result": "選出",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002070.html",
-   "source_is_pdf": false,
-   "sort_order": 11
-  }
- ],
- "bill_contents": [
-  {
-   "bill_id": "oyodo-r8-june-01",
-   "level": "normal",
-   "summary": "「専決処分の承認を求めることについて（大淀町税条例の一部を改正する条例）」は、令和8年第2回定例会（6月）の公式議会だよりに報第4号として掲載されています。結果は「承認」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「専決処分の承認を求めることについて（大淀町税条例の一部を改正する条例）」は、令和8年第2回定例会（6月）の公式議会だよりに報第4号として掲載されています。結果は「承認」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html"
-  },
-  {
-   "bill_id": "oyodo-r8-june-02",
-   "level": "normal",
-   "summary": "「専決処分の承認を求めることについて（大淀町国民健康保険税条例の一部を改正する条例）」は、令和8年第2回定例会（6月）の公式議会だよりに報第5号として掲載されています。結果は「承認」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「専決処分の承認を求めることについて（大淀町国民健康保険税条例の一部を改正する条例）」は、令和8年第2回定例会（6月）の公式議会だよりに報第5号として掲載されています。結果は「承認」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html"
-  },
-  {
-   "bill_id": "oyodo-r8-june-03",
-   "level": "normal",
-   "summary": "「令和7年度大淀町一般会計繰越明許費繰越計算書の報告について」は、令和8年第2回定例会（6月）の公式議会だよりに報第6号として掲載されています。結果は「報告」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「令和7年度大淀町一般会計繰越明許費繰越計算書の報告について」は、令和8年第2回定例会（6月）の公式議会だよりに報第6号として掲載されています。結果は「報告」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html"
-  },
-  {
-   "bill_id": "oyodo-r8-june-04",
-   "level": "normal",
-   "summary": "「令和7年度大淀町下水道事業会計予算繰越計算書の報告について」は、令和8年第2回定例会（6月）の公式議会だよりに報第7号として掲載されています。結果は「報告」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「令和7年度大淀町下水道事業会計予算繰越計算書の報告について」は、令和8年第2回定例会（6月）の公式議会だよりに報第7号として掲載されています。結果は「報告」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html"
-  },
-  {
-   "bill_id": "oyodo-r8-june-05",
-   "level": "normal",
-   "summary": "「令和7年度大淀町土地開発公社決算書および令和8年度大淀町土地開発公社計画書の報告について」は、令和8年第2回定例会（6月）の公式議会だよりに報第8号として掲載されています。結果は「報告」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「令和7年度大淀町土地開発公社決算書および令和8年度大淀町土地開発公社計画書の報告について」は、令和8年第2回定例会（6月）の公式議会だよりに報第8号として掲載されています。結果は「報告」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html"
-  },
-  {
-   "bill_id": "oyodo-r8-june-06",
-   "level": "normal",
-   "summary": "「令和7年度有限会社吉野路大淀振興センター決算書および令和8年度有限会社吉野路大淀振興センター予算書の報告について」は、令和8年第2回定例会（6月）の公式議会だよりに報第9号として掲載されています。結果は「報告」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「令和7年度有限会社吉野路大淀振興センター決算書および令和8年度有限会社吉野路大淀振興センター予算書の報告について」は、令和8年第2回定例会（6月）の公式議会だよりに報第9号として掲載されています。結果は「報告」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html"
-  },
-  {
-   "bill_id": "oyodo-r8-june-07",
-   "level": "normal",
-   "summary": "「大淀町消防団員等公務災害補償条例の一部を改正する条例」は、令和8年第2回定例会（6月）の公式議会だよりに議第22号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「大淀町消防団員等公務災害補償条例の一部を改正する条例」は、令和8年第2回定例会（6月）の公式議会だよりに議第22号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html"
-  },
-  {
-   "bill_id": "oyodo-r8-june-08",
-   "level": "normal",
-   "summary": "「令和8年度大淀町一般会計補正予算（第1号）」は、令和8年第2回定例会（6月）の公式議会だよりに議第23号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「令和8年度大淀町一般会計補正予算（第1号）」は、令和8年第2回定例会（6月）の公式議会だよりに議第23号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html"
-  },
-  {
-   "bill_id": "oyodo-r8-june-09",
-   "level": "normal",
-   "summary": "「工事請負契約の締結について（大淀町文化会館受変電設備改修工事）」は、令和8年第2回定例会（6月）の公式議会だよりに議第24号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「工事請負契約の締結について（大淀町文化会館受変電設備改修工事）」は、令和8年第2回定例会（6月）の公式議会だよりに議第24号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html"
-  },
-  {
-   "bill_id": "oyodo-r8-june-10",
-   "level": "normal",
-   "summary": "「工事請負契約の締結について（大淀町文化会館舞台吊物機構設備改修工事（第2期））」は、令和8年第2回定例会（6月）の公式議会だよりに議第25号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「工事請負契約の締結について（大淀町文化会館舞台吊物機構設備改修工事（第2期））」は、令和8年第2回定例会（6月）の公式議会だよりに議第25号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html"
-  },
-  {
-   "bill_id": "oyodo-r8-june-11",
-   "level": "normal",
-   "summary": "「財産の取得について（内容：公共施設LED照明設備の賃貸借業務）」は、令和8年第2回定例会（6月）の公式議会だよりに議第26号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「財産の取得について（内容：公共施設LED照明設備の賃貸借業務）」は、令和8年第2回定例会（6月）の公式議会だよりに議第26号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html"
-  },
-  {
-   "bill_id": "oyodo-r8-june-12",
-   "level": "normal",
-   "summary": "「動産の買入れに係る財産の取得について（内容：大淀町油圧ショベル購入事業）」は、令和8年第2回定例会（6月）の公式議会だよりに議第27号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「動産の買入れに係る財産の取得について（内容：大淀町油圧ショベル購入事業）」は、令和8年第2回定例会（6月）の公式議会だよりに議第27号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html"
-  },
-  {
-   "bill_id": "oyodo-r8-june-13",
-   "level": "normal",
-   "summary": "「南和広域衛生組合規約の変更について」は、令和8年第2回定例会（6月）の公式議会だよりに議第28号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「南和広域衛生組合規約の変更について」は、令和8年第2回定例会（6月）の公式議会だよりに議第28号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html"
-  },
-  {
-   "bill_id": "oyodo-r8-june-14",
-   "level": "normal",
-   "summary": "「大淀町農業委員会の委員の任命について」は、令和8年第2回定例会（6月）の公式議会だよりに同第2号として掲載されています。結果は「同意」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「大淀町農業委員会の委員の任命について」は、令和8年第2回定例会（6月）の公式議会だよりに同第2号として掲載されています。結果は「同意」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html"
-  },
-  {
-   "bill_id": "oyodo-r8-june-15",
-   "level": "normal",
-   "summary": "「議長選挙（水本昭博議員選出）」は、令和8年第2回定例会（6月）の公式議会だよりに選挙として掲載されています。結果は「選出」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「議長選挙（水本昭博議員選出）」は、令和8年第2回定例会（6月）の公式議会だよりに選挙として掲載されています。結果は「選出」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html"
-  },
-  {
-   "bill_id": "oyodo-r8-june-16",
-   "level": "normal",
-   "summary": "「副議長選挙（森口孝議員選出）」は、令和8年第2回定例会（6月）の公式議会だよりに選挙として掲載されています。結果は「選出」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「副議長選挙（森口孝議員選出）」は、令和8年第2回定例会（6月）の公式議会だよりに選挙として掲載されています。結果は「選出」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html"
-  },
-  {
-   "bill_id": "oyodo-r8-june-17",
-   "level": "normal",
-   "summary": "「奈良県広域消防組合議会議員選挙（竹内元章議員選出）」は、令和8年第2回定例会（6月）の公式議会だよりに選挙として掲載されています。結果は「選出」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「奈良県広域消防組合議会議員選挙（竹内元章議員選出）」は、令和8年第2回定例会（6月）の公式議会だよりに選挙として掲載されています。結果は「選出」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html"
-  },
-  {
-   "bill_id": "oyodo-r8-sept-01",
-   "level": "normal",
-   "summary": "「令和7年度大淀町一般会計決算認定について」は、令和8年第3回定例会（9月）の公式議会だよりに認第1号として掲載されています。結果は「認定」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「令和7年度大淀町一般会計決算認定について」は、令和8年第3回定例会（9月）の公式議会だよりに認第1号として掲載されています。結果は「認定」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html"
-  },
-  {
-   "bill_id": "oyodo-r8-sept-02",
-   "level": "normal",
-   "summary": "「令和7年度大淀町住宅改修資金等貸付金特別会計決算認定について」は、令和8年第3回定例会（9月）の公式議会だよりに認第2号として掲載されています。結果は「認定」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「令和7年度大淀町住宅改修資金等貸付金特別会計決算認定について」は、令和8年第3回定例会（9月）の公式議会だよりに認第2号として掲載されています。結果は「認定」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html"
-  },
-  {
-   "bill_id": "oyodo-r8-sept-03",
-   "level": "normal",
-   "summary": "「令和7年度大淀町国民健康保険事業特別会計決算認定について」は、令和8年第3回定例会（9月）の公式議会だよりに認第3号として掲載されています。結果は「認定」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「令和7年度大淀町国民健康保険事業特別会計決算認定について」は、令和8年第3回定例会（9月）の公式議会だよりに認第3号として掲載されています。結果は「認定」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html"
-  },
-  {
-   "bill_id": "oyodo-r8-sept-04",
-   "level": "normal",
-   "summary": "「令和7年度大淀町後期高齢者医療特別会計決算認定について」は、令和8年第3回定例会（9月）の公式議会だよりに認第4号として掲載されています。結果は「認定」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「令和7年度大淀町後期高齢者医療特別会計決算認定について」は、令和8年第3回定例会（9月）の公式議会だよりに認第4号として掲載されています。結果は「認定」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html"
-  },
-  {
-   "bill_id": "oyodo-r8-sept-05",
-   "level": "normal",
-   "summary": "「令和7年度大淀町介護保険特別会計決算認定について」は、令和8年第3回定例会（9月）の公式議会だよりに認第5号として掲載されています。結果は「認定」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「令和7年度大淀町介護保険特別会計決算認定について」は、令和8年第3回定例会（9月）の公式議会だよりに認第5号として掲載されています。結果は「認定」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html"
-  },
-  {
-   "bill_id": "oyodo-r8-sept-06",
-   "level": "normal",
-   "summary": "「令和7年度大淀町公園墓地事業特別会計決算認定について」は、令和8年第3回定例会（9月）の公式議会だよりに認第6号として掲載されています。結果は「認定」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「令和7年度大淀町公園墓地事業特別会計決算認定について」は、令和8年第3回定例会（9月）の公式議会だよりに認第6号として掲載されています。結果は「認定」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html"
-  },
-  {
-   "bill_id": "oyodo-r8-sept-07",
-   "level": "normal",
-   "summary": "「令和7年度大淀町病院事業清算特別会計決算認定について」は、令和8年第3回定例会（9月）の公式議会だよりに認第7号として掲載されています。結果は「認定」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「令和7年度大淀町病院事業清算特別会計決算認定について」は、令和8年第3回定例会（9月）の公式議会だよりに認第7号として掲載されています。結果は「認定」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html"
-  },
-  {
-   "bill_id": "oyodo-r8-sept-08",
-   "level": "normal",
-   "summary": "「令和7年度大淀町下水道事業会計決算認定について」は、令和8年第3回定例会（9月）の公式議会だよりに認第8号として掲載されています。結果は「認定」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「令和7年度大淀町下水道事業会計決算認定について」は、令和8年第3回定例会（9月）の公式議会だよりに認第8号として掲載されています。結果は「認定」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html"
-  },
-  {
-   "bill_id": "oyodo-r8-sept-09",
-   "level": "normal",
-   "summary": "「大淀町公の施設に係る指定管理者の指定手続等に関する条例」は、令和8年第3回定例会（9月）の公式議会だよりに議第29号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「大淀町公の施設に係る指定管理者の指定手続等に関する条例」は、令和8年第3回定例会（9月）の公式議会だよりに議第29号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html"
-  },
-  {
-   "bill_id": "oyodo-r8-sept-10",
-   "level": "normal",
-   "summary": "「大淀町税条例の一部を改正する条例」は、令和8年第3回定例会（9月）の公式議会だよりに議第30号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「大淀町税条例の一部を改正する条例」は、令和8年第3回定例会（9月）の公式議会だよりに議第30号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html"
-  },
-  {
-   "bill_id": "oyodo-r8-sept-11",
-   "level": "normal",
-   "summary": "「大淀町子ども医療費助成条例等の一部を改正する条例」は、令和8年第3回定例会（9月）の公式議会だよりに議第31号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「大淀町子ども医療費助成条例等の一部を改正する条例」は、令和8年第3回定例会（9月）の公式議会だよりに議第31号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html"
-  },
-  {
-   "bill_id": "oyodo-r8-sept-12",
-   "level": "normal",
-   "summary": "「大淀町健康づくりセンター条例の一部を改正する条例」は、令和8年第3回定例会（9月）の公式議会だよりに議第32号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「大淀町健康づくりセンター条例の一部を改正する条例」は、令和8年第3回定例会（9月）の公式議会だよりに議第32号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html"
-  },
-  {
-   "bill_id": "oyodo-r8-sept-13",
-   "level": "normal",
-   "summary": "「令和8年度大淀町一般会計補正予算（第2号）」は、令和8年第3回定例会（9月）の公式議会だよりに議第33号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「令和8年度大淀町一般会計補正予算（第2号）」は、令和8年第3回定例会（9月）の公式議会だよりに議第33号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html"
-  },
-  {
-   "bill_id": "oyodo-r8-sept-14",
-   "level": "normal",
-   "summary": "「令和8年度大淀町介護保険特別会計補正予算（第1号）」は、令和8年第3回定例会（9月）の公式議会だよりに議第34号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「令和8年度大淀町介護保険特別会計補正予算（第1号）」は、令和8年第3回定例会（9月）の公式議会だよりに議第34号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html"
-  },
-  {
-   "bill_id": "oyodo-r8-sept-15",
-   "level": "normal",
-   "summary": "「南和広域衛生組合の解散について」は、令和8年第3回定例会（9月）の公式議会だよりに議第35号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「南和広域衛生組合の解散について」は、令和8年第3回定例会（9月）の公式議会だよりに議第35号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html"
-  },
-  {
-   "bill_id": "oyodo-r8-sept-16",
-   "level": "normal",
-   "summary": "「南和広域衛生組合の解散に伴う財産処分について」は、令和8年第3回定例会（9月）の公式議会だよりに議第36号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「南和広域衛生組合の解散に伴う財産処分について」は、令和8年第3回定例会（9月）の公式議会だよりに議第36号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html"
-  },
-  {
-   "bill_id": "oyodo-r8-sept-17",
-   "level": "normal",
-   "summary": "「動産の買入れに係る財産の取得について（内容　大淀町コミュニティバス車両購入事業）」は、令和8年第3回定例会（9月）の公式議会だよりに議第37号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「動産の買入れに係る財産の取得について（内容　大淀町コミュニティバス車両購入事業）」は、令和8年第3回定例会（9月）の公式議会だよりに議第37号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html"
-  },
-  {
-   "bill_id": "oyodo-r8-sept-18",
-   "level": "normal",
-   "summary": "「大淀町固定資産評価審査委員会の委員の選任について」は、令和8年第3回定例会（9月）の公式議会だよりに同第3号として掲載されています。結果は「同意」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「大淀町固定資産評価審査委員会の委員の選任について」は、令和8年第3回定例会（9月）の公式議会だよりに同第3号として掲載されています。結果は「同意」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html"
-  },
-  {
-   "bill_id": "oyodo-r8-dec-01",
-   "level": "normal",
-   "summary": "「大淀町人権及び多様性を尊重しともに支え合うまちづくり条例」は、令和8年第4回定例会（12月）の公式議会だよりに議第38号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「大淀町人権及び多様性を尊重しともに支え合うまちづくり条例」は、令和8年第4回定例会（12月）の公式議会だよりに議第38号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002070.html"
-  },
-  {
-   "bill_id": "oyodo-r8-dec-02",
-   "level": "normal",
-   "summary": "「大淀町議会議員の議員報酬等に関する条例の一部を改正する条例」は、令和8年第4回定例会（12月）の公式議会だよりに議第39号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「大淀町議会議員の議員報酬等に関する条例の一部を改正する条例」は、令和8年第4回定例会（12月）の公式議会だよりに議第39号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002070.html"
-  },
-  {
-   "bill_id": "oyodo-r8-dec-03",
-   "level": "normal",
-   "summary": "「一般職の職員の給与に関する条例等の一部を改正する条例」は、令和8年第4回定例会（12月）の公式議会だよりに議第40号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「一般職の職員の給与に関する条例等の一部を改正する条例」は、令和8年第4回定例会（12月）の公式議会だよりに議第40号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002070.html"
-  },
-  {
-   "bill_id": "oyodo-r8-dec-04",
-   "level": "normal",
-   "summary": "「大淀町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」は、令和8年第4回定例会（12月）の公式議会だよりに議第41号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「大淀町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」は、令和8年第4回定例会（12月）の公式議会だよりに議第41号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002070.html"
-  },
-  {
-   "bill_id": "oyodo-r8-dec-05",
-   "level": "normal",
-   "summary": "「令和8年度大淀町一般会計補正予算（第3号）」は、令和8年第4回定例会（12月）の公式議会だよりに議第42号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「令和8年度大淀町一般会計補正予算（第3号）」は、令和8年第4回定例会（12月）の公式議会だよりに議第42号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002070.html"
-  },
-  {
-   "bill_id": "oyodo-r8-dec-06",
-   "level": "normal",
-   "summary": "「令和8年度大淀町国民健康保険事業特別会計補正予算（第1号）」は、令和8年第4回定例会（12月）の公式議会だよりに議第43号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「令和8年度大淀町国民健康保険事業特別会計補正予算（第1号）」は、令和8年第4回定例会（12月）の公式議会だよりに議第43号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002070.html"
-  },
-  {
-   "bill_id": "oyodo-r8-dec-07",
-   "level": "normal",
-   "summary": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回定例会（12月）の公式議会だよりに議第44号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回定例会（12月）の公式議会だよりに議第44号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002070.html"
-  },
-  {
-   "bill_id": "oyodo-r8-dec-08",
-   "level": "normal",
-   "summary": "「大淀町議会の議員の定数を定める条例の一部を改正する条例」は、令和8年第4回定例会（12月）の公式議会だよりに議第45号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「大淀町議会の議員の定数を定める条例の一部を改正する条例」は、令和8年第4回定例会（12月）の公式議会だよりに議第45号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002070.html"
-  },
-  {
-   "bill_id": "oyodo-r8-dec-09",
-   "level": "normal",
-   "summary": "「大淀町議会の個人情報の保護に関する条例の一部を改正する条例」は、令和8年第4回定例会（12月）の公式議会だよりに議第46号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「大淀町議会の個人情報の保護に関する条例の一部を改正する条例」は、令和8年第4回定例会（12月）の公式議会だよりに議第46号として掲載されています。結果は「可決」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002070.html"
-  },
-  {
-   "bill_id": "oyodo-r8-dec-10",
-   "level": "normal",
-   "summary": "「大淀町教育委員会の委員の任命について」は、令和8年第4回定例会（12月）の公式議会だよりに同第4号として掲載されています。結果は「同意」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「大淀町教育委員会の委員の任命について」は、令和8年第4回定例会（12月）の公式議会だよりに同第4号として掲載されています。結果は「同意」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002070.html"
-  },
-  {
-   "bill_id": "oyodo-r8-dec-11",
-   "level": "normal",
-   "summary": "「奈良県広域水道企業団議会議員選挙（水本昭博議員再選）」は、令和8年第4回定例会（12月）の公式議会だよりに選挙として掲載されています。結果は「選出」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "body": "「奈良県広域水道企業団議会議員選挙（水本昭博議員再選）」は、令和8年第4回定例会（12月）の公式議会だよりに選挙として掲載されています。結果は「選出」です。公式資料（大淀町公式ウェブサイト議会だより）に基づきます。",
-   "source_url": "https://www.town.oyodo.lg.jp/0000002070.html"
-  }
- ],
- "general_questions": [
-  {
-   "session_id": "r8-june",
-   "member_name": "森口孝",
-   "faction": null,
-   "topics": [
-    "熊の出没",
-    "小中学生のスマホ依存に対応を",
-    "教科書のデジタル化"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "福本知則",
-   "faction": null,
-   "topics": [
-    "町広報誌の「人権コラム」について",
-    "町立学校の適正化について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "森永雅世",
-   "faction": null,
-   "topics": [
-    "あらゆる差別の解消に向けた条例について",
-    "人権の保障について",
-    "おもてなし交流ゾーンについて"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "北マユ美",
-   "faction": null,
-   "topics": [
-    "大規模災害から、命を守る住民と協働の、細やかな、事前防災力の整備の強化について",
-    "安心安全の歩行空間の整備・事故防止に繋がる道路緊急ダイヤル（＃9910）の運用について",
-    "緊急通報体制支援事業の、制度の緩和と今後について",
-    "迅速な初動対応と救命率向上に繋がる「Live119」のご周知を"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "竹内元章",
-   "faction": null,
-   "topics": [
-    "大淀町の公共施設マネジメントの実態と広域連携",
-    "大淀町立学校の適正化に向けた基本計画と、義務教育学校の教育的検証について",
-    "高齢者の孤立・生活困窮に伴うペット問題と、部局横断的な包括的支援体制の構築について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "長谷川力雄",
-   "faction": null,
-   "topics": [
-    "土地開発公社の使命について",
-    "よどりタクシーの南奈良総合医療センターへの乗り入れ"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.oyodo.lg.jp/0000001991.html",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-sept",
-   "member_name": "森永雅世",
-   "faction": null,
-   "topics": [
-    "持続可能な地域づくり",
-    "住民参加によるまちづくり"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-sept",
-   "member_name": "森口孝",
-   "faction": null,
-   "topics": [
-    "クビアカツヤカミキリの対策に付きまして",
-    "地域未来戦略につきまして",
-    "大淀町職員の接遇に付きまして"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-sept",
-   "member_name": "長谷川力雄",
-   "faction": null,
-   "topics": [
-    "プールの復活とよどりタクシーの東西の壁"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-sept",
-   "member_name": "青木弘行",
-   "faction": null,
-   "topics": [
-    "下市口駅周辺地区まちづくりについて",
-    "中央公民館について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-sept",
-   "member_name": "北マユ美",
-   "faction": null,
-   "topics": [
-    "医療的ケア児支援法の改正法成立を踏まえた「切れ目のない地域支援体制」の構築について",
-    "移住定住計画の策定を受けて",
-    "アピアランスケア事業の補助対象に「エビテーゼ」の拡充を",
-    "大規模災害に備えた、本町の受援計画の現状と今後について",
-    "住民サービスの向上に向けた、自治体DX・職員の働き方改革について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-sept",
-   "member_name": "竹内元章",
-   "faction": null,
-   "topics": [
-    "学校の適正化",
-    "大淀町の持続可能性を支える人材確保と組織づくり",
-    "吉野広域防除ネットワークについて"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.oyodo.lg.jp/0000002020.html",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "森永雅世",
-   "faction": null,
-   "topics": [
-    "不登校児童生徒への教育を受ける権利の保障について",
-    "ジェンダー主流化について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.oyodo.lg.jp/0000002070.html",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "森口孝",
-   "faction": null,
-   "topics": [
-    "防災の避難訓練と計画につきまして",
-    "移住の促進につきまして",
-    "交通弱者の帰宅につきまして"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.oyodo.lg.jp/0000002070.html",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "北マユ美",
-   "faction": null,
-   "topics": [
-    "住民のみなさまと協働で進める実践的な防災・減災対策の推進について",
-    "学校現場においての、「生命（いのち）の安全教育」について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.oyodo.lg.jp/0000002070.html",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "竹内元章",
-   "faction": null,
-   "topics": [
-    "下市口駅周辺整備と近鉄吉野線の利用促進、そして吉野郡の広域連携について",
-    "地域コミュニティ活性化と町民が交流する機会の創出について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.oyodo.lg.jp/0000002070.html",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "池田加代子",
-   "faction": null,
-   "topics": [
-    "今後の防災に対する取組と組織体制について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.oyodo.lg.jp/0000002070.html",
-   "sort_order": 5
-  }
- ],
- "councilors": [
-  {
-   "seat_number": 1,
-   "name": "森口孝",
-   "role": "副議長",
-   "faction": null,
-   "source_url": "https://www.town.oyodo.lg.jp/0000000009.html"
-  },
-  {
-   "seat_number": 2,
-   "name": "森永雅世",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.oyodo.lg.jp/0000000009.html"
-  },
-  {
-   "seat_number": 3,
-   "name": "竹内元章",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.oyodo.lg.jp/0000000009.html"
-  },
-  {
-   "seat_number": 4,
-   "name": "水本昭博",
-   "role": "議長",
-   "faction": null,
-   "source_url": "https://www.town.oyodo.lg.jp/0000000009.html"
-  },
-  {
-   "seat_number": 5,
-   "name": "福本知則",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.oyodo.lg.jp/0000000009.html"
-  },
-  {
-   "seat_number": 6,
-   "name": "北マユ美",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.oyodo.lg.jp/0000000009.html"
-  },
-  {
-   "seat_number": 7,
-   "name": "青木弘行",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.oyodo.lg.jp/0000000009.html"
-  },
-  {
-   "seat_number": 8,
-   "name": "岩本冨博",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.oyodo.lg.jp/0000000009.html"
-  },
-  {
-   "seat_number": 9,
-   "name": "山本勲",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.oyodo.lg.jp/0000000009.html"
-  },
-  {
-   "seat_number": 10,
-   "name": "長谷川力雄",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.oyodo.lg.jp/0000000009.html"
-  },
-  {
-   "seat_number": 11,
-   "name": "池田加代子",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.oyodo.lg.jp/0000000009.html"
-  }
- ]
+  "sessions": [
+    {
+      "id": "r8-may-extra",
+      "name": "令和8年第4回臨時会（5月）",
+      "kind": "臨時会",
+      "starts_on": "2026-05-07",
+      "ends_on": "2026-05-07",
+      "status": "held",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html",
+      "sort_order": 1,
+      "summary": "5月7日開催。役員改選で議長に中垣内敏博議員、副議長に矢野和男議員が選ばれました。諸報告1件と議決事項10件（うち閉会中審査2件）を収録。許可第2号は公式表で欠番と表示されています。"
+    },
+    {
+      "id": "r8-june",
+      "name": "令和8年第5回定例会（6月）",
+      "kind": "定例会",
+      "starts_on": "2026-06-08",
+      "ends_on": "2026-06-12",
+      "status": "held",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
+      "sort_order": 2,
+      "summary": "6月8日から12日まで5日間の会期。諸報告3件と議決事項14件（うち閉会中審査2件）、一般質問6名を収録。"
+    },
+    {
+      "id": "r8-september",
+      "name": "令和8年第6回定例会（9月）",
+      "kind": "定例会",
+      "starts_on": "2026-09-03",
+      "ends_on": "2026-09-09",
+      "status": "held",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "sort_order": 3,
+      "summary": "9月3日から9日まで7日間の会期。諸報告3件と議決事項24件（うち閉会中審査2件）、一般質問6名を収録。令和7年度決算認定5件はいずれも原案認定でした。"
+    },
+    {
+      "id": "r8-december",
+      "name": "令和8年第7回定例会（12月）",
+      "kind": "定例会",
+      "starts_on": "2026-12-03",
+      "ends_on": "2026-12-09",
+      "status": "held",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
+      "sort_order": 4,
+      "summary": "12月3日から9日まで7日間の会期。諸報告3件と議決事項13件（うち閉会中審査2件）、一般質問5名を収録。"
+    },
+    {
+      "id": "r9-march",
+      "name": "令和9年3月定例会",
+      "kind": "定例会",
+      "starts_on": null,
+      "ends_on": null,
+      "status": "scheduled",
+      "source_url": "https://www.town.shimoichi.lg.jp/category/1-3-12-0-0-0-0-0-0-0.html",
+      "sort_order": 5,
+      "summary": "開催予定の会期です。日程・議案・一般質問は公式サイトで未公表のため、資料は収録していません。"
+    }
+  ],
+  "bills": [
+    {
+      "id": "shimoichi-r8-may-extra-01",
+      "session_id": "r8-may-extra",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "例月出納検査結果報告書（令和8年3月分）",
+      "result": "報告",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "shimoichi-r8-may-extra-02",
+      "session_id": "r8-may-extra",
+      "number_label": "許可第1号",
+      "kind": "許可",
+      "title": "下市町議会議長の辞職の許可について",
+      "result": "許可",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "shimoichi-r8-may-extra-03",
+      "session_id": "r8-may-extra",
+      "number_label": "選挙第1号",
+      "kind": "選挙",
+      "title": "下市町議会議長の選挙について",
+      "result": "選挙(投票)",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "shimoichi-r8-may-extra-04",
+      "session_id": "r8-may-extra",
+      "number_label": "許可第2号",
+      "kind": "許可",
+      "title": "下市町議会副議長の辞職の許可について",
+      "result": "欠番",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "shimoichi-r8-may-extra-05",
+      "session_id": "r8-may-extra",
+      "number_label": "選挙第2号",
+      "kind": "選挙",
+      "title": "下市町議会副議長の選挙について",
+      "result": "選挙(投票)",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "shimoichi-r8-may-extra-06",
+      "session_id": "r8-may-extra",
+      "number_label": "選任第1号",
+      "kind": "選任",
+      "title": "下市町議会運営委員会、常任委員会および特別委員会の委員長並びに副委員長および委員の選任について",
+      "result": "原案選任",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "shimoichi-r8-may-extra-07",
+      "session_id": "r8-may-extra",
+      "number_label": "同意第2号",
+      "kind": "同意",
+      "title": "下市町監査委員の選任につき同意を求めることについて",
+      "result": "原案同意(起立採決)",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "shimoichi-r8-may-extra-08",
+      "session_id": "r8-may-extra",
+      "number_label": "承認第1号",
+      "kind": "承認",
+      "title": "専決処分した事件の承認について (下市町税条例の一部を改正する条例)",
+      "result": "原案承認",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "shimoichi-r8-may-extra-09",
+      "session_id": "r8-may-extra",
+      "number_label": "承認第2号",
+      "kind": "承認",
+      "title": "専決処分した事件の承認について (下市町国民健康保険税条例の一部を改正する条例)",
+      "result": "原案承認",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "shimoichi-r8-may-extra-10",
+      "session_id": "r8-may-extra",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "議会運営委員会の閉会中の所掌事務の審査の件について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "shimoichi-r8-may-extra-11",
+      "session_id": "r8-may-extra",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "常任委員会および特別委員会の閉会中の所管事務の審査の件について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "shimoichi-r8-june-01",
+      "session_id": "r8-june",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "例月出納検査結果報告書（令和8年4月分）",
+      "result": "報告",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "shimoichi-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "令和7年度下市町一般会計繰越明許費繰越計算書",
+      "result": "報告",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "shimoichi-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "議員派遣報告書",
+      "result": "報告",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "shimoichi-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "議案第27号",
+      "kind": "議案",
+      "title": "下市町印鑑登録および証明に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "shimoichi-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "議案第28号",
+      "kind": "議案",
+      "title": "下市町子ども医療費助成条例の一部を改正する条例",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "shimoichi-r8-june-06",
+      "session_id": "r8-june",
+      "number_label": "議案第29号",
+      "kind": "議案",
+      "title": "下市町ひとり親家庭等医療費助成条例の一部を改正する条例",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "shimoichi-r8-june-07",
+      "session_id": "r8-june",
+      "number_label": "議案第30号",
+      "kind": "議案",
+      "title": "下市町心身障害者医療費助成条例の一部を改正する条例",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "shimoichi-r8-june-08",
+      "session_id": "r8-june",
+      "number_label": "議案第31号",
+      "kind": "議案",
+      "title": "下市町介護保険条例の一部を改正する条例",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "shimoichi-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "議案第32号",
+      "kind": "議案",
+      "title": "下市町消防団員等公務災害補償条例の一部を改正する条例",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "shimoichi-r8-june-10",
+      "session_id": "r8-june",
+      "number_label": "議案第33号",
+      "kind": "議案",
+      "title": "南和広域衛生組合規約の変更について",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "shimoichi-r8-june-11",
+      "session_id": "r8-june",
+      "number_label": "議案第34号",
+      "kind": "議案",
+      "title": "町立下市あきつ学園屋内運動場空調設備等整備工事に係る請負契約の締結について",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "shimoichi-r8-june-12",
+      "session_id": "r8-june",
+      "number_label": "議案第35号",
+      "kind": "議案",
+      "title": "令和8年度下市町一般会計補正予算（第1号）について",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "shimoichi-r8-june-13",
+      "session_id": "r8-june",
+      "number_label": "議案第36号",
+      "kind": "議案",
+      "title": "令和8年度下市町国民健康保険特別会計補正予算（第1号）について",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
+      "source_is_pdf": false,
+      "sort_order": 13
+    },
+    {
+      "id": "shimoichi-r8-june-14",
+      "session_id": "r8-june",
+      "number_label": "議案第37号",
+      "kind": "議案",
+      "title": "令和8年度下市町後期高齢者医療保険特別会計補正予算（第1号）について",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
+      "source_is_pdf": false,
+      "sort_order": 14
+    },
+    {
+      "id": "shimoichi-r8-june-15",
+      "session_id": "r8-june",
+      "number_label": "同意第3号",
+      "kind": "同意",
+      "title": "下市町農業委員会委員の任命につき同意を求めることについて",
+      "result": "原案同意(起立採決)",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
+      "source_is_pdf": false,
+      "sort_order": 15
+    },
+    {
+      "id": "shimoichi-r8-june-16",
+      "session_id": "r8-june",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "議会運営委員会の閉会中の所掌事務の審査の件について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
+      "source_is_pdf": false,
+      "sort_order": 16
+    },
+    {
+      "id": "shimoichi-r8-june-17",
+      "session_id": "r8-june",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "常任委員会および特別委員会の閉会中の所管事務の審査の件について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
+      "source_is_pdf": false,
+      "sort_order": 17
+    },
+    {
+      "id": "shimoichi-r8-september-01",
+      "session_id": "r8-september",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "例月出納検査結果報告書（令和7年5月分・6月分・7月分）",
+      "result": "報告",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "shimoichi-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "令和7年度財政健全化判断比率等報告書",
+      "result": "報告",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "shimoichi-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "議員派遣報告書",
+      "result": "報告",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "shimoichi-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "選挙第3号",
+      "kind": "選挙",
+      "title": "奈良県広域水道企業団議会議員の選挙について",
+      "result": "選挙（指名推薦）",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "shimoichi-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "承認第3号",
+      "kind": "承認",
+      "title": "専決処分した事件の承認について （令和7年度下市町一般会計補正予算（第2号）について）",
+      "result": "原案承認",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "shimoichi-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "議案第38号",
+      "kind": "議案",
+      "title": "下市町議会議員の議員報酬および費用弁償等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "shimoichi-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "議案第39号",
+      "kind": "議案",
+      "title": "特別職の職員で非常勤のものの報酬および費用弁償に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "shimoichi-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "議案第40号",
+      "kind": "議案",
+      "title": "特別職の職員で常勤のものの給与および旅費に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "shimoichi-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "議案第41号",
+      "kind": "議案",
+      "title": "下市町一般職の職員等の旅費の支給に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "shimoichi-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "議案第42号",
+      "kind": "議案",
+      "title": "下市町税条例の一部を改正する条例",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "shimoichi-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "議案第43号",
+      "kind": "議案",
+      "title": "南和広域衛生組合の解散について",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "shimoichi-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "議案第44号",
+      "kind": "議案",
+      "title": "南和広域衛生組合の解散に伴う財産処分について",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "shimoichi-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "議案第45号",
+      "kind": "議案",
+      "title": "椿橋 橋梁補修工事に係る請負契約の締結について",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "source_is_pdf": false,
+      "sort_order": 13
+    },
+    {
+      "id": "shimoichi-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "議案第46号",
+      "kind": "議案",
+      "title": "下市町新火葬場建設工事に係る請負契約の締結について",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "source_is_pdf": false,
+      "sort_order": 14
+    },
+    {
+      "id": "shimoichi-r8-september-15",
+      "session_id": "r8-september",
+      "number_label": "議案第47号",
+      "kind": "議案",
+      "title": "下市町新火葬場火葬炉整備工事に係る請負契約の締結について",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "source_is_pdf": false,
+      "sort_order": 15
+    },
+    {
+      "id": "shimoichi-r8-september-16",
+      "session_id": "r8-september",
+      "number_label": "議案第48号",
+      "kind": "議案",
+      "title": "令和8年度下市町一般会計補正予算（第3号）について",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "source_is_pdf": false,
+      "sort_order": 16
+    },
+    {
+      "id": "shimoichi-r8-september-17",
+      "session_id": "r8-september",
+      "number_label": "議案第49号",
+      "kind": "議案",
+      "title": "令和8年度下市町国民健康保険特別会計補正予算（第2号）について",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "source_is_pdf": false,
+      "sort_order": 17
+    },
+    {
+      "id": "shimoichi-r8-september-18",
+      "session_id": "r8-september",
+      "number_label": "議案第50号",
+      "kind": "議案",
+      "title": "令和8年度下市町介護保険特別会計補正予算（第1号）について",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "source_is_pdf": false,
+      "sort_order": 18
+    },
+    {
+      "id": "shimoichi-r8-september-19",
+      "session_id": "r8-september",
+      "number_label": "認定第1号",
+      "kind": "認定",
+      "title": "令和7年度下市町一般会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "source_is_pdf": false,
+      "sort_order": 19
+    },
+    {
+      "id": "shimoichi-r8-september-20",
+      "session_id": "r8-september",
+      "number_label": "認定第2号",
+      "kind": "認定",
+      "title": "令和7年度下市町国民健康保険特別会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "source_is_pdf": false,
+      "sort_order": 20
+    },
+    {
+      "id": "shimoichi-r8-september-21",
+      "session_id": "r8-september",
+      "number_label": "認定第3号",
+      "kind": "認定",
+      "title": "令和7年度下市町後期高齢者医療保険特別会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "source_is_pdf": false,
+      "sort_order": 21
+    },
+    {
+      "id": "shimoichi-r8-september-22",
+      "session_id": "r8-september",
+      "number_label": "認定第4号",
+      "kind": "認定",
+      "title": "令和7年度下市町介護保険特別会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "source_is_pdf": false,
+      "sort_order": 22
+    },
+    {
+      "id": "shimoichi-r8-september-23",
+      "session_id": "r8-september",
+      "number_label": "認定第5号",
+      "kind": "認定",
+      "title": "令和7年度下市町下水道事業会計決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "source_is_pdf": false,
+      "sort_order": 23
+    },
+    {
+      "id": "shimoichi-r8-september-24",
+      "session_id": "r8-september",
+      "number_label": "同意第4号",
+      "kind": "同意",
+      "title": "下市町教育委員会委員の任命につき同意を求めることについて",
+      "result": "原案同意(起立採決)",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "source_is_pdf": false,
+      "sort_order": 24
+    },
+    {
+      "id": "shimoichi-r8-september-25",
+      "session_id": "r8-september",
+      "number_label": "諮問第1号",
+      "kind": "諮問",
+      "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
+      "result": "原案適任(起立採決)",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "source_is_pdf": false,
+      "sort_order": 25
+    },
+    {
+      "id": "shimoichi-r8-september-26",
+      "session_id": "r8-september",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "議会運営委員会の閉会中の所掌事務の審査の件について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "source_is_pdf": false,
+      "sort_order": 26
+    },
+    {
+      "id": "shimoichi-r8-september-27",
+      "session_id": "r8-september",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "常任委員会および特別委員会の閉会中の所管事務の審査の件について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "source_is_pdf": false,
+      "sort_order": 27
+    },
+    {
+      "id": "shimoichi-r8-december-01",
+      "session_id": "r8-december",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "例月出納検査結果報告書（令和8年8月分・9月分・10月分）",
+      "result": "報告",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "shimoichi-r8-december-02",
+      "session_id": "r8-december",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "令和8年度定期監査報告書",
+      "result": "報告",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "shimoichi-r8-december-03",
+      "session_id": "r8-december",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "議員派遣報告書",
+      "result": "報告",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "shimoichi-r8-december-04",
+      "session_id": "r8-december",
+      "number_label": "議案第51号",
+      "kind": "議案",
+      "title": "下市町議会の個人情報の保護に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "shimoichi-r8-december-05",
+      "session_id": "r8-december",
+      "number_label": "議案第52号",
+      "kind": "議案",
+      "title": "下市町議会議員の議員報酬および費用弁償等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "shimoichi-r8-december-06",
+      "session_id": "r8-december",
+      "number_label": "議案第53号",
+      "kind": "議案",
+      "title": "特別職の職員で常勤のものの給与および旅費に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "shimoichi-r8-december-07",
+      "session_id": "r8-december",
+      "number_label": "議案第54号",
+      "kind": "議案",
+      "title": "一般職の職員の給与に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "shimoichi-r8-december-08",
+      "session_id": "r8-december",
+      "number_label": "議案第55号",
+      "kind": "議案",
+      "title": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少および奈良県市町村総合事務組合規約の変更について",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "shimoichi-r8-december-09",
+      "session_id": "r8-december",
+      "number_label": "議案第56号",
+      "kind": "議案",
+      "title": "下市町災害情報伝達手段整備事業に係る請負契約の締結について",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "shimoichi-r8-december-10",
+      "session_id": "r8-december",
+      "number_label": "議案第57号",
+      "kind": "議案",
+      "title": "町立下市あきつ学園屋内運動場空調設備等整備工事に係る請負契約の変更について",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "shimoichi-r8-december-11",
+      "session_id": "r8-december",
+      "number_label": "議案第58号",
+      "kind": "議案",
+      "title": "令和8年度下市町一般会計補正予算（第4号）について",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "shimoichi-r8-december-12",
+      "session_id": "r8-december",
+      "number_label": "議案第59号",
+      "kind": "議案",
+      "title": "令和8年度下市町介護保険特別会計補正予算（第2号）について",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "shimoichi-r8-december-13",
+      "session_id": "r8-december",
+      "number_label": "議案第60号",
+      "kind": "議案",
+      "title": "令和8年度下市町下水道事業会計補正予算（第1号）について",
+      "result": "原案可決",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
+      "source_is_pdf": false,
+      "sort_order": 13
+    },
+    {
+      "id": "shimoichi-r8-december-14",
+      "session_id": "r8-december",
+      "number_label": "同意第5号",
+      "kind": "同意",
+      "title": "下市町固定資産評価審査委員会委員の選任につき同意を求めることについて",
+      "result": "原案同意(起立採決)",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
+      "source_is_pdf": false,
+      "sort_order": 14
+    },
+    {
+      "id": "shimoichi-r8-december-15",
+      "session_id": "r8-december",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "議会運営委員会の閉会中の所掌事務の審査の件について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
+      "source_is_pdf": false,
+      "sort_order": 15
+    },
+    {
+      "id": "shimoichi-r8-december-16",
+      "session_id": "r8-december",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "常任委員会および特別委員会の閉会中の所管事務の審査の件について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
+      "source_is_pdf": false,
+      "sort_order": 16
+    }
+  ],
+  "bill_contents": [
+    {
+      "bill_id": "shimoichi-r8-may-extra-01",
+      "level": "normal",
+      "summary": "「例月出納検査結果報告書（令和8年3月分）」は、令和8年第4回臨時会（5月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「例月出納検査結果報告書（令和8年3月分）」は、令和8年第4回臨時会（5月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-may-extra-02",
+      "level": "normal",
+      "summary": "「下市町議会議長の辞職の許可について」は、令和8年第4回臨時会（5月）の公式町議会だよりページに許可第1号として掲載されています。結果は「許可」です。提出者は副議長です。議決月日は5月7日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「下市町議会議長の辞職の許可について」は、令和8年第4回臨時会（5月）の公式町議会だよりページに許可第1号として掲載されています。結果は「許可」です。提出者は副議長です。議決月日は5月7日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-may-extra-03",
+      "level": "normal",
+      "summary": "「下市町議会議長の選挙について」は、令和8年第4回臨時会（5月）の公式町議会だよりページに選挙第1号として掲載されています。結果は「選挙(投票)」です。提出者は副議長です。議決月日は5月7日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「下市町議会議長の選挙について」は、令和8年第4回臨時会（5月）の公式町議会だよりページに選挙第1号として掲載されています。結果は「選挙(投票)」です。提出者は副議長です。議決月日は5月7日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-may-extra-04",
+      "level": "normal",
+      "summary": "「下市町議会副議長の辞職の許可について」は、令和8年第4回臨時会（5月）の公式町議会だよりページに許可第2号として掲載されています。結果は「欠番」です。提出者は議長です。備考は「欠 番」と表示されています。公式表では欠番と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「下市町議会副議長の辞職の許可について」は、令和8年第4回臨時会（5月）の公式町議会だよりページに許可第2号として掲載されています。結果は「欠番」です。提出者は議長です。備考は「欠 番」と表示されています。公式表では欠番と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-may-extra-05",
+      "level": "normal",
+      "summary": "「下市町議会副議長の選挙について」は、令和8年第4回臨時会（5月）の公式町議会だよりページに選挙第2号として掲載されています。結果は「選挙(投票)」です。提出者は議員です。議決月日は5月7日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「下市町議会副議長の選挙について」は、令和8年第4回臨時会（5月）の公式町議会だよりページに選挙第2号として掲載されています。結果は「選挙(投票)」です。提出者は議員です。議決月日は5月7日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-may-extra-06",
+      "level": "normal",
+      "summary": "「下市町議会運営委員会、常任委員会および特別委員会の委員長並びに副委員長および委員の選任について」は、令和8年第4回臨時会（5月）の公式町議会だよりページに選任第1号として掲載されています。結果は「原案選任」です。提出者は議長です。議決月日は5月7日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「下市町議会運営委員会、常任委員会および特別委員会の委員長並びに副委員長および委員の選任について」は、令和8年第4回臨時会（5月）の公式町議会だよりページに選任第1号として掲載されています。結果は「原案選任」です。提出者は議長です。議決月日は5月7日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-may-extra-07",
+      "level": "normal",
+      "summary": "「下市町監査委員の選任につき同意を求めることについて」は、令和8年第4回臨時会（5月）の公式町議会だよりページに同意第2号として掲載されています。結果は「原案同意(起立採決)」です。提出者は町長です。議決月日は5月7日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「下市町監査委員の選任につき同意を求めることについて」は、令和8年第4回臨時会（5月）の公式町議会だよりページに同意第2号として掲載されています。結果は「原案同意(起立採決)」です。提出者は町長です。議決月日は5月7日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-may-extra-08",
+      "level": "normal",
+      "summary": "「専決処分した事件の承認について (下市町税条例の一部を改正する条例)」は、令和8年第4回臨時会（5月）の公式町議会だよりページに承認第1号として掲載されています。結果は「原案承認」です。提出者は町長です。議決月日は5月7日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「専決処分した事件の承認について (下市町税条例の一部を改正する条例)」は、令和8年第4回臨時会（5月）の公式町議会だよりページに承認第1号として掲載されています。結果は「原案承認」です。提出者は町長です。議決月日は5月7日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-may-extra-09",
+      "level": "normal",
+      "summary": "「専決処分した事件の承認について (下市町国民健康保険税条例の一部を改正する条例)」は、令和8年第4回臨時会（5月）の公式町議会だよりページに承認第2号として掲載されています。結果は「原案承認」です。提出者は町長です。議決月日は5月7日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「専決処分した事件の承認について (下市町国民健康保険税条例の一部を改正する条例)」は、令和8年第4回臨時会（5月）の公式町議会だよりページに承認第2号として掲載されています。結果は「原案承認」です。提出者は町長です。議決月日は5月7日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-may-extra-10",
+      "level": "normal",
+      "summary": "「議会運営委員会の閉会中の所掌事務の審査の件について」は、令和8年第4回臨時会（5月）の公式町議会だよりページにその他として掲載されています。結果は「結果は公式サイトで未公表」です。公式表では議案番号・議決結果とも空欄のため、結果は公式サイトで未公表と記録しています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「議会運営委員会の閉会中の所掌事務の審査の件について」は、令和8年第4回臨時会（5月）の公式町議会だよりページにその他として掲載されています。結果は「結果は公式サイトで未公表」です。公式表では議案番号・議決結果とも空欄のため、結果は公式サイトで未公表と記録しています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-may-extra-11",
+      "level": "normal",
+      "summary": "「常任委員会および特別委員会の閉会中の所管事務の審査の件について」は、令和8年第4回臨時会（5月）の公式町議会だよりページにその他として掲載されています。結果は「結果は公式サイトで未公表」です。公式表では議案番号・議決結果とも空欄のため、結果は公式サイトで未公表と記録しています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「常任委員会および特別委員会の閉会中の所管事務の審査の件について」は、令和8年第4回臨時会（5月）の公式町議会だよりページにその他として掲載されています。結果は「結果は公式サイトで未公表」です。公式表では議案番号・議決結果とも空欄のため、結果は公式サイトで未公表と記録しています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001877.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-june-01",
+      "level": "normal",
+      "summary": "「例月出納検査結果報告書（令和8年4月分）」は、令和8年第5回定例会（6月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「例月出納検査結果報告書（令和8年4月分）」は、令和8年第5回定例会（6月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-june-02",
+      "level": "normal",
+      "summary": "「令和7年度下市町一般会計繰越明許費繰越計算書」は、令和8年第5回定例会（6月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「令和7年度下市町一般会計繰越明許費繰越計算書」は、令和8年第5回定例会（6月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-june-03",
+      "level": "normal",
+      "summary": "「議員派遣報告書」は、令和8年第5回定例会（6月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「議員派遣報告書」は、令和8年第5回定例会（6月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-june-04",
+      "level": "normal",
+      "summary": "「下市町印鑑登録および証明に関する条例の一部を改正する条例」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第27号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「下市町印鑑登録および証明に関する条例の一部を改正する条例」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第27号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-june-05",
+      "level": "normal",
+      "summary": "「下市町子ども医療費助成条例の一部を改正する条例」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第28号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「下市町子ども医療費助成条例の一部を改正する条例」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第28号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-june-06",
+      "level": "normal",
+      "summary": "「下市町ひとり親家庭等医療費助成条例の一部を改正する条例」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第29号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「下市町ひとり親家庭等医療費助成条例の一部を改正する条例」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第29号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-june-07",
+      "level": "normal",
+      "summary": "「下市町心身障害者医療費助成条例の一部を改正する条例」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第30号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「下市町心身障害者医療費助成条例の一部を改正する条例」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第30号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-june-08",
+      "level": "normal",
+      "summary": "「下市町介護保険条例の一部を改正する条例」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第31号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「下市町介護保険条例の一部を改正する条例」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第31号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-june-09",
+      "level": "normal",
+      "summary": "「下市町消防団員等公務災害補償条例の一部を改正する条例」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第32号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「下市町消防団員等公務災害補償条例の一部を改正する条例」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第32号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-june-10",
+      "level": "normal",
+      "summary": "「南和広域衛生組合規約の変更について」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第33号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「南和広域衛生組合規約の変更について」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第33号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-june-11",
+      "level": "normal",
+      "summary": "「町立下市あきつ学園屋内運動場空調設備等整備工事に係る請負契約の締結について」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第34号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「建設経済委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「町立下市あきつ学園屋内運動場空調設備等整備工事に係る請負契約の締結について」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第34号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「建設経済委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-june-12",
+      "level": "normal",
+      "summary": "「令和8年度下市町一般会計補正予算（第1号）について」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第35号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「予算特別委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「令和8年度下市町一般会計補正予算（第1号）について」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第35号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「予算特別委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-june-13",
+      "level": "normal",
+      "summary": "「令和8年度下市町国民健康保険特別会計補正予算（第1号）について」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第36号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「予算特別委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「令和8年度下市町国民健康保険特別会計補正予算（第1号）について」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第36号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「予算特別委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-june-14",
+      "level": "normal",
+      "summary": "「令和8年度下市町後期高齢者医療保険特別会計補正予算（第1号）について」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第37号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「予算特別委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「令和8年度下市町後期高齢者医療保険特別会計補正予算（第1号）について」は、令和8年第5回定例会（6月）の公式町議会だよりページに議案第37号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は6月12日です。備考は「予算特別委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-june-15",
+      "level": "normal",
+      "summary": "「下市町農業委員会委員の任命につき同意を求めることについて」は、令和8年第5回定例会（6月）の公式町議会だよりページに同意第3号として掲載されています。結果は「原案同意(起立採決)」です。提出者は町長です。議決月日は6月8日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「下市町農業委員会委員の任命につき同意を求めることについて」は、令和8年第5回定例会（6月）の公式町議会だよりページに同意第3号として掲載されています。結果は「原案同意(起立採決)」です。提出者は町長です。議決月日は6月8日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-june-16",
+      "level": "normal",
+      "summary": "「議会運営委員会の閉会中の所掌事務の審査の件について」は、令和8年第5回定例会（6月）の公式町議会だよりページにその他として掲載されています。結果は「結果は公式サイトで未公表」です。公式表では議案番号・議決結果とも空欄のため、結果は公式サイトで未公表と記録しています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「議会運営委員会の閉会中の所掌事務の審査の件について」は、令和8年第5回定例会（6月）の公式町議会だよりページにその他として掲載されています。結果は「結果は公式サイトで未公表」です。公式表では議案番号・議決結果とも空欄のため、結果は公式サイトで未公表と記録しています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-june-17",
+      "level": "normal",
+      "summary": "「常任委員会および特別委員会の閉会中の所管事務の審査の件について」は、令和8年第5回定例会（6月）の公式町議会だよりページにその他として掲載されています。結果は「結果は公式サイトで未公表」です。公式表では議案番号・議決結果とも空欄のため、結果は公式サイトで未公表と記録しています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「常任委員会および特別委員会の閉会中の所管事務の審査の件について」は、令和8年第5回定例会（6月）の公式町議会だよりページにその他として掲載されています。結果は「結果は公式サイトで未公表」です。公式表では議案番号・議決結果とも空欄のため、結果は公式サイトで未公表と記録しています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-september-01",
+      "level": "normal",
+      "summary": "「例月出納検査結果報告書（令和7年5月分・6月分・7月分）」は、令和8年第6回定例会（9月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「例月出納検査結果報告書（令和7年5月分・6月分・7月分）」は、令和8年第6回定例会（9月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-september-02",
+      "level": "normal",
+      "summary": "「令和7年度財政健全化判断比率等報告書」は、令和8年第6回定例会（9月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「令和7年度財政健全化判断比率等報告書」は、令和8年第6回定例会（9月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-september-03",
+      "level": "normal",
+      "summary": "「議員派遣報告書」は、令和8年第6回定例会（9月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「議員派遣報告書」は、令和8年第6回定例会（9月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-september-04",
+      "level": "normal",
+      "summary": "「奈良県広域水道企業団議会議員の選挙について」は、令和8年第6回定例会（9月）の公式町議会だよりページに選挙第3号として掲載されています。結果は「選挙（指名推薦）」です。提出者は議長です。議決月日は9月3日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「奈良県広域水道企業団議会議員の選挙について」は、令和8年第6回定例会（9月）の公式町議会だよりページに選挙第3号として掲載されています。結果は「選挙（指名推薦）」です。提出者は議長です。議決月日は9月3日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-september-05",
+      "level": "normal",
+      "summary": "「専決処分した事件の承認について （令和7年度下市町一般会計補正予算（第2号）について）」は、令和8年第6回定例会（9月）の公式町議会だよりページに承認第3号として掲載されています。結果は「原案承認」です。提出者は町長です。議決月日は9月3日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「専決処分した事件の承認について （令和7年度下市町一般会計補正予算（第2号）について）」は、令和8年第6回定例会（9月）の公式町議会だよりページに承認第3号として掲載されています。結果は「原案承認」です。提出者は町長です。議決月日は9月3日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-september-06",
+      "level": "normal",
+      "summary": "「下市町議会議員の議員報酬および費用弁償等に関する条例の一部を改正する条例」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第38号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「下市町議会議員の議員報酬および費用弁償等に関する条例の一部を改正する条例」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第38号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-september-07",
+      "level": "normal",
+      "summary": "「特別職の職員で非常勤のものの報酬および費用弁償に関する条例の一部を改正する条例」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第39号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「特別職の職員で非常勤のものの報酬および費用弁償に関する条例の一部を改正する条例」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第39号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-september-08",
+      "level": "normal",
+      "summary": "「特別職の職員で常勤のものの給与および旅費に関する条例の一部を改正する条例」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第40号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「特別職の職員で常勤のものの給与および旅費に関する条例の一部を改正する条例」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第40号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-september-09",
+      "level": "normal",
+      "summary": "「下市町一般職の職員等の旅費の支給に関する条例の一部を改正する条例」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第41号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「下市町一般職の職員等の旅費の支給に関する条例の一部を改正する条例」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第41号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-september-10",
+      "level": "normal",
+      "summary": "「下市町税条例の一部を改正する条例」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第42号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「下市町税条例の一部を改正する条例」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第42号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-september-11",
+      "level": "normal",
+      "summary": "「南和広域衛生組合の解散について」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第43号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「南和広域衛生組合の解散について」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第43号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-september-12",
+      "level": "normal",
+      "summary": "「南和広域衛生組合の解散に伴う財産処分について」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第44号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「南和広域衛生組合の解散に伴う財産処分について」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第44号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-september-13",
+      "level": "normal",
+      "summary": "「椿橋 橋梁補修工事に係る請負契約の締結について」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第45号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「建設経済委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「椿橋 橋梁補修工事に係る請負契約の締結について」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第45号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「建設経済委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-september-14",
+      "level": "normal",
+      "summary": "「下市町新火葬場建設工事に係る請負契約の締結について」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第46号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「建設経済委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「下市町新火葬場建設工事に係る請負契約の締結について」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第46号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「建設経済委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-september-15",
+      "level": "normal",
+      "summary": "「下市町新火葬場火葬炉整備工事に係る請負契約の締結について」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第47号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「建設経済委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「下市町新火葬場火葬炉整備工事に係る請負契約の締結について」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第47号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「建設経済委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-september-16",
+      "level": "normal",
+      "summary": "「令和8年度下市町一般会計補正予算（第3号）について」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第48号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「予算決算 特別委員会 付託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「令和8年度下市町一般会計補正予算（第3号）について」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第48号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「予算決算 特別委員会 付託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-september-17",
+      "level": "normal",
+      "summary": "「令和8年度下市町国民健康保険特別会計補正予算（第2号）について」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第49号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「予算決算 特別委員会 付託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「令和8年度下市町国民健康保険特別会計補正予算（第2号）について」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第49号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「予算決算 特別委員会 付託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-september-18",
+      "level": "normal",
+      "summary": "「令和8年度下市町介護保険特別会計補正予算（第1号）について」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第50号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「予算決算 特別委員会 付託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「令和8年度下市町介護保険特別会計補正予算（第1号）について」は、令和8年第6回定例会（9月）の公式町議会だよりページに議案第50号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は9月9日です。備考は「予算決算 特別委員会 付託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-september-19",
+      "level": "normal",
+      "summary": "「令和7年度下市町一般会計歳入歳出決算認定について」は、令和8年第6回定例会（9月）の公式町議会だよりページに認定第1号として掲載されています。結果は「原案認定」です。提出者は町長です。議決月日は9月9日です。備考は「予算決算 特別委員会 付託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「令和7年度下市町一般会計歳入歳出決算認定について」は、令和8年第6回定例会（9月）の公式町議会だよりページに認定第1号として掲載されています。結果は「原案認定」です。提出者は町長です。議決月日は9月9日です。備考は「予算決算 特別委員会 付託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-september-20",
+      "level": "normal",
+      "summary": "「令和7年度下市町国民健康保険特別会計歳入歳出決算認定について」は、令和8年第6回定例会（9月）の公式町議会だよりページに認定第2号として掲載されています。結果は「原案認定」です。提出者は町長です。議決月日は9月9日です。備考は「予算決算 特別委員会 付託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「令和7年度下市町国民健康保険特別会計歳入歳出決算認定について」は、令和8年第6回定例会（9月）の公式町議会だよりページに認定第2号として掲載されています。結果は「原案認定」です。提出者は町長です。議決月日は9月9日です。備考は「予算決算 特別委員会 付託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-september-21",
+      "level": "normal",
+      "summary": "「令和7年度下市町後期高齢者医療保険特別会計歳入歳出決算認定について」は、令和8年第6回定例会（9月）の公式町議会だよりページに認定第3号として掲載されています。結果は「原案認定」です。提出者は町長です。議決月日は9月9日です。備考は「予算決算 特別委員会 付託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「令和7年度下市町後期高齢者医療保険特別会計歳入歳出決算認定について」は、令和8年第6回定例会（9月）の公式町議会だよりページに認定第3号として掲載されています。結果は「原案認定」です。提出者は町長です。議決月日は9月9日です。備考は「予算決算 特別委員会 付託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-september-22",
+      "level": "normal",
+      "summary": "「令和7年度下市町介護保険特別会計歳入歳出決算認定について」は、令和8年第6回定例会（9月）の公式町議会だよりページに認定第4号として掲載されています。結果は「原案認定」です。提出者は町長です。議決月日は9月9日です。備考は「予算決算 特別委員会 付託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「令和7年度下市町介護保険特別会計歳入歳出決算認定について」は、令和8年第6回定例会（9月）の公式町議会だよりページに認定第4号として掲載されています。結果は「原案認定」です。提出者は町長です。議決月日は9月9日です。備考は「予算決算 特別委員会 付託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-september-23",
+      "level": "normal",
+      "summary": "「令和7年度下市町下水道事業会計決算認定について」は、令和8年第6回定例会（9月）の公式町議会だよりページに認定第5号として掲載されています。結果は「原案認定」です。提出者は町長です。議決月日は9月9日です。備考は「予算決算 特別委員会 付託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「令和7年度下市町下水道事業会計決算認定について」は、令和8年第6回定例会（9月）の公式町議会だよりページに認定第5号として掲載されています。結果は「原案認定」です。提出者は町長です。議決月日は9月9日です。備考は「予算決算 特別委員会 付託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-september-24",
+      "level": "normal",
+      "summary": "「下市町教育委員会委員の任命につき同意を求めることについて」は、令和8年第6回定例会（9月）の公式町議会だよりページに同意第4号として掲載されています。結果は「原案同意(起立採決)」です。提出者は町長です。議決月日は9月3日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「下市町教育委員会委員の任命につき同意を求めることについて」は、令和8年第6回定例会（9月）の公式町議会だよりページに同意第4号として掲載されています。結果は「原案同意(起立採決)」です。提出者は町長です。議決月日は9月3日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-september-25",
+      "level": "normal",
+      "summary": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第6回定例会（9月）の公式町議会だよりページに諮問第1号として掲載されています。結果は「原案適任(起立採決)」です。提出者は町長です。議決月日は9月3日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第6回定例会（9月）の公式町議会だよりページに諮問第1号として掲載されています。結果は「原案適任(起立採決)」です。提出者は町長です。議決月日は9月3日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-september-26",
+      "level": "normal",
+      "summary": "「議会運営委員会の閉会中の所掌事務の審査の件について」は、令和8年第6回定例会（9月）の公式町議会だよりページにその他として掲載されています。結果は「結果は公式サイトで未公表」です。公式表では議案番号・議決結果とも空欄のため、結果は公式サイトで未公表と記録しています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「議会運営委員会の閉会中の所掌事務の審査の件について」は、令和8年第6回定例会（9月）の公式町議会だよりページにその他として掲載されています。結果は「結果は公式サイトで未公表」です。公式表では議案番号・議決結果とも空欄のため、結果は公式サイトで未公表と記録しています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-september-27",
+      "level": "normal",
+      "summary": "「常任委員会および特別委員会の閉会中の所管事務の審査の件について」は、令和8年第6回定例会（9月）の公式町議会だよりページにその他として掲載されています。結果は「結果は公式サイトで未公表」です。公式表では議案番号・議決結果とも空欄のため、結果は公式サイトで未公表と記録しています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「常任委員会および特別委員会の閉会中の所管事務の審査の件について」は、令和8年第6回定例会（9月）の公式町議会だよりページにその他として掲載されています。結果は「結果は公式サイトで未公表」です。公式表では議案番号・議決結果とも空欄のため、結果は公式サイトで未公表と記録しています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-december-01",
+      "level": "normal",
+      "summary": "「例月出納検査結果報告書（令和8年8月分・9月分・10月分）」は、令和8年第7回定例会（12月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「例月出納検査結果報告書（令和8年8月分・9月分・10月分）」は、令和8年第7回定例会（12月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-december-02",
+      "level": "normal",
+      "summary": "「令和8年度定期監査報告書」は、令和8年第7回定例会（12月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「令和8年度定期監査報告書」は、令和8年第7回定例会（12月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-december-03",
+      "level": "normal",
+      "summary": "「議員派遣報告書」は、令和8年第7回定例会（12月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「議員派遣報告書」は、令和8年第7回定例会（12月）の公式町議会だよりページに報告として掲載されています。結果は「報告」です。諸報告として公式ページに掲載されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-december-04",
+      "level": "normal",
+      "summary": "「下市町議会の個人情報の保護に関する条例の一部を改正する条例」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第51号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「下市町議会の個人情報の保護に関する条例の一部を改正する条例」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第51号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-december-05",
+      "level": "normal",
+      "summary": "「下市町議会議員の議員報酬および費用弁償等に関する条例の一部を改正する条例」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第52号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「下市町議会議員の議員報酬および費用弁償等に関する条例の一部を改正する条例」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第52号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-december-06",
+      "level": "normal",
+      "summary": "「特別職の職員で常勤のものの給与および旅費に関する条例の一部を改正する条例」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第53号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「特別職の職員で常勤のものの給与および旅費に関する条例の一部を改正する条例」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第53号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-december-07",
+      "level": "normal",
+      "summary": "「一般職の職員の給与に関する条例の一部を改正する条例」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第54号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「一般職の職員の給与に関する条例の一部を改正する条例」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第54号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-december-08",
+      "level": "normal",
+      "summary": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少および奈良県市町村総合事務組合規約の変更について」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第55号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少および奈良県市町村総合事務組合規約の変更について」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第55号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「総務厚生委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-december-09",
+      "level": "normal",
+      "summary": "「下市町災害情報伝達手段整備事業に係る請負契約の締結について」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第56号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「建設経済委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「下市町災害情報伝達手段整備事業に係る請負契約の締結について」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第56号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「建設経済委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-december-10",
+      "level": "normal",
+      "summary": "「町立下市あきつ学園屋内運動場空調設備等整備工事に係る請負契約の変更について」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第57号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「建設経済委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「町立下市あきつ学園屋内運動場空調設備等整備工事に係る請負契約の変更について」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第57号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「建設経済委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-december-11",
+      "level": "normal",
+      "summary": "「令和8年度下市町一般会計補正予算（第4号）について」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第58号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「予算特別委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「令和8年度下市町一般会計補正予算（第4号）について」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第58号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「予算特別委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-december-12",
+      "level": "normal",
+      "summary": "「令和8年度下市町介護保険特別会計補正予算（第2号）について」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第59号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「予算特別委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「令和8年度下市町介護保険特別会計補正予算（第2号）について」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第59号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「予算特別委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-december-13",
+      "level": "normal",
+      "summary": "「令和8年度下市町下水道事業会計補正予算（第1号）について」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第60号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「予算特別委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「令和8年度下市町下水道事業会計補正予算（第1号）について」は、令和8年第7回定例会（12月）の公式町議会だよりページに議案第60号として掲載されています。結果は「原案可決」です。提出者は町長です。議決月日は12月9日です。備考は「予算特別委員会 付 託」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-december-14",
+      "level": "normal",
+      "summary": "「下市町固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年第7回定例会（12月）の公式町議会だよりページに同意第5号として掲載されています。結果は「原案同意(起立採決)」です。提出者は町長です。議決月日は12月3日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「下市町固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年第7回定例会（12月）の公式町議会だよりページに同意第5号として掲載されています。結果は「原案同意(起立採決)」です。提出者は町長です。議決月日は12月3日です。備考は「本会議即決」と表示されています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-december-15",
+      "level": "normal",
+      "summary": "「議会運営委員会の閉会中の所掌事務の審査の件について」は、令和8年第7回定例会（12月）の公式町議会だよりページにその他として掲載されています。結果は「結果は公式サイトで未公表」です。公式表では議案番号・議決結果とも空欄のため、結果は公式サイトで未公表と記録しています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「議会運営委員会の閉会中の所掌事務の審査の件について」は、令和8年第7回定例会（12月）の公式町議会だよりページにその他として掲載されています。結果は「結果は公式サイトで未公表」です。公式表では議案番号・議決結果とも空欄のため、結果は公式サイトで未公表と記録しています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html"
+    },
+    {
+      "bill_id": "shimoichi-r8-december-16",
+      "level": "normal",
+      "summary": "「常任委員会および特別委員会の閉会中の所管事務の審査の件について」は、令和8年第7回定例会（12月）の公式町議会だよりページにその他として掲載されています。結果は「結果は公式サイトで未公表」です。公式表では議案番号・議決結果とも空欄のため、結果は公式サイトで未公表と記録しています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "body": "「常任委員会および特別委員会の閉会中の所管事務の審査の件について」は、令和8年第7回定例会（12月）の公式町議会だよりページにその他として掲載されています。結果は「結果は公式サイトで未公表」です。公式表では議案番号・議決結果とも空欄のため、結果は公式サイトで未公表と記録しています。公式資料（下市町公式ウェブサイト町議会だより）に基づきます。",
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html"
+    }
+  ],
+  "general_questions": [
+    {
+      "session_id": "r8-june",
+      "member_name": "楳北資郞",
+      "faction": null,
+      "topics": [
+        "外出支援タクシー券の利用状況と利用範囲の拡充について",
+        "デジタル教育に関する取り組みについて",
+        "熊被害の防止策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "矢野和男",
+      "faction": null,
+      "topics": [
+        "防災に関して",
+        "水害防止の観点から",
+        "熊に対する被害防止策について",
+        "下市温泉について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "尾上治吉",
+      "faction": null,
+      "topics": [
+        "新規職員の採用について",
+        "高齢者対象イベント等の会場までの移動手段について（観光文化センター）",
+        "人口減少対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "米田圭一郎",
+      "faction": null,
+      "topics": [
+        "第3期下市町教育大綱制定にあたり、現状の成果と課題について",
+        "下市町における救急・防災ヘリ運用体制について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "榎悦子",
+      "faction": null,
+      "topics": [
+        "高齢者が住み慣れた地域で暮らし続けるための支援について",
+        "5年後・10年後を見据えた移動支援施策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "前垣昇司",
+      "faction": null,
+      "topics": [
+        "下市町での自転車を活用した周遊観光を促す計画の策定を伺う",
+        "入浴着を着用した入浴施設の利用とそのアピアランスケア支援事業を伺う"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001897.html",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "矢野和男",
+      "faction": null,
+      "topics": [
+        "買い物支援について",
+        "高齢者外出支援事業について",
+        "避難所のエアコン整備について",
+        "下市温泉の開業日について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "楳北資郞",
+      "faction": null,
+      "topics": [
+        "仲嶋町長に問う、就任後の成果と今後の目標について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "榎悦子",
+      "faction": null,
+      "topics": [
+        "町内の買い物施設や町外への買い物支援について",
+        "外出支援の昨年度の利用状況や改善点などについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "米田圭一郎",
+      "faction": null,
+      "topics": [
+        "下市町の移住施策について",
+        "下市総合体育館の改修について",
+        "買い物困難者対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "尾上治吉",
+      "faction": null,
+      "topics": [
+        "クビアカツヤカミキリの駆除対策について",
+        "100歳サロン体操の強化について",
+        "町民の買い物について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "前垣昇司",
+      "faction": null,
+      "topics": [
+        "町営住宅における高齢者の住環境・介護・防災防犯対策を伺う",
+        "下市町における観光振興の今とその将来を伺う"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001934.html",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "楳北資郞",
+      "faction": null,
+      "topics": [
+        "秋野川の河川改修について",
+        "熊出没時の住民の安全対策と諸課題について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "矢野和男",
+      "faction": null,
+      "topics": [
+        "熊対策について",
+        "外出支援について",
+        "防災について",
+        "道路環境整備について",
+        "町内の休廃学校幼稚園、校舎、園舎について",
+        "特殊詐欺について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "米田圭一郎",
+      "faction": null,
+      "topics": [
+        "ローカルウェルネスを核とした下市温泉の再整備について",
+        "下市あきつ学園の教育における下市あきつ学園の教育における生成AIの活用と、児童生徒のAIのかかわり方について",
+        "下市町内における道路の整備について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "榎悦子",
+      "faction": null,
+      "topics": [
+        "あきつ学園後期課程の部活動についてお伺いいたします",
+        "可燃ごみ収集日の公平性についてお伺いいたします"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "尾上治吉",
+      "faction": null,
+      "topics": [
+        "旧下市温泉秋津荘と関係施設の今後について",
+        "いずれ来るであろう東南海トラフ地震の想定と対策を、大きな枠組みでお聞きします。"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shimoichi.lg.jp/0000001984.html",
+      "sort_order": 5
+    }
+  ],
+  "councilors": [
+    {
+      "seat_number": 1,
+      "name": "辻本光雄",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.shimoichi.lg.jp/0000000061.html"
+    },
+    {
+      "seat_number": 2,
+      "name": "米田圭一郎",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.shimoichi.lg.jp/0000000061.html"
+    },
+    {
+      "seat_number": 3,
+      "name": "前垣昇司",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.shimoichi.lg.jp/0000000061.html"
+    },
+    {
+      "seat_number": 4,
+      "name": "榎悦子",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.shimoichi.lg.jp/0000000061.html"
+    },
+    {
+      "seat_number": 5,
+      "name": "中垣内敏博",
+      "role": "議長",
+      "faction": null,
+      "source_url": "https://www.town.shimoichi.lg.jp/0000000061.html"
+    },
+    {
+      "seat_number": 6,
+      "name": "楳北資郎",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.shimoichi.lg.jp/0000000061.html"
+    },
+    {
+      "seat_number": 7,
+      "name": "矢野和男",
+      "role": "副議長",
+      "faction": null,
+      "source_url": "https://www.town.shimoichi.lg.jp/0000000061.html"
+    },
+    {
+      "seat_number": 8,
+      "name": "尾上治吉",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.shimoichi.lg.jp/0000000061.html"
+    }
+  ]
 }
