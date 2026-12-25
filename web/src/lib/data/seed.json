@@ -1,1742 +1,932 @@
 {
- "sessions": [
-  {
-   "id": "r8-june",
-   "name": "令和8年第2回定例会（6月）",
-   "kind": "定例会",
-   "starts_on": "2026-06-01",
-   "ends_on": "2026-06-11",
-   "status": "held",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/3/2608_gikai_3.pdf",
-   "sort_order": 1,
-   "summary": "報告7件・議案12件・同意1件・選挙1件の計21件を収録。一般質問は11名が行いました。議長は植田昌孝議員でした。"
-  },
-  {
-   "id": "r8-june-extra",
-   "name": "令和8年第1回臨時会（6月）",
-   "kind": "臨時会",
-   "starts_on": "2026-06-26",
-   "ends_on": "2026-06-26",
-   "status": "held",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/3/2608_gikai_3.pdf",
-   "sort_order": 2,
-   "summary": "議案2件を収録。いずれも可決されました。"
-  },
-  {
-   "id": "r8-sept",
-   "name": "令和8年第3回定例会（9月）",
-   "kind": "定例会",
-   "starts_on": "2026-09-01",
-   "ends_on": "2026-09-18",
-   "status": "held",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/3/2611_gikai.pdf",
-   "sort_order": 3,
-   "summary": "報告5件・議案13件・認定1件の計19件を収録。一般質問は10名が行いました。令和7年度各会計決算は賛成多数で認定されました。"
-  },
-  {
-   "id": "r8-oct-extra",
-   "name": "令和8年第2回臨時会（10月）",
-   "kind": "臨時会",
-   "starts_on": "2026-10-02",
-   "ends_on": "2026-10-02",
-   "status": "held",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/1102.pdf",
-   "sort_order": 4,
-   "summary": "正副議長選挙が行われ、議長に梅谷裕規議員、副議長に持田尚顕議員が選ばれました。監査委員の選任同意1件も収録しています。"
-  },
-  {
-   "id": "r8-dec",
-   "name": "令和8年第4回定例会（12月）",
-   "kind": "定例会",
-   "starts_on": "2026-12-01",
-   "ends_on": "2026-12-11",
-   "status": "held",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf",
-   "sort_order": 5,
-   "summary": "請願1件・議案15件・同意2件・発議1件の計19件を収録。一般質問は9名が行いました。スクールバス運行基準の見直しを求める請願書は一部採択となりました。報告案件は議会だより未発行のため未収録です。"
-  },
-  {
-   "id": "r9-march",
-   "name": "令和9年第1回定例会（3月）",
-   "kind": "定例会",
-   "starts_on": null,
-   "ends_on": null,
-   "status": "scheduled",
-   "source_url": "https://www.town.tawaramoto.nara.jp/prefectural_assembly/4009.html",
-   "sort_order": 6,
-   "summary": "令和9年3月上旬に開催予定です。"
-  }
- ],
- "bills": [
-  {
-   "id": "tawaramoto-r8-june-01",
-   "session_id": "r8-june",
-   "number_label": "報第3号",
-   "kind": "報告",
-   "title": "町長の専決事項の指定についての報告",
-   "result": "報告のみ",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/3/2608_gikai_3.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "tawaramoto-r8-june-02",
-   "session_id": "r8-june",
-   "number_label": "報第4号",
-   "kind": "報告",
-   "title": "令和7年度田原本町一般会計予算繰越明許費繰越計算書の報告",
-   "result": "報告のみ",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/3/2608_gikai_3.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "tawaramoto-r8-june-03",
-   "session_id": "r8-june",
-   "number_label": "報第5号",
-   "kind": "報告",
-   "title": "令和7年度田原本町一般会計補正予算（第10号）の専決処分の報告",
-   "result": "承認",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "tawaramoto-r8-june-04",
-   "session_id": "r8-june",
-   "number_label": "報第6号",
-   "kind": "報告",
-   "title": "田原本町税条例の一部を改正する条例の専決処分の報告",
-   "result": "承認",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "tawaramoto-r8-june-05",
-   "session_id": "r8-june",
-   "number_label": "報第7号",
-   "kind": "報告",
-   "title": "田原本町都市計画税条例の一部を改正する条例の専決処分の報告",
-   "result": "承認",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "tawaramoto-r8-june-06",
-   "session_id": "r8-june",
-   "number_label": "報第8号",
-   "kind": "報告",
-   "title": "田原本町国民健康保険税条例等の一部を改正する条例の専決処分の報告",
-   "result": "承認",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "tawaramoto-r8-june-07",
-   "session_id": "r8-june",
-   "number_label": "報第9号",
-   "kind": "報告",
-   "title": "田原本町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例の専決処分の報告",
-   "result": "承認",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "tawaramoto-r8-june-08",
-   "session_id": "r8-june",
-   "number_label": "議第24号",
-   "kind": "議案",
-   "title": "令和8年度田原本町一般会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "tawaramoto-r8-june-09",
-   "session_id": "r8-june",
-   "number_label": "議第25号",
-   "kind": "議案",
-   "title": "令和8年度田原本町介護保険特別会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "tawaramoto-r8-june-10",
-   "session_id": "r8-june",
-   "number_label": "議第26号",
-   "kind": "議案",
-   "title": "田原本町学校給食センター設置条例",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "tawaramoto-r8-june-11",
-   "session_id": "r8-june",
-   "number_label": "議第27号",
-   "kind": "議案",
-   "title": "田原本町行政組織条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "tawaramoto-r8-june-12",
-   "session_id": "r8-june",
-   "number_label": "議第28号",
-   "kind": "議案",
-   "title": "田原本町印鑑条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "tawaramoto-r8-june-13",
-   "session_id": "r8-june",
-   "number_label": "議第29号",
-   "kind": "議案",
-   "title": "田原本町附属機関に関する条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "tawaramoto-r8-june-14",
-   "session_id": "r8-june",
-   "number_label": "議第30号",
-   "kind": "議案",
-   "title": "職員の特殊勤務手当に関する条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "tawaramoto-r8-june-15",
-   "session_id": "r8-june",
-   "number_label": "議第31号",
-   "kind": "議案",
-   "title": "田原本町の一般職の職員等の旅費に関する条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "tawaramoto-r8-june-16",
-   "session_id": "r8-june",
-   "number_label": "議第32号",
-   "kind": "議案",
-   "title": "田原本町税条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "tawaramoto-r8-june-17",
-   "session_id": "r8-june",
-   "number_label": "議第33号",
-   "kind": "議案",
-   "title": "道の駅レスティ唐古・鍵の設置及び管理に関する条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "tawaramoto-r8-june-18",
-   "session_id": "r8-june",
-   "number_label": "議第34号",
-   "kind": "議案",
-   "title": "田原本町消防団員等公務災害補償条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "tawaramoto-r8-june-19",
-   "session_id": "r8-june",
-   "number_label": "議第35号",
-   "kind": "議案",
-   "title": "田原本町学校給食センター新築工事請負契約締結について",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "tawaramoto-r8-june-20",
-   "session_id": "r8-june",
-   "number_label": "同第3号",
-   "kind": "同意",
-   "title": "農業委員会の委員の任命につき議会の同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "tawaramoto-r8-june-21",
-   "session_id": "r8-june",
-   "number_label": "選第1号",
-   "kind": "選挙",
-   "title": "奈良県広域消防組合議会議員の選出について",
-   "result": "指名推選",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/3/2608_gikai_3.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "tawaramoto-r8-june-extra-01",
-   "session_id": "r8-june-extra",
-   "number_label": "議第36号",
-   "kind": "議案",
-   "title": "令和8年度田原本町一般会計補正予算（第2号）",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260626.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "tawaramoto-r8-june-extra-02",
-   "session_id": "r8-june-extra",
-   "number_label": "議第37号",
-   "kind": "議案",
-   "title": "田原本町立まほろば小学校新築工事請負契約締結について",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260626.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "tawaramoto-r8-sept-01",
-   "session_id": "r8-sept",
-   "number_label": "報第10号",
-   "kind": "報告",
-   "title": "町長の専決事項の指定についての報告",
-   "result": "報告のみ",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/3/2611_gikai.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "tawaramoto-r8-sept-02",
-   "session_id": "r8-sept",
-   "number_label": "報第11号",
-   "kind": "報告",
-   "title": "町長の専決事項の指定についての報告",
-   "result": "報告のみ",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/3/2611_gikai.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "tawaramoto-r8-sept-03",
-   "session_id": "r8-sept",
-   "number_label": "報第12号",
-   "kind": "報告",
-   "title": "令和7年度田原本町健全化判断比率の報告",
-   "result": "報告のみ",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/3/2611_gikai.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "tawaramoto-r8-sept-04",
-   "session_id": "r8-sept",
-   "number_label": "報第13号",
-   "kind": "報告",
-   "title": "令和7年度田原本町資金不足比率の報告",
-   "result": "報告のみ",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/3/2611_gikai.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "tawaramoto-r8-sept-05",
-   "session_id": "r8-sept",
-   "number_label": "報第14号",
-   "kind": "報告",
-   "title": "令和7年度田原本町一般会計予算繰越明許費繰越計算書の報告の訂正について",
-   "result": "報告のみ",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/3/2611_gikai.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "tawaramoto-r8-sept-06",
-   "session_id": "r8-sept",
-   "number_label": "議第38号",
-   "kind": "議案",
-   "title": "令和8年度田原本町一般会計補正予算（第3号）",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/0918.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "tawaramoto-r8-sept-07",
-   "session_id": "r8-sept",
-   "number_label": "議第39号",
-   "kind": "議案",
-   "title": "令和8年度田原本町介護保険特別会計補正予算（第2号）",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/0918.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "tawaramoto-r8-sept-08",
-   "session_id": "r8-sept",
-   "number_label": "議第40号",
-   "kind": "議案",
-   "title": "田原本町認可地縁団体印鑑条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/0918.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "tawaramoto-r8-sept-09",
-   "session_id": "r8-sept",
-   "number_label": "議第41号",
-   "kind": "議案",
-   "title": "田原本町長等の損害賠償責任の一部免責に関する条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/0918.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "tawaramoto-r8-sept-10",
-   "session_id": "r8-sept",
-   "number_label": "議第42号",
-   "kind": "議案",
-   "title": "医療法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/0918.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "tawaramoto-r8-sept-11",
-   "session_id": "r8-sept",
-   "number_label": "議第43号",
-   "kind": "議案",
-   "title": "田原本町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/0918.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "tawaramoto-r8-sept-12",
-   "session_id": "r8-sept",
-   "number_label": "議第44号",
-   "kind": "議案",
-   "title": "田原本町廃棄物の処理及び清掃に関する条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/0918.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "tawaramoto-r8-sept-13",
-   "session_id": "r8-sept",
-   "number_label": "議第45号",
-   "kind": "議案",
-   "title": "田原本町営土地改良事業分担金徴収条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/0918.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "tawaramoto-r8-sept-14",
-   "session_id": "r8-sept",
-   "number_label": "議第46号",
-   "kind": "議案",
-   "title": "六の坪井堰改修工事請負契約締結について",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/0918.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "tawaramoto-r8-sept-15",
-   "session_id": "r8-sept",
-   "number_label": "議第47号",
-   "kind": "議案",
-   "title": "財産の取得について",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/0918.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "tawaramoto-r8-sept-16",
-   "session_id": "r8-sept",
-   "number_label": "議第48号",
-   "kind": "議案",
-   "title": "指定管理者の指定について",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/0918.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "tawaramoto-r8-sept-17",
-   "session_id": "r8-sept",
-   "number_label": "議第49号",
-   "kind": "議案",
-   "title": "田原本町第5次総合計画基本構想の策定について",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/0918.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "tawaramoto-r8-sept-18",
-   "session_id": "r8-sept",
-   "number_label": "議第50号",
-   "kind": "議案",
-   "title": "人権擁護委員候補者推薦につき議会の意見を聞くことについて",
-   "result": "適任",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/0918.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "tawaramoto-r8-sept-19",
-   "session_id": "r8-sept",
-   "number_label": "認第1号",
-   "kind": "認定",
-   "title": "令和7年度田原本町各会計決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/0918.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "tawaramoto-r8-oct-extra-01",
-   "session_id": "r8-oct-extra",
-   "number_label": "選挙",
-   "kind": "選挙",
-   "title": "議長選挙",
-   "result": "当選",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/1102.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "tawaramoto-r8-oct-extra-02",
-   "session_id": "r8-oct-extra",
-   "number_label": "選挙",
-   "kind": "選挙",
-   "title": "副議長選挙",
-   "result": "当選",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/1102.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "tawaramoto-r8-oct-extra-03",
-   "session_id": "r8-oct-extra",
-   "number_label": "同第4号",
-   "kind": "同意",
-   "title": "監査委員の選任につき議会の同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/W1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "tawaramoto-r8-dec-01",
-   "session_id": "r8-dec",
-   "number_label": "請願",
-   "kind": "請願",
-   "title": "スクールバス運行基準の見直しを求める請願書",
-   "result": "一部採択",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "tawaramoto-r8-dec-02",
-   "session_id": "r8-dec",
-   "number_label": "議第51号",
-   "kind": "議案",
-   "title": "令和8年度田原本町一般会計補正予算（第4号）",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "tawaramoto-r8-dec-03",
-   "session_id": "r8-dec",
-   "number_label": "議第52号",
-   "kind": "議案",
-   "title": "令和8年度田原本町国民健康保険特別会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "tawaramoto-r8-dec-04",
-   "session_id": "r8-dec",
-   "number_label": "議第53号",
-   "kind": "議案",
-   "title": "令和8年度田原本町介護保険特別会計補正予算（第3号）",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "tawaramoto-r8-dec-05",
-   "session_id": "r8-dec",
-   "number_label": "議第54号",
-   "kind": "議案",
-   "title": "令和8年度田原本町下水道事業会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "tawaramoto-r8-dec-06",
-   "session_id": "r8-dec",
-   "number_label": "議第55号",
-   "kind": "議案",
-   "title": "田原本町みんなのまち・きれいなまち条例",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "tawaramoto-r8-dec-07",
-   "session_id": "r8-dec",
-   "number_label": "議第56号",
-   "kind": "議案",
-   "title": "田原本町立幼稚園教育職員の給与等に関する特別措置に関する条例",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "tawaramoto-r8-dec-08",
-   "session_id": "r8-dec",
-   "number_label": "議第57号",
-   "kind": "議案",
-   "title": "一般職の職員の給与に関する条例等の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "tawaramoto-r8-dec-09",
-   "session_id": "r8-dec",
-   "number_label": "議第58号",
-   "kind": "議案",
-   "title": "田原本町地域経済牽引事業の促進に係る固定資産税の課税免除に関する条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "tawaramoto-r8-dec-10",
-   "session_id": "r8-dec",
-   "number_label": "議第59号",
-   "kind": "議案",
-   "title": "田原本町学校給食センター新築工事請負契約の変更契約締結について",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "tawaramoto-r8-dec-11",
-   "session_id": "r8-dec",
-   "number_label": "議第60号",
-   "kind": "議案",
-   "title": "財産の取得について",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "tawaramoto-r8-dec-12",
-   "session_id": "r8-dec",
-   "number_label": "議第61号",
-   "kind": "議案",
-   "title": "指定管理者の指定について",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "tawaramoto-r8-dec-13",
-   "session_id": "r8-dec",
-   "number_label": "議第62号",
-   "kind": "議案",
-   "title": "指定管理者の指定について",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "tawaramoto-r8-dec-14",
-   "session_id": "r8-dec",
-   "number_label": "議第63号",
-   "kind": "議案",
-   "title": "損害賠償の額の決定について",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "tawaramoto-r8-dec-15",
-   "session_id": "r8-dec",
-   "number_label": "議第64号",
-   "kind": "議案",
-   "title": "天理市との定住自立圏形成協定の一部変更について",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "tawaramoto-r8-dec-16",
-   "session_id": "r8-dec",
-   "number_label": "議第65号",
-   "kind": "議案",
-   "title": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "tawaramoto-r8-dec-17",
-   "session_id": "r8-dec",
-   "number_label": "同第4号",
-   "kind": "同意",
-   "title": "公平委員会の委員の選任につき議会の同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "tawaramoto-r8-dec-18",
-   "session_id": "r8-dec",
-   "number_label": "同第5号",
-   "kind": "同意",
-   "title": "固定資産評価審査委員会の委員の選任につき議会の同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "tawaramoto-r8-dec-19",
-   "session_id": "r8-dec",
-   "number_label": "発議第1号",
-   "kind": "発議",
-   "title": "田原本町議会の個人情報の保護に関する条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  }
- ],
- "bill_contents": [
-  {
-   "bill_id": "tawaramoto-r8-june-01",
-   "level": "normal",
-   "summary": "「町長の専決事項の指定についての報告」は、令和8年第2回定例会（6月）の公式資料に報第3号として掲載されています。結果は「報告のみ」です。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「町長の専決事項の指定についての報告」は、令和8年第2回定例会（6月）の公式資料に報第3号として掲載されています。結果は「報告のみ」です。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/3/2608_gikai_3.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-june-02",
-   "level": "normal",
-   "summary": "「令和7年度田原本町一般会計予算繰越明許費繰越計算書の報告」は、令和8年第2回定例会（6月）の公式資料に報第4号として掲載されています。結果は「報告のみ」です。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度田原本町一般会計予算繰越明許費繰越計算書の報告」は、令和8年第2回定例会（6月）の公式資料に報第4号として掲載されています。結果は「報告のみ」です。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/3/2608_gikai_3.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-june-03",
-   "level": "normal",
-   "summary": "「令和7年度田原本町一般会計補正予算（第10号）の専決処分の報告」は、令和8年第2回定例会（6月）の公式資料に報第5号として掲載されています。結果は「承認」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度田原本町一般会計補正予算（第10号）の専決処分の報告」は、令和8年第2回定例会（6月）の公式資料に報第5号として掲載されています。結果は「承認」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-june-04",
-   "level": "normal",
-   "summary": "「田原本町税条例の一部を改正する条例の専決処分の報告」は、令和8年第2回定例会（6月）の公式資料に報第6号として掲載されています。結果は「承認」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「田原本町税条例の一部を改正する条例の専決処分の報告」は、令和8年第2回定例会（6月）の公式資料に報第6号として掲載されています。結果は「承認」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-june-05",
-   "level": "normal",
-   "summary": "「田原本町都市計画税条例の一部を改正する条例の専決処分の報告」は、令和8年第2回定例会（6月）の公式資料に報第7号として掲載されています。結果は「承認」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「田原本町都市計画税条例の一部を改正する条例の専決処分の報告」は、令和8年第2回定例会（6月）の公式資料に報第7号として掲載されています。結果は「承認」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-june-06",
-   "level": "normal",
-   "summary": "「田原本町国民健康保険税条例等の一部を改正する条例の専決処分の報告」は、令和8年第2回定例会（6月）の公式資料に報第8号として掲載されています。結果は「承認」です。賛成12・反対1で承認されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「田原本町国民健康保険税条例等の一部を改正する条例の専決処分の報告」は、令和8年第2回定例会（6月）の公式資料に報第8号として掲載されています。結果は「承認」です。賛成12・反対1で承認されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-june-07",
-   "level": "normal",
-   "summary": "「田原本町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例の専決処分の報告」は、令和8年第2回定例会（6月）の公式資料に報第9号として掲載されています。結果は「承認」です。賛成12・反対1で承認されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「田原本町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例の専決処分の報告」は、令和8年第2回定例会（6月）の公式資料に報第9号として掲載されています。結果は「承認」です。賛成12・反対1で承認されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-june-08",
-   "level": "normal",
-   "summary": "「令和8年度田原本町一般会計補正予算（第1号）」は、令和8年第2回定例会（6月）の公式資料に議第24号として掲載されています。結果は「可決」です。賛成12・反対1で可決されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度田原本町一般会計補正予算（第1号）」は、令和8年第2回定例会（6月）の公式資料に議第24号として掲載されています。結果は「可決」です。賛成12・反対1で可決されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-june-09",
-   "level": "normal",
-   "summary": "「令和8年度田原本町介護保険特別会計補正予算（第1号）」は、令和8年第2回定例会（6月）の公式資料に議第25号として掲載されています。結果は「可決」です。賛成12・反対1で可決されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度田原本町介護保険特別会計補正予算（第1号）」は、令和8年第2回定例会（6月）の公式資料に議第25号として掲載されています。結果は「可決」です。賛成12・反対1で可決されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-june-10",
-   "level": "normal",
-   "summary": "「田原本町学校給食センター設置条例」は、令和8年第2回定例会（6月）の公式資料に議第26号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「田原本町学校給食センター設置条例」は、令和8年第2回定例会（6月）の公式資料に議第26号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-june-11",
-   "level": "normal",
-   "summary": "「田原本町行政組織条例の一部を改正する条例」は、令和8年第2回定例会（6月）の公式資料に議第27号として掲載されています。結果は「可決」です。賛成12・反対1で可決されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「田原本町行政組織条例の一部を改正する条例」は、令和8年第2回定例会（6月）の公式資料に議第27号として掲載されています。結果は「可決」です。賛成12・反対1で可決されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-june-12",
-   "level": "normal",
-   "summary": "「田原本町印鑑条例の一部を改正する条例」は、令和8年第2回定例会（6月）の公式資料に議第28号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「田原本町印鑑条例の一部を改正する条例」は、令和8年第2回定例会（6月）の公式資料に議第28号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-june-13",
-   "level": "normal",
-   "summary": "「田原本町附属機関に関する条例の一部を改正する条例」は、令和8年第2回定例会（6月）の公式資料に議第29号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「田原本町附属機関に関する条例の一部を改正する条例」は、令和8年第2回定例会（6月）の公式資料に議第29号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-june-14",
-   "level": "normal",
-   "summary": "「職員の特殊勤務手当に関する条例の一部を改正する条例」は、令和8年第2回定例会（6月）の公式資料に議第30号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「職員の特殊勤務手当に関する条例の一部を改正する条例」は、令和8年第2回定例会（6月）の公式資料に議第30号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-june-15",
-   "level": "normal",
-   "summary": "「田原本町の一般職の職員等の旅費に関する条例の一部を改正する条例」は、令和8年第2回定例会（6月）の公式資料に議第31号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「田原本町の一般職の職員等の旅費に関する条例の一部を改正する条例」は、令和8年第2回定例会（6月）の公式資料に議第31号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-june-16",
-   "level": "normal",
-   "summary": "「田原本町税条例の一部を改正する条例」は、令和8年第2回定例会（6月）の公式資料に議第32号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「田原本町税条例の一部を改正する条例」は、令和8年第2回定例会（6月）の公式資料に議第32号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-june-17",
-   "level": "normal",
-   "summary": "「道の駅レスティ唐古・鍵の設置及び管理に関する条例の一部を改正する条例」は、令和8年第2回定例会（6月）の公式資料に議第33号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「道の駅レスティ唐古・鍵の設置及び管理に関する条例の一部を改正する条例」は、令和8年第2回定例会（6月）の公式資料に議第33号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-june-18",
-   "level": "normal",
-   "summary": "「田原本町消防団員等公務災害補償条例の一部を改正する条例」は、令和8年第2回定例会（6月）の公式資料に議第34号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「田原本町消防団員等公務災害補償条例の一部を改正する条例」は、令和8年第2回定例会（6月）の公式資料に議第34号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-june-19",
-   "level": "normal",
-   "summary": "「田原本町学校給食センター新築工事請負契約締結について」は、令和8年第2回定例会（6月）の公式資料に議第35号として掲載されています。結果は「可決」です。賛成10・反対3で可決されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「田原本町学校給食センター新築工事請負契約締結について」は、令和8年第2回定例会（6月）の公式資料に議第35号として掲載されています。結果は「可決」です。賛成10・反対3で可決されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-june-20",
-   "level": "normal",
-   "summary": "「農業委員会の委員の任命につき議会の同意を求めることについて」は、令和8年第2回定例会（6月）の公式資料に同第3号として掲載されています。結果は「同意」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「農業委員会の委員の任命につき議会の同意を求めることについて」は、令和8年第2回定例会（6月）の公式資料に同第3号として掲載されています。結果は「同意」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260611.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-june-21",
-   "level": "normal",
-   "summary": "「奈良県広域消防組合議会議員の選出について」は、令和8年第2回定例会（6月）の公式資料に選第1号として掲載されています。結果は「指名推選」です。竹邑利文議員が選出されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「奈良県広域消防組合議会議員の選出について」は、令和8年第2回定例会（6月）の公式資料に選第1号として掲載されています。結果は「指名推選」です。竹邑利文議員が選出されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/3/2608_gikai_3.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-june-extra-01",
-   "level": "normal",
-   "summary": "「令和8年度田原本町一般会計補正予算（第2号）」は、令和8年第1回臨時会（6月）の公式資料に議第36号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度田原本町一般会計補正予算（第2号）」は、令和8年第1回臨時会（6月）の公式資料に議第36号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260626.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-june-extra-02",
-   "level": "normal",
-   "summary": "「田原本町立まほろば小学校新築工事請負契約締結について」は、令和8年第1回臨時会（6月）の公式資料に議第37号として掲載されています。結果は「可決」です。賛成11・反対2で可決されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「田原本町立まほろば小学校新築工事請負契約締結について」は、令和8年第1回臨時会（6月）の公式資料に議第37号として掲載されています。結果は「可決」です。賛成11・反対2で可決されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260626.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-sept-01",
-   "level": "normal",
-   "summary": "「町長の専決事項の指定についての報告」は、令和8年第3回定例会（9月）の公式資料に報第10号として掲載されています。結果は「報告のみ」です。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「町長の専決事項の指定についての報告」は、令和8年第3回定例会（9月）の公式資料に報第10号として掲載されています。結果は「報告のみ」です。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/3/2611_gikai.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-sept-02",
-   "level": "normal",
-   "summary": "「町長の専決事項の指定についての報告」は、令和8年第3回定例会（9月）の公式資料に報第11号として掲載されています。結果は「報告のみ」です。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「町長の専決事項の指定についての報告」は、令和8年第3回定例会（9月）の公式資料に報第11号として掲載されています。結果は「報告のみ」です。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/3/2611_gikai.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-sept-03",
-   "level": "normal",
-   "summary": "「令和7年度田原本町健全化判断比率の報告」は、令和8年第3回定例会（9月）の公式資料に報第12号として掲載されています。結果は「報告のみ」です。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度田原本町健全化判断比率の報告」は、令和8年第3回定例会（9月）の公式資料に報第12号として掲載されています。結果は「報告のみ」です。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/3/2611_gikai.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-sept-04",
-   "level": "normal",
-   "summary": "「令和7年度田原本町資金不足比率の報告」は、令和8年第3回定例会（9月）の公式資料に報第13号として掲載されています。結果は「報告のみ」です。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度田原本町資金不足比率の報告」は、令和8年第3回定例会（9月）の公式資料に報第13号として掲載されています。結果は「報告のみ」です。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/3/2611_gikai.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-sept-05",
-   "level": "normal",
-   "summary": "「令和7年度田原本町一般会計予算繰越明許費繰越計算書の報告の訂正について」は、令和8年第3回定例会（9月）の公式資料に報第14号として掲載されています。結果は「報告のみ」です。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度田原本町一般会計予算繰越明許費繰越計算書の報告の訂正について」は、令和8年第3回定例会（9月）の公式資料に報第14号として掲載されています。結果は「報告のみ」です。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/3/2611_gikai.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-sept-06",
-   "level": "normal",
-   "summary": "「令和8年度田原本町一般会計補正予算（第3号）」は、令和8年第3回定例会（9月）の公式資料に議第38号として掲載されています。結果は「可決」です。賛成11・反対1・欠席1で可決されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度田原本町一般会計補正予算（第3号）」は、令和8年第3回定例会（9月）の公式資料に議第38号として掲載されています。結果は「可決」です。賛成11・反対1・欠席1で可決されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/0918.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-sept-07",
-   "level": "normal",
-   "summary": "「令和8年度田原本町介護保険特別会計補正予算（第2号）」は、令和8年第3回定例会（9月）の公式資料に議第39号として掲載されています。結果は「可決」です。欠席1を除く全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度田原本町介護保険特別会計補正予算（第2号）」は、令和8年第3回定例会（9月）の公式資料に議第39号として掲載されています。結果は「可決」です。欠席1を除く全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/0918.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-sept-08",
-   "level": "normal",
-   "summary": "「田原本町認可地縁団体印鑑条例の一部を改正する条例」は、令和8年第3回定例会（9月）の公式資料に議第40号として掲載されています。結果は「可決」です。欠席1を除く全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「田原本町認可地縁団体印鑑条例の一部を改正する条例」は、令和8年第3回定例会（9月）の公式資料に議第40号として掲載されています。結果は「可決」です。欠席1を除く全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/0918.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-sept-09",
-   "level": "normal",
-   "summary": "「田原本町長等の損害賠償責任の一部免責に関する条例の一部を改正する条例」は、令和8年第3回定例会（9月）の公式資料に議第41号として掲載されています。結果は「可決」です。欠席1を除く全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「田原本町長等の損害賠償責任の一部免責に関する条例の一部を改正する条例」は、令和8年第3回定例会（9月）の公式資料に議第41号として掲載されています。結果は「可決」です。欠席1を除く全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/0918.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-sept-10",
-   "level": "normal",
-   "summary": "「医療法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例」は、令和8年第3回定例会（9月）の公式資料に議第42号として掲載されています。結果は「可決」です。欠席1を除く全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「医療法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例」は、令和8年第3回定例会（9月）の公式資料に議第42号として掲載されています。結果は「可決」です。欠席1を除く全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/0918.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-sept-11",
-   "level": "normal",
-   "summary": "「田原本町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例」は、令和8年第3回定例会（9月）の公式資料に議第43号として掲載されています。結果は「可決」です。賛成11・反対1・欠席1で可決されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「田原本町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例」は、令和8年第3回定例会（9月）の公式資料に議第43号として掲載されています。結果は「可決」です。賛成11・反対1・欠席1で可決されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/0918.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-sept-12",
-   "level": "normal",
-   "summary": "「田原本町廃棄物の処理及び清掃に関する条例の一部を改正する条例」は、令和8年第3回定例会（9月）の公式資料に議第44号として掲載されています。結果は「可決」です。欠席1を除く全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「田原本町廃棄物の処理及び清掃に関する条例の一部を改正する条例」は、令和8年第3回定例会（9月）の公式資料に議第44号として掲載されています。結果は「可決」です。欠席1を除く全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/0918.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-sept-13",
-   "level": "normal",
-   "summary": "「田原本町営土地改良事業分担金徴収条例の一部を改正する条例」は、令和8年第3回定例会（9月）の公式資料に議第45号として掲載されています。結果は「可決」です。欠席1を除く全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「田原本町営土地改良事業分担金徴収条例の一部を改正する条例」は、令和8年第3回定例会（9月）の公式資料に議第45号として掲載されています。結果は「可決」です。欠席1を除く全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/0918.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-sept-14",
-   "level": "normal",
-   "summary": "「六の坪井堰改修工事請負契約締結について」は、令和8年第3回定例会（9月）の公式資料に議第46号として掲載されています。結果は「可決」です。賛成11・反対1・欠席1で可決されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「六の坪井堰改修工事請負契約締結について」は、令和8年第3回定例会（9月）の公式資料に議第46号として掲載されています。結果は「可決」です。賛成11・反対1・欠席1で可決されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/0918.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-sept-15",
-   "level": "normal",
-   "summary": "「財産の取得について」は、令和8年第3回定例会（9月）の公式資料に議第47号として掲載されています。結果は「可決」です。欠席1を除く全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「財産の取得について」は、令和8年第3回定例会（9月）の公式資料に議第47号として掲載されています。結果は「可決」です。欠席1を除く全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/0918.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-sept-16",
-   "level": "normal",
-   "summary": "「指定管理者の指定について」は、令和8年第3回定例会（9月）の公式資料に議第48号として掲載されています。結果は「可決」です。欠席1を除く全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「指定管理者の指定について」は、令和8年第3回定例会（9月）の公式資料に議第48号として掲載されています。結果は「可決」です。欠席1を除く全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/0918.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-sept-17",
-   "level": "normal",
-   "summary": "「田原本町第5次総合計画基本構想の策定について」は、令和8年第3回定例会（9月）の公式資料に議第49号として掲載されています。結果は「可決」です。賛成11・反対1・欠席1で可決されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「田原本町第5次総合計画基本構想の策定について」は、令和8年第3回定例会（9月）の公式資料に議第49号として掲載されています。結果は「可決」です。賛成11・反対1・欠席1で可決されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/0918.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-sept-18",
-   "level": "normal",
-   "summary": "「人権擁護委員候補者推薦につき議会の意見を聞くことについて」は、令和8年第3回定例会（9月）の公式資料に議第50号として掲載されています。結果は「適任」です。欠席1を除く全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「人権擁護委員候補者推薦につき議会の意見を聞くことについて」は、令和8年第3回定例会（9月）の公式資料に議第50号として掲載されています。結果は「適任」です。欠席1を除く全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/0918.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-sept-19",
-   "level": "normal",
-   "summary": "「令和7年度田原本町各会計決算の認定について」は、令和8年第3回定例会（9月）の公式資料に認第1号として掲載されています。結果は「認定」です。賛成10・反対2・欠席1で認定されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度田原本町各会計決算の認定について」は、令和8年第3回定例会（9月）の公式資料に認第1号として掲載されています。結果は「認定」です。賛成10・反対2・欠席1で認定されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/0918.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-oct-extra-01",
-   "level": "normal",
-   "summary": "「議長選挙」は、令和8年第2回臨時会（10月）の公式資料に選挙として掲載されています。結果は「当選」です。梅谷裕規議員が議長に選ばれました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「議長選挙」は、令和8年第2回臨時会（10月）の公式資料に選挙として掲載されています。結果は「当選」です。梅谷裕規議員が議長に選ばれました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/1102.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-oct-extra-02",
-   "level": "normal",
-   "summary": "「副議長選挙」は、令和8年第2回臨時会（10月）の公式資料に選挙として掲載されています。結果は「当選」です。持田尚顕議員が副議長に選ばれました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「副議長選挙」は、令和8年第2回臨時会（10月）の公式資料に選挙として掲載されています。結果は「当選」です。持田尚顕議員が副議長に選ばれました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/1102.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-oct-extra-03",
-   "level": "normal",
-   "summary": "「監査委員の選任につき議会の同意を求めることについて」は、令和8年第2回臨時会（10月）の公式資料に同第4号として掲載されています。結果は「同意」です。植田昌孝議員を選任することに同意しました（除斥1）。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「監査委員の選任につき議会の同意を求めることについて」は、令和8年第2回臨時会（10月）の公式資料に同第4号として掲載されています。結果は「同意」です。植田昌孝議員を選任することに同意しました（除斥1）。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/W1.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-dec-01",
-   "level": "normal",
-   "summary": "「スクールバス運行基準の見直しを求める請願書」は、令和8年第4回定例会（12月）の公式資料に請願として掲載されています。結果は「一部採択」です。項目1（運行基準の引き下げ）は賛成5・反対8で不採択、項目2（例外規定を設けること）は賛成11・反対2で採択されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「スクールバス運行基準の見直しを求める請願書」は、令和8年第4回定例会（12月）の公式資料に請願として掲載されています。結果は「一部採択」です。項目1（運行基準の引き下げ）は賛成5・反対8で不採択、項目2（例外規定を設けること）は賛成11・反対2で採択されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-dec-02",
-   "level": "normal",
-   "summary": "「令和8年度田原本町一般会計補正予算（第4号）」は、令和8年第4回定例会（12月）の公式資料に議第51号として掲載されています。結果は「可決」です。賛成12・反対1で可決されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度田原本町一般会計補正予算（第4号）」は、令和8年第4回定例会（12月）の公式資料に議第51号として掲載されています。結果は「可決」です。賛成12・反対1で可決されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-dec-03",
-   "level": "normal",
-   "summary": "「令和8年度田原本町国民健康保険特別会計補正予算（第1号）」は、令和8年第4回定例会（12月）の公式資料に議第52号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度田原本町国民健康保険特別会計補正予算（第1号）」は、令和8年第4回定例会（12月）の公式資料に議第52号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-dec-04",
-   "level": "normal",
-   "summary": "「令和8年度田原本町介護保険特別会計補正予算（第3号）」は、令和8年第4回定例会（12月）の公式資料に議第53号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度田原本町介護保険特別会計補正予算（第3号）」は、令和8年第4回定例会（12月）の公式資料に議第53号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-dec-05",
-   "level": "normal",
-   "summary": "「令和8年度田原本町下水道事業会計補正予算（第1号）」は、令和8年第4回定例会（12月）の公式資料に議第54号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度田原本町下水道事業会計補正予算（第1号）」は、令和8年第4回定例会（12月）の公式資料に議第54号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-dec-06",
-   "level": "normal",
-   "summary": "「田原本町みんなのまち・きれいなまち条例」は、令和8年第4回定例会（12月）の公式資料に議第55号として掲載されています。結果は「可決」です。賛成12・反対1で可決されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「田原本町みんなのまち・きれいなまち条例」は、令和8年第4回定例会（12月）の公式資料に議第55号として掲載されています。結果は「可決」です。賛成12・反対1で可決されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-dec-07",
-   "level": "normal",
-   "summary": "「田原本町立幼稚園教育職員の給与等に関する特別措置に関する条例」は、令和8年第4回定例会（12月）の公式資料に議第56号として掲載されています。結果は「可決」です。賛成12・反対1で可決されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「田原本町立幼稚園教育職員の給与等に関する特別措置に関する条例」は、令和8年第4回定例会（12月）の公式資料に議第56号として掲載されています。結果は「可決」です。賛成12・反対1で可決されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-dec-08",
-   "level": "normal",
-   "summary": "「一般職の職員の給与に関する条例等の一部を改正する条例」は、令和8年第4回定例会（12月）の公式資料に議第57号として掲載されています。結果は「可決」です。賛成12・反対1で可決されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「一般職の職員の給与に関する条例等の一部を改正する条例」は、令和8年第4回定例会（12月）の公式資料に議第57号として掲載されています。結果は「可決」です。賛成12・反対1で可決されました。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-dec-09",
-   "level": "normal",
-   "summary": "「田原本町地域経済牽引事業の促進に係る固定資産税の課税免除に関する条例の一部を改正する条例」は、令和8年第4回定例会（12月）の公式資料に議第58号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「田原本町地域経済牽引事業の促進に係る固定資産税の課税免除に関する条例の一部を改正する条例」は、令和8年第4回定例会（12月）の公式資料に議第58号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-dec-10",
-   "level": "normal",
-   "summary": "「田原本町学校給食センター新築工事請負契約の変更契約締結について」は、令和8年第4回定例会（12月）の公式資料に議第59号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「田原本町学校給食センター新築工事請負契約の変更契約締結について」は、令和8年第4回定例会（12月）の公式資料に議第59号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-dec-11",
-   "level": "normal",
-   "summary": "「財産の取得について」は、令和8年第4回定例会（12月）の公式資料に議第60号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「財産の取得について」は、令和8年第4回定例会（12月）の公式資料に議第60号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-dec-12",
-   "level": "normal",
-   "summary": "「指定管理者の指定について」は、令和8年第4回定例会（12月）の公式資料に議第61号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「指定管理者の指定について」は、令和8年第4回定例会（12月）の公式資料に議第61号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-dec-13",
-   "level": "normal",
-   "summary": "「指定管理者の指定について」は、令和8年第4回定例会（12月）の公式資料に議第62号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「指定管理者の指定について」は、令和8年第4回定例会（12月）の公式資料に議第62号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-dec-14",
-   "level": "normal",
-   "summary": "「損害賠償の額の決定について」は、令和8年第4回定例会（12月）の公式資料に議第63号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「損害賠償の額の決定について」は、令和8年第4回定例会（12月）の公式資料に議第63号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-dec-15",
-   "level": "normal",
-   "summary": "「天理市との定住自立圏形成協定の一部変更について」は、令和8年第4回定例会（12月）の公式資料に議第64号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「天理市との定住自立圏形成協定の一部変更について」は、令和8年第4回定例会（12月）の公式資料に議第64号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-dec-16",
-   "level": "normal",
-   "summary": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回定例会（12月）の公式資料に議第65号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回定例会（12月）の公式資料に議第65号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-dec-17",
-   "level": "normal",
-   "summary": "「公平委員会の委員の選任につき議会の同意を求めることについて」は、令和8年第4回定例会（12月）の公式資料に同第4号として掲載されています。結果は「同意」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「公平委員会の委員の選任につき議会の同意を求めることについて」は、令和8年第4回定例会（12月）の公式資料に同第4号として掲載されています。結果は「同意」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-dec-18",
-   "level": "normal",
-   "summary": "「固定資産評価審査委員会の委員の選任につき議会の同意を求めることについて」は、令和8年第4回定例会（12月）の公式資料に同第5号として掲載されています。結果は「同意」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「固定資産評価審査委員会の委員の選任につき議会の同意を求めることについて」は、令和8年第4回定例会（12月）の公式資料に同第5号として掲載されています。結果は「同意」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf"
-  },
-  {
-   "bill_id": "tawaramoto-r8-dec-19",
-   "level": "normal",
-   "summary": "「田原本町議会の個人情報の保護に関する条例の一部を改正する条例」は、令和8年第4回定例会（12月）の公式資料に発議第1号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「田原本町議会の個人情報の保護に関する条例の一部を改正する条例」は、令和8年第4回定例会（12月）の公式資料に発議第1号として掲載されています。結果は「可決」です。全員賛成でした。公式資料（田原本町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20261211.pdf"
-  }
- ],
- "general_questions": [
-  {
-   "session_id": "r8-june",
-   "member_name": "竹邑利文",
-   "faction": null,
-   "topics": [
-    "「ともぱ！たわらもと」について",
-    "刑法犯の認知件数について",
-    "小中校生の事故について",
-    "いじめ重大化防止について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260525.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "梅谷裕規",
-   "faction": null,
-   "topics": [
-    "地域振興券の各世帯への配布方法について",
-    "自転車の交通違反取締強化に対する町の対応について",
-    "公募型プロポーザル方式の実施状況について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260525.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "杉岡雅司",
-   "faction": null,
-   "topics": [
-    "「たわらもとええ道プロジェクト」の進捗状況について",
-    "男性のヒトパピローマウイルス(HPV）ワクチンの予防接種費用の助成について",
-    "「ともぱ！たわらもと」の利用状況と課題について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260525.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "𠮷田容工",
-   "faction": null,
-   "topics": [
-    "ごみ収集について",
-    "中学校給食費無償化について",
-    "公園管理について",
-    "町道等の管理について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260525.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "村上清司",
-   "faction": null,
-   "topics": [
-    "田原本町の町道敷の不法投棄について",
-    "公共施設のトイレの洋式化について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260525.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "梅本直子",
-   "faction": null,
-   "topics": [
-    "保育園の待機児童と幼稚園のあり方について",
-    "郷土愛を育む取り組みについて",
-    "歴史文化を活かした魅力発信・継承・活用について",
-    "ユースの居場所と現在の運営準備について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260525.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "宮川隆男",
-   "faction": null,
-   "topics": [
-    "特定外来生物クビアカツヤカミキリについて",
-    "保育園の支給認定区分について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260525.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "後藤亮太",
-   "faction": null,
-   "topics": [
-    "町職員の勤務環境及び人材確保について",
-    "災害時における避難所環境の充実について",
-    "猛暑下における子どもたちの通学時の日傘活用について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260525.pdf",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "西川六男",
-   "faction": null,
-   "topics": [
-    "議会に提案した審議のための重要な議案等の誤りの多発について",
-    "住民サービスを向上させるための職員の人事を！",
-    "田原本町のすべての子どもたちに行き届いた教育を保障するために",
-    "保育園・幼稚園の保育および教育について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260525.pdf",
-   "sort_order": 9
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "前砂政直",
-   "faction": null,
-   "topics": [
-    "近鉄田原本駅東側(旧町内)地域の開発と今後の課題について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260525.pdf",
-   "sort_order": 10
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "藤井誠人",
-   "faction": null,
-   "topics": [
-    "地域防災計画における予備自衛官等との平時からの連携について",
-    "RESAS・RAIDAを活用した、データに基づくまちづくりについて",
-    "ふるさと納税における現地利用型返礼の現状評価と拡充について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/20260525.pdf",
-   "sort_order": 11
-  },
-  {
-   "session_id": "r8-sept",
-   "member_name": "竹邑利文",
-   "faction": null,
-   "topics": [
-    "ヤングケアラーについて",
-    "学童保育について",
-    "教育行政について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/202608253.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-sept",
-   "member_name": "梅谷裕規",
-   "faction": null,
-   "topics": [
-    "「つなぐグローバル教育事業」の進捗と中学生の海外研修の導入について",
-    "役場本庁舎開庁時間変更の実証期間の結果とマイナンバーカード平日受付時間の延長と休日開庁について",
-    "田原本駅西側広場の植栽の整備について",
-    "一人暮らしの高齢者の方などを熱中症から守る見守り体制の整備について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/202608253.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-sept",
-   "member_name": "𠮷田容工",
-   "faction": null,
-   "topics": [
-    "学校における携帯電話の取扱いについて",
-    "幸町交差点改良工事について",
-    "国民スポーツ大会実施は大きな負担について",
-    "老人福祉センター機能再編後の利用状況について",
-    "アライグマ対策について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/202608253.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-sept",
-   "member_name": "杉岡雅司",
-   "faction": null,
-   "topics": [
-    "農業の将来を見据えた地籍調査について",
-    "学童保育の待機児童対策について",
-    "保育所の待機児童対策について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/202608253.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-sept",
-   "member_name": "前砂政直",
-   "faction": null,
-   "topics": [
-    "高齢者の居場所づくりについて",
-    "熊本地震を踏まえた田原本町の災害発生時における避難所及び支援物資等の対策について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/202608253.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-sept",
-   "member_name": "梅本直子",
-   "faction": null,
-   "topics": [
-    "産後ケアについて",
-    "教育大綱の実現に向けた「田原本未来学(仮)」のすすめについて"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/202608253.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-sept",
-   "member_name": "藤井誠人",
-   "faction": null,
-   "topics": [
-    "災害時に家族を守る「家族継続計画（FCP）」について",
-    "「捨てる」から「つなぐ」へ―地域資源を循環させる仕組みづくりについて",
-    "相続農地・管理困難農地への対応について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/202608253.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-sept",
-   "member_name": "西川六男",
-   "faction": null,
-   "topics": [
-    "待機児童の解消を！＝子育て支援を必要としている町民の皆様の願いに沿った実効ある取り組みを！＝",
-    "新しく設置する小規模保育所について",
-    "中学校・幼稚園の再配置について",
-    "平野小学校・南小学校について",
-    "唐古・鍵 考古学ミュージアムを北幼稚園・北小学校に移転設置を！"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/202608253.pdf",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-sept",
-   "member_name": "後藤亮太",
-   "faction": null,
-   "topics": [
-    "クビアカツヤカミキリムシの防除について",
-    "空き家対策について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/202608253.pdf",
-   "sort_order": 9
-  },
-  {
-   "session_id": "r8-sept",
-   "member_name": "名越豊",
-   "faction": null,
-   "topics": [
-    "田原本町公式LINEの利便性向上によるスマホ町役場化",
-    "時代や環境の変化に適応した学校ルールの見直しと子どもたちの安全で健やかな成長環境の創出について",
-    "子育て世帯の家計を助ける制服リユース事業について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/202608253.pdf",
-   "sort_order": 10
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "竹邑利文",
-   "faction": null,
-   "topics": [
-    "町長の政策について",
-    "地域クラブ活動について",
-    "ガス漏れ発生について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/202611241.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "𠮷田容工",
-   "faction": null,
-   "topics": [
-    "不明金４１５，６６０円について",
-    "補聴器購入費助成制度について",
-    "「防災無線が聞こえない」について",
-    "地震時の避難所について",
-    "認定こども園の移転について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/202611241.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "後藤亮太",
-   "faction": null,
-   "topics": [
-    "小学校統廃合に伴うスクールバス運行について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/202611241.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "宮川隆男",
-   "faction": null,
-   "topics": [
-    "在宅医療について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/202611241.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "村上清司",
-   "faction": null,
-   "topics": [
-    "異世代ホームシェア「ソリデール事業」の導入について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/202611241.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "前砂政直",
-   "faction": null,
-   "topics": [
-    "奈良県運転免許センターの移転に伴う周辺整備と青垣生涯学習センターの再整備との連携について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/202611241.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "梅本直子",
-   "faction": null,
-   "topics": [
-    "地域での活動が生み出す価値とそれを支える仕組みについて",
-    "女性の健康を守るためのがん検診について",
-    "災害時における高齢者・医療的ケアの必要な方への支援体制について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/202611241.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "藤井誠人",
-   "faction": null,
-   "topics": [
-    "防災庁発足を踏まえた事前防災の実効性向上について",
-    "N-E.X.T.ハイスクール・磯城野高校と地域をつなぐ実践的な学びについて"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/202611241.pdf",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "西川六男",
-   "faction": null,
-   "topics": [
-    "「優秀な人材確保」と「有能な人材育成」を！",
-    "田原本町の町づくりのために基盤整備を！"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.tawaramoto.nara.jp/material/files/group/29/202611241.pdf",
-   "sort_order": 9
-  }
- ],
- "councilors": [
-  {
-   "seat_number": 1,
-   "name": "後藤亮太",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.tawaramoto.nara.jp/prefectural_assembly/13981.html"
-  },
-  {
-   "seat_number": 2,
-   "name": "名越豊",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.tawaramoto.nara.jp/prefectural_assembly/13981.html"
-  },
-  {
-   "seat_number": 3,
-   "name": "梅本直子",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.tawaramoto.nara.jp/prefectural_assembly/13981.html"
-  },
-  {
-   "seat_number": 4,
-   "name": "宮川隆男",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.tawaramoto.nara.jp/prefectural_assembly/13981.html"
-  },
-  {
-   "seat_number": 5,
-   "name": "前砂政直",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.tawaramoto.nara.jp/prefectural_assembly/13981.html"
-  },
-  {
-   "seat_number": 6,
-   "name": "杉岡雅司",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.tawaramoto.nara.jp/prefectural_assembly/13981.html"
-  },
-  {
-   "seat_number": 7,
-   "name": "持田尚顕",
-   "role": "副議長",
-   "faction": null,
-   "source_url": "https://www.town.tawaramoto.nara.jp/prefectural_assembly/13981.html"
-  },
-  {
-   "seat_number": 8,
-   "name": "梅谷裕規",
-   "role": "議長",
-   "faction": null,
-   "source_url": "https://www.town.tawaramoto.nara.jp/prefectural_assembly/13981.html"
-  },
-  {
-   "seat_number": 9,
-   "name": "藤井誠人",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.tawaramoto.nara.jp/prefectural_assembly/13981.html"
-  },
-  {
-   "seat_number": 10,
-   "name": "村上清司",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.tawaramoto.nara.jp/prefectural_assembly/13981.html"
-  },
-  {
-   "seat_number": 11,
-   "name": "西川六男",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.tawaramoto.nara.jp/prefectural_assembly/13981.html"
-  },
-  {
-   "seat_number": 12,
-   "name": "竹邑利文",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.tawaramoto.nara.jp/prefectural_assembly/13981.html"
-  },
-  {
-   "seat_number": 13,
-   "name": "𠮷田容工",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.tawaramoto.nara.jp/prefectural_assembly/13981.html"
-  },
-  {
-   "seat_number": 14,
-   "name": "植田昌孝",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.tawaramoto.nara.jp/prefectural_assembly/13981.html"
-  }
- ]
+  "sessions": [
+    {
+      "id": "r8-june",
+      "name": "令和8年第2回定例会",
+      "kind": "定例会",
+      "starts_on": "2026-06-09",
+      "ends_on": "2026-06-15",
+      "status": "held",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641",
+      "sort_order": 1,
+      "summary": "報告6件・議案5件・選挙1件の計12件を収録。一般質問は3名（会議録から収録）。否決・不認定・不採択はありませんでした。"
+    },
+    {
+      "id": "r8-july-extra",
+      "name": "令和8年第1回臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-07-23",
+      "ends_on": "2026-07-23",
+      "status": "held",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657",
+      "sort_order": 2,
+      "summary": "議案1件・辞職許可2件・選挙2件・選任2件・同意1件の計8件を収録。議長・副議長が交代しました。"
+    },
+    {
+      "id": "r8-september",
+      "name": "令和8年第3回定例会",
+      "kind": "定例会",
+      "starts_on": "2026-09-08",
+      "ends_on": "2026-09-16",
+      "status": "held",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690",
+      "sort_order": 3,
+      "summary": "発議1件・同意1件・決算認定2件・議案4件の計8件を収録。一般質問は4名（会議録から収録）。否決・不認定・不採択はありませんでした。"
+    },
+    {
+      "id": "r8-december",
+      "name": "令和8年第4回定例会",
+      "kind": "定例会",
+      "starts_on": "2026-12-07",
+      "ends_on": "2026-12-11",
+      "status": "held",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739",
+      "sort_order": 4,
+      "summary": "発議2件・選挙1件・報告1件・議案8件の計12件を収録。審議結果は公式公表済み。一般質問の質問者は会議録未公表のため未収録です。"
+    },
+    {
+      "id": "r9-march",
+      "name": "令和9年3月定例会",
+      "kind": "定例会",
+      "starts_on": null,
+      "ends_on": null,
+      "status": "scheduled",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=1214",
+      "sort_order": 5,
+      "summary": "開催予定です。日程・議案・一般質問は公式未公表です。"
+    }
+  ],
+  "bills": [
+    {
+      "id": "takatori-r8-june-01",
+      "session_id": "r8-june",
+      "number_label": "報第1号",
+      "kind": "報告",
+      "title": "専決処分の報告について（令和8年3月30日専決）（令和7年度高取町一般会計補正予算（第9号））",
+      "result": "報告承認",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "takatori-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "報第2号",
+      "kind": "報告",
+      "title": "専決処分の報告について（令和8年3月31日専決）（高取町税条例等の一部改正について）",
+      "result": "報告承認",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "takatori-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "報第3号",
+      "kind": "報告",
+      "title": "専決処分の報告について（令和8年3月31日専決）（高取町国民健康保険税条例の一部改正について）",
+      "result": "報告承認",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "takatori-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "報第4号",
+      "kind": "報告",
+      "title": "令和7年度高取町一般会計繰越明許費繰越計算書の報告について",
+      "result": "報告承認",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "takatori-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "報第5号",
+      "kind": "報告",
+      "title": "令和7年度高取町下水道事業会計予算繰越計算書の報告について",
+      "result": "報告承認",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "takatori-r8-june-06",
+      "session_id": "r8-june",
+      "number_label": "報第6号",
+      "kind": "報告",
+      "title": "高取町土地開発公社の経営状況について",
+      "result": "報告承認",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "takatori-r8-june-07",
+      "session_id": "r8-june",
+      "number_label": "議第1号",
+      "kind": "議案",
+      "title": "令和8年度高取町一般会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "takatori-r8-june-08",
+      "session_id": "r8-june",
+      "number_label": "議第2号",
+      "kind": "議案",
+      "title": "令和8年度高取町介護保険特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "takatori-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "議第3号",
+      "kind": "議案",
+      "title": "高取町消防団員等公務災害補償条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "takatori-r8-june-10",
+      "session_id": "r8-june",
+      "number_label": "議第4号",
+      "kind": "議案",
+      "title": "工事請負契約について",
+      "result": "原案可決",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "takatori-r8-june-11",
+      "session_id": "r8-june",
+      "number_label": "議第5号",
+      "kind": "議案",
+      "title": "工事請負契約について",
+      "result": "原案可決",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "takatori-r8-june-12",
+      "session_id": "r8-june",
+      "number_label": "選第1号",
+      "kind": "選挙",
+      "title": "奈良県広域消防組合議会議員の選挙について",
+      "result": "選挙決定",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "takatori-r8-july-extra-01",
+      "session_id": "r8-july-extra",
+      "number_label": "議第1号",
+      "kind": "議案",
+      "title": "人権擁護委員候補者の推薦について",
+      "result": "原案可決",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "takatori-r8-july-extra-02",
+      "session_id": "r8-july-extra",
+      "number_label": "許第1号",
+      "kind": "許可",
+      "title": "高取町議会議長の辞職許可について",
+      "result": "辞任許可",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "takatori-r8-july-extra-03",
+      "session_id": "r8-july-extra",
+      "number_label": "選第1号",
+      "kind": "選挙",
+      "title": "高取町議会議長の選挙について",
+      "result": "選挙決定",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "takatori-r8-july-extra-04",
+      "session_id": "r8-july-extra",
+      "number_label": "許第2号",
+      "kind": "許可",
+      "title": "高取町議会副議長の辞職許可について",
+      "result": "辞任許可",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "takatori-r8-july-extra-05",
+      "session_id": "r8-july-extra",
+      "number_label": "選第2号",
+      "kind": "選挙",
+      "title": "高取町議会副議長の選挙について",
+      "result": "選挙決定",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "takatori-r8-july-extra-06",
+      "session_id": "r8-july-extra",
+      "number_label": "選任",
+      "kind": "選任",
+      "title": "議会常任委員会委員及び議会運営委員会委員の選任について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "takatori-r8-july-extra-07",
+      "session_id": "r8-july-extra",
+      "number_label": "選任",
+      "kind": "選任",
+      "title": "正副委員長の選任について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "takatori-r8-july-extra-08",
+      "session_id": "r8-july-extra",
+      "number_label": "同第1号",
+      "kind": "同意",
+      "title": "高取町監査委員の選任について",
+      "result": "同意可決",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "takatori-r8-september-01",
+      "session_id": "r8-september",
+      "number_label": "発第1号",
+      "kind": "発議",
+      "title": "高取町議会特別委員会の設置について",
+      "result": "原案可決",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "takatori-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "同第1号",
+      "kind": "同意",
+      "title": "高取町教育長の任命について",
+      "result": "同意可決",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "takatori-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "認第1号",
+      "kind": "認定",
+      "title": "令和7年度高取町一般会計及び特別会計歳入歳出決算の認定について",
+      "result": "認定可決",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "takatori-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "認第2号",
+      "kind": "認定",
+      "title": "令和7年度高取町下水道事業会計決算の認定について",
+      "result": "認定可決",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "takatori-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "議第1号",
+      "kind": "議案",
+      "title": "令和8年度高取町一般会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "takatori-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "議第2号",
+      "kind": "議案",
+      "title": "令和8年度高取町介護保険特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "takatori-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "議第3号",
+      "kind": "議案",
+      "title": "高取町子ども医療費助成条例等の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "takatori-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "議第4号",
+      "kind": "議案",
+      "title": "高取町系統用蓄電池施設の設置及び管理に関する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "takatori-r8-december-01",
+      "session_id": "r8-december",
+      "number_label": "発第1号",
+      "kind": "発議",
+      "title": "高取町議会の個人情報の保護に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "takatori-r8-december-02",
+      "session_id": "r8-december",
+      "number_label": "発第2号",
+      "kind": "発議",
+      "title": "奈良県立橿原文化会館の閉館方針の見直しを求める意見書について",
+      "result": "原案可決",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "takatori-r8-december-03",
+      "session_id": "r8-december",
+      "number_label": "選第1号",
+      "kind": "選挙",
+      "title": "奈良県広域水道企業団議会議員の選挙について",
+      "result": "選挙決定",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "takatori-r8-december-04",
+      "session_id": "r8-december",
+      "number_label": "報第1号",
+      "kind": "報告",
+      "title": "専決処分の報告について（令和8年11月16日専決）（令和8年度高取町一般会計補正予算（第3号））",
+      "result": "報告承認",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "takatori-r8-december-05",
+      "session_id": "r8-december",
+      "number_label": "議第1号",
+      "kind": "議案",
+      "title": "令和8年度高取町一般会計補正予算（第4号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "takatori-r8-december-06",
+      "session_id": "r8-december",
+      "number_label": "議第2号",
+      "kind": "議案",
+      "title": "令和8年度高取町国民健康保険特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "takatori-r8-december-07",
+      "session_id": "r8-december",
+      "number_label": "議第3号",
+      "kind": "議案",
+      "title": "一般職の職員の給与に関する条例等の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "takatori-r8-december-08",
+      "session_id": "r8-december",
+      "number_label": "議第4号",
+      "kind": "議案",
+      "title": "高取町の特別職の職員で非常勤のものの報酬、費用弁償に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "takatori-r8-december-09",
+      "session_id": "r8-december",
+      "number_label": "議第5号",
+      "kind": "議案",
+      "title": "高取町消防団員の定員、任免、給与、服務等に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "takatori-r8-december-10",
+      "session_id": "r8-december",
+      "number_label": "議第6号",
+      "kind": "議案",
+      "title": "工事請負契約の変更について",
+      "result": "原案可決",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "takatori-r8-december-11",
+      "session_id": "r8-december",
+      "number_label": "議第7号",
+      "kind": "議案",
+      "title": "財産の取得について",
+      "result": "原案可決",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "takatori-r8-december-12",
+      "session_id": "r8-december",
+      "number_label": "議第8号",
+      "kind": "議案",
+      "title": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について",
+      "result": "原案可決",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739",
+      "source_is_pdf": false,
+      "sort_order": 12
+    }
+  ],
+  "bill_contents": [
+    {
+      "bill_id": "takatori-r8-june-01",
+      "level": "normal",
+      "summary": "「専決処分の報告について（令和8年3月30日専決）（令和7年度高取町一般会計補正予算（第9号））」は、令和8年第2回定例会の公式審議結果に報第1号として掲載されています。結果は「報告承認」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「専決処分の報告について（令和8年3月30日専決）（令和7年度高取町一般会計補正予算（第9号））」は、令和8年第2回定例会の公式審議結果に報第1号として掲載されています。結果は「報告承認」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641"
+    },
+    {
+      "bill_id": "takatori-r8-june-02",
+      "level": "normal",
+      "summary": "「専決処分の報告について（令和8年3月31日専決）（高取町税条例等の一部改正について）」は、令和8年第2回定例会の公式審議結果に報第2号として掲載されています。結果は「報告承認」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「専決処分の報告について（令和8年3月31日専決）（高取町税条例等の一部改正について）」は、令和8年第2回定例会の公式審議結果に報第2号として掲載されています。結果は「報告承認」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641"
+    },
+    {
+      "bill_id": "takatori-r8-june-03",
+      "level": "normal",
+      "summary": "「専決処分の報告について（令和8年3月31日専決）（高取町国民健康保険税条例の一部改正について）」は、令和8年第2回定例会の公式審議結果に報第3号として掲載されています。結果は「報告承認」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「専決処分の報告について（令和8年3月31日専決）（高取町国民健康保険税条例の一部改正について）」は、令和8年第2回定例会の公式審議結果に報第3号として掲載されています。結果は「報告承認」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641"
+    },
+    {
+      "bill_id": "takatori-r8-june-04",
+      "level": "normal",
+      "summary": "「令和7年度高取町一般会計繰越明許費繰越計算書の報告について」は、令和8年第2回定例会の公式審議結果に報第4号として掲載されています。結果は「報告承認」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「令和7年度高取町一般会計繰越明許費繰越計算書の報告について」は、令和8年第2回定例会の公式審議結果に報第4号として掲載されています。結果は「報告承認」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641"
+    },
+    {
+      "bill_id": "takatori-r8-june-05",
+      "level": "normal",
+      "summary": "「令和7年度高取町下水道事業会計予算繰越計算書の報告について」は、令和8年第2回定例会の公式審議結果に報第5号として掲載されています。結果は「報告承認」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「令和7年度高取町下水道事業会計予算繰越計算書の報告について」は、令和8年第2回定例会の公式審議結果に報第5号として掲載されています。結果は「報告承認」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641"
+    },
+    {
+      "bill_id": "takatori-r8-june-06",
+      "level": "normal",
+      "summary": "「高取町土地開発公社の経営状況について」は、令和8年第2回定例会の公式審議結果に報第6号として掲載されています。結果は「報告承認」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「高取町土地開発公社の経営状況について」は、令和8年第2回定例会の公式審議結果に報第6号として掲載されています。結果は「報告承認」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641"
+    },
+    {
+      "bill_id": "takatori-r8-june-07",
+      "level": "normal",
+      "summary": "「令和8年度高取町一般会計補正予算（第1号）」は、令和8年第2回定例会の公式審議結果に議第1号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「令和8年度高取町一般会計補正予算（第1号）」は、令和8年第2回定例会の公式審議結果に議第1号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641"
+    },
+    {
+      "bill_id": "takatori-r8-june-08",
+      "level": "normal",
+      "summary": "「令和8年度高取町介護保険特別会計補正予算（第1号）」は、令和8年第2回定例会の公式審議結果に議第2号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「令和8年度高取町介護保険特別会計補正予算（第1号）」は、令和8年第2回定例会の公式審議結果に議第2号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641"
+    },
+    {
+      "bill_id": "takatori-r8-june-09",
+      "level": "normal",
+      "summary": "「高取町消防団員等公務災害補償条例の一部改正について」は、令和8年第2回定例会の公式審議結果に議第3号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「高取町消防団員等公務災害補償条例の一部改正について」は、令和8年第2回定例会の公式審議結果に議第3号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641"
+    },
+    {
+      "bill_id": "takatori-r8-june-10",
+      "level": "normal",
+      "summary": "「工事請負契約について」は、令和8年第2回定例会の公式審議結果に議第4号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「工事請負契約について」は、令和8年第2回定例会の公式審議結果に議第4号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641"
+    },
+    {
+      "bill_id": "takatori-r8-june-11",
+      "level": "normal",
+      "summary": "「工事請負契約について」は、令和8年第2回定例会の公式審議結果に議第5号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「工事請負契約について」は、令和8年第2回定例会の公式審議結果に議第5号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641"
+    },
+    {
+      "bill_id": "takatori-r8-june-12",
+      "level": "normal",
+      "summary": "「奈良県広域消防組合議会議員の選挙について」は、令和8年第2回定例会の公式審議結果に選第1号として掲載されています。結果は「選挙決定」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「奈良県広域消防組合議会議員の選挙について」は、令和8年第2回定例会の公式審議結果に選第1号として掲載されています。結果は「選挙決定」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641"
+    },
+    {
+      "bill_id": "takatori-r8-july-extra-01",
+      "level": "normal",
+      "summary": "「人権擁護委員候補者の推薦について」は、令和8年第1回臨時会の公式審議結果に議第1号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「人権擁護委員候補者の推薦について」は、令和8年第1回臨時会の公式審議結果に議第1号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657"
+    },
+    {
+      "bill_id": "takatori-r8-july-extra-02",
+      "level": "normal",
+      "summary": "「高取町議会議長の辞職許可について」は、令和8年第1回臨時会の公式審議結果に許第1号として掲載されています。結果は「辞任許可」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「高取町議会議長の辞職許可について」は、令和8年第1回臨時会の公式審議結果に許第1号として掲載されています。結果は「辞任許可」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657"
+    },
+    {
+      "bill_id": "takatori-r8-july-extra-03",
+      "level": "normal",
+      "summary": "「高取町議会議長の選挙について」は、令和8年第1回臨時会の公式審議結果に選第1号として掲載されています。結果は「選挙決定」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「高取町議会議長の選挙について」は、令和8年第1回臨時会の公式審議結果に選第1号として掲載されています。結果は「選挙決定」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657"
+    },
+    {
+      "bill_id": "takatori-r8-july-extra-04",
+      "level": "normal",
+      "summary": "「高取町議会副議長の辞職許可について」は、令和8年第1回臨時会の公式審議結果に許第2号として掲載されています。結果は「辞任許可」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「高取町議会副議長の辞職許可について」は、令和8年第1回臨時会の公式審議結果に許第2号として掲載されています。結果は「辞任許可」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657"
+    },
+    {
+      "bill_id": "takatori-r8-july-extra-05",
+      "level": "normal",
+      "summary": "「高取町議会副議長の選挙について」は、令和8年第1回臨時会の公式審議結果に選第2号として掲載されています。結果は「選挙決定」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「高取町議会副議長の選挙について」は、令和8年第1回臨時会の公式審議結果に選第2号として掲載されています。結果は「選挙決定」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657"
+    },
+    {
+      "bill_id": "takatori-r8-july-extra-06",
+      "level": "normal",
+      "summary": "「議会常任委員会委員及び議会運営委員会委員の選任について」は、令和8年第1回臨時会の公式審議結果に選任として掲載されています。結果は「結果は公式サイトで未公表」です。公式審議結果表の結果欄は空欄のため、結果は公式サイトで未公表として記録しています。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「議会常任委員会委員及び議会運営委員会委員の選任について」は、令和8年第1回臨時会の公式審議結果に選任として掲載されています。結果は「結果は公式サイトで未公表」です。公式審議結果表の結果欄は空欄のため、結果は公式サイトで未公表として記録しています。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657"
+    },
+    {
+      "bill_id": "takatori-r8-july-extra-07",
+      "level": "normal",
+      "summary": "「正副委員長の選任について」は、令和8年第1回臨時会の公式審議結果に選任として掲載されています。結果は「結果は公式サイトで未公表」です。公式審議結果表の結果欄は空欄のため、結果は公式サイトで未公表として記録しています。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「正副委員長の選任について」は、令和8年第1回臨時会の公式審議結果に選任として掲載されています。結果は「結果は公式サイトで未公表」です。公式審議結果表の結果欄は空欄のため、結果は公式サイトで未公表として記録しています。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657"
+    },
+    {
+      "bill_id": "takatori-r8-july-extra-08",
+      "level": "normal",
+      "summary": "「高取町監査委員の選任について」は、令和8年第1回臨時会の公式審議結果に同第1号として掲載されています。結果は「同意可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「高取町監査委員の選任について」は、令和8年第1回臨時会の公式審議結果に同第1号として掲載されています。結果は「同意可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657"
+    },
+    {
+      "bill_id": "takatori-r8-september-01",
+      "level": "normal",
+      "summary": "「高取町議会特別委員会の設置について」は、令和8年第3回定例会の公式審議結果に発第1号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「高取町議会特別委員会の設置について」は、令和8年第3回定例会の公式審議結果に発第1号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690"
+    },
+    {
+      "bill_id": "takatori-r8-september-02",
+      "level": "normal",
+      "summary": "「高取町教育長の任命について」は、令和8年第3回定例会の公式審議結果に同第1号として掲載されています。結果は「同意可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「高取町教育長の任命について」は、令和8年第3回定例会の公式審議結果に同第1号として掲載されています。結果は「同意可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690"
+    },
+    {
+      "bill_id": "takatori-r8-september-03",
+      "level": "normal",
+      "summary": "「令和7年度高取町一般会計及び特別会計歳入歳出決算の認定について」は、令和8年第3回定例会の公式審議結果に認第1号として掲載されています。結果は「認定可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「令和7年度高取町一般会計及び特別会計歳入歳出決算の認定について」は、令和8年第3回定例会の公式審議結果に認第1号として掲載されています。結果は「認定可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690"
+    },
+    {
+      "bill_id": "takatori-r8-september-04",
+      "level": "normal",
+      "summary": "「令和7年度高取町下水道事業会計決算の認定について」は、令和8年第3回定例会の公式審議結果に認第2号として掲載されています。結果は「認定可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「令和7年度高取町下水道事業会計決算の認定について」は、令和8年第3回定例会の公式審議結果に認第2号として掲載されています。結果は「認定可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690"
+    },
+    {
+      "bill_id": "takatori-r8-september-05",
+      "level": "normal",
+      "summary": "「令和8年度高取町一般会計補正予算（第2号）」は、令和8年第3回定例会の公式審議結果に議第1号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「令和8年度高取町一般会計補正予算（第2号）」は、令和8年第3回定例会の公式審議結果に議第1号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690"
+    },
+    {
+      "bill_id": "takatori-r8-september-06",
+      "level": "normal",
+      "summary": "「令和8年度高取町介護保険特別会計補正予算（第2号）」は、令和8年第3回定例会の公式審議結果に議第2号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「令和8年度高取町介護保険特別会計補正予算（第2号）」は、令和8年第3回定例会の公式審議結果に議第2号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690"
+    },
+    {
+      "bill_id": "takatori-r8-september-07",
+      "level": "normal",
+      "summary": "「高取町子ども医療費助成条例等の一部改正について」は、令和8年第3回定例会の公式審議結果に議第3号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「高取町子ども医療費助成条例等の一部改正について」は、令和8年第3回定例会の公式審議結果に議第3号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690"
+    },
+    {
+      "bill_id": "takatori-r8-september-08",
+      "level": "normal",
+      "summary": "「高取町系統用蓄電池施設の設置及び管理に関する条例の制定について」は、令和8年第3回定例会の公式審議結果に議第4号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「高取町系統用蓄電池施設の設置及び管理に関する条例の制定について」は、令和8年第3回定例会の公式審議結果に議第4号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690"
+    },
+    {
+      "bill_id": "takatori-r8-december-01",
+      "level": "normal",
+      "summary": "「高取町議会の個人情報の保護に関する条例の一部改正について」は、令和8年第4回定例会の公式審議結果に発第1号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「高取町議会の個人情報の保護に関する条例の一部改正について」は、令和8年第4回定例会の公式審議結果に発第1号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739"
+    },
+    {
+      "bill_id": "takatori-r8-december-02",
+      "level": "normal",
+      "summary": "「奈良県立橿原文化会館の閉館方針の見直しを求める意見書について」は、令和8年第4回定例会の公式審議結果に発第2号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「奈良県立橿原文化会館の閉館方針の見直しを求める意見書について」は、令和8年第4回定例会の公式審議結果に発第2号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739"
+    },
+    {
+      "bill_id": "takatori-r8-december-03",
+      "level": "normal",
+      "summary": "「奈良県広域水道企業団議会議員の選挙について」は、令和8年第4回定例会の公式審議結果に選第1号として掲載されています。結果は「選挙決定」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「奈良県広域水道企業団議会議員の選挙について」は、令和8年第4回定例会の公式審議結果に選第1号として掲載されています。結果は「選挙決定」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739"
+    },
+    {
+      "bill_id": "takatori-r8-december-04",
+      "level": "normal",
+      "summary": "「専決処分の報告について（令和8年11月16日専決）（令和8年度高取町一般会計補正予算（第3号））」は、令和8年第4回定例会の公式審議結果に報第1号として掲載されています。結果は「報告承認」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「専決処分の報告について（令和8年11月16日専決）（令和8年度高取町一般会計補正予算（第3号））」は、令和8年第4回定例会の公式審議結果に報第1号として掲載されています。結果は「報告承認」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739"
+    },
+    {
+      "bill_id": "takatori-r8-december-05",
+      "level": "normal",
+      "summary": "「令和8年度高取町一般会計補正予算（第4号）」は、令和8年第4回定例会の公式審議結果に議第1号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「令和8年度高取町一般会計補正予算（第4号）」は、令和8年第4回定例会の公式審議結果に議第1号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739"
+    },
+    {
+      "bill_id": "takatori-r8-december-06",
+      "level": "normal",
+      "summary": "「令和8年度高取町国民健康保険特別会計補正予算（第1号）」は、令和8年第4回定例会の公式審議結果に議第2号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「令和8年度高取町国民健康保険特別会計補正予算（第1号）」は、令和8年第4回定例会の公式審議結果に議第2号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739"
+    },
+    {
+      "bill_id": "takatori-r8-december-07",
+      "level": "normal",
+      "summary": "「一般職の職員の給与に関する条例等の一部改正について」は、令和8年第4回定例会の公式審議結果に議第3号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「一般職の職員の給与に関する条例等の一部改正について」は、令和8年第4回定例会の公式審議結果に議第3号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739"
+    },
+    {
+      "bill_id": "takatori-r8-december-08",
+      "level": "normal",
+      "summary": "「高取町の特別職の職員で非常勤のものの報酬、費用弁償に関する条例の一部改正について」は、令和8年第4回定例会の公式審議結果に議第4号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「高取町の特別職の職員で非常勤のものの報酬、費用弁償に関する条例の一部改正について」は、令和8年第4回定例会の公式審議結果に議第4号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739"
+    },
+    {
+      "bill_id": "takatori-r8-december-09",
+      "level": "normal",
+      "summary": "「高取町消防団員の定員、任免、給与、服務等に関する条例の一部改正について」は、令和8年第4回定例会の公式審議結果に議第5号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「高取町消防団員の定員、任免、給与、服務等に関する条例の一部改正について」は、令和8年第4回定例会の公式審議結果に議第5号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739"
+    },
+    {
+      "bill_id": "takatori-r8-december-10",
+      "level": "normal",
+      "summary": "「工事請負契約の変更について」は、令和8年第4回定例会の公式審議結果に議第6号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「工事請負契約の変更について」は、令和8年第4回定例会の公式審議結果に議第6号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739"
+    },
+    {
+      "bill_id": "takatori-r8-december-11",
+      "level": "normal",
+      "summary": "「財産の取得について」は、令和8年第4回定例会の公式審議結果に議第7号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「財産の取得について」は、令和8年第4回定例会の公式審議結果に議第7号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739"
+    },
+    {
+      "bill_id": "takatori-r8-december-12",
+      "level": "normal",
+      "summary": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回定例会の公式審議結果に議第8号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "body": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回定例会の公式審議結果に議第8号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739"
+    }
+  ],
+  "general_questions": [
+    {
+      "session_id": "r8-june",
+      "member_name": "森川彰久",
+      "faction": null,
+      "topics": [
+        "系統用蓄電池設備設置に係る条例制定について",
+        "谷田大字における盛土規制法に基づく許可申請について",
+        "外国人らに対する高取町の助成金制度について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.takatori.nara.jp/cmsfiles/contents/0000002/2689/kaigiroku.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "西川侑壱",
+      "faction": null,
+      "topics": [
+        "高取町における少子化の現状認識と対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.takatori.nara.jp/cmsfiles/contents/0000002/2689/kaigiroku.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "新澤明美",
+      "faction": null,
+      "topics": [
+        "健康増進計画における禁煙の取り組みについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.takatori.nara.jp/cmsfiles/contents/0000002/2689/kaigiroku.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "谷本𠮷巳",
+      "faction": null,
+      "topics": [
+        "防災体制の強化について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.takatori.nara.jp/cmsfiles/contents/0000002/2730/kaigiroku.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "西川侑壱",
+      "faction": null,
+      "topics": [
+        "高取町の地域防災について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.takatori.nara.jp/cmsfiles/contents/0000002/2730/kaigiroku.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "新澤良文",
+      "faction": null,
+      "topics": [
+        "教育委員会の問題について",
+        "災害対策について",
+        "環境問題について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.takatori.nara.jp/cmsfiles/contents/0000002/2730/kaigiroku.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "新澤明美",
+      "faction": null,
+      "topics": [
+        "障害福祉計画策定に当たって",
+        "クビアカツヤカミキリの被害拡大を防ぐことについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.takatori.nara.jp/cmsfiles/contents/0000002/2730/kaigiroku.pdf",
+      "sort_order": 4
+    }
+  ],
+  "councilors": [
+    {
+      "seat_number": 1,
+      "name": "西川侑壱",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=1215"
+    },
+    {
+      "seat_number": 2,
+      "name": "谷本𠮷巳",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=1215"
+    },
+    {
+      "seat_number": 3,
+      "name": "野口勝也",
+      "role": "副議長",
+      "faction": null,
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=1215"
+    },
+    {
+      "seat_number": 4,
+      "name": "松本圭司",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=1215"
+    },
+    {
+      "seat_number": 5,
+      "name": "森川彰久",
+      "role": "議長",
+      "faction": null,
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=1215"
+    },
+    {
+      "seat_number": 6,
+      "name": "新澤良文",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=1215"
+    },
+    {
+      "seat_number": 7,
+      "name": "森下明",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=1215"
+    },
+    {
+      "seat_number": 8,
+      "name": "新澤明美",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=1215"
+    }
+  ]
 }
