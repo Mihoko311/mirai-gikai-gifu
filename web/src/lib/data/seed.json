@@ -1,2153 +1,2765 @@
 {
   "sessions": [
     {
-      "id": "r8-june",
-      "name": "令和8年6月森町議会定例会",
-      "kind": "定例会",
-      "starts_on": "2026-06-03",
-      "ends_on": "2026-06-25",
+      "id": "r8-may-extra",
+      "name": "令和8年5月（第2回）臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-05-11",
+      "ends_on": "2026-05-12",
       "status": "held",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
       "sort_order": 1,
-      "summary": "6月3日から25日までの23日間の会期。公式審議結果PDFと議事日程に基づき報告13件・指名・議案第42号〜第58号・発議第3号・議員派遣・継続調査3件の計36件と一般質問7人を収録。議員派遣は審議結果PDFに掲載がなく結果は公式資料で未確認です。答弁要旨は未転記です。"
+      "summary": "5月11日から12日まで開催。付議案件22件を収録。専決処分の報告（承第3号）は不承認、堀内大造市長に対する辞職勧告決議（発議第3号）は原案可決されました。議長・副議長の辞職と選挙も行われました。"
     },
     {
-      "id": "r8-august-extra",
-      "name": "令和8年森町議会8月臨時会",
-      "kind": "臨時会",
-      "starts_on": "2026-08-12",
-      "ends_on": "2026-08-12",
+      "id": "r8-june",
+      "name": "令和8年6月（第3回）定例会",
+      "kind": "定例会",
+      "starts_on": "2026-06-11",
+      "ends_on": "2026-06-25",
       "status": "held",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080812singi.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
       "sort_order": 2,
-      "summary": "8月12日に開催。公式審議結果PDFに基づき議案第59号と議員派遣の2件を収録。いずれも原案可決です。"
+      "summary": "6月11日から25日まで開催。付議案件28件を収録し、一般質問は11人が通告しています。一般会計補正予算（第2号）と特別職給与条例改正は否決、堀内大造市長に対する問責決議は原案可決されました。答弁要旨は市広報誌の議会情報で未転記です。"
     },
     {
       "id": "r8-september",
-      "name": "令和8年9月森町議会定例会",
+      "name": "令和8年9月（第4回）定例会",
       "kind": "定例会",
-      "starts_on": "2026-09-02",
+      "starts_on": "2026-09-10",
       "ends_on": "2026-09-30",
       "status": "held",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
       "sort_order": 3,
-      "summary": "9月2日に開会し、追加案件のため会期を延長して9月30日まで。公式審議結果PDFに基づき議案第60号〜第79号・認定第1号〜第10号・発議第4号・継続調査3件・指名の計35件と一般質問7人を収録。議案第69号（令和８年度森町一般会計補正予算（第５号））は修正可決です。答弁要旨は未転記です。"
-    },
-    {
-      "id": "r8-november-extra",
-      "name": "令和8年森町議会11月臨時会",
-      "kind": "臨時会",
-      "starts_on": "2026-11-26",
-      "ends_on": "2026-11-26",
-      "status": "held",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081126singi.pdf",
-      "sort_order": 4,
-      "summary": "11月26日に会期1日で開催。公式審議結果PDFに基づき議案第80号〜第86号の7件を収録。いずれも原案可決です。"
+      "summary": "9月10日から30日まで開催。付議案件41件を収録し、一般質問は10人が通告しています。病院事業会計決算は不認定、総合体育館条例改正と市長不信任決議は否決、辞職勧告決議は原案可決されました。答弁要旨は広報誌やまとたかだ2026年12月号（No.1099）8〜14ページに掲載ありますが未転記です。"
     },
     {
       "id": "r8-december",
-      "name": "令和8年12月森町議会定例会",
+      "name": "令和8年12月（第5回）定例会",
       "kind": "定例会",
-      "starts_on": "2026-12-03",
-      "ends_on": "2026-12-22",
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-11",
       "status": "held",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
-      "sort_order": 5,
-      "summary": "12月3日から22日までの20日間の会期。公式審議結果PDFに基づき議案第87号〜第98号・発議第5号・第6号・議員派遣・継続調査3件の計18件と一般質問4人を収録。答弁要旨は未転記です。"
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
+      "sort_order": 4,
+      "summary": "12月1日から11日まで開催。付議案件29件を収録し、一般質問は11人が通告しています。総合体育館条例改正は否決、堀内大造市長に対する問責決議は原案可決されました。答弁要旨は公式資料で未公表です（2026年12月25日確認時点）。"
     },
     {
       "id": "r9-march",
-      "name": "令和9年3月森町議会定例会",
+      "name": "令和9年3月（第1回）定例会",
       "kind": "定例会",
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/gikaikatsudo/1236.html",
-      "sort_order": 6,
+      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/index.html",
+      "sort_order": 5,
       "summary": "開催予定です。日程・議案・質問者は公式サイトで未公表です。"
     }
   ],
   "bills": [
     {
-      "id": "mori-r8-june-01",
-      "session_id": "r8-june",
-      "number_label": "報告",
-      "kind": "報告",
-      "title": "第二常任委員長の辞任許可について",
-      "result": "報告（議決なし）",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf",
+      "id": "yamatotakada-r8-may-extra-01",
+      "session_id": "r8-may-extra",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "会議録署名議員の指名",
+      "result": "指名",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "mori-r8-june-02",
-      "session_id": "r8-june",
-      "number_label": "報告",
-      "kind": "報告",
-      "title": "議会運営委員の辞任許可について",
-      "result": "報告（議決なし）",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf",
+      "id": "yamatotakada-r8-may-extra-02",
+      "session_id": "r8-may-extra",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "会期の決定について",
+      "result": "決定",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "mori-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "報告",
-      "kind": "報告",
-      "title": "議会運営委員の指名について",
-      "result": "報告（議決なし）",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf",
+      "id": "yamatotakada-r8-may-extra-03",
+      "session_id": "r8-may-extra",
+      "number_label": "承第3号",
+      "kind": "承認",
+      "title": "専決処分の報告について",
+      "result": "不承認",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "mori-r8-june-04",
-      "session_id": "r8-june",
-      "number_label": "報告",
-      "kind": "報告",
-      "title": "議員派遣（専決処分）について",
-      "result": "報告（議決なし）",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf",
+      "id": "yamatotakada-r8-may-extra-04",
+      "session_id": "r8-may-extra",
+      "number_label": "承第4号",
+      "kind": "承認",
+      "title": "専決処分の報告について",
+      "result": "承認",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "mori-r8-june-05",
-      "session_id": "r8-june",
-      "number_label": "報告",
-      "kind": "報告",
-      "title": "例月出納検査の結果について",
-      "result": "報告（議決なし）",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf",
+      "id": "yamatotakada-r8-may-extra-05",
+      "session_id": "r8-may-extra",
+      "number_label": "議第28号",
+      "kind": "議案",
+      "title": "大和高田市消防団員等公務災害補償条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "mori-r8-june-06",
-      "session_id": "r8-june",
-      "number_label": "報告",
-      "kind": "報告",
-      "title": "令和７年度森町一般会計繰越明許費繰越計算書について",
-      "result": "報告（議決なし）",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf",
+      "id": "yamatotakada-r8-may-extra-06",
+      "session_id": "r8-may-extra",
+      "number_label": "発議第3号",
+      "kind": "発議",
+      "title": "堀内大造市長に対する辞職勧告決議",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "mori-r8-june-07",
-      "session_id": "r8-june",
-      "number_label": "報告",
-      "kind": "報告",
-      "title": "令和７年度森町一般会計事故繰越し繰越計算書について",
-      "result": "報告（議決なし）",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf",
+      "id": "yamatotakada-r8-may-extra-07",
+      "session_id": "r8-may-extra",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "議長の辞職について",
+      "result": "許可",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "mori-r8-june-08",
-      "session_id": "r8-june",
-      "number_label": "報告",
-      "kind": "報告",
-      "title": "令和７年度森町水道事業会計予算繰越計算書について",
-      "result": "報告（議決なし）",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf",
+      "id": "yamatotakada-r8-may-extra-08",
+      "session_id": "r8-may-extra",
+      "number_label": "選挙",
+      "kind": "選挙",
+      "title": "議長選挙について",
+      "result": "投票",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "mori-r8-june-09",
-      "session_id": "r8-june",
-      "number_label": "報告",
-      "kind": "報告",
-      "title": "令和７年度森町病院事業会計予算繰越計算書について",
-      "result": "報告（議決なし）",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf",
+      "id": "yamatotakada-r8-may-extra-09",
+      "session_id": "r8-may-extra",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "副議長の辞職について",
+      "result": "許可",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "mori-r8-june-10",
-      "session_id": "r8-june",
-      "number_label": "報告",
-      "kind": "報告",
-      "title": "森町水道事業会計債権の放棄について",
-      "result": "報告（議決なし）",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf",
+      "id": "yamatotakada-r8-may-extra-10",
+      "session_id": "r8-may-extra",
+      "number_label": "選挙",
+      "kind": "選挙",
+      "title": "副議長選挙について",
+      "result": "指名推選",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "mori-r8-june-11",
-      "session_id": "r8-june",
-      "number_label": "報告",
-      "kind": "報告",
-      "title": "森町病院事業会計債権の放棄について",
-      "result": "報告（議決なし）",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf",
+      "id": "yamatotakada-r8-may-extra-11",
+      "session_id": "r8-may-extra",
+      "number_label": "選任",
+      "kind": "選任",
+      "title": "各常任委員会の委員の選任について",
+      "result": "選任",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "mori-r8-june-12",
-      "session_id": "r8-june",
-      "number_label": "報告",
-      "kind": "報告",
-      "title": "専決処分の報告について",
-      "result": "報告（議決なし）",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf",
+      "id": "yamatotakada-r8-may-extra-12",
+      "session_id": "r8-may-extra",
+      "number_label": "選任",
+      "kind": "選任",
+      "title": "議会運営委員会の委員の選任について",
+      "result": "選任",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "mori-r8-june-13",
-      "session_id": "r8-june",
-      "number_label": "報告",
-      "kind": "報告",
-      "title": "令和７年度周智郡土地開発公社決算及び令和８年度事業計画・予算について",
-      "result": "報告（議決なし）",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf",
+      "id": "yamatotakada-r8-may-extra-13",
+      "session_id": "r8-may-extra",
+      "number_label": "選任",
+      "kind": "選任",
+      "title": "クリーンセンター施設整備特別委員会の委員の選任について",
+      "result": "選任",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "mori-r8-june-14",
-      "session_id": "r8-june",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "第二常任委員長及び副委員長の指名",
-      "result": "指名",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "id": "yamatotakada-r8-may-extra-14",
+      "session_id": "r8-may-extra",
+      "number_label": "選任",
+      "kind": "選任",
+      "title": "議会改革特別委員会の委員の選任について",
+      "result": "選任",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "mori-r8-june-15",
-      "session_id": "r8-june",
-      "number_label": "議案第42号",
-      "kind": "議案",
-      "title": "専決処分の報告承認を求めることについて",
-      "result": "承認",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "id": "yamatotakada-r8-may-extra-15",
+      "session_id": "r8-may-extra",
+      "number_label": "選任",
+      "kind": "選任",
+      "title": "市立病院に関する特別委員会の委員の選任について",
+      "result": "選任",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "mori-r8-june-16",
-      "session_id": "r8-june",
-      "number_label": "議案第43号",
-      "kind": "議案",
-      "title": "専決処分の報告承認を求めることについて",
-      "result": "承認",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "id": "yamatotakada-r8-may-extra-16",
+      "session_id": "r8-may-extra",
+      "number_label": "選任",
+      "kind": "選任",
+      "title": "総合体育館に関する特別委員会の委員の選任について",
+      "result": "選任",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "mori-r8-june-17",
-      "session_id": "r8-june",
-      "number_label": "議案第44号",
-      "kind": "議案",
-      "title": "専決処分の報告承認を求めることについて",
-      "result": "承認",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "id": "yamatotakada-r8-may-extra-17",
+      "session_id": "r8-may-extra",
+      "number_label": "選任",
+      "kind": "選任",
+      "title": "大和高田市水洗便所改造資金貸付基金の滞納不明金及び下水道使用料賦課徴収漏れに関する調査特別委員会の委員の選任について",
+      "result": "選任",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "mori-r8-june-18",
-      "session_id": "r8-june",
-      "number_label": "議案第45号",
-      "kind": "議案",
-      "title": "専決処分の報告承認を求めることについて",
-      "result": "承認",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "id": "yamatotakada-r8-may-extra-18",
+      "session_id": "r8-may-extra",
+      "number_label": "選出",
+      "kind": "選出",
+      "title": "奈良県葛城地区清掃事務組合議会議員の選出について",
+      "result": "選出",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "mori-r8-june-19",
-      "session_id": "r8-june",
-      "number_label": "議案第46号",
-      "kind": "議案",
-      "title": "森町固定資産評価員の選任について",
-      "result": "同意",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "id": "yamatotakada-r8-may-extra-19",
+      "session_id": "r8-may-extra",
+      "number_label": "選出",
+      "kind": "選出",
+      "title": "山辺・県北西部広域環境衛生組合議会議員の選出について",
+      "result": "選出",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "mori-r8-june-20",
-      "session_id": "r8-june",
-      "number_label": "議案第47号",
-      "kind": "議案",
-      "title": "人権擁護委員候補者の推薦について",
-      "result": "同意",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "id": "yamatotakada-r8-may-extra-20",
+      "session_id": "r8-may-extra",
+      "number_label": "選出",
+      "kind": "選出",
+      "title": "奈良県広域消防組合議会議員の選出について",
+      "result": "選出",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
       "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "mori-r8-june-21",
-      "session_id": "r8-june",
-      "number_label": "議案第48号",
-      "kind": "議案",
-      "title": "人権擁護委員候補者の推薦について",
-      "result": "同意",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "id": "yamatotakada-r8-may-extra-21",
+      "session_id": "r8-may-extra",
+      "number_label": "選挙",
+      "kind": "選挙",
+      "title": "奈良県広域水道企業団議会議員の選挙について",
+      "result": "指名推選",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
       "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "mori-r8-june-22",
-      "session_id": "r8-june",
-      "number_label": "議案第49号",
-      "kind": "議案",
-      "title": "森町消防団員等公務災害補償条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "id": "yamatotakada-r8-may-extra-22",
+      "session_id": "r8-may-extra",
+      "number_label": "同第3号",
+      "kind": "同意",
+      "title": "監査委員の選任について",
+      "result": "同意",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
       "source_is_pdf": true,
       "sort_order": 22
     },
     {
-      "id": "mori-r8-june-23",
+      "id": "yamatotakada-r8-june-01",
       "session_id": "r8-june",
-      "number_label": "議案第50号",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "会議録署名議員の指名",
+      "result": "指名",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "yamatotakada-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "会期の決定について",
+      "result": "決定",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "yamatotakada-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "報第4号",
+      "kind": "報告",
+      "title": "専決処分の報告について",
+      "result": "報告受理",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "yamatotakada-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "報第5号",
+      "kind": "報告",
+      "title": "専決処分の報告について",
+      "result": "報告受理",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "yamatotakada-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "報第6号",
+      "kind": "報告",
+      "title": "令和7年度大和高田市一般会計繰越明許費繰越計算書の報告について",
+      "result": "報告受理",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "yamatotakada-r8-june-06",
+      "session_id": "r8-june",
+      "number_label": "報第7号",
+      "kind": "報告",
+      "title": "令和7年度大和高田市下水道事業会計予算繰越計算書の報告について",
+      "result": "報告受理",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "yamatotakada-r8-june-07",
+      "session_id": "r8-june",
+      "number_label": "承第5号",
+      "kind": "承認",
+      "title": "専決処分の報告について",
+      "result": "承認",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "yamatotakada-r8-june-08",
+      "session_id": "r8-june",
+      "number_label": "同第4号",
+      "kind": "同意",
+      "title": "固定資産評価審査委員会の委員の選任について",
+      "result": "同意",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "yamatotakada-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "同第5号",
+      "kind": "同意",
+      "title": "農業委員会の委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "yamatotakada-r8-june-10",
+      "session_id": "r8-june",
+      "number_label": "同第6号",
+      "kind": "同意",
+      "title": "農業委員会の委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "yamatotakada-r8-june-11",
+      "session_id": "r8-june",
+      "number_label": "同第7号",
+      "kind": "同意",
+      "title": "農業委員会の委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "yamatotakada-r8-june-12",
+      "session_id": "r8-june",
+      "number_label": "同第8号",
+      "kind": "同意",
+      "title": "農業委員会の委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "yamatotakada-r8-june-13",
+      "session_id": "r8-june",
+      "number_label": "同第9号",
+      "kind": "同意",
+      "title": "農業委員会の委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "yamatotakada-r8-june-14",
+      "session_id": "r8-june",
+      "number_label": "同第10号",
+      "kind": "同意",
+      "title": "農業委員会の委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "yamatotakada-r8-june-15",
+      "session_id": "r8-june",
+      "number_label": "同第11号",
+      "kind": "同意",
+      "title": "農業委員会の委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "yamatotakada-r8-june-16",
+      "session_id": "r8-june",
+      "number_label": "同第12号",
+      "kind": "同意",
+      "title": "農業委員会の委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "yamatotakada-r8-june-17",
+      "session_id": "r8-june",
+      "number_label": "同第13号",
+      "kind": "同意",
+      "title": "農業委員会の委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "yamatotakada-r8-june-18",
+      "session_id": "r8-june",
+      "number_label": "同第14号",
+      "kind": "同意",
+      "title": "農業委員会の委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "yamatotakada-r8-june-19",
+      "session_id": "r8-june",
+      "number_label": "同第15号",
+      "kind": "同意",
+      "title": "農業委員会の委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "yamatotakada-r8-june-20",
+      "session_id": "r8-june",
+      "number_label": "同第16号",
+      "kind": "同意",
+      "title": "農業委員会の委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "yamatotakada-r8-june-21",
+      "session_id": "r8-june",
+      "number_label": "同第17号",
+      "kind": "同意",
+      "title": "農業委員会の委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "yamatotakada-r8-june-22",
+      "session_id": "r8-june",
+      "number_label": "議第29号",
       "kind": "議案",
-      "title": "令和８年度森町一般会計補正予算（第２号）",
+      "title": "令和8年度大和高田市一般会計補正予算（第1号）",
       "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "yamatotakada-r8-june-23",
+      "session_id": "r8-june",
+      "number_label": "議第30号",
+      "kind": "議案",
+      "title": "令和8年度大和高田市介護保険事業特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
       "source_is_pdf": true,
       "sort_order": 23
     },
     {
-      "id": "mori-r8-june-24",
+      "id": "yamatotakada-r8-june-24",
       "session_id": "r8-june",
-      "number_label": "議案第51号",
+      "number_label": "議第31号",
       "kind": "議案",
-      "title": "令和８年度森町一般会計補正予算（第３号）",
+      "title": "令和8年度大和高田市病院事業会計補正予算（第1号）",
       "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
       "source_is_pdf": true,
       "sort_order": 24
     },
     {
-      "id": "mori-r8-june-25",
+      "id": "yamatotakada-r8-june-25",
       "session_id": "r8-june",
-      "number_label": "議案第52号",
+      "number_label": "議第32号",
       "kind": "議案",
-      "title": "令和８年度森町介護保険特別会計補正予算（第１号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "title": "令和8年度大和高田市一般会計補正予算（第2号）",
+      "result": "否決",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
       "source_is_pdf": true,
       "sort_order": 25
     },
     {
-      "id": "mori-r8-june-26",
+      "id": "yamatotakada-r8-june-26",
       "session_id": "r8-june",
-      "number_label": "議案第53号",
+      "number_label": "議第33号",
       "kind": "議案",
-      "title": "第１０次森町総合計画基本構想の策定について",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "title": "特別職の職員で常勤のものの給与に関する条例の一部改正について",
+      "result": "否決",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
       "source_is_pdf": true,
       "sort_order": 26
     },
     {
-      "id": "mori-r8-june-27",
+      "id": "yamatotakada-r8-june-27",
       "session_id": "r8-june",
-      "number_label": "議案第54号",
-      "kind": "議案",
-      "title": "建設工事変更請負契約の締結について",
+      "number_label": "発議第4号",
+      "kind": "発議",
+      "title": "堀内大造市長に対する問責決議",
       "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
       "source_is_pdf": true,
       "sort_order": 27
     },
     {
-      "id": "mori-r8-june-28",
+      "id": "yamatotakada-r8-june-28",
       "session_id": "r8-june",
-      "number_label": "議案第55号",
-      "kind": "議案",
-      "title": "建設工事請負契約の締結について",
+      "number_label": "発議第5号",
+      "kind": "発議",
+      "title": "議第31号 令和8年度大和高田市病院事業会計補正予算（第1号）に対する附帯決議",
       "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
       "source_is_pdf": true,
       "sort_order": 28
     },
     {
-      "id": "mori-r8-june-29",
-      "session_id": "r8-june",
-      "number_label": "議案第56号",
-      "kind": "議案",
-      "title": "建設工事変更請負契約の締結について",
+      "id": "yamatotakada-r8-september-01",
+      "session_id": "r8-september",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "会議録署名議員の指名",
+      "result": "指名",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "yamatotakada-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "会期の決定について",
+      "result": "決定",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "yamatotakada-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "報第8号",
+      "kind": "報告",
+      "title": "専決処分の報告について",
+      "result": "報告受理",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "yamatotakada-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "報第9号",
+      "kind": "報告",
+      "title": "専決処分の報告について",
+      "result": "報告受理",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "yamatotakada-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "報第10号",
+      "kind": "報告",
+      "title": "専決処分の報告について",
+      "result": "報告受理",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "yamatotakada-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "報第11号",
+      "kind": "報告",
+      "title": "専決処分の報告について",
+      "result": "報告受理",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "yamatotakada-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "報第12号",
+      "kind": "報告",
+      "title": "大和高田市土地開発公社の経営状況（決算）の報告について",
+      "result": "報告受理",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "yamatotakada-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "報第13号",
+      "kind": "報告",
+      "title": "令和7年度決算に基づく健全化判断比率及び資金不足比率の報告について",
+      "result": "報告受理",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "yamatotakada-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "発議第6号",
+      "kind": "発議",
+      "title": "堀内大造市長の大和高田市政治倫理条例違反の疑いに対する調査特別委員会の設置について",
       "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "yamatotakada-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "同第18号",
+      "kind": "同意",
+      "title": "教育委員会の委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "yamatotakada-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "同第19号",
+      "kind": "同意",
+      "title": "教育委員会の委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "yamatotakada-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "諮第1号",
+      "kind": "諮問",
+      "title": "人権擁護委員の推薦について",
+      "result": "適任",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "yamatotakada-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "発議第7号",
+      "kind": "発議",
+      "title": "議員定数の検討に関する特別委員会の設置について",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "yamatotakada-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "認第1号",
+      "kind": "認定",
+      "title": "令和7年度大和高田市一般会計決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "yamatotakada-r8-september-15",
+      "session_id": "r8-september",
+      "number_label": "認第2号",
+      "kind": "認定",
+      "title": "令和7年度大和高田市国民健康保険事業特別会計決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "yamatotakada-r8-september-16",
+      "session_id": "r8-september",
+      "number_label": "認第3号",
+      "kind": "認定",
+      "title": "令和7年度大和高田市国民健康保険天満診療所特別会計決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "yamatotakada-r8-september-17",
+      "session_id": "r8-september",
+      "number_label": "認第4号",
+      "kind": "認定",
+      "title": "令和7年度大和高田市駐車場事業特別会計決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "yamatotakada-r8-september-18",
+      "session_id": "r8-september",
+      "number_label": "認第5号",
+      "kind": "認定",
+      "title": "令和7年度大和高田市介護保険事業特別会計決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "yamatotakada-r8-september-19",
+      "session_id": "r8-september",
+      "number_label": "認第6号",
+      "kind": "認定",
+      "title": "令和7年度大和高田市後期高齢者医療保険事業特別会計決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "yamatotakada-r8-september-20",
+      "session_id": "r8-september",
+      "number_label": "認第7号",
+      "kind": "認定",
+      "title": "令和7年度大和高田市休日診療所特別会計決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "yamatotakada-r8-september-21",
+      "session_id": "r8-september",
+      "number_label": "認第8号",
+      "kind": "認定",
+      "title": "令和7年度大和高田市下水道事業会計決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "yamatotakada-r8-september-22",
+      "session_id": "r8-september",
+      "number_label": "認第9号",
+      "kind": "認定",
+      "title": "令和7年度大和高田市病院事業会計決算の認定について",
+      "result": "不認定",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "yamatotakada-r8-september-23",
+      "session_id": "r8-september",
+      "number_label": "議第34号",
+      "kind": "議案",
+      "title": "令和8年度大和高田市一般会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "yamatotakada-r8-september-24",
+      "session_id": "r8-september",
+      "number_label": "議第35号",
+      "kind": "議案",
+      "title": "令和8年度大和高田市国民健康保険事業特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "yamatotakada-r8-september-25",
+      "session_id": "r8-september",
+      "number_label": "議第36号",
+      "kind": "議案",
+      "title": "令和8年度大和高田市介護保険事業特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "yamatotakada-r8-september-26",
+      "session_id": "r8-september",
+      "number_label": "議第37号",
+      "kind": "議案",
+      "title": "令和8年度大和高田市後期高齢者医療保険事業特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "yamatotakada-r8-september-27",
+      "session_id": "r8-september",
+      "number_label": "議第38号",
+      "kind": "議案",
+      "title": "令和8年度大和高田市休日診療所特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "yamatotakada-r8-september-28",
+      "session_id": "r8-september",
+      "number_label": "議第39号",
+      "kind": "議案",
+      "title": "令和8年度大和高田市下水道事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
+    },
+    {
+      "id": "yamatotakada-r8-september-29",
+      "session_id": "r8-september",
+      "number_label": "議第40号",
+      "kind": "議案",
+      "title": "大和高田市特別職の職員で常勤のものの給与に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
       "source_is_pdf": true,
       "sort_order": 29
     },
     {
-      "id": "mori-r8-june-30",
-      "session_id": "r8-june",
-      "number_label": "議案第57号",
+      "id": "yamatotakada-r8-september-30",
+      "session_id": "r8-september",
+      "number_label": "議第41号",
       "kind": "議案",
-      "title": "建設工事請負契約の締結について",
+      "title": "大和高田市税賦課徴収条例の一部改正について",
       "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
       "source_is_pdf": true,
       "sort_order": 30
     },
     {
-      "id": "mori-r8-june-31",
-      "session_id": "r8-june",
-      "number_label": "発議第3号",
-      "kind": "発議",
-      "title": "森町議会会議規則の一部を改正する規則について",
+      "id": "yamatotakada-r8-september-31",
+      "session_id": "r8-september",
+      "number_label": "議第42号",
+      "kind": "議案",
+      "title": "大和高田市認可地縁団体印鑑条例の一部改正について",
       "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
       "source_is_pdf": true,
       "sort_order": 31
     },
     {
-      "id": "mori-r8-june-32",
-      "session_id": "r8-june",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "第一常任委員会の閉会中の継続調査について",
+      "id": "yamatotakada-r8-september-32",
+      "session_id": "r8-september",
+      "number_label": "議第43号",
+      "kind": "議案",
+      "title": "大和高田市印鑑条例の一部改正について",
       "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
       "source_is_pdf": true,
       "sort_order": 32
     },
     {
-      "id": "mori-r8-june-33",
-      "session_id": "r8-june",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "第二常任委員会の閉会中の継続調査について",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "id": "yamatotakada-r8-september-33",
+      "session_id": "r8-september",
+      "number_label": "議第44号",
+      "kind": "議案",
+      "title": "大和高田市立総合体育館条例の一部改正について",
+      "result": "否決",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
       "source_is_pdf": true,
       "sort_order": 33
     },
     {
-      "id": "mori-r8-june-34",
-      "session_id": "r8-june",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "議会運営委員会の閉会中の継続調査について",
+      "id": "yamatotakada-r8-september-34",
+      "session_id": "r8-september",
+      "number_label": "議第45号",
+      "kind": "議案",
+      "title": "医療法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例について",
       "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
       "source_is_pdf": true,
       "sort_order": 34
     },
     {
-      "id": "mori-r8-june-35",
-      "session_id": "r8-june",
-      "number_label": "議案第58号",
+      "id": "yamatotakada-r8-september-35",
+      "session_id": "r8-september",
+      "number_label": "議第46号",
       "kind": "議案",
-      "title": "令和８年度森町一般会計補正予算（第４号）",
+      "title": "大和高田市廃棄物の減量化、資源化及び適正処理に関する条例の一部改正について",
       "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
       "source_is_pdf": true,
       "sort_order": 35
     },
     {
-      "id": "mori-r8-june-36",
-      "session_id": "r8-june",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "議員派遣について",
-      "result": "審議結果PDFに掲載なし（公式資料で未確認）",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_4.pdf",
+      "id": "yamatotakada-r8-september-36",
+      "session_id": "r8-september",
+      "number_label": "議第47号",
+      "kind": "議案",
+      "title": "令和8年度大和高田市一般会計補正予算（第4号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
       "source_is_pdf": true,
       "sort_order": 36
     },
     {
-      "id": "mori-r8-august-extra-01",
-      "session_id": "r8-august-extra",
-      "number_label": "議案第59号",
-      "kind": "議案",
-      "title": "森町語学指導等を行う外国青年の報酬及び費用弁償に関する条例の一部を改正する条例について",
+      "id": "yamatotakada-r8-september-37",
+      "session_id": "r8-september",
+      "number_label": "発議第8号",
+      "kind": "発議",
+      "title": "自治体病院に対する財政支援の拡充を求める意見書の提出について",
       "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080812singi.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
       "source_is_pdf": true,
-      "sort_order": 1
+      "sort_order": 37
     },
     {
-      "id": "mori-r8-august-extra-02",
-      "session_id": "r8-august-extra",
+      "id": "yamatotakada-r8-september-38",
+      "session_id": "r8-september",
+      "number_label": "発議第9号",
+      "kind": "発議",
+      "title": "大和高田市水洗便所改造資金貸付基金の滞納不明金及び下水道使用料賦課徴収漏れに関する調査特別委員会の廃止に関する決議について",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 38
+    },
+    {
+      "id": "yamatotakada-r8-september-39",
+      "session_id": "r8-september",
+      "number_label": "発議第10号",
+      "kind": "発議",
+      "title": "堀内大造市長に対する不信任決議",
+      "result": "否決",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 39
+    },
+    {
+      "id": "yamatotakada-r8-september-40",
+      "session_id": "r8-september",
+      "number_label": "発議第11号",
+      "kind": "発議",
+      "title": "堀内大造市長に対する辞職勧告決議",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 40
+    },
+    {
+      "id": "yamatotakada-r8-september-41",
+      "session_id": "r8-september",
       "number_label": "その他",
       "kind": "その他",
       "title": "議員派遣について",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080812singi.pdf",
+      "result": "決定",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
       "source_is_pdf": true,
-      "sort_order": 2
+      "sort_order": 41
     },
     {
-      "id": "mori-r8-september-01",
-      "session_id": "r8-september",
-      "number_label": "議案第60号",
-      "kind": "議案",
-      "title": "森町教育委員会委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "id": "yamatotakada-r8-december-01",
+      "session_id": "r8-december",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "会議録署名議員の指名",
+      "result": "指名",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "mori-r8-september-02",
-      "session_id": "r8-september",
-      "number_label": "議案第61号",
-      "kind": "議案",
-      "title": "森町町民生活センターの設置及び管理に関する条例等の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "id": "yamatotakada-r8-december-02",
+      "session_id": "r8-december",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "会期の決定について",
+      "result": "決定",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "mori-r8-september-03",
-      "session_id": "r8-september",
-      "number_label": "議案第62号",
-      "kind": "議案",
-      "title": "森町手数料条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "id": "yamatotakada-r8-december-03",
+      "session_id": "r8-december",
+      "number_label": "報第14号",
+      "kind": "報告",
+      "title": "専決処分の報告について",
+      "result": "報告受理",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "mori-r8-september-04",
-      "session_id": "r8-september",
-      "number_label": "議案第63号",
-      "kind": "議案",
-      "title": "森町印鑑条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "id": "yamatotakada-r8-december-04",
+      "session_id": "r8-december",
+      "number_label": "報第15号",
+      "kind": "報告",
+      "title": "専決処分の報告について",
+      "result": "報告受理",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "mori-r8-september-05",
-      "session_id": "r8-september",
-      "number_label": "議案第64号",
-      "kind": "議案",
-      "title": "森町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "id": "yamatotakada-r8-december-05",
+      "session_id": "r8-december",
+      "number_label": "報第16号",
+      "kind": "報告",
+      "title": "専決処分の報告について",
+      "result": "報告受理",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "mori-r8-september-06",
-      "session_id": "r8-september",
-      "number_label": "議案第65号",
+      "id": "yamatotakada-r8-december-06",
+      "session_id": "r8-december",
+      "number_label": "議第48号",
       "kind": "議案",
-      "title": "森町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "title": "令和8年度大和高田市一般会計補正予算（第5号）",
       "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "mori-r8-september-07",
-      "session_id": "r8-september",
-      "number_label": "議案第66号",
+      "id": "yamatotakada-r8-december-07",
+      "session_id": "r8-december",
+      "number_label": "議第49号",
       "kind": "議案",
-      "title": "森町景観条例の一部を改正する条例について",
+      "title": "令和8年度大和高田市国民健康保険事業特別会計補正予算（第2号）",
       "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "mori-r8-september-08",
-      "session_id": "r8-september",
-      "number_label": "議案第67号",
+      "id": "yamatotakada-r8-december-08",
+      "session_id": "r8-december",
+      "number_label": "議第50号",
       "kind": "議案",
-      "title": "森町水道事業給水条例の一部を改正する条例について",
+      "title": "令和8年度大和高田市国民健康保険天満診療所特別会計補正予算（第1号）",
       "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "mori-r8-september-09",
-      "session_id": "r8-september",
-      "number_label": "議案第68号",
+      "id": "yamatotakada-r8-december-09",
+      "session_id": "r8-december",
+      "number_label": "議第51号",
       "kind": "議案",
-      "title": "地方自治法の一部改正に伴う関係条例の整理に関する条例について",
+      "title": "令和8年度大和高田市介護保険事業特別会計補正予算（第3号）",
       "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "mori-r8-september-10",
-      "session_id": "r8-september",
-      "number_label": "議案第69号",
+      "id": "yamatotakada-r8-december-10",
+      "session_id": "r8-december",
+      "number_label": "議第52号",
       "kind": "議案",
-      "title": "令和８年度森町一般会計補正予算（第５号）",
-      "result": "修正可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "title": "令和8年度大和高田市後期高齢者医療保険事業特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "mori-r8-september-11",
-      "session_id": "r8-september",
-      "number_label": "議案第70号",
+      "id": "yamatotakada-r8-december-11",
+      "session_id": "r8-december",
+      "number_label": "議第53号",
       "kind": "議案",
-      "title": "令和８年度森町病院事業会計補正予算（第２号）",
+      "title": "令和8年度大和高田市休日診療所特別会計補正予算（第2号）",
       "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "mori-r8-september-12",
-      "session_id": "r8-september",
-      "number_label": "議案第71号",
+      "id": "yamatotakada-r8-december-12",
+      "session_id": "r8-december",
+      "number_label": "議第54号",
       "kind": "議案",
-      "title": "物品賃貸借契約の締結について",
+      "title": "令和8年度大和高田市下水道事業会計補正予算（第2号）",
       "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "mori-r8-september-13",
-      "session_id": "r8-september",
-      "number_label": "議案第72号",
+      "id": "yamatotakada-r8-december-13",
+      "session_id": "r8-december",
+      "number_label": "議第55号",
       "kind": "議案",
-      "title": "物品賃貸借契約の締結について",
+      "title": "令和8年度大和高田市病院事業会計補正予算（第2号）",
       "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "mori-r8-september-14",
-      "session_id": "r8-september",
-      "number_label": "議案第73号",
+      "id": "yamatotakada-r8-december-14",
+      "session_id": "r8-december",
+      "number_label": "議第56号",
       "kind": "議案",
-      "title": "建設工事請負契約の締結について",
+      "title": "議会の議員その他非常勤の職員の公務災害補償等に関する条例の一部改正について",
       "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "mori-r8-september-15",
-      "session_id": "r8-september",
-      "number_label": "議案第74号",
+      "id": "yamatotakada-r8-december-15",
+      "session_id": "r8-december",
+      "number_label": "議第57号",
       "kind": "議案",
-      "title": "公の施設の指定管理者の指定について（森町天方宿泊施設）",
+      "title": "一般職の職員の給与等に関する条例及び大和高田市一般職の任期付職員の採用及び給与の特例に関する条例の一部改正について",
       "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "mori-r8-september-16",
-      "session_id": "r8-september",
-      "number_label": "議案第75号",
+      "id": "yamatotakada-r8-december-16",
+      "session_id": "r8-december",
+      "number_label": "議第58号",
       "kind": "議案",
-      "title": "公の施設の指定管理者の指定について（森町吉川キャンプ場）",
+      "title": "特別職の職員で常勤のものの給与に関する条例の一部改正について",
       "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "mori-r8-september-17",
-      "session_id": "r8-september",
-      "number_label": "認定第1号",
-      "kind": "認定",
-      "title": "令和７年度森町一般会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "id": "yamatotakada-r8-december-17",
+      "session_id": "r8-december",
+      "number_label": "議第59号",
+      "kind": "議案",
+      "title": "大和高田市立総合体育館条例の一部改正について",
+      "result": "否決",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "mori-r8-september-18",
-      "session_id": "r8-september",
-      "number_label": "認定第2号",
-      "kind": "認定",
-      "title": "令和７年度森町国民健康保険特別会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "id": "yamatotakada-r8-december-18",
+      "session_id": "r8-december",
+      "number_label": "議第60号",
+      "kind": "議案",
+      "title": "大和高田市保育所条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "mori-r8-september-19",
-      "session_id": "r8-september",
-      "number_label": "認定第3号",
-      "kind": "認定",
-      "title": "令和７年度森町後期高齢者医療特別会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "id": "yamatotakada-r8-december-19",
+      "session_id": "r8-december",
+      "number_label": "議第61号",
+      "kind": "議案",
+      "title": "大和高田市子ども医療費助成条例等の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "mori-r8-september-20",
-      "session_id": "r8-september",
-      "number_label": "認定第4号",
-      "kind": "認定",
-      "title": "令和７年度森町介護保険特別会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "id": "yamatotakada-r8-december-20",
+      "session_id": "r8-december",
+      "number_label": "議第62号",
+      "kind": "議案",
+      "title": "大和高田市子どものための教育・保育に関する利用者負担等を定める条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
       "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "mori-r8-september-21",
-      "session_id": "r8-september",
-      "number_label": "認定第5号",
-      "kind": "認定",
-      "title": "令和７年度森町大久保簡易水道事業特別会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "id": "yamatotakada-r8-december-21",
+      "session_id": "r8-december",
+      "number_label": "議第63号",
+      "kind": "議案",
+      "title": "大和高田市下水道条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
       "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "mori-r8-september-22",
-      "session_id": "r8-september",
-      "number_label": "認定第6号",
-      "kind": "認定",
-      "title": "令和７年度森町三倉簡易水道事業特別会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "id": "yamatotakada-r8-december-22",
+      "session_id": "r8-december",
+      "number_label": "議第64号",
+      "kind": "議案",
+      "title": "権利の放棄について",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
       "source_is_pdf": true,
       "sort_order": 22
     },
     {
-      "id": "mori-r8-september-23",
-      "session_id": "r8-september",
-      "number_label": "認定第7号",
-      "kind": "認定",
-      "title": "令和７年度森町大河内簡易水道事業特別会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "id": "yamatotakada-r8-december-23",
+      "session_id": "r8-december",
+      "number_label": "議第65号",
+      "kind": "議案",
+      "title": "公の施設の区域外設置及び行政区域を異にする施設利用に関する協議について",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
       "source_is_pdf": true,
       "sort_order": 23
     },
     {
-      "id": "mori-r8-september-24",
-      "session_id": "r8-september",
-      "number_label": "認定第8号",
-      "kind": "認定",
-      "title": "令和７年度森町水道事業会計決算認定について",
-      "result": "認定",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "id": "yamatotakada-r8-december-24",
+      "session_id": "r8-december",
+      "number_label": "議第66号",
+      "kind": "議案",
+      "title": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
       "source_is_pdf": true,
       "sort_order": 24
     },
     {
-      "id": "mori-r8-september-25",
-      "session_id": "r8-september",
-      "number_label": "認定第9号",
-      "kind": "認定",
-      "title": "令和７年度森町公共下水道事業会計決算認定について",
-      "result": "認定",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "id": "yamatotakada-r8-december-25",
+      "session_id": "r8-december",
+      "number_label": "議第67号",
+      "kind": "議案",
+      "title": "令和8年度大和高田市一般会計補正予算（第6号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
       "source_is_pdf": true,
       "sort_order": 25
     },
     {
-      "id": "mori-r8-september-26",
-      "session_id": "r8-september",
-      "number_label": "認定第10号",
-      "kind": "認定",
-      "title": "令和７年度森町病院事業会計決算認定について",
-      "result": "認定",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "id": "yamatotakada-r8-december-26",
+      "session_id": "r8-december",
+      "number_label": "発議第12号",
+      "kind": "発議",
+      "title": "大和高田市議会の個人情報の保護に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
       "source_is_pdf": true,
       "sort_order": 26
     },
     {
-      "id": "mori-r8-september-27",
-      "session_id": "r8-september",
-      "number_label": "議案第76号",
-      "kind": "議案",
-      "title": "建設工事請負契約の締結について",
+      "id": "yamatotakada-r8-december-27",
+      "session_id": "r8-december",
+      "number_label": "発議第13号",
+      "kind": "発議",
+      "title": "障害厚生年金における「初診日」要件の運用見直しを求める意見書について",
       "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
       "source_is_pdf": true,
       "sort_order": 27
     },
     {
-      "id": "mori-r8-september-28",
-      "session_id": "r8-september",
-      "number_label": "発議第4号",
+      "id": "yamatotakada-r8-december-28",
+      "session_id": "r8-december",
+      "number_label": "発議第14号",
       "kind": "発議",
-      "title": "議会基本条例制定特別委員会の設置について",
+      "title": "堀内大造市長の大和高田市政治倫理条例違反の疑いに対する調査特別委員会の廃止に関する決議",
       "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
       "source_is_pdf": true,
       "sort_order": 28
     },
     {
-      "id": "mori-r8-september-29",
-      "session_id": "r8-september",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "第一常任委員会の閉会中の継続調査について",
+      "id": "yamatotakada-r8-december-29",
+      "session_id": "r8-december",
+      "number_label": "発議第15号",
+      "kind": "発議",
+      "title": "堀内大造市長に対する問責決議",
       "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
       "source_is_pdf": true,
       "sort_order": 29
-    },
-    {
-      "id": "mori-r8-september-30",
-      "session_id": "r8-september",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "第二常任委員会の閉会中の継続調査について",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 30
-    },
-    {
-      "id": "mori-r8-september-31",
-      "session_id": "r8-september",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "議会運営委員会の閉会中の継続調査について",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 31
-    },
-    {
-      "id": "mori-r8-september-32",
-      "session_id": "r8-september",
-      "number_label": "議案第77号",
-      "kind": "議案",
-      "title": "令和８年度森町病院事業会計補正予算（第３号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 32
-    },
-    {
-      "id": "mori-r8-september-33",
-      "session_id": "r8-september",
-      "number_label": "議案第78号",
-      "kind": "議案",
-      "title": "和解について",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 33
-    },
-    {
-      "id": "mori-r8-september-34",
-      "session_id": "r8-september",
-      "number_label": "議案第79号",
-      "kind": "議案",
-      "title": "令和８年度森町一般会計補正予算（第６号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 34
-    },
-    {
-      "id": "mori-r8-september-35",
-      "session_id": "r8-september",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "議会基本条例制定特別委員並びに委員長及び副委員長の指名",
-      "result": "指名",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 35
-    },
-    {
-      "id": "mori-r8-november-extra-01",
-      "session_id": "r8-november-extra",
-      "number_label": "議案第80号",
-      "kind": "議案",
-      "title": "森町議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081126singi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "mori-r8-november-extra-02",
-      "session_id": "r8-november-extra",
-      "number_label": "議案第81号",
-      "kind": "議案",
-      "title": "森町特別職の職員で常勤のものの給料等に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081126singi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "mori-r8-november-extra-03",
-      "session_id": "r8-november-extra",
-      "number_label": "議案第82号",
-      "kind": "議案",
-      "title": "森町教育委員会教育長の給与及び勤務時間等に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081126singi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "mori-r8-november-extra-04",
-      "session_id": "r8-november-extra",
-      "number_label": "議案第83号",
-      "kind": "議案",
-      "title": "一般職の職員の給与に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081126singi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "mori-r8-november-extra-05",
-      "session_id": "r8-november-extra",
-      "number_label": "議案第84号",
-      "kind": "議案",
-      "title": "令和８年度森町一般会計補正予算（第７号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081126singi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "mori-r8-november-extra-06",
-      "session_id": "r8-november-extra",
-      "number_label": "議案第85号",
-      "kind": "議案",
-      "title": "令和８年度森町介護保険特別会計補正予算（第２号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081126singi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "mori-r8-november-extra-07",
-      "session_id": "r8-november-extra",
-      "number_label": "議案第86号",
-      "kind": "議案",
-      "title": "令和８年度森町水道事業会計補正予算（第１号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081126singi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "mori-r8-december-01",
-      "session_id": "r8-december",
-      "number_label": "議案第87号",
-      "kind": "議案",
-      "title": "人権擁護委員候補者の推薦について",
-      "result": "同意",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "mori-r8-december-02",
-      "session_id": "r8-december",
-      "number_label": "議案第88号",
-      "kind": "議案",
-      "title": "森町組織条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "mori-r8-december-03",
-      "session_id": "r8-december",
-      "number_label": "議案第89号",
-      "kind": "議案",
-      "title": "森町職員定数条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "mori-r8-december-04",
-      "session_id": "r8-december",
-      "number_label": "議案第90号",
-      "kind": "議案",
-      "title": "森町税条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "mori-r8-december-05",
-      "session_id": "r8-december",
-      "number_label": "議案第91号",
-      "kind": "議案",
-      "title": "森町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "mori-r8-december-06",
-      "session_id": "r8-december",
-      "number_label": "議案第92号",
-      "kind": "議案",
-      "title": "森町天方宿泊施設の設置及び管理に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "mori-r8-december-07",
-      "session_id": "r8-december",
-      "number_label": "議案第93号",
-      "kind": "議案",
-      "title": "森町吉川キャンプ場の設置及び管理に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "mori-r8-december-08",
-      "session_id": "r8-december",
-      "number_label": "議案第94号",
-      "kind": "議案",
-      "title": "森町立学校体育施設使用条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "mori-r8-december-09",
-      "session_id": "r8-december",
-      "number_label": "議案第95号",
-      "kind": "議案",
-      "title": "令和８年度森町一般会計補正予算（第８号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "mori-r8-december-10",
-      "session_id": "r8-december",
-      "number_label": "議案第96号",
-      "kind": "議案",
-      "title": "令和８年度森町国民健康保険特別会計補正予算（第１号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "mori-r8-december-11",
-      "session_id": "r8-december",
-      "number_label": "議案第97号",
-      "kind": "議案",
-      "title": "令和８年度森町介護保険特別会計補正予算（第３号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "mori-r8-december-12",
-      "session_id": "r8-december",
-      "number_label": "議案第98号",
-      "kind": "議案",
-      "title": "静岡地方税滞納整理機構規約の変更について",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "mori-r8-december-13",
-      "session_id": "r8-december",
-      "number_label": "発議第5号",
-      "kind": "発議",
-      "title": "森町議会個人情報の保護に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "mori-r8-december-14",
-      "session_id": "r8-december",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "議員派遣について",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "mori-r8-december-15",
-      "session_id": "r8-december",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "第一常任委員会の閉会中の継続調査について",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "mori-r8-december-16",
-      "session_id": "r8-december",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "第二常任委員会の閉会中の継続調査について",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "mori-r8-december-17",
-      "session_id": "r8-december",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "議会運営委員会の閉会中の継続調査について",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "mori-r8-december-18",
-      "session_id": "r8-december",
-      "number_label": "発議第6号",
-      "kind": "発議",
-      "title": "議案第９５号令和８年度森町一般会計補正予算（第８号）に対する附帯決議案",
-      "result": "原案可決",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "mori-r8-june-01",
+      "bill_id": "yamatotakada-r8-may-extra-01",
       "level": "normal",
-      "summary": "「第二常任委員長の辞任許可について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「第二常任委員長の辞任許可について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf"
+      "summary": "「会議録署名議員の指名」は、令和8年5月（第2回）臨時会の公式審議結果にその他として掲載されています。結果は「指名」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「会議録署名議員の指名」は、令和8年5月（第2回）臨時会の公式審議結果にその他として掲載されています。結果は「指名」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
     },
     {
-      "bill_id": "mori-r8-june-02",
+      "bill_id": "yamatotakada-r8-may-extra-02",
       "level": "normal",
-      "summary": "「議会運営委員の辞任許可について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「議会運営委員の辞任許可について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf"
+      "summary": "「会期の決定について」は、令和8年5月（第2回）臨時会の公式審議結果にその他として掲載されています。結果は「決定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「会期の決定について」は、令和8年5月（第2回）臨時会の公式審議結果にその他として掲載されています。結果は「決定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
     },
     {
-      "bill_id": "mori-r8-june-03",
+      "bill_id": "yamatotakada-r8-may-extra-03",
       "level": "normal",
-      "summary": "「議会運営委員の指名について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「議会運営委員の指名について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf"
+      "summary": "「専決処分の報告について」は、令和8年5月（第2回）臨時会の公式審議結果に承第3号として掲載されています。結果は「不承認」でした。内訳は令和7年度大和高田市一般会計補正予算（第8号）・令和7年度大和高田市病院事業会計補正予算（第2号）・令和8年度大和高田市病院事業会計予算です。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について」は、令和8年5月（第2回）臨時会の公式審議結果に承第3号として掲載されています。結果は「不承認」でした。内訳は令和7年度大和高田市一般会計補正予算（第8号）・令和7年度大和高田市病院事業会計補正予算（第2号）・令和8年度大和高田市病院事業会計予算です。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
     },
     {
-      "bill_id": "mori-r8-june-04",
+      "bill_id": "yamatotakada-r8-may-extra-04",
       "level": "normal",
-      "summary": "「議員派遣（専決処分）について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「議員派遣（専決処分）について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf"
+      "summary": "「専決処分の報告について」は、令和8年5月（第2回）臨時会の公式審議結果に承第4号として掲載されています。結果は「承認」でした。内訳は令和7年度大和高田市一般会計補正予算（第9号）・令和7年度大和高田市介護保険事業特別会計補正予算（第4号）・大和高田市税賦課徴収条例の一部改正について・大和高田市国民健康保険税条例の一部改正についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について」は、令和8年5月（第2回）臨時会の公式審議結果に承第4号として掲載されています。結果は「承認」でした。内訳は令和7年度大和高田市一般会計補正予算（第9号）・令和7年度大和高田市介護保険事業特別会計補正予算（第4号）・大和高田市税賦課徴収条例の一部改正について・大和高田市国民健康保険税条例の一部改正についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
     },
     {
-      "bill_id": "mori-r8-june-05",
+      "bill_id": "yamatotakada-r8-may-extra-05",
       "level": "normal",
-      "summary": "「例月出納検査の結果について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「例月出納検査の結果について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf"
+      "summary": "「大和高田市消防団員等公務災害補償条例の一部改正について」は、令和8年5月（第2回）臨時会の公式審議結果に議第28号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「大和高田市消防団員等公務災害補償条例の一部改正について」は、令和8年5月（第2回）臨時会の公式審議結果に議第28号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
     },
     {
-      "bill_id": "mori-r8-june-06",
+      "bill_id": "yamatotakada-r8-may-extra-06",
       "level": "normal",
-      "summary": "「令和７年度森町一般会計繰越明許費繰越計算書について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「令和７年度森町一般会計繰越明許費繰越計算書について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf"
+      "summary": "「堀内大造市長に対する辞職勧告決議」は、令和8年5月（第2回）臨時会の公式審議結果に発議第3号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「堀内大造市長に対する辞職勧告決議」は、令和8年5月（第2回）臨時会の公式審議結果に発議第3号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
     },
     {
-      "bill_id": "mori-r8-june-07",
+      "bill_id": "yamatotakada-r8-may-extra-07",
       "level": "normal",
-      "summary": "「令和７年度森町一般会計事故繰越し繰越計算書について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「令和７年度森町一般会計事故繰越し繰越計算書について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf"
+      "summary": "「議長の辞職について」は、令和8年5月（第2回）臨時会の公式審議結果にその他として掲載されています。結果は「許可」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「議長の辞職について」は、令和8年5月（第2回）臨時会の公式審議結果にその他として掲載されています。結果は「許可」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
     },
     {
-      "bill_id": "mori-r8-june-08",
+      "bill_id": "yamatotakada-r8-may-extra-08",
       "level": "normal",
-      "summary": "「令和７年度森町水道事業会計予算繰越計算書について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「令和７年度森町水道事業会計予算繰越計算書について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf"
+      "summary": "「議長選挙について」は、令和8年5月（第2回）臨時会の公式審議結果に選挙として掲載されています。結果は「投票」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「議長選挙について」は、令和8年5月（第2回）臨時会の公式審議結果に選挙として掲載されています。結果は「投票」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
     },
     {
-      "bill_id": "mori-r8-june-09",
+      "bill_id": "yamatotakada-r8-may-extra-09",
       "level": "normal",
-      "summary": "「令和７年度森町病院事業会計予算繰越計算書について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「令和７年度森町病院事業会計予算繰越計算書について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf"
+      "summary": "「副議長の辞職について」は、令和8年5月（第2回）臨時会の公式審議結果にその他として掲載されています。結果は「許可」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「副議長の辞職について」は、令和8年5月（第2回）臨時会の公式審議結果にその他として掲載されています。結果は「許可」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
     },
     {
-      "bill_id": "mori-r8-june-10",
+      "bill_id": "yamatotakada-r8-may-extra-10",
       "level": "normal",
-      "summary": "「森町水道事業会計債権の放棄について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「森町水道事業会計債権の放棄について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf"
+      "summary": "「副議長選挙について」は、令和8年5月（第2回）臨時会の公式審議結果に選挙として掲載されています。結果は「指名推選」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「副議長選挙について」は、令和8年5月（第2回）臨時会の公式審議結果に選挙として掲載されています。結果は「指名推選」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
     },
     {
-      "bill_id": "mori-r8-june-11",
+      "bill_id": "yamatotakada-r8-may-extra-11",
       "level": "normal",
-      "summary": "「森町病院事業会計債権の放棄について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「森町病院事業会計債権の放棄について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf"
+      "summary": "「各常任委員会の委員の選任について」は、令和8年5月（第2回）臨時会の公式審議結果に選任として掲載されています。結果は「選任」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「各常任委員会の委員の選任について」は、令和8年5月（第2回）臨時会の公式審議結果に選任として掲載されています。結果は「選任」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
     },
     {
-      "bill_id": "mori-r8-june-12",
+      "bill_id": "yamatotakada-r8-may-extra-12",
       "level": "normal",
-      "summary": "「専決処分の報告について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「専決処分の報告について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf"
+      "summary": "「議会運営委員会の委員の選任について」は、令和8年5月（第2回）臨時会の公式審議結果に選任として掲載されています。結果は「選任」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「議会運営委員会の委員の選任について」は、令和8年5月（第2回）臨時会の公式審議結果に選任として掲載されています。結果は「選任」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
     },
     {
-      "bill_id": "mori-r8-june-13",
+      "bill_id": "yamatotakada-r8-may-extra-13",
       "level": "normal",
-      "summary": "「令和７年度周智郡土地開発公社決算及び令和８年度事業計画・予算について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「令和７年度周智郡土地開発公社決算及び令和８年度事業計画・予算について」は、令和8年6月森町議会定例会の公式資料に報告として掲載されています。結果は「報告（議決なし）」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_1.pdf"
+      "summary": "「クリーンセンター施設整備特別委員会の委員の選任について」は、令和8年5月（第2回）臨時会の公式審議結果に選任として掲載されています。結果は「選任」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「クリーンセンター施設整備特別委員会の委員の選任について」は、令和8年5月（第2回）臨時会の公式審議結果に選任として掲載されています。結果は「選任」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
     },
     {
-      "bill_id": "mori-r8-june-14",
+      "bill_id": "yamatotakada-r8-may-extra-14",
       "level": "normal",
-      "summary": "「第二常任委員長及び副委員長の指名」は、令和8年6月森町議会定例会の公式資料にその他として掲載されています。結果は「指名」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「第二常任委員長及び副委員長の指名」は、令和8年6月森町議会定例会の公式資料にその他として掲載されています。結果は「指名」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+      "summary": "「議会改革特別委員会の委員の選任について」は、令和8年5月（第2回）臨時会の公式審議結果に選任として掲載されています。結果は「選任」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「議会改革特別委員会の委員の選任について」は、令和8年5月（第2回）臨時会の公式審議結果に選任として掲載されています。結果は「選任」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
     },
     {
-      "bill_id": "mori-r8-june-15",
+      "bill_id": "yamatotakada-r8-may-extra-15",
       "level": "normal",
-      "summary": "「専決処分の報告承認を求めることについて」は、令和8年6月森町議会定例会の公式資料に議案第42号として掲載されています。結果は「承認」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「専決処分の報告承認を求めることについて」は、令和8年6月森町議会定例会の公式資料に議案第42号として掲載されています。結果は「承認」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+      "summary": "「市立病院に関する特別委員会の委員の選任について」は、令和8年5月（第2回）臨時会の公式審議結果に選任として掲載されています。結果は「選任」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「市立病院に関する特別委員会の委員の選任について」は、令和8年5月（第2回）臨時会の公式審議結果に選任として掲載されています。結果は「選任」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
     },
     {
-      "bill_id": "mori-r8-june-16",
+      "bill_id": "yamatotakada-r8-may-extra-16",
       "level": "normal",
-      "summary": "「専決処分の報告承認を求めることについて」は、令和8年6月森町議会定例会の公式資料に議案第43号として掲載されています。結果は「承認」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「専決処分の報告承認を求めることについて」は、令和8年6月森町議会定例会の公式資料に議案第43号として掲載されています。結果は「承認」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+      "summary": "「総合体育館に関する特別委員会の委員の選任について」は、令和8年5月（第2回）臨時会の公式審議結果に選任として掲載されています。結果は「選任」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「総合体育館に関する特別委員会の委員の選任について」は、令和8年5月（第2回）臨時会の公式審議結果に選任として掲載されています。結果は「選任」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
     },
     {
-      "bill_id": "mori-r8-june-17",
+      "bill_id": "yamatotakada-r8-may-extra-17",
       "level": "normal",
-      "summary": "「専決処分の報告承認を求めることについて」は、令和8年6月森町議会定例会の公式資料に議案第44号として掲載されています。結果は「承認」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「専決処分の報告承認を求めることについて」は、令和8年6月森町議会定例会の公式資料に議案第44号として掲載されています。結果は「承認」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+      "summary": "「大和高田市水洗便所改造資金貸付基金の滞納不明金及び下水道使用料賦課徴収漏れに関する調査特別委員会の委員の選任について」は、令和8年5月（第2回）臨時会の公式審議結果に選任として掲載されています。結果は「選任」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「大和高田市水洗便所改造資金貸付基金の滞納不明金及び下水道使用料賦課徴収漏れに関する調査特別委員会の委員の選任について」は、令和8年5月（第2回）臨時会の公式審議結果に選任として掲載されています。結果は「選任」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
     },
     {
-      "bill_id": "mori-r8-june-18",
+      "bill_id": "yamatotakada-r8-may-extra-18",
       "level": "normal",
-      "summary": "「専決処分の報告承認を求めることについて」は、令和8年6月森町議会定例会の公式資料に議案第45号として掲載されています。結果は「承認」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「専決処分の報告承認を求めることについて」は、令和8年6月森町議会定例会の公式資料に議案第45号として掲載されています。結果は「承認」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+      "summary": "「奈良県葛城地区清掃事務組合議会議員の選出について」は、令和8年5月（第2回）臨時会の公式審議結果に選出として掲載されています。結果は「選出」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「奈良県葛城地区清掃事務組合議会議員の選出について」は、令和8年5月（第2回）臨時会の公式審議結果に選出として掲載されています。結果は「選出」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
     },
     {
-      "bill_id": "mori-r8-june-19",
+      "bill_id": "yamatotakada-r8-may-extra-19",
       "level": "normal",
-      "summary": "「森町固定資産評価員の選任について」は、令和8年6月森町議会定例会の公式資料に議案第46号として掲載されています。結果は「同意」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「森町固定資産評価員の選任について」は、令和8年6月森町議会定例会の公式資料に議案第46号として掲載されています。結果は「同意」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+      "summary": "「山辺・県北西部広域環境衛生組合議会議員の選出について」は、令和8年5月（第2回）臨時会の公式審議結果に選出として掲載されています。結果は「選出」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「山辺・県北西部広域環境衛生組合議会議員の選出について」は、令和8年5月（第2回）臨時会の公式審議結果に選出として掲載されています。結果は「選出」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
     },
     {
-      "bill_id": "mori-r8-june-20",
+      "bill_id": "yamatotakada-r8-may-extra-20",
       "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦について」は、令和8年6月森町議会定例会の公式資料に議案第47号として掲載されています。結果は「同意」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「人権擁護委員候補者の推薦について」は、令和8年6月森町議会定例会の公式資料に議案第47号として掲載されています。結果は「同意」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+      "summary": "「奈良県広域消防組合議会議員の選出について」は、令和8年5月（第2回）臨時会の公式審議結果に選出として掲載されています。結果は「選出」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「奈良県広域消防組合議会議員の選出について」は、令和8年5月（第2回）臨時会の公式審議結果に選出として掲載されています。結果は「選出」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
     },
     {
-      "bill_id": "mori-r8-june-21",
+      "bill_id": "yamatotakada-r8-may-extra-21",
       "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦について」は、令和8年6月森町議会定例会の公式資料に議案第48号として掲載されています。結果は「同意」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「人権擁護委員候補者の推薦について」は、令和8年6月森町議会定例会の公式資料に議案第48号として掲載されています。結果は「同意」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+      "summary": "「奈良県広域水道企業団議会議員の選挙について」は、令和8年5月（第2回）臨時会の公式審議結果に選挙として掲載されています。結果は「指名推選」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「奈良県広域水道企業団議会議員の選挙について」は、令和8年5月（第2回）臨時会の公式審議結果に選挙として掲載されています。結果は「指名推選」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
     },
     {
-      "bill_id": "mori-r8-june-22",
+      "bill_id": "yamatotakada-r8-may-extra-22",
       "level": "normal",
-      "summary": "「森町消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年6月森町議会定例会の公式資料に議案第49号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「森町消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年6月森町議会定例会の公式資料に議案第49号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+      "summary": "「監査委員の選任について」は、令和8年5月（第2回）臨時会の公式審議結果に同第3号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「監査委員の選任について」は、令和8年5月（第2回）臨時会の公式審議結果に同第3号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
     },
     {
-      "bill_id": "mori-r8-june-23",
+      "bill_id": "yamatotakada-r8-june-01",
       "level": "normal",
-      "summary": "「令和８年度森町一般会計補正予算（第２号）」は、令和8年6月森町議会定例会の公式資料に議案第50号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「令和８年度森町一般会計補正予算（第２号）」は、令和8年6月森町議会定例会の公式資料に議案第50号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+      "summary": "「会議録署名議員の指名」は、令和8年6月（第3回）定例会の公式審議結果にその他として掲載されています。結果は「指名」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「会議録署名議員の指名」は、令和8年6月（第3回）定例会の公式審議結果にその他として掲載されています。結果は「指名」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
     },
     {
-      "bill_id": "mori-r8-june-24",
+      "bill_id": "yamatotakada-r8-june-02",
       "level": "normal",
-      "summary": "「令和８年度森町一般会計補正予算（第３号）」は、令和8年6月森町議会定例会の公式資料に議案第51号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「令和８年度森町一般会計補正予算（第３号）」は、令和8年6月森町議会定例会の公式資料に議案第51号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+      "summary": "「会期の決定について」は、令和8年6月（第3回）定例会の公式審議結果にその他として掲載されています。結果は「決定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「会期の決定について」は、令和8年6月（第3回）定例会の公式審議結果にその他として掲載されています。結果は「決定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
     },
     {
-      "bill_id": "mori-r8-june-25",
+      "bill_id": "yamatotakada-r8-june-03",
       "level": "normal",
-      "summary": "「令和８年度森町介護保険特別会計補正予算（第１号）」は、令和8年6月森町議会定例会の公式資料に議案第52号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「令和８年度森町介護保険特別会計補正予算（第１号）」は、令和8年6月森町議会定例会の公式資料に議案第52号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+      "summary": "「専決処分の報告について」は、令和8年6月（第3回）定例会の公式審議結果に報第4号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について」は、令和8年6月（第3回）定例会の公式審議結果に報第4号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
     },
     {
-      "bill_id": "mori-r8-june-26",
+      "bill_id": "yamatotakada-r8-june-04",
       "level": "normal",
-      "summary": "「第１０次森町総合計画基本構想の策定について」は、令和8年6月森町議会定例会の公式資料に議案第53号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「第１０次森町総合計画基本構想の策定について」は、令和8年6月森町議会定例会の公式資料に議案第53号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+      "summary": "「専決処分の報告について」は、令和8年6月（第3回）定例会の公式審議結果に報第5号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について」は、令和8年6月（第3回）定例会の公式審議結果に報第5号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
     },
     {
-      "bill_id": "mori-r8-june-27",
+      "bill_id": "yamatotakada-r8-june-05",
       "level": "normal",
-      "summary": "「建設工事変更請負契約の締結について」は、令和8年6月森町議会定例会の公式資料に議案第54号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「建設工事変更請負契約の締結について」は、令和8年6月森町議会定例会の公式資料に議案第54号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+      "summary": "「令和7年度大和高田市一般会計繰越明許費繰越計算書の報告について」は、令和8年6月（第3回）定例会の公式審議結果に報第6号として掲載されています。結果は「報告受理」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度大和高田市一般会計繰越明許費繰越計算書の報告について」は、令和8年6月（第3回）定例会の公式審議結果に報第6号として掲載されています。結果は「報告受理」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
     },
     {
-      "bill_id": "mori-r8-june-28",
+      "bill_id": "yamatotakada-r8-june-06",
       "level": "normal",
-      "summary": "「建設工事請負契約の締結について」は、令和8年6月森町議会定例会の公式資料に議案第55号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「建設工事請負契約の締結について」は、令和8年6月森町議会定例会の公式資料に議案第55号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+      "summary": "「令和7年度大和高田市下水道事業会計予算繰越計算書の報告について」は、令和8年6月（第3回）定例会の公式審議結果に報第7号として掲載されています。結果は「報告受理」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度大和高田市下水道事業会計予算繰越計算書の報告について」は、令和8年6月（第3回）定例会の公式審議結果に報第7号として掲載されています。結果は「報告受理」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
     },
     {
-      "bill_id": "mori-r8-june-29",
+      "bill_id": "yamatotakada-r8-june-07",
       "level": "normal",
-      "summary": "「建設工事変更請負契約の締結について」は、令和8年6月森町議会定例会の公式資料に議案第56号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「建設工事変更請負契約の締結について」は、令和8年6月森町議会定例会の公式資料に議案第56号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+      "summary": "「専決処分の報告について」は、令和8年6月（第3回）定例会の公式審議結果に承第5号として掲載されています。結果は「承認」でした。内訳は令和8年度大和高田市駐車場事業特別会計補正予算（第1号）です。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について」は、令和8年6月（第3回）定例会の公式審議結果に承第5号として掲載されています。結果は「承認」でした。内訳は令和8年度大和高田市駐車場事業特別会計補正予算（第1号）です。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
     },
     {
-      "bill_id": "mori-r8-june-30",
+      "bill_id": "yamatotakada-r8-june-08",
       "level": "normal",
-      "summary": "「建設工事請負契約の締結について」は、令和8年6月森町議会定例会の公式資料に議案第57号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「建設工事請負契約の締結について」は、令和8年6月森町議会定例会の公式資料に議案第57号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+      "summary": "「固定資産評価審査委員会の委員の選任について」は、令和8年6月（第3回）定例会の公式審議結果に同第4号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「固定資産評価審査委員会の委員の選任について」は、令和8年6月（第3回）定例会の公式審議結果に同第4号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
     },
     {
-      "bill_id": "mori-r8-june-31",
+      "bill_id": "yamatotakada-r8-june-09",
       "level": "normal",
-      "summary": "「森町議会会議規則の一部を改正する規則について」は、令和8年6月森町議会定例会の公式資料に発議第3号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「森町議会会議規則の一部を改正する規則について」は、令和8年6月森町議会定例会の公式資料に発議第3号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+      "summary": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第5号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第5号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
     },
     {
-      "bill_id": "mori-r8-june-32",
+      "bill_id": "yamatotakada-r8-june-10",
       "level": "normal",
-      "summary": "「第一常任委員会の閉会中の継続調査について」は、令和8年6月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「第一常任委員会の閉会中の継続調査について」は、令和8年6月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+      "summary": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第6号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第6号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
     },
     {
-      "bill_id": "mori-r8-june-33",
+      "bill_id": "yamatotakada-r8-june-11",
       "level": "normal",
-      "summary": "「第二常任委員会の閉会中の継続調査について」は、令和8年6月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「第二常任委員会の閉会中の継続調査について」は、令和8年6月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+      "summary": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第7号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第7号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
     },
     {
-      "bill_id": "mori-r8-june-34",
+      "bill_id": "yamatotakada-r8-june-12",
       "level": "normal",
-      "summary": "「議会運営委員会の閉会中の継続調査について」は、令和8年6月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「議会運営委員会の閉会中の継続調査について」は、令和8年6月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+      "summary": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第8号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第8号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
     },
     {
-      "bill_id": "mori-r8-june-35",
+      "bill_id": "yamatotakada-r8-june-13",
       "level": "normal",
-      "summary": "「令和８年度森町一般会計補正予算（第４号）」は、令和8年6月森町議会定例会の公式資料に議案第58号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「令和８年度森町一般会計補正予算（第４号）」は、令和8年6月森町議会定例会の公式資料に議案第58号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080625singi.pdf"
+      "summary": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第9号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第9号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
     },
     {
-      "bill_id": "mori-r8-june-36",
+      "bill_id": "yamatotakada-r8-june-14",
       "level": "normal",
-      "summary": "「議員派遣について」は、令和8年6月森町議会定例会の公式資料にその他として掲載されています。結果は「審議結果PDFに掲載なし（公式資料で未確認）」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「議員派遣について」は、令和8年6月森町議会定例会の公式資料にその他として掲載されています。結果は「審議結果PDFに掲載なし（公式資料で未確認）」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_4.pdf"
+      "summary": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第10号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第10号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
     },
     {
-      "bill_id": "mori-r8-august-extra-01",
+      "bill_id": "yamatotakada-r8-june-15",
       "level": "normal",
-      "summary": "「森町語学指導等を行う外国青年の報酬及び費用弁償に関する条例の一部を改正する条例について」は、令和8年森町議会8月臨時会の公式資料に議案第59号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「森町語学指導等を行う外国青年の報酬及び費用弁償に関する条例の一部を改正する条例について」は、令和8年森町議会8月臨時会の公式資料に議案第59号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080812singi.pdf"
+      "summary": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第11号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第11号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
     },
     {
-      "bill_id": "mori-r8-august-extra-02",
+      "bill_id": "yamatotakada-r8-june-16",
       "level": "normal",
-      "summary": "「議員派遣について」は、令和8年森町議会8月臨時会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「議員派遣について」は、令和8年森町議会8月臨時会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080812singi.pdf"
+      "summary": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第12号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第12号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
     },
     {
-      "bill_id": "mori-r8-september-01",
+      "bill_id": "yamatotakada-r8-june-17",
       "level": "normal",
-      "summary": "「森町教育委員会委員の任命について」は、令和8年9月森町議会定例会の公式資料に議案第60号として掲載されています。結果は「同意」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「森町教育委員会委員の任命について」は、令和8年9月森町議会定例会の公式資料に議案第60号として掲載されています。結果は「同意」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第13号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第13号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
     },
     {
-      "bill_id": "mori-r8-september-02",
+      "bill_id": "yamatotakada-r8-june-18",
       "level": "normal",
-      "summary": "「森町町民生活センターの設置及び管理に関する条例等の一部を改正する条例について」は、令和8年9月森町議会定例会の公式資料に議案第61号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「森町町民生活センターの設置及び管理に関する条例等の一部を改正する条例について」は、令和8年9月森町議会定例会の公式資料に議案第61号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第14号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第14号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
     },
     {
-      "bill_id": "mori-r8-september-03",
+      "bill_id": "yamatotakada-r8-june-19",
       "level": "normal",
-      "summary": "「森町手数料条例の一部を改正する条例について」は、令和8年9月森町議会定例会の公式資料に議案第62号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「森町手数料条例の一部を改正する条例について」は、令和8年9月森町議会定例会の公式資料に議案第62号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第15号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第15号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
     },
     {
-      "bill_id": "mori-r8-september-04",
+      "bill_id": "yamatotakada-r8-june-20",
       "level": "normal",
-      "summary": "「森町印鑑条例の一部を改正する条例について」は、令和8年9月森町議会定例会の公式資料に議案第63号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「森町印鑑条例の一部を改正する条例について」は、令和8年9月森町議会定例会の公式資料に議案第63号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第16号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第16号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
     },
     {
-      "bill_id": "mori-r8-september-05",
+      "bill_id": "yamatotakada-r8-june-21",
       "level": "normal",
-      "summary": "「森町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年9月森町議会定例会の公式資料に議案第64号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「森町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年9月森町議会定例会の公式資料に議案第64号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第17号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第17号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
     },
     {
-      "bill_id": "mori-r8-september-06",
+      "bill_id": "yamatotakada-r8-june-22",
       "level": "normal",
-      "summary": "「森町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年9月森町議会定例会の公式資料に議案第65号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「森町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年9月森町議会定例会の公式資料に議案第65号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「令和8年度大和高田市一般会計補正予算（第1号）」は、令和8年6月（第3回）定例会の公式審議結果に議第29号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度大和高田市一般会計補正予算（第1号）」は、令和8年6月（第3回）定例会の公式審議結果に議第29号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
     },
     {
-      "bill_id": "mori-r8-september-07",
+      "bill_id": "yamatotakada-r8-june-23",
       "level": "normal",
-      "summary": "「森町景観条例の一部を改正する条例について」は、令和8年9月森町議会定例会の公式資料に議案第66号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「森町景観条例の一部を改正する条例について」は、令和8年9月森町議会定例会の公式資料に議案第66号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「令和8年度大和高田市介護保険事業特別会計補正予算（第1号）」は、令和8年6月（第3回）定例会の公式審議結果に議第30号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度大和高田市介護保険事業特別会計補正予算（第1号）」は、令和8年6月（第3回）定例会の公式審議結果に議第30号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
     },
     {
-      "bill_id": "mori-r8-september-08",
+      "bill_id": "yamatotakada-r8-june-24",
       "level": "normal",
-      "summary": "「森町水道事業給水条例の一部を改正する条例について」は、令和8年9月森町議会定例会の公式資料に議案第67号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「森町水道事業給水条例の一部を改正する条例について」は、令和8年9月森町議会定例会の公式資料に議案第67号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「令和8年度大和高田市病院事業会計補正予算（第1号）」は、令和8年6月（第3回）定例会の公式審議結果に議第31号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度大和高田市病院事業会計補正予算（第1号）」は、令和8年6月（第3回）定例会の公式審議結果に議第31号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
     },
     {
-      "bill_id": "mori-r8-september-09",
+      "bill_id": "yamatotakada-r8-june-25",
       "level": "normal",
-      "summary": "「地方自治法の一部改正に伴う関係条例の整理に関する条例について」は、令和8年9月森町議会定例会の公式資料に議案第68号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「地方自治法の一部改正に伴う関係条例の整理に関する条例について」は、令和8年9月森町議会定例会の公式資料に議案第68号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「令和8年度大和高田市一般会計補正予算（第2号）」は、令和8年6月（第3回）定例会の公式審議結果に議第32号として掲載されています。結果は「否決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度大和高田市一般会計補正予算（第2号）」は、令和8年6月（第3回）定例会の公式審議結果に議第32号として掲載されています。結果は「否決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
     },
     {
-      "bill_id": "mori-r8-september-10",
+      "bill_id": "yamatotakada-r8-june-26",
       "level": "normal",
-      "summary": "「令和８年度森町一般会計補正予算（第５号）」は、令和8年9月森町議会定例会の公式資料に議案第69号として掲載されています。結果は「修正可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「令和８年度森町一般会計補正予算（第５号）」は、令和8年9月森町議会定例会の公式資料に議案第69号として掲載されています。結果は「修正可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「特別職の職員で常勤のものの給与に関する条例の一部改正について」は、令和8年6月（第3回）定例会の公式審議結果に議第33号として掲載されています。結果は「否決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「特別職の職員で常勤のものの給与に関する条例の一部改正について」は、令和8年6月（第3回）定例会の公式審議結果に議第33号として掲載されています。結果は「否決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
     },
     {
-      "bill_id": "mori-r8-september-11",
+      "bill_id": "yamatotakada-r8-june-27",
       "level": "normal",
-      "summary": "「令和８年度森町病院事業会計補正予算（第２号）」は、令和8年9月森町議会定例会の公式資料に議案第70号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「令和８年度森町病院事業会計補正予算（第２号）」は、令和8年9月森町議会定例会の公式資料に議案第70号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「堀内大造市長に対する問責決議」は、令和8年6月（第3回）定例会の公式審議結果に発議第4号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「堀内大造市長に対する問責決議」は、令和8年6月（第3回）定例会の公式審議結果に発議第4号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
     },
     {
-      "bill_id": "mori-r8-september-12",
+      "bill_id": "yamatotakada-r8-june-28",
       "level": "normal",
-      "summary": "「物品賃貸借契約の締結について」は、令和8年9月森町議会定例会の公式資料に議案第71号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「物品賃貸借契約の締結について」は、令和8年9月森町議会定例会の公式資料に議案第71号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「議第31号 令和8年度大和高田市病院事業会計補正予算（第1号）に対する附帯決議」は、令和8年6月（第3回）定例会の公式審議結果に発議第5号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「議第31号 令和8年度大和高田市病院事業会計補正予算（第1号）に対する附帯決議」は、令和8年6月（第3回）定例会の公式審議結果に発議第5号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
     },
     {
-      "bill_id": "mori-r8-september-13",
+      "bill_id": "yamatotakada-r8-september-01",
       "level": "normal",
-      "summary": "「物品賃貸借契約の締結について」は、令和8年9月森町議会定例会の公式資料に議案第72号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「物品賃貸借契約の締結について」は、令和8年9月森町議会定例会の公式資料に議案第72号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「会議録署名議員の指名」は、令和8年9月（第4回）定例会の公式審議結果にその他として掲載されています。結果は「指名」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「会議録署名議員の指名」は、令和8年9月（第4回）定例会の公式審議結果にその他として掲載されています。結果は「指名」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-september-14",
+      "bill_id": "yamatotakada-r8-september-02",
       "level": "normal",
-      "summary": "「建設工事請負契約の締結について」は、令和8年9月森町議会定例会の公式資料に議案第73号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「建設工事請負契約の締結について」は、令和8年9月森町議会定例会の公式資料に議案第73号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「会期の決定について」は、令和8年9月（第4回）定例会の公式審議結果にその他として掲載されています。結果は「決定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「会期の決定について」は、令和8年9月（第4回）定例会の公式審議結果にその他として掲載されています。結果は「決定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-september-15",
+      "bill_id": "yamatotakada-r8-september-03",
       "level": "normal",
-      "summary": "「公の施設の指定管理者の指定について（森町天方宿泊施設）」は、令和8年9月森町議会定例会の公式資料に議案第74号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「公の施設の指定管理者の指定について（森町天方宿泊施設）」は、令和8年9月森町議会定例会の公式資料に議案第74号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「専決処分の報告について」は、令和8年9月（第4回）定例会の公式審議結果に報第8号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について」は、令和8年9月（第4回）定例会の公式審議結果に報第8号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-september-16",
+      "bill_id": "yamatotakada-r8-september-04",
       "level": "normal",
-      "summary": "「公の施設の指定管理者の指定について（森町吉川キャンプ場）」は、令和8年9月森町議会定例会の公式資料に議案第75号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「公の施設の指定管理者の指定について（森町吉川キャンプ場）」は、令和8年9月森町議会定例会の公式資料に議案第75号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「専決処分の報告について」は、令和8年9月（第4回）定例会の公式審議結果に報第9号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について」は、令和8年9月（第4回）定例会の公式審議結果に報第9号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-september-17",
+      "bill_id": "yamatotakada-r8-september-05",
       "level": "normal",
-      "summary": "「令和７年度森町一般会計歳入歳出決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第1号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「令和７年度森町一般会計歳入歳出決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第1号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「専決処分の報告について」は、令和8年9月（第4回）定例会の公式審議結果に報第10号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について」は、令和8年9月（第4回）定例会の公式審議結果に報第10号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-september-18",
+      "bill_id": "yamatotakada-r8-september-06",
       "level": "normal",
-      "summary": "「令和７年度森町国民健康保険特別会計歳入歳出決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第2号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「令和７年度森町国民健康保険特別会計歳入歳出決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第2号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「専決処分の報告について」は、令和8年9月（第4回）定例会の公式審議結果に報第11号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について」は、令和8年9月（第4回）定例会の公式審議結果に報第11号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-september-19",
+      "bill_id": "yamatotakada-r8-september-07",
       "level": "normal",
-      "summary": "「令和７年度森町後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第3号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「令和７年度森町後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第3号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「大和高田市土地開発公社の経営状況（決算）の報告について」は、令和8年9月（第4回）定例会の公式審議結果に報第12号として掲載されています。結果は「報告受理」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「大和高田市土地開発公社の経営状況（決算）の報告について」は、令和8年9月（第4回）定例会の公式審議結果に報第12号として掲載されています。結果は「報告受理」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-september-20",
+      "bill_id": "yamatotakada-r8-september-08",
       "level": "normal",
-      "summary": "「令和７年度森町介護保険特別会計歳入歳出決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第4号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「令和７年度森町介護保険特別会計歳入歳出決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第4号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「令和7年度決算に基づく健全化判断比率及び資金不足比率の報告について」は、令和8年9月（第4回）定例会の公式審議結果に報第13号として掲載されています。結果は「報告受理」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度決算に基づく健全化判断比率及び資金不足比率の報告について」は、令和8年9月（第4回）定例会の公式審議結果に報第13号として掲載されています。結果は「報告受理」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-september-21",
+      "bill_id": "yamatotakada-r8-september-09",
       "level": "normal",
-      "summary": "「令和７年度森町大久保簡易水道事業特別会計歳入歳出決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第5号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「令和７年度森町大久保簡易水道事業特別会計歳入歳出決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第5号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「堀内大造市長の大和高田市政治倫理条例違反の疑いに対する調査特別委員会の設置について」は、令和8年9月（第4回）定例会の公式審議結果に発議第6号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「堀内大造市長の大和高田市政治倫理条例違反の疑いに対する調査特別委員会の設置について」は、令和8年9月（第4回）定例会の公式審議結果に発議第6号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-september-22",
+      "bill_id": "yamatotakada-r8-september-10",
       "level": "normal",
-      "summary": "「令和７年度森町三倉簡易水道事業特別会計歳入歳出決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第6号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「令和７年度森町三倉簡易水道事業特別会計歳入歳出決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第6号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「教育委員会の委員の任命について」は、令和8年9月（第4回）定例会の公式審議結果に同第18号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「教育委員会の委員の任命について」は、令和8年9月（第4回）定例会の公式審議結果に同第18号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-september-23",
+      "bill_id": "yamatotakada-r8-september-11",
       "level": "normal",
-      "summary": "「令和７年度森町大河内簡易水道事業特別会計歳入歳出決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第7号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「令和７年度森町大河内簡易水道事業特別会計歳入歳出決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第7号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「教育委員会の委員の任命について」は、令和8年9月（第4回）定例会の公式審議結果に同第19号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「教育委員会の委員の任命について」は、令和8年9月（第4回）定例会の公式審議結果に同第19号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-september-24",
+      "bill_id": "yamatotakada-r8-september-12",
       "level": "normal",
-      "summary": "「令和７年度森町水道事業会計決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第8号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「令和７年度森町水道事業会計決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第8号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「人権擁護委員の推薦について」は、令和8年9月（第4回）定例会の公式審議結果に諮第1号として掲載されています。結果は「適任」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「人権擁護委員の推薦について」は、令和8年9月（第4回）定例会の公式審議結果に諮第1号として掲載されています。結果は「適任」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-september-25",
+      "bill_id": "yamatotakada-r8-september-13",
       "level": "normal",
-      "summary": "「令和７年度森町公共下水道事業会計決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第9号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「令和７年度森町公共下水道事業会計決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第9号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「議員定数の検討に関する特別委員会の設置について」は、令和8年9月（第4回）定例会の公式審議結果に発議第7号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「議員定数の検討に関する特別委員会の設置について」は、令和8年9月（第4回）定例会の公式審議結果に発議第7号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-september-26",
+      "bill_id": "yamatotakada-r8-september-14",
       "level": "normal",
-      "summary": "「令和７年度森町病院事業会計決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第10号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「令和７年度森町病院事業会計決算認定について」は、令和8年9月森町議会定例会の公式資料に認定第10号として掲載されています。結果は「認定」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「令和7年度大和高田市一般会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第1号として掲載されています。結果は「認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度大和高田市一般会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第1号として掲載されています。結果は「認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-september-27",
+      "bill_id": "yamatotakada-r8-september-15",
       "level": "normal",
-      "summary": "「建設工事請負契約の締結について」は、令和8年9月森町議会定例会の公式資料に議案第76号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「建設工事請負契約の締結について」は、令和8年9月森町議会定例会の公式資料に議案第76号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「令和7年度大和高田市国民健康保険事業特別会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第2号として掲載されています。結果は「認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度大和高田市国民健康保険事業特別会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第2号として掲載されています。結果は「認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-september-28",
+      "bill_id": "yamatotakada-r8-september-16",
       "level": "normal",
-      "summary": "「議会基本条例制定特別委員会の設置について」は、令和8年9月森町議会定例会の公式資料に発議第4号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「議会基本条例制定特別委員会の設置について」は、令和8年9月森町議会定例会の公式資料に発議第4号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「令和7年度大和高田市国民健康保険天満診療所特別会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第3号として掲載されています。結果は「認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度大和高田市国民健康保険天満診療所特別会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第3号として掲載されています。結果は「認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-september-29",
+      "bill_id": "yamatotakada-r8-september-17",
       "level": "normal",
-      "summary": "「第一常任委員会の閉会中の継続調査について」は、令和8年9月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「第一常任委員会の閉会中の継続調査について」は、令和8年9月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「令和7年度大和高田市駐車場事業特別会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第4号として掲載されています。結果は「認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度大和高田市駐車場事業特別会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第4号として掲載されています。結果は「認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-september-30",
+      "bill_id": "yamatotakada-r8-september-18",
       "level": "normal",
-      "summary": "「第二常任委員会の閉会中の継続調査について」は、令和8年9月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「第二常任委員会の閉会中の継続調査について」は、令和8年9月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「令和7年度大和高田市介護保険事業特別会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第5号として掲載されています。結果は「認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度大和高田市介護保険事業特別会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第5号として掲載されています。結果は「認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-september-31",
+      "bill_id": "yamatotakada-r8-september-19",
       "level": "normal",
-      "summary": "「議会運営委員会の閉会中の継続調査について」は、令和8年9月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「議会運営委員会の閉会中の継続調査について」は、令和8年9月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「令和7年度大和高田市後期高齢者医療保険事業特別会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第6号として掲載されています。結果は「認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度大和高田市後期高齢者医療保険事業特別会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第6号として掲載されています。結果は「認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-september-32",
+      "bill_id": "yamatotakada-r8-september-20",
       "level": "normal",
-      "summary": "「令和８年度森町病院事業会計補正予算（第３号）」は、令和8年9月森町議会定例会の公式資料に議案第77号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「令和８年度森町病院事業会計補正予算（第３号）」は、令和8年9月森町議会定例会の公式資料に議案第77号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「令和7年度大和高田市休日診療所特別会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第7号として掲載されています。結果は「認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度大和高田市休日診療所特別会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第7号として掲載されています。結果は「認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-september-33",
+      "bill_id": "yamatotakada-r8-september-21",
       "level": "normal",
-      "summary": "「和解について」は、令和8年9月森町議会定例会の公式資料に議案第78号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「和解について」は、令和8年9月森町議会定例会の公式資料に議案第78号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「令和7年度大和高田市下水道事業会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第8号として掲載されています。結果は「認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度大和高田市下水道事業会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第8号として掲載されています。結果は「認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-september-34",
+      "bill_id": "yamatotakada-r8-september-22",
       "level": "normal",
-      "summary": "「令和８年度森町一般会計補正予算（第６号）」は、令和8年9月森町議会定例会の公式資料に議案第79号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「令和８年度森町一般会計補正予算（第６号）」は、令和8年9月森町議会定例会の公式資料に議案第79号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「令和7年度大和高田市病院事業会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第9号として掲載されています。結果は「不認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度大和高田市病院事業会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第9号として掲載されています。結果は「不認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-september-35",
+      "bill_id": "yamatotakada-r8-september-23",
       "level": "normal",
-      "summary": "「議会基本条例制定特別委員並びに委員長及び副委員長の指名」は、令和8年9月森町議会定例会の公式資料にその他として掲載されています。結果は「指名」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「議会基本条例制定特別委員並びに委員長及び副委員長の指名」は、令和8年9月森町議会定例会の公式資料にその他として掲載されています。結果は「指名」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080930singi.pdf"
+      "summary": "「令和8年度大和高田市一般会計補正予算（第3号）」は、令和8年9月（第4回）定例会の公式審議結果に議第34号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度大和高田市一般会計補正予算（第3号）」は、令和8年9月（第4回）定例会の公式審議結果に議第34号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-november-extra-01",
+      "bill_id": "yamatotakada-r8-september-24",
       "level": "normal",
-      "summary": "「森町議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例について」は、令和8年森町議会11月臨時会の公式資料に議案第80号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「森町議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例について」は、令和8年森町議会11月臨時会の公式資料に議案第80号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081126singi.pdf"
+      "summary": "「令和8年度大和高田市国民健康保険事業特別会計補正予算（第1号）」は、令和8年9月（第4回）定例会の公式審議結果に議第35号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度大和高田市国民健康保険事業特別会計補正予算（第1号）」は、令和8年9月（第4回）定例会の公式審議結果に議第35号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-november-extra-02",
+      "bill_id": "yamatotakada-r8-september-25",
       "level": "normal",
-      "summary": "「森町特別職の職員で常勤のものの給料等に関する条例の一部を改正する条例について」は、令和8年森町議会11月臨時会の公式資料に議案第81号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「森町特別職の職員で常勤のものの給料等に関する条例の一部を改正する条例について」は、令和8年森町議会11月臨時会の公式資料に議案第81号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081126singi.pdf"
+      "summary": "「令和8年度大和高田市介護保険事業特別会計補正予算（第2号）」は、令和8年9月（第4回）定例会の公式審議結果に議第36号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度大和高田市介護保険事業特別会計補正予算（第2号）」は、令和8年9月（第4回）定例会の公式審議結果に議第36号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-november-extra-03",
+      "bill_id": "yamatotakada-r8-september-26",
       "level": "normal",
-      "summary": "「森町教育委員会教育長の給与及び勤務時間等に関する条例の一部を改正する条例について」は、令和8年森町議会11月臨時会の公式資料に議案第82号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「森町教育委員会教育長の給与及び勤務時間等に関する条例の一部を改正する条例について」は、令和8年森町議会11月臨時会の公式資料に議案第82号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081126singi.pdf"
+      "summary": "「令和8年度大和高田市後期高齢者医療保険事業特別会計補正予算（第1号）」は、令和8年9月（第4回）定例会の公式審議結果に議第37号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度大和高田市後期高齢者医療保険事業特別会計補正予算（第1号）」は、令和8年9月（第4回）定例会の公式審議結果に議第37号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-november-extra-04",
+      "bill_id": "yamatotakada-r8-september-27",
       "level": "normal",
-      "summary": "「一般職の職員の給与に関する条例の一部を改正する条例について」は、令和8年森町議会11月臨時会の公式資料に議案第83号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「一般職の職員の給与に関する条例の一部を改正する条例について」は、令和8年森町議会11月臨時会の公式資料に議案第83号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081126singi.pdf"
+      "summary": "「令和8年度大和高田市休日診療所特別会計補正予算（第1号）」は、令和8年9月（第4回）定例会の公式審議結果に議第38号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度大和高田市休日診療所特別会計補正予算（第1号）」は、令和8年9月（第4回）定例会の公式審議結果に議第38号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-november-extra-05",
+      "bill_id": "yamatotakada-r8-september-28",
       "level": "normal",
-      "summary": "「令和８年度森町一般会計補正予算（第７号）」は、令和8年森町議会11月臨時会の公式資料に議案第84号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「令和８年度森町一般会計補正予算（第７号）」は、令和8年森町議会11月臨時会の公式資料に議案第84号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081126singi.pdf"
+      "summary": "「令和8年度大和高田市下水道事業会計補正予算（第1号）」は、令和8年9月（第4回）定例会の公式審議結果に議第39号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度大和高田市下水道事業会計補正予算（第1号）」は、令和8年9月（第4回）定例会の公式審議結果に議第39号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-november-extra-06",
+      "bill_id": "yamatotakada-r8-september-29",
       "level": "normal",
-      "summary": "「令和８年度森町介護保険特別会計補正予算（第２号）」は、令和8年森町議会11月臨時会の公式資料に議案第85号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「令和８年度森町介護保険特別会計補正予算（第２号）」は、令和8年森町議会11月臨時会の公式資料に議案第85号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081126singi.pdf"
+      "summary": "「大和高田市特別職の職員で常勤のものの給与に関する条例の一部改正について」は、令和8年9月（第4回）定例会の公式審議結果に議第40号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「大和高田市特別職の職員で常勤のものの給与に関する条例の一部改正について」は、令和8年9月（第4回）定例会の公式審議結果に議第40号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-november-extra-07",
+      "bill_id": "yamatotakada-r8-september-30",
       "level": "normal",
-      "summary": "「令和８年度森町水道事業会計補正予算（第１号）」は、令和8年森町議会11月臨時会の公式資料に議案第86号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「令和８年度森町水道事業会計補正予算（第１号）」は、令和8年森町議会11月臨時会の公式資料に議案第86号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081126singi.pdf"
+      "summary": "「大和高田市税賦課徴収条例の一部改正について」は、令和8年9月（第4回）定例会の公式審議結果に議第41号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「大和高田市税賦課徴収条例の一部改正について」は、令和8年9月（第4回）定例会の公式審議結果に議第41号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-december-01",
+      "bill_id": "yamatotakada-r8-september-31",
       "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦について」は、令和8年12月森町議会定例会の公式資料に議案第87号として掲載されています。結果は「同意」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「人権擁護委員候補者の推薦について」は、令和8年12月森町議会定例会の公式資料に議案第87号として掲載されています。結果は「同意」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+      "summary": "「大和高田市認可地縁団体印鑑条例の一部改正について」は、令和8年9月（第4回）定例会の公式審議結果に議第42号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「大和高田市認可地縁団体印鑑条例の一部改正について」は、令和8年9月（第4回）定例会の公式審議結果に議第42号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-december-02",
+      "bill_id": "yamatotakada-r8-september-32",
       "level": "normal",
-      "summary": "「森町組織条例の一部を改正する条例について」は、令和8年12月森町議会定例会の公式資料に議案第88号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「森町組織条例の一部を改正する条例について」は、令和8年12月森町議会定例会の公式資料に議案第88号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+      "summary": "「大和高田市印鑑条例の一部改正について」は、令和8年9月（第4回）定例会の公式審議結果に議第43号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「大和高田市印鑑条例の一部改正について」は、令和8年9月（第4回）定例会の公式審議結果に議第43号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-december-03",
+      "bill_id": "yamatotakada-r8-september-33",
       "level": "normal",
-      "summary": "「森町職員定数条例の一部を改正する条例について」は、令和8年12月森町議会定例会の公式資料に議案第89号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「森町職員定数条例の一部を改正する条例について」は、令和8年12月森町議会定例会の公式資料に議案第89号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+      "summary": "「大和高田市立総合体育館条例の一部改正について」は、令和8年9月（第4回）定例会の公式審議結果に議第44号として掲載されています。結果は「否決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「大和高田市立総合体育館条例の一部改正について」は、令和8年9月（第4回）定例会の公式審議結果に議第44号として掲載されています。結果は「否決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-december-04",
+      "bill_id": "yamatotakada-r8-september-34",
       "level": "normal",
-      "summary": "「森町税条例の一部を改正する条例について」は、令和8年12月森町議会定例会の公式資料に議案第90号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「森町税条例の一部を改正する条例について」は、令和8年12月森町議会定例会の公式資料に議案第90号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+      "summary": "「医療法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例について」は、令和8年9月（第4回）定例会の公式審議結果に議第45号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「医療法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例について」は、令和8年9月（第4回）定例会の公式審議結果に議第45号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-december-05",
+      "bill_id": "yamatotakada-r8-september-35",
       "level": "normal",
-      "summary": "「森町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年12月森町議会定例会の公式資料に議案第91号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「森町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年12月森町議会定例会の公式資料に議案第91号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+      "summary": "「大和高田市廃棄物の減量化、資源化及び適正処理に関する条例の一部改正について」は、令和8年9月（第4回）定例会の公式審議結果に議第46号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「大和高田市廃棄物の減量化、資源化及び適正処理に関する条例の一部改正について」は、令和8年9月（第4回）定例会の公式審議結果に議第46号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-december-06",
+      "bill_id": "yamatotakada-r8-september-36",
       "level": "normal",
-      "summary": "「森町天方宿泊施設の設置及び管理に関する条例の一部を改正する条例について」は、令和8年12月森町議会定例会の公式資料に議案第92号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「森町天方宿泊施設の設置及び管理に関する条例の一部を改正する条例について」は、令和8年12月森町議会定例会の公式資料に議案第92号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+      "summary": "「令和8年度大和高田市一般会計補正予算（第4号）」は、令和8年9月（第4回）定例会の公式審議結果に議第47号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度大和高田市一般会計補正予算（第4号）」は、令和8年9月（第4回）定例会の公式審議結果に議第47号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-december-07",
+      "bill_id": "yamatotakada-r8-september-37",
       "level": "normal",
-      "summary": "「森町吉川キャンプ場の設置及び管理に関する条例の一部を改正する条例について」は、令和8年12月森町議会定例会の公式資料に議案第93号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「森町吉川キャンプ場の設置及び管理に関する条例の一部を改正する条例について」は、令和8年12月森町議会定例会の公式資料に議案第93号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+      "summary": "「自治体病院に対する財政支援の拡充を求める意見書の提出について」は、令和8年9月（第4回）定例会の公式審議結果に発議第8号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「自治体病院に対する財政支援の拡充を求める意見書の提出について」は、令和8年9月（第4回）定例会の公式審議結果に発議第8号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-december-08",
+      "bill_id": "yamatotakada-r8-september-38",
       "level": "normal",
-      "summary": "「森町立学校体育施設使用条例について」は、令和8年12月森町議会定例会の公式資料に議案第94号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「森町立学校体育施設使用条例について」は、令和8年12月森町議会定例会の公式資料に議案第94号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+      "summary": "「大和高田市水洗便所改造資金貸付基金の滞納不明金及び下水道使用料賦課徴収漏れに関する調査特別委員会の廃止に関する決議について」は、令和8年9月（第4回）定例会の公式審議結果に発議第9号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「大和高田市水洗便所改造資金貸付基金の滞納不明金及び下水道使用料賦課徴収漏れに関する調査特別委員会の廃止に関する決議について」は、令和8年9月（第4回）定例会の公式審議結果に発議第9号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-december-09",
+      "bill_id": "yamatotakada-r8-september-39",
       "level": "normal",
-      "summary": "「令和８年度森町一般会計補正予算（第８号）」は、令和8年12月森町議会定例会の公式資料に議案第95号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「令和８年度森町一般会計補正予算（第８号）」は、令和8年12月森町議会定例会の公式資料に議案第95号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+      "summary": "「堀内大造市長に対する不信任決議」は、令和8年9月（第4回）定例会の公式審議結果に発議第10号として掲載されています。結果は「否決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「堀内大造市長に対する不信任決議」は、令和8年9月（第4回）定例会の公式審議結果に発議第10号として掲載されています。結果は「否決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-december-10",
+      "bill_id": "yamatotakada-r8-september-40",
       "level": "normal",
-      "summary": "「令和８年度森町国民健康保険特別会計補正予算（第１号）」は、令和8年12月森町議会定例会の公式資料に議案第96号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「令和８年度森町国民健康保険特別会計補正予算（第１号）」は、令和8年12月森町議会定例会の公式資料に議案第96号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+      "summary": "「堀内大造市長に対する辞職勧告決議」は、令和8年9月（第4回）定例会の公式審議結果に発議第11号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「堀内大造市長に対する辞職勧告決議」は、令和8年9月（第4回）定例会の公式審議結果に発議第11号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-december-11",
+      "bill_id": "yamatotakada-r8-september-41",
       "level": "normal",
-      "summary": "「令和８年度森町介護保険特別会計補正予算（第３号）」は、令和8年12月森町議会定例会の公式資料に議案第97号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「令和８年度森町介護保険特別会計補正予算（第３号）」は、令和8年12月森町議会定例会の公式資料に議案第97号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+      "summary": "「議員派遣について」は、令和8年9月（第4回）定例会の公式審議結果にその他として掲載されています。結果は「決定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「議員派遣について」は、令和8年9月（第4回）定例会の公式審議結果にその他として掲載されています。結果は「決定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
     },
     {
-      "bill_id": "mori-r8-december-12",
+      "bill_id": "yamatotakada-r8-december-01",
       "level": "normal",
-      "summary": "「静岡地方税滞納整理機構規約の変更について」は、令和8年12月森町議会定例会の公式資料に議案第98号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「静岡地方税滞納整理機構規約の変更について」は、令和8年12月森町議会定例会の公式資料に議案第98号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+      "summary": "「会議録署名議員の指名」は、令和8年12月（第5回）定例会の公式審議結果にその他として掲載されています。結果は「指名」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「会議録署名議員の指名」は、令和8年12月（第5回）定例会の公式審議結果にその他として掲載されています。結果は「指名」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
     },
     {
-      "bill_id": "mori-r8-december-13",
+      "bill_id": "yamatotakada-r8-december-02",
       "level": "normal",
-      "summary": "「森町議会個人情報の保護に関する条例の一部を改正する条例について」は、令和8年12月森町議会定例会の公式資料に発議第5号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「森町議会個人情報の保護に関する条例の一部を改正する条例について」は、令和8年12月森町議会定例会の公式資料に発議第5号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+      "summary": "「会期の決定について」は、令和8年12月（第5回）定例会の公式審議結果にその他として掲載されています。結果は「決定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「会期の決定について」は、令和8年12月（第5回）定例会の公式審議結果にその他として掲載されています。結果は「決定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
     },
     {
-      "bill_id": "mori-r8-december-14",
+      "bill_id": "yamatotakada-r8-december-03",
       "level": "normal",
-      "summary": "「議員派遣について」は、令和8年12月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「議員派遣について」は、令和8年12月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+      "summary": "「専決処分の報告について」は、令和8年12月（第5回）定例会の公式審議結果に報第14号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について」は、令和8年12月（第5回）定例会の公式審議結果に報第14号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
     },
     {
-      "bill_id": "mori-r8-december-15",
+      "bill_id": "yamatotakada-r8-december-04",
       "level": "normal",
-      "summary": "「第一常任委員会の閉会中の継続調査について」は、令和8年12月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「第一常任委員会の閉会中の継続調査について」は、令和8年12月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+      "summary": "「専決処分の報告について」は、令和8年12月（第5回）定例会の公式審議結果に報第15号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について」は、令和8年12月（第5回）定例会の公式審議結果に報第15号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
     },
     {
-      "bill_id": "mori-r8-december-16",
+      "bill_id": "yamatotakada-r8-december-05",
       "level": "normal",
-      "summary": "「第二常任委員会の閉会中の継続調査について」は、令和8年12月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「第二常任委員会の閉会中の継続調査について」は、令和8年12月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+      "summary": "「専決処分の報告について」は、令和8年12月（第5回）定例会の公式審議結果に報第16号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について」は、令和8年12月（第5回）定例会の公式審議結果に報第16号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
     },
     {
-      "bill_id": "mori-r8-december-17",
+      "bill_id": "yamatotakada-r8-december-06",
       "level": "normal",
-      "summary": "「議会運営委員会の閉会中の継続調査について」は、令和8年12月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「議会運営委員会の閉会中の継続調査について」は、令和8年12月森町議会定例会の公式資料にその他として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+      "summary": "「令和8年度大和高田市一般会計補正予算（第5号）」は、令和8年12月（第5回）定例会の公式審議結果に議第48号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度大和高田市一般会計補正予算（第5号）」は、令和8年12月（第5回）定例会の公式審議結果に議第48号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
     },
     {
-      "bill_id": "mori-r8-december-18",
+      "bill_id": "yamatotakada-r8-december-07",
       "level": "normal",
-      "summary": "「議案第９５号令和８年度森町一般会計補正予算（第８号）に対する附帯決議案」は、令和8年12月森町議会定例会の公式資料に発議第6号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "body": "「議案第９５号令和８年度森町一般会計補正予算（第８号）に対する附帯決議案」は、令和8年12月森町議会定例会の公式資料に発議第6号として掲載されています。結果は「原案可決」です。森町公式ウェブサイトの公式資料に基づきます。",
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R081222singi.pdf"
+      "summary": "「令和8年度大和高田市国民健康保険事業特別会計補正予算（第2号）」は、令和8年12月（第5回）定例会の公式審議結果に議第49号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度大和高田市国民健康保険事業特別会計補正予算（第2号）」は、令和8年12月（第5回）定例会の公式審議結果に議第49号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
+    },
+    {
+      "bill_id": "yamatotakada-r8-december-08",
+      "level": "normal",
+      "summary": "「令和8年度大和高田市国民健康保険天満診療所特別会計補正予算（第1号）」は、令和8年12月（第5回）定例会の公式審議結果に議第50号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度大和高田市国民健康保険天満診療所特別会計補正予算（第1号）」は、令和8年12月（第5回）定例会の公式審議結果に議第50号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
+    },
+    {
+      "bill_id": "yamatotakada-r8-december-09",
+      "level": "normal",
+      "summary": "「令和8年度大和高田市介護保険事業特別会計補正予算（第3号）」は、令和8年12月（第5回）定例会の公式審議結果に議第51号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度大和高田市介護保険事業特別会計補正予算（第3号）」は、令和8年12月（第5回）定例会の公式審議結果に議第51号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
+    },
+    {
+      "bill_id": "yamatotakada-r8-december-10",
+      "level": "normal",
+      "summary": "「令和8年度大和高田市後期高齢者医療保険事業特別会計補正予算（第2号）」は、令和8年12月（第5回）定例会の公式審議結果に議第52号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度大和高田市後期高齢者医療保険事業特別会計補正予算（第2号）」は、令和8年12月（第5回）定例会の公式審議結果に議第52号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
+    },
+    {
+      "bill_id": "yamatotakada-r8-december-11",
+      "level": "normal",
+      "summary": "「令和8年度大和高田市休日診療所特別会計補正予算（第2号）」は、令和8年12月（第5回）定例会の公式審議結果に議第53号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度大和高田市休日診療所特別会計補正予算（第2号）」は、令和8年12月（第5回）定例会の公式審議結果に議第53号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
+    },
+    {
+      "bill_id": "yamatotakada-r8-december-12",
+      "level": "normal",
+      "summary": "「令和8年度大和高田市下水道事業会計補正予算（第2号）」は、令和8年12月（第5回）定例会の公式審議結果に議第54号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度大和高田市下水道事業会計補正予算（第2号）」は、令和8年12月（第5回）定例会の公式審議結果に議第54号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
+    },
+    {
+      "bill_id": "yamatotakada-r8-december-13",
+      "level": "normal",
+      "summary": "「令和8年度大和高田市病院事業会計補正予算（第2号）」は、令和8年12月（第5回）定例会の公式審議結果に議第55号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度大和高田市病院事業会計補正予算（第2号）」は、令和8年12月（第5回）定例会の公式審議結果に議第55号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
+    },
+    {
+      "bill_id": "yamatotakada-r8-december-14",
+      "level": "normal",
+      "summary": "「議会の議員その他非常勤の職員の公務災害補償等に関する条例の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に議第56号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「議会の議員その他非常勤の職員の公務災害補償等に関する条例の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に議第56号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
+    },
+    {
+      "bill_id": "yamatotakada-r8-december-15",
+      "level": "normal",
+      "summary": "「一般職の職員の給与等に関する条例及び大和高田市一般職の任期付職員の採用及び給与の特例に関する条例の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に議第57号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「一般職の職員の給与等に関する条例及び大和高田市一般職の任期付職員の採用及び給与の特例に関する条例の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に議第57号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
+    },
+    {
+      "bill_id": "yamatotakada-r8-december-16",
+      "level": "normal",
+      "summary": "「特別職の職員で常勤のものの給与に関する条例の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に議第58号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「特別職の職員で常勤のものの給与に関する条例の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に議第58号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
+    },
+    {
+      "bill_id": "yamatotakada-r8-december-17",
+      "level": "normal",
+      "summary": "「大和高田市立総合体育館条例の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に議第59号として掲載されています。結果は「否決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「大和高田市立総合体育館条例の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に議第59号として掲載されています。結果は「否決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
+    },
+    {
+      "bill_id": "yamatotakada-r8-december-18",
+      "level": "normal",
+      "summary": "「大和高田市保育所条例の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に議第60号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「大和高田市保育所条例の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に議第60号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
+    },
+    {
+      "bill_id": "yamatotakada-r8-december-19",
+      "level": "normal",
+      "summary": "「大和高田市子ども医療費助成条例等の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に議第61号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「大和高田市子ども医療費助成条例等の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に議第61号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
+    },
+    {
+      "bill_id": "yamatotakada-r8-december-20",
+      "level": "normal",
+      "summary": "「大和高田市子どものための教育・保育に関する利用者負担等を定める条例の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に議第62号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「大和高田市子どものための教育・保育に関する利用者負担等を定める条例の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に議第62号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
+    },
+    {
+      "bill_id": "yamatotakada-r8-december-21",
+      "level": "normal",
+      "summary": "「大和高田市下水道条例の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に議第63号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「大和高田市下水道条例の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に議第63号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
+    },
+    {
+      "bill_id": "yamatotakada-r8-december-22",
+      "level": "normal",
+      "summary": "「権利の放棄について」は、令和8年12月（第5回）定例会の公式審議結果に議第64号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「権利の放棄について」は、令和8年12月（第5回）定例会の公式審議結果に議第64号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
+    },
+    {
+      "bill_id": "yamatotakada-r8-december-23",
+      "level": "normal",
+      "summary": "「公の施設の区域外設置及び行政区域を異にする施設利用に関する協議について」は、令和8年12月（第5回）定例会の公式審議結果に議第65号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「公の施設の区域外設置及び行政区域を異にする施設利用に関する協議について」は、令和8年12月（第5回）定例会の公式審議結果に議第65号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
+    },
+    {
+      "bill_id": "yamatotakada-r8-december-24",
+      "level": "normal",
+      "summary": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年12月（第5回）定例会の公式審議結果に議第66号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年12月（第5回）定例会の公式審議結果に議第66号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
+    },
+    {
+      "bill_id": "yamatotakada-r8-december-25",
+      "level": "normal",
+      "summary": "「令和8年度大和高田市一般会計補正予算（第6号）」は、令和8年12月（第5回）定例会の公式審議結果に議第67号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度大和高田市一般会計補正予算（第6号）」は、令和8年12月（第5回）定例会の公式審議結果に議第67号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
+    },
+    {
+      "bill_id": "yamatotakada-r8-december-26",
+      "level": "normal",
+      "summary": "「大和高田市議会の個人情報の保護に関する条例の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に発議第12号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「大和高田市議会の個人情報の保護に関する条例の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に発議第12号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
+    },
+    {
+      "bill_id": "yamatotakada-r8-december-27",
+      "level": "normal",
+      "summary": "「障害厚生年金における「初診日」要件の運用見直しを求める意見書について」は、令和8年12月（第5回）定例会の公式審議結果に発議第13号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「障害厚生年金における「初診日」要件の運用見直しを求める意見書について」は、令和8年12月（第5回）定例会の公式審議結果に発議第13号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
+    },
+    {
+      "bill_id": "yamatotakada-r8-december-28",
+      "level": "normal",
+      "summary": "「堀内大造市長の大和高田市政治倫理条例違反の疑いに対する調査特別委員会の廃止に関する決議」は、令和8年12月（第5回）定例会の公式審議結果に発議第14号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「堀内大造市長の大和高田市政治倫理条例違反の疑いに対する調査特別委員会の廃止に関する決議」は、令和8年12月（第5回）定例会の公式審議結果に発議第14号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
+    },
+    {
+      "bill_id": "yamatotakada-r8-december-29",
+      "level": "normal",
+      "summary": "「堀内大造市長に対する問責決議」は、令和8年12月（第5回）定例会の公式審議結果に発議第15号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「堀内大造市長に対する問責決議」は、令和8年12月（第5回）定例会の公式審議結果に発議第15号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-june",
-      "member_name": "清水健一",
-      "faction": null,
+      "member_name": "戸谷仁史",
+      "faction": "あたらしい風",
       "topics": [
-        "太陽光発電設置条例について"
+        "大和高田市病院事業会計について",
+        "災害に対する準備について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_ippanshitumon.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0806.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-june",
-      "member_name": "髙木幸広",
-      "faction": null,
+      "member_name": "植田龍一",
+      "faction": "あたらしい風",
       "topics": [
-        "小・中学校の熱中症対策に冷凍庫の整備について"
+        "市長の政治姿勢について",
+        "道路・歩道の安全について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_ippanshitumon.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0806.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-june",
-      "member_name": "佐藤明孝",
-      "faction": null,
+      "member_name": "堀口由美",
+      "faction": "絆",
       "topics": [
-        "12月25日施行に伴う子ども性暴力防止法日本版ＤＢＳ策定に於ける進捗状況について",
-        "森町の今後の方向性について"
+        "子育て支援アプリの活用と母子手帳のデジタル化について",
+        "高田千本桜を未来へつなぐ取り組みについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_ippanshitumon.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0806.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-june",
-      "member_name": "小澤由彦",
-      "faction": null,
+      "member_name": "沢田洋子",
+      "faction": "日本共産党",
       "topics": [
-        "民生委員の待遇と今後について"
+        "学童ホームの業務委託について",
+        "補正予算の編成について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_ippanshitumon.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0806.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-june",
-      "member_name": "榊原雄太",
-      "faction": null,
+      "member_name": "所進",
+      "faction": "日本共産党",
       "topics": [
-        "未来の森町を支える学校のあり方について",
-        "児童生徒に対する各種検定の補助制度の創出について",
-        "首長や議員等によるパワーハラスメント等の防止体制について"
+        "部活動地域移行の影響について",
+        "第10期介護保険計画について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_ippanshitumon.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0806.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-june",
-      "member_name": "佐藤嘉彦",
-      "faction": null,
+      "member_name": "向川征秀",
+      "faction": "日本共産党",
       "topics": [
-        "ジャンボタニシ（スクミリンゴカイ）とモグラによる水田被害の実態と対策について",
-        "太田川親水公園左岸河川敷の有効活用について"
+        "桜並木の保全について",
+        "物価高騰対策について",
+        "外国人住民への日本語コミュニケーション支援について",
+        "成年後見制度の利用支援について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_ippanshitumon.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0806.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-june",
-      "member_name": "川岸和花子",
-      "faction": null,
+      "member_name": "米田昌玄",
+      "faction": "公明党",
       "topics": [
-        "森町の森林環境教育について"
+        "市立病院の建て替えについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0806teireikai_ippanshitumon.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0806.pdf",
       "sort_order": 7
     },
     {
-      "session_id": "r8-september",
-      "member_name": "佐藤嘉彦",
-      "faction": null,
+      "session_id": "r8-june",
+      "member_name": "砂原弘治",
+      "faction": "公明党",
       "topics": [
-        "指定避難所における空調設備整備計画の進捗状況について",
-        "財政状況の見える化と身近なインフラ維持管理への対応強化について"
+        "大字（町・自治会）防犯灯維持費助成について",
+        "児童ホーム待機児童対策について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0809teireikai_ippanshitsumon.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0806.pdf",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "弓場義文",
+      "faction": "改新高田",
+      "topics": [
+        "市民サービス向上に向けたWi-Fi環境整備について",
+        "匿名・流動型犯罪グループ（トクリュウ）対策について",
+        "さざんかホールの有効活用について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0806.pdf",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "橋本俊哉",
+      "faction": "改新高田",
+      "topics": [
+        "行政における生成ＡＩ活用について",
+        "高田商業高校の魅力向上について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0806.pdf",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "南幾一郎",
+      "faction": "改新高田",
+      "topics": [
+        "教育問題について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0806.pdf",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "堀口由美",
+      "faction": "絆",
+      "topics": [
+        "災害発生時における実効性のある防災体制について",
+        "幼保再編の今後の方向性について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0809.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-september",
-      "member_name": "佐藤明孝",
-      "faction": null,
+      "member_name": "向川征秀",
+      "faction": "日本共産党",
       "topics": [
-        "窓口業務時間の改善について"
+        "改良住宅について",
+        "五歳児健診の実施について",
+        "福祉医療費助成制度について",
+        "熱中症対策について",
+        "市長の政治倫理について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0809teireikai_ippanshitsumon.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0809.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-september",
-      "member_name": "清水健一",
-      "faction": null,
+      "member_name": "所進",
+      "faction": "日本共産党",
       "topics": [
-        "大規模地震発生後の町内の車中避難について",
-        "町内の擁壁の適正管理と安全管理について"
+        "浸水対策について",
+        "防災対策について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0809teireikai_ippanshitsumon.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0809.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-september",
-      "member_name": "髙木幸広",
-      "faction": null,
+      "member_name": "沢田洋子",
+      "faction": "日本共産党",
       "topics": [
-        "ＡＥＤの設置・管理と環境整備について"
+        "奈良県水道企業団について",
+        "聴覚障がい者・児への支援について",
+        "不登校児童への支援と対策について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0809teireikai_ippanshitsumon.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0809.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-september",
-      "member_name": "鈴木哲司",
-      "faction": null,
+      "member_name": "米田昌玄",
+      "faction": "公明党",
       "topics": [
-        "災害発生時の受援対応について",
-        "火の見櫓の撤去について"
+        "市立病院の建替について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0809teireikai_ippanshitsumon.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0809.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-september",
-      "member_name": "西田彰",
-      "faction": null,
+      "member_name": "砂原弘治",
+      "faction": "公明党",
       "topics": [
-        "避難所である体育館にエアコン設置について",
-        "休園となっている一宮幼稚園について"
+        "ごみ収集車について",
+        "ごみ分別収集カレンダーについて",
+        "防災減災について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0809teireikai_ippanshitsumon.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0809.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-september",
-      "member_name": "榊原雄太",
-      "faction": null,
+      "member_name": "弓場義文",
+      "faction": "改新高田",
       "topics": [
-        "二元代表制における住民自治と自治基本条例について"
+        "市内県管理河川の適正な維持管理について",
+        "市内アンダーパスの冠水対策について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0809teireikai_ippanshitsumon.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0809.pdf",
       "sort_order": 7
     },
     {
-      "session_id": "r8-december",
-      "member_name": "佐藤嘉彦",
-      "faction": null,
+      "session_id": "r8-september",
+      "member_name": "植田龍一",
+      "faction": "あたらしい風",
       "topics": [
-        "小・中学校の教室等における照明器具のＬＥＤ化の推進について"
+        "市長の政治姿勢について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0812teireikai_ippanshitsumon.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0809.pdf",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "戸谷仁史",
+      "faction": "あたらしい風",
+      "topics": [
+        "堀内大造氏の７年半の実績について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0809.pdf",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "島田宗彦",
+      "faction": null,
+      "topics": [
+        "市役所窓口における各種申請書類等においての押印廃止の運用状況について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0809.pdf",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "所進",
+      "faction": "日本共産党",
+      "topics": [
+        "中央公民館について",
+        "桜華殿について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R812.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-december",
-      "member_name": "西田彰",
-      "faction": null,
+      "member_name": "沢田洋子",
+      "faction": "日本共産党",
       "topics": [
-        "浜岡原発の廃炉ついて",
-        "令和９年度予算と新たな事業について"
+        "大和高田市こども計画について",
+        "公共施設の利用基準について",
+        "児童ホームの運営委託について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0812teireikai_ippanshitsumon.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R812.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-december",
-      "member_name": "佐藤明孝",
-      "faction": null,
+      "member_name": "向川征秀",
+      "faction": "日本共産党",
       "topics": [
-        "職員の働き方改革について",
-        "生成ＡＩ技術を活用した教育の推進と今後の授業の在り方について"
+        "青少年会館について",
+        "都市公園について",
+        "特別支援学級について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0812teireikai_ippanshitsumon.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R812.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-december",
-      "member_name": "榊原雄太",
-      "faction": null,
+      "member_name": "砂原弘治",
+      "faction": "公明党",
       "topics": [
-        "部活動の地域展開について",
-        "財政調整基金の適正残高及び今後の財政運営について"
+        "ＲＳウイルス感染症について",
+        "市立病院駐車場について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R0812teireikai_ippanshitsumon.pdf",
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R812.pdf",
       "sort_order": 4
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "弓場義文",
+      "faction": "改新高田",
+      "topics": [
+        "ふるさと教育の推進と郷土愛の醸成について",
+        "公共下水道の整備状況と今後の整備方針について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R812.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "橋本俊哉",
+      "faction": "改新高田",
+      "topics": [
+        "行政ＤＸの推進とＡＩ活用について",
+        "総合体育館の今後のあり方について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R812.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "南幾一郎",
+      "faction": "改新高田",
+      "topics": [
+        "中期財政見通しの問題について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R812.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "植田龍一",
+      "faction": "あたらしい風",
+      "topics": [
+        "スポーツの振興について",
+        "中学校部活動の地域移行について",
+        "下水道行政について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R812.pdf",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "戸谷仁史",
+      "faction": "あたらしい風",
+      "topics": [
+        "学校内外での子供たちへの対応について",
+        "中期財政見通しとＦＭについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R812.pdf",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "森本尚順",
+      "faction": "絆",
+      "topics": [
+        "今後の市政について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R812.pdf",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "堀口由美",
+      "faction": "絆",
+      "topics": [
+        "幼保再編計画（案）について",
+        "中期財政見通しを踏まえた今後の市政運営について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R812.pdf",
+      "sort_order": 11
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "榊原雄太",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html"
+      "name": "萬津力則",
+      "role": "議長",
+      "faction": "絆",
+      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
     },
     {
       "seat_number": 2,
-      "name": "小澤由彦",
+      "name": "森本尚順",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html"
+      "faction": "絆",
+      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
     },
     {
       "seat_number": 3,
-      "name": "高木幸広",
+      "name": "弓場義文",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html"
+      "faction": "改新高田",
+      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
     },
     {
       "seat_number": 4,
-      "name": "佐藤嘉彦",
+      "name": "南幾一郎",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html"
+      "faction": "改新高田",
+      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
     },
     {
       "seat_number": 5,
-      "name": "鈴木哲司",
+      "name": "堀口由美",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html"
+      "faction": "絆",
+      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
     },
     {
       "seat_number": 6,
-      "name": "清水健一",
+      "name": "米田昌玄",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html"
+      "faction": "公明党",
+      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
     },
     {
       "seat_number": 7,
-      "name": "佐藤明孝",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html"
+      "name": "横田誠治",
+      "role": "副議長",
+      "faction": "公明党",
+      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
     },
     {
       "seat_number": 8,
-      "name": "川岸和花子",
+      "name": "砂原弘治",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html"
+      "faction": "公明党",
+      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
     },
     {
       "seat_number": 9,
-      "name": "岡戸章夫",
-      "role": "副議長",
-      "faction": null,
-      "source_url": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html"
+      "name": "橋本俊哉",
+      "role": null,
+      "faction": "改新高田",
+      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
     },
     {
       "seat_number": 10,
-      "name": "加藤久幸",
+      "name": "島田宗彦",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html"
+      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
     },
     {
       "seat_number": 11,
-      "name": "中根信一郎",
-      "role": "議長",
-      "faction": null,
-      "source_url": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html"
+      "name": "仲本博文",
+      "role": null,
+      "faction": "絆",
+      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
     },
     {
       "seat_number": 12,
-      "name": "西田彰",
+      "name": "西川繁和",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html"
+      "faction": "あたらしい風",
+      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
+    },
+    {
+      "seat_number": 13,
+      "name": "向川征秀",
+      "role": null,
+      "faction": "日本共産党",
+      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
+    },
+    {
+      "seat_number": 14,
+      "name": "所進",
+      "role": null,
+      "faction": "日本共産党",
+      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
+    },
+    {
+      "seat_number": 15,
+      "name": "沢田洋子",
+      "role": null,
+      "faction": "日本共産党",
+      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
+    },
+    {
+      "seat_number": 16,
+      "name": "戸谷仁史",
+      "role": null,
+      "faction": "あたらしい風",
+      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
+    },
+    {
+      "seat_number": 17,
+      "name": "植田龍一",
+      "role": null,
+      "faction": "あたらしい風",
+      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
     }
   ]
 }
