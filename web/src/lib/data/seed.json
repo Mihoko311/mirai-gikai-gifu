@@ -1,932 +1,1845 @@
 {
-  "sessions": [
-    {
-      "id": "r8-june",
-      "name": "令和8年第2回定例会",
-      "kind": "定例会",
-      "starts_on": "2026-06-09",
-      "ends_on": "2026-06-15",
-      "status": "held",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641",
-      "sort_order": 1,
-      "summary": "報告6件・議案5件・選挙1件の計12件を収録。一般質問は3名（会議録から収録）。否決・不認定・不採択はありませんでした。"
-    },
-    {
-      "id": "r8-july-extra",
-      "name": "令和8年第1回臨時会",
-      "kind": "臨時会",
-      "starts_on": "2026-07-23",
-      "ends_on": "2026-07-23",
-      "status": "held",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657",
-      "sort_order": 2,
-      "summary": "議案1件・辞職許可2件・選挙2件・選任2件・同意1件の計8件を収録。議長・副議長が交代しました。"
-    },
-    {
-      "id": "r8-september",
-      "name": "令和8年第3回定例会",
-      "kind": "定例会",
-      "starts_on": "2026-09-08",
-      "ends_on": "2026-09-16",
-      "status": "held",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690",
-      "sort_order": 3,
-      "summary": "発議1件・同意1件・決算認定2件・議案4件の計8件を収録。一般質問は4名（会議録から収録）。否決・不認定・不採択はありませんでした。"
-    },
-    {
-      "id": "r8-december",
-      "name": "令和8年第4回定例会",
-      "kind": "定例会",
-      "starts_on": "2026-12-07",
-      "ends_on": "2026-12-11",
-      "status": "held",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739",
-      "sort_order": 4,
-      "summary": "発議2件・選挙1件・報告1件・議案8件の計12件を収録。審議結果は公式公表済み。一般質問の質問者は会議録未公表のため未収録です。"
-    },
-    {
-      "id": "r9-march",
-      "name": "令和9年3月定例会",
-      "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
-      "status": "scheduled",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=1214",
-      "sort_order": 5,
-      "summary": "開催予定です。日程・議案・一般質問は公式未公表です。"
-    }
-  ],
-  "bills": [
-    {
-      "id": "takatori-r8-june-01",
-      "session_id": "r8-june",
-      "number_label": "報第1号",
-      "kind": "報告",
-      "title": "専決処分の報告について（令和8年3月30日専決）（令和7年度高取町一般会計補正予算（第9号））",
-      "result": "報告承認",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "takatori-r8-june-02",
-      "session_id": "r8-june",
-      "number_label": "報第2号",
-      "kind": "報告",
-      "title": "専決処分の報告について（令和8年3月31日専決）（高取町税条例等の一部改正について）",
-      "result": "報告承認",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "takatori-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "報第3号",
-      "kind": "報告",
-      "title": "専決処分の報告について（令和8年3月31日専決）（高取町国民健康保険税条例の一部改正について）",
-      "result": "報告承認",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "takatori-r8-june-04",
-      "session_id": "r8-june",
-      "number_label": "報第4号",
-      "kind": "報告",
-      "title": "令和7年度高取町一般会計繰越明許費繰越計算書の報告について",
-      "result": "報告承認",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "takatori-r8-june-05",
-      "session_id": "r8-june",
-      "number_label": "報第5号",
-      "kind": "報告",
-      "title": "令和7年度高取町下水道事業会計予算繰越計算書の報告について",
-      "result": "報告承認",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "takatori-r8-june-06",
-      "session_id": "r8-june",
-      "number_label": "報第6号",
-      "kind": "報告",
-      "title": "高取町土地開発公社の経営状況について",
-      "result": "報告承認",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "takatori-r8-june-07",
-      "session_id": "r8-june",
-      "number_label": "議第1号",
-      "kind": "議案",
-      "title": "令和8年度高取町一般会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "takatori-r8-june-08",
-      "session_id": "r8-june",
-      "number_label": "議第2号",
-      "kind": "議案",
-      "title": "令和8年度高取町介護保険特別会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "takatori-r8-june-09",
-      "session_id": "r8-june",
-      "number_label": "議第3号",
-      "kind": "議案",
-      "title": "高取町消防団員等公務災害補償条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "takatori-r8-june-10",
-      "session_id": "r8-june",
-      "number_label": "議第4号",
-      "kind": "議案",
-      "title": "工事請負契約について",
-      "result": "原案可決",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "takatori-r8-june-11",
-      "session_id": "r8-june",
-      "number_label": "議第5号",
-      "kind": "議案",
-      "title": "工事請負契約について",
-      "result": "原案可決",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "takatori-r8-june-12",
-      "session_id": "r8-june",
-      "number_label": "選第1号",
-      "kind": "選挙",
-      "title": "奈良県広域消防組合議会議員の選挙について",
-      "result": "選挙決定",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641",
-      "source_is_pdf": false,
-      "sort_order": 12
-    },
-    {
-      "id": "takatori-r8-july-extra-01",
-      "session_id": "r8-july-extra",
-      "number_label": "議第1号",
-      "kind": "議案",
-      "title": "人権擁護委員候補者の推薦について",
-      "result": "原案可決",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "takatori-r8-july-extra-02",
-      "session_id": "r8-july-extra",
-      "number_label": "許第1号",
-      "kind": "許可",
-      "title": "高取町議会議長の辞職許可について",
-      "result": "辞任許可",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "takatori-r8-july-extra-03",
-      "session_id": "r8-july-extra",
-      "number_label": "選第1号",
-      "kind": "選挙",
-      "title": "高取町議会議長の選挙について",
-      "result": "選挙決定",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "takatori-r8-july-extra-04",
-      "session_id": "r8-july-extra",
-      "number_label": "許第2号",
-      "kind": "許可",
-      "title": "高取町議会副議長の辞職許可について",
-      "result": "辞任許可",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "takatori-r8-july-extra-05",
-      "session_id": "r8-july-extra",
-      "number_label": "選第2号",
-      "kind": "選挙",
-      "title": "高取町議会副議長の選挙について",
-      "result": "選挙決定",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "takatori-r8-july-extra-06",
-      "session_id": "r8-july-extra",
-      "number_label": "選任",
-      "kind": "選任",
-      "title": "議会常任委員会委員及び議会運営委員会委員の選任について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "takatori-r8-july-extra-07",
-      "session_id": "r8-july-extra",
-      "number_label": "選任",
-      "kind": "選任",
-      "title": "正副委員長の選任について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "takatori-r8-july-extra-08",
-      "session_id": "r8-july-extra",
-      "number_label": "同第1号",
-      "kind": "同意",
-      "title": "高取町監査委員の選任について",
-      "result": "同意可決",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "takatori-r8-september-01",
-      "session_id": "r8-september",
-      "number_label": "発第1号",
-      "kind": "発議",
-      "title": "高取町議会特別委員会の設置について",
-      "result": "原案可決",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "takatori-r8-september-02",
-      "session_id": "r8-september",
-      "number_label": "同第1号",
-      "kind": "同意",
-      "title": "高取町教育長の任命について",
-      "result": "同意可決",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "takatori-r8-september-03",
-      "session_id": "r8-september",
-      "number_label": "認第1号",
-      "kind": "認定",
-      "title": "令和7年度高取町一般会計及び特別会計歳入歳出決算の認定について",
-      "result": "認定可決",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "takatori-r8-september-04",
-      "session_id": "r8-september",
-      "number_label": "認第2号",
-      "kind": "認定",
-      "title": "令和7年度高取町下水道事業会計決算の認定について",
-      "result": "認定可決",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "takatori-r8-september-05",
-      "session_id": "r8-september",
-      "number_label": "議第1号",
-      "kind": "議案",
-      "title": "令和8年度高取町一般会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "takatori-r8-september-06",
-      "session_id": "r8-september",
-      "number_label": "議第2号",
-      "kind": "議案",
-      "title": "令和8年度高取町介護保険特別会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "takatori-r8-september-07",
-      "session_id": "r8-september",
-      "number_label": "議第3号",
-      "kind": "議案",
-      "title": "高取町子ども医療費助成条例等の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "takatori-r8-september-08",
-      "session_id": "r8-september",
-      "number_label": "議第4号",
-      "kind": "議案",
-      "title": "高取町系統用蓄電池施設の設置及び管理に関する条例の制定について",
-      "result": "原案可決",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "takatori-r8-december-01",
-      "session_id": "r8-december",
-      "number_label": "発第1号",
-      "kind": "発議",
-      "title": "高取町議会の個人情報の保護に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "takatori-r8-december-02",
-      "session_id": "r8-december",
-      "number_label": "発第2号",
-      "kind": "発議",
-      "title": "奈良県立橿原文化会館の閉館方針の見直しを求める意見書について",
-      "result": "原案可決",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "takatori-r8-december-03",
-      "session_id": "r8-december",
-      "number_label": "選第1号",
-      "kind": "選挙",
-      "title": "奈良県広域水道企業団議会議員の選挙について",
-      "result": "選挙決定",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "takatori-r8-december-04",
-      "session_id": "r8-december",
-      "number_label": "報第1号",
-      "kind": "報告",
-      "title": "専決処分の報告について（令和8年11月16日専決）（令和8年度高取町一般会計補正予算（第3号））",
-      "result": "報告承認",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "takatori-r8-december-05",
-      "session_id": "r8-december",
-      "number_label": "議第1号",
-      "kind": "議案",
-      "title": "令和8年度高取町一般会計補正予算（第4号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "takatori-r8-december-06",
-      "session_id": "r8-december",
-      "number_label": "議第2号",
-      "kind": "議案",
-      "title": "令和8年度高取町国民健康保険特別会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "takatori-r8-december-07",
-      "session_id": "r8-december",
-      "number_label": "議第3号",
-      "kind": "議案",
-      "title": "一般職の職員の給与に関する条例等の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "takatori-r8-december-08",
-      "session_id": "r8-december",
-      "number_label": "議第4号",
-      "kind": "議案",
-      "title": "高取町の特別職の職員で非常勤のものの報酬、費用弁償に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "takatori-r8-december-09",
-      "session_id": "r8-december",
-      "number_label": "議第5号",
-      "kind": "議案",
-      "title": "高取町消防団員の定員、任免、給与、服務等に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "takatori-r8-december-10",
-      "session_id": "r8-december",
-      "number_label": "議第6号",
-      "kind": "議案",
-      "title": "工事請負契約の変更について",
-      "result": "原案可決",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "takatori-r8-december-11",
-      "session_id": "r8-december",
-      "number_label": "議第7号",
-      "kind": "議案",
-      "title": "財産の取得について",
-      "result": "原案可決",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "takatori-r8-december-12",
-      "session_id": "r8-december",
-      "number_label": "議第8号",
-      "kind": "議案",
-      "title": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について",
-      "result": "原案可決",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739",
-      "source_is_pdf": false,
-      "sort_order": 12
-    }
-  ],
-  "bill_contents": [
-    {
-      "bill_id": "takatori-r8-june-01",
-      "level": "normal",
-      "summary": "「専決処分の報告について（令和8年3月30日専決）（令和7年度高取町一般会計補正予算（第9号））」は、令和8年第2回定例会の公式審議結果に報第1号として掲載されています。結果は「報告承認」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「専決処分の報告について（令和8年3月30日専決）（令和7年度高取町一般会計補正予算（第9号））」は、令和8年第2回定例会の公式審議結果に報第1号として掲載されています。結果は「報告承認」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641"
-    },
-    {
-      "bill_id": "takatori-r8-june-02",
-      "level": "normal",
-      "summary": "「専決処分の報告について（令和8年3月31日専決）（高取町税条例等の一部改正について）」は、令和8年第2回定例会の公式審議結果に報第2号として掲載されています。結果は「報告承認」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「専決処分の報告について（令和8年3月31日専決）（高取町税条例等の一部改正について）」は、令和8年第2回定例会の公式審議結果に報第2号として掲載されています。結果は「報告承認」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641"
-    },
-    {
-      "bill_id": "takatori-r8-june-03",
-      "level": "normal",
-      "summary": "「専決処分の報告について（令和8年3月31日専決）（高取町国民健康保険税条例の一部改正について）」は、令和8年第2回定例会の公式審議結果に報第3号として掲載されています。結果は「報告承認」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「専決処分の報告について（令和8年3月31日専決）（高取町国民健康保険税条例の一部改正について）」は、令和8年第2回定例会の公式審議結果に報第3号として掲載されています。結果は「報告承認」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641"
-    },
-    {
-      "bill_id": "takatori-r8-june-04",
-      "level": "normal",
-      "summary": "「令和7年度高取町一般会計繰越明許費繰越計算書の報告について」は、令和8年第2回定例会の公式審議結果に報第4号として掲載されています。結果は「報告承認」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「令和7年度高取町一般会計繰越明許費繰越計算書の報告について」は、令和8年第2回定例会の公式審議結果に報第4号として掲載されています。結果は「報告承認」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641"
-    },
-    {
-      "bill_id": "takatori-r8-june-05",
-      "level": "normal",
-      "summary": "「令和7年度高取町下水道事業会計予算繰越計算書の報告について」は、令和8年第2回定例会の公式審議結果に報第5号として掲載されています。結果は「報告承認」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「令和7年度高取町下水道事業会計予算繰越計算書の報告について」は、令和8年第2回定例会の公式審議結果に報第5号として掲載されています。結果は「報告承認」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641"
-    },
-    {
-      "bill_id": "takatori-r8-june-06",
-      "level": "normal",
-      "summary": "「高取町土地開発公社の経営状況について」は、令和8年第2回定例会の公式審議結果に報第6号として掲載されています。結果は「報告承認」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「高取町土地開発公社の経営状況について」は、令和8年第2回定例会の公式審議結果に報第6号として掲載されています。結果は「報告承認」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641"
-    },
-    {
-      "bill_id": "takatori-r8-june-07",
-      "level": "normal",
-      "summary": "「令和8年度高取町一般会計補正予算（第1号）」は、令和8年第2回定例会の公式審議結果に議第1号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「令和8年度高取町一般会計補正予算（第1号）」は、令和8年第2回定例会の公式審議結果に議第1号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641"
-    },
-    {
-      "bill_id": "takatori-r8-june-08",
-      "level": "normal",
-      "summary": "「令和8年度高取町介護保険特別会計補正予算（第1号）」は、令和8年第2回定例会の公式審議結果に議第2号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「令和8年度高取町介護保険特別会計補正予算（第1号）」は、令和8年第2回定例会の公式審議結果に議第2号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641"
-    },
-    {
-      "bill_id": "takatori-r8-june-09",
-      "level": "normal",
-      "summary": "「高取町消防団員等公務災害補償条例の一部改正について」は、令和8年第2回定例会の公式審議結果に議第3号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「高取町消防団員等公務災害補償条例の一部改正について」は、令和8年第2回定例会の公式審議結果に議第3号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641"
-    },
-    {
-      "bill_id": "takatori-r8-june-10",
-      "level": "normal",
-      "summary": "「工事請負契約について」は、令和8年第2回定例会の公式審議結果に議第4号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「工事請負契約について」は、令和8年第2回定例会の公式審議結果に議第4号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641"
-    },
-    {
-      "bill_id": "takatori-r8-june-11",
-      "level": "normal",
-      "summary": "「工事請負契約について」は、令和8年第2回定例会の公式審議結果に議第5号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「工事請負契約について」は、令和8年第2回定例会の公式審議結果に議第5号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641"
-    },
-    {
-      "bill_id": "takatori-r8-june-12",
-      "level": "normal",
-      "summary": "「奈良県広域消防組合議会議員の選挙について」は、令和8年第2回定例会の公式審議結果に選第1号として掲載されています。結果は「選挙決定」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「奈良県広域消防組合議会議員の選挙について」は、令和8年第2回定例会の公式審議結果に選第1号として掲載されています。結果は「選挙決定」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2641"
-    },
-    {
-      "bill_id": "takatori-r8-july-extra-01",
-      "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦について」は、令和8年第1回臨時会の公式審議結果に議第1号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「人権擁護委員候補者の推薦について」は、令和8年第1回臨時会の公式審議結果に議第1号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657"
-    },
-    {
-      "bill_id": "takatori-r8-july-extra-02",
-      "level": "normal",
-      "summary": "「高取町議会議長の辞職許可について」は、令和8年第1回臨時会の公式審議結果に許第1号として掲載されています。結果は「辞任許可」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「高取町議会議長の辞職許可について」は、令和8年第1回臨時会の公式審議結果に許第1号として掲載されています。結果は「辞任許可」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657"
-    },
-    {
-      "bill_id": "takatori-r8-july-extra-03",
-      "level": "normal",
-      "summary": "「高取町議会議長の選挙について」は、令和8年第1回臨時会の公式審議結果に選第1号として掲載されています。結果は「選挙決定」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「高取町議会議長の選挙について」は、令和8年第1回臨時会の公式審議結果に選第1号として掲載されています。結果は「選挙決定」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657"
-    },
-    {
-      "bill_id": "takatori-r8-july-extra-04",
-      "level": "normal",
-      "summary": "「高取町議会副議長の辞職許可について」は、令和8年第1回臨時会の公式審議結果に許第2号として掲載されています。結果は「辞任許可」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「高取町議会副議長の辞職許可について」は、令和8年第1回臨時会の公式審議結果に許第2号として掲載されています。結果は「辞任許可」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657"
-    },
-    {
-      "bill_id": "takatori-r8-july-extra-05",
-      "level": "normal",
-      "summary": "「高取町議会副議長の選挙について」は、令和8年第1回臨時会の公式審議結果に選第2号として掲載されています。結果は「選挙決定」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「高取町議会副議長の選挙について」は、令和8年第1回臨時会の公式審議結果に選第2号として掲載されています。結果は「選挙決定」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657"
-    },
-    {
-      "bill_id": "takatori-r8-july-extra-06",
-      "level": "normal",
-      "summary": "「議会常任委員会委員及び議会運営委員会委員の選任について」は、令和8年第1回臨時会の公式審議結果に選任として掲載されています。結果は「結果は公式サイトで未公表」です。公式審議結果表の結果欄は空欄のため、結果は公式サイトで未公表として記録しています。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「議会常任委員会委員及び議会運営委員会委員の選任について」は、令和8年第1回臨時会の公式審議結果に選任として掲載されています。結果は「結果は公式サイトで未公表」です。公式審議結果表の結果欄は空欄のため、結果は公式サイトで未公表として記録しています。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657"
-    },
-    {
-      "bill_id": "takatori-r8-july-extra-07",
-      "level": "normal",
-      "summary": "「正副委員長の選任について」は、令和8年第1回臨時会の公式審議結果に選任として掲載されています。結果は「結果は公式サイトで未公表」です。公式審議結果表の結果欄は空欄のため、結果は公式サイトで未公表として記録しています。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「正副委員長の選任について」は、令和8年第1回臨時会の公式審議結果に選任として掲載されています。結果は「結果は公式サイトで未公表」です。公式審議結果表の結果欄は空欄のため、結果は公式サイトで未公表として記録しています。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657"
-    },
-    {
-      "bill_id": "takatori-r8-july-extra-08",
-      "level": "normal",
-      "summary": "「高取町監査委員の選任について」は、令和8年第1回臨時会の公式審議結果に同第1号として掲載されています。結果は「同意可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「高取町監査委員の選任について」は、令和8年第1回臨時会の公式審議結果に同第1号として掲載されています。結果は「同意可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2657"
-    },
-    {
-      "bill_id": "takatori-r8-september-01",
-      "level": "normal",
-      "summary": "「高取町議会特別委員会の設置について」は、令和8年第3回定例会の公式審議結果に発第1号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「高取町議会特別委員会の設置について」は、令和8年第3回定例会の公式審議結果に発第1号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690"
-    },
-    {
-      "bill_id": "takatori-r8-september-02",
-      "level": "normal",
-      "summary": "「高取町教育長の任命について」は、令和8年第3回定例会の公式審議結果に同第1号として掲載されています。結果は「同意可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「高取町教育長の任命について」は、令和8年第3回定例会の公式審議結果に同第1号として掲載されています。結果は「同意可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690"
-    },
-    {
-      "bill_id": "takatori-r8-september-03",
-      "level": "normal",
-      "summary": "「令和7年度高取町一般会計及び特別会計歳入歳出決算の認定について」は、令和8年第3回定例会の公式審議結果に認第1号として掲載されています。結果は「認定可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「令和7年度高取町一般会計及び特別会計歳入歳出決算の認定について」は、令和8年第3回定例会の公式審議結果に認第1号として掲載されています。結果は「認定可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690"
-    },
-    {
-      "bill_id": "takatori-r8-september-04",
-      "level": "normal",
-      "summary": "「令和7年度高取町下水道事業会計決算の認定について」は、令和8年第3回定例会の公式審議結果に認第2号として掲載されています。結果は「認定可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「令和7年度高取町下水道事業会計決算の認定について」は、令和8年第3回定例会の公式審議結果に認第2号として掲載されています。結果は「認定可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690"
-    },
-    {
-      "bill_id": "takatori-r8-september-05",
-      "level": "normal",
-      "summary": "「令和8年度高取町一般会計補正予算（第2号）」は、令和8年第3回定例会の公式審議結果に議第1号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「令和8年度高取町一般会計補正予算（第2号）」は、令和8年第3回定例会の公式審議結果に議第1号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690"
-    },
-    {
-      "bill_id": "takatori-r8-september-06",
-      "level": "normal",
-      "summary": "「令和8年度高取町介護保険特別会計補正予算（第2号）」は、令和8年第3回定例会の公式審議結果に議第2号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「令和8年度高取町介護保険特別会計補正予算（第2号）」は、令和8年第3回定例会の公式審議結果に議第2号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690"
-    },
-    {
-      "bill_id": "takatori-r8-september-07",
-      "level": "normal",
-      "summary": "「高取町子ども医療費助成条例等の一部改正について」は、令和8年第3回定例会の公式審議結果に議第3号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「高取町子ども医療費助成条例等の一部改正について」は、令和8年第3回定例会の公式審議結果に議第3号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690"
-    },
-    {
-      "bill_id": "takatori-r8-september-08",
-      "level": "normal",
-      "summary": "「高取町系統用蓄電池施設の設置及び管理に関する条例の制定について」は、令和8年第3回定例会の公式審議結果に議第4号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「高取町系統用蓄電池施設の設置及び管理に関する条例の制定について」は、令和8年第3回定例会の公式審議結果に議第4号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2690"
-    },
-    {
-      "bill_id": "takatori-r8-december-01",
-      "level": "normal",
-      "summary": "「高取町議会の個人情報の保護に関する条例の一部改正について」は、令和8年第4回定例会の公式審議結果に発第1号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「高取町議会の個人情報の保護に関する条例の一部改正について」は、令和8年第4回定例会の公式審議結果に発第1号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739"
-    },
-    {
-      "bill_id": "takatori-r8-december-02",
-      "level": "normal",
-      "summary": "「奈良県立橿原文化会館の閉館方針の見直しを求める意見書について」は、令和8年第4回定例会の公式審議結果に発第2号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「奈良県立橿原文化会館の閉館方針の見直しを求める意見書について」は、令和8年第4回定例会の公式審議結果に発第2号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739"
-    },
-    {
-      "bill_id": "takatori-r8-december-03",
-      "level": "normal",
-      "summary": "「奈良県広域水道企業団議会議員の選挙について」は、令和8年第4回定例会の公式審議結果に選第1号として掲載されています。結果は「選挙決定」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「奈良県広域水道企業団議会議員の選挙について」は、令和8年第4回定例会の公式審議結果に選第1号として掲載されています。結果は「選挙決定」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739"
-    },
-    {
-      "bill_id": "takatori-r8-december-04",
-      "level": "normal",
-      "summary": "「専決処分の報告について（令和8年11月16日専決）（令和8年度高取町一般会計補正予算（第3号））」は、令和8年第4回定例会の公式審議結果に報第1号として掲載されています。結果は「報告承認」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「専決処分の報告について（令和8年11月16日専決）（令和8年度高取町一般会計補正予算（第3号））」は、令和8年第4回定例会の公式審議結果に報第1号として掲載されています。結果は「報告承認」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739"
-    },
-    {
-      "bill_id": "takatori-r8-december-05",
-      "level": "normal",
-      "summary": "「令和8年度高取町一般会計補正予算（第4号）」は、令和8年第4回定例会の公式審議結果に議第1号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「令和8年度高取町一般会計補正予算（第4号）」は、令和8年第4回定例会の公式審議結果に議第1号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739"
-    },
-    {
-      "bill_id": "takatori-r8-december-06",
-      "level": "normal",
-      "summary": "「令和8年度高取町国民健康保険特別会計補正予算（第1号）」は、令和8年第4回定例会の公式審議結果に議第2号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「令和8年度高取町国民健康保険特別会計補正予算（第1号）」は、令和8年第4回定例会の公式審議結果に議第2号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739"
-    },
-    {
-      "bill_id": "takatori-r8-december-07",
-      "level": "normal",
-      "summary": "「一般職の職員の給与に関する条例等の一部改正について」は、令和8年第4回定例会の公式審議結果に議第3号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「一般職の職員の給与に関する条例等の一部改正について」は、令和8年第4回定例会の公式審議結果に議第3号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739"
-    },
-    {
-      "bill_id": "takatori-r8-december-08",
-      "level": "normal",
-      "summary": "「高取町の特別職の職員で非常勤のものの報酬、費用弁償に関する条例の一部改正について」は、令和8年第4回定例会の公式審議結果に議第4号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「高取町の特別職の職員で非常勤のものの報酬、費用弁償に関する条例の一部改正について」は、令和8年第4回定例会の公式審議結果に議第4号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739"
-    },
-    {
-      "bill_id": "takatori-r8-december-09",
-      "level": "normal",
-      "summary": "「高取町消防団員の定員、任免、給与、服務等に関する条例の一部改正について」は、令和8年第4回定例会の公式審議結果に議第5号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「高取町消防団員の定員、任免、給与、服務等に関する条例の一部改正について」は、令和8年第4回定例会の公式審議結果に議第5号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739"
-    },
-    {
-      "bill_id": "takatori-r8-december-10",
-      "level": "normal",
-      "summary": "「工事請負契約の変更について」は、令和8年第4回定例会の公式審議結果に議第6号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「工事請負契約の変更について」は、令和8年第4回定例会の公式審議結果に議第6号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739"
-    },
-    {
-      "bill_id": "takatori-r8-december-11",
-      "level": "normal",
-      "summary": "「財産の取得について」は、令和8年第4回定例会の公式審議結果に議第7号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「財産の取得について」は、令和8年第4回定例会の公式審議結果に議第7号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739"
-    },
-    {
-      "bill_id": "takatori-r8-december-12",
-      "level": "normal",
-      "summary": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回定例会の公式審議結果に議第8号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "body": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回定例会の公式審議結果に議第8号として掲載されています。結果は「原案可決」です。公式資料（高取町公式ウェブサイト議会ページ）に基づきます。議員別賛否・賛否数は公式資料に掲載がありません。",
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2739"
-    }
-  ],
-  "general_questions": [
-    {
-      "session_id": "r8-june",
-      "member_name": "森川彰久",
-      "faction": null,
-      "topics": [
-        "系統用蓄電池設備設置に係る条例制定について",
-        "谷田大字における盛土規制法に基づく許可申請について",
-        "外国人らに対する高取町の助成金制度について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.takatori.nara.jp/cmsfiles/contents/0000002/2689/kaigiroku.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "西川侑壱",
-      "faction": null,
-      "topics": [
-        "高取町における少子化の現状認識と対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.takatori.nara.jp/cmsfiles/contents/0000002/2689/kaigiroku.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "新澤明美",
-      "faction": null,
-      "topics": [
-        "健康増進計画における禁煙の取り組みについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.takatori.nara.jp/cmsfiles/contents/0000002/2689/kaigiroku.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "谷本𠮷巳",
-      "faction": null,
-      "topics": [
-        "防災体制の強化について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.takatori.nara.jp/cmsfiles/contents/0000002/2730/kaigiroku.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "西川侑壱",
-      "faction": null,
-      "topics": [
-        "高取町の地域防災について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.takatori.nara.jp/cmsfiles/contents/0000002/2730/kaigiroku.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "新澤良文",
-      "faction": null,
-      "topics": [
-        "教育委員会の問題について",
-        "災害対策について",
-        "環境問題について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.takatori.nara.jp/cmsfiles/contents/0000002/2730/kaigiroku.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "新澤明美",
-      "faction": null,
-      "topics": [
-        "障害福祉計画策定に当たって",
-        "クビアカツヤカミキリの被害拡大を防ぐことについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.takatori.nara.jp/cmsfiles/contents/0000002/2730/kaigiroku.pdf",
-      "sort_order": 4
-    }
-  ],
-  "councilors": [
-    {
-      "seat_number": 1,
-      "name": "西川侑壱",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=1215"
-    },
-    {
-      "seat_number": 2,
-      "name": "谷本𠮷巳",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=1215"
-    },
-    {
-      "seat_number": 3,
-      "name": "野口勝也",
-      "role": "副議長",
-      "faction": null,
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=1215"
-    },
-    {
-      "seat_number": 4,
-      "name": "松本圭司",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=1215"
-    },
-    {
-      "seat_number": 5,
-      "name": "森川彰久",
-      "role": "議長",
-      "faction": null,
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=1215"
-    },
-    {
-      "seat_number": 6,
-      "name": "新澤良文",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=1215"
-    },
-    {
-      "seat_number": 7,
-      "name": "森下明",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=1215"
-    },
-    {
-      "seat_number": 8,
-      "name": "新澤明美",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=1215"
-    }
-  ]
+ "sessions": [
+  {
+   "id": "r8-may-extra",
+   "name": "令和8年第2回上牧町議会臨時会",
+   "kind": "臨時会",
+   "starts_on": "2026-05-18",
+   "ends_on": "2026-05-18",
+   "status": "held",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_rinji.pdf",
+   "sort_order": 1,
+   "summary": "2026年5月18日に開かれ、専決処分報告2件と契約案件1件の計3件を収録。いずれも原案承認・原案可決でした。"
+  },
+  {
+   "id": "r8-june",
+   "name": "令和8年第2回上牧町議会定例会",
+   "kind": "定例会",
+   "starts_on": "2026-06-05",
+   "ends_on": "2026-06-16",
+   "status": "held",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
+   "sort_order": 2,
+   "summary": "2026年6月5日から16日まで開かれ、町長提出議案21件を収録。一般質問は10名でした。農業委員会委員の選任同意12件を含み、否決・不認定・不採択はありませんでした。"
+  },
+  {
+   "id": "r8-september",
+   "name": "令和8年第3回上牧町議会定例会",
+   "kind": "定例会",
+   "starts_on": "2026-09-04",
+   "ends_on": "2026-09-18",
+   "status": "held",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "sort_order": 3,
+   "summary": "2026年9月4日から18日まで開かれ、町長提出議案31件、議員提出の意見書案1件、陳情1件の計33件を収録。一般質問は11名。令和7年度決算認定6件は原案認定、非核三原則の堅持を求める意見書は原案可決、高齢者の買い物支援に関する陳情は不採択でした。"
+  },
+  {
+   "id": "r8-december",
+   "name": "令和8年第4回上牧町議会定例会",
+   "kind": "定例会",
+   "starts_on": "2026-12-04",
+   "ends_on": "2026-12-14",
+   "status": "held",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf",
+   "sort_order": 4,
+   "summary": "2026年12月4日から14日まで開かれ、町長提出議案13件と議員提出議案1件の計14件を収録。一般質問は10名。否決・不認定・不採択はありませんでした。"
+  },
+  {
+   "id": "r9-march",
+   "name": "令和9年3月定例会（予定）",
+   "kind": "定例会",
+   "starts_on": null,
+   "ends_on": null,
+   "status": "scheduled",
+   "source_url": "https://www.town.kanmaki.nara.jp/soshiki/gikaijimu/gyomu/gikai/gikainittei/index.html",
+   "sort_order": 5,
+   "summary": "定例会は条例により3月・6月・9月・12月の年4回開かれます。令和9年3月定例会は開催予定としてのみ表示し、資料は入れていません。"
+  }
+ ],
+ "bills": [
+  {
+   "id": "kanmaki-r8-may-extra-01",
+   "session_id": "r8-may-extra",
+   "number_label": "報第1号",
+   "kind": "報告",
+   "title": "専決処分報告について（上牧町国民健康保険税条例の一部を改正する条例について）",
+   "result": "原案承認",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_rinji.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "kanmaki-r8-may-extra-02",
+   "session_id": "r8-may-extra",
+   "number_label": "報第2号",
+   "kind": "報告",
+   "title": "専決処分報告について（上牧町税条例の一部を改正する条例について）",
+   "result": "原案承認",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_rinji.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "kanmaki-r8-may-extra-03",
+   "session_id": "r8-may-extra",
+   "number_label": "議第1号",
+   "kind": "議案",
+   "title": "ペガサスホール空調機更新工事請負契約の締結について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_rinji.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "kanmaki-r8-june-01",
+   "session_id": "r8-june",
+   "number_label": "報第1号",
+   "kind": "報告",
+   "title": "令和7年度上牧町一般会計繰越明許費繰越計算書の報告について",
+   "result": "報告",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "kanmaki-r8-june-02",
+   "session_id": "r8-june",
+   "number_label": "議第1号",
+   "kind": "議案",
+   "title": "上牧町議会議員及び上牧町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "kanmaki-r8-june-03",
+   "session_id": "r8-june",
+   "number_label": "議第2号",
+   "kind": "議案",
+   "title": "令和8年度上牧町一般会計補正予算（第1回）について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "kanmaki-r8-june-04",
+   "session_id": "r8-june",
+   "number_label": "議第3号",
+   "kind": "議案",
+   "title": "令和8年度上牧町介護保険特別会計補正予算（第1回）について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "kanmaki-r8-june-05",
+   "session_id": "r8-june",
+   "number_label": "議第4号",
+   "kind": "議案",
+   "title": "上牧町共同浴場解体撤去工事請負契約の締結について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "kanmaki-r8-june-06",
+   "session_id": "r8-june",
+   "number_label": "議第5号",
+   "kind": "議案",
+   "title": "上牧町営第6住宅外部改修工事（1号棟）請負契約の締結について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "kanmaki-r8-june-07",
+   "session_id": "r8-june",
+   "number_label": "議第6号",
+   "kind": "議案",
+   "title": "旧上牧第二中学校舎等解体工事請負契約の締結について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "kanmaki-r8-june-08",
+   "session_id": "r8-june",
+   "number_label": "議第7号",
+   "kind": "議案",
+   "title": "（仮称）新上牧中学校舎新築工事請負変更契約の締結について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "kanmaki-r8-june-09",
+   "session_id": "r8-june",
+   "number_label": "議第8号",
+   "kind": "議案",
+   "title": "上牧町固定資産評価審査委員会委員の選任について",
+   "result": "原案同意",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "kanmaki-r8-june-10",
+   "session_id": "r8-june",
+   "number_label": "議第9号",
+   "kind": "議案",
+   "title": "上牧町農業委員会委員の選任について",
+   "result": "原案同意",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "kanmaki-r8-june-11",
+   "session_id": "r8-june",
+   "number_label": "議第10号",
+   "kind": "議案",
+   "title": "上牧町農業委員会委員の選任について",
+   "result": "原案同意",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "kanmaki-r8-june-12",
+   "session_id": "r8-june",
+   "number_label": "議第11号",
+   "kind": "議案",
+   "title": "上牧町農業委員会委員の選任について",
+   "result": "原案同意",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "kanmaki-r8-june-13",
+   "session_id": "r8-june",
+   "number_label": "議第12号",
+   "kind": "議案",
+   "title": "上牧町農業委員会委員の選任について",
+   "result": "原案同意",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "kanmaki-r8-june-14",
+   "session_id": "r8-june",
+   "number_label": "議第13号",
+   "kind": "議案",
+   "title": "上牧町農業委員会委員の選任について",
+   "result": "原案同意",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "kanmaki-r8-june-15",
+   "session_id": "r8-june",
+   "number_label": "議第14号",
+   "kind": "議案",
+   "title": "上牧町農業委員会委員の選任について",
+   "result": "原案同意",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "kanmaki-r8-june-16",
+   "session_id": "r8-june",
+   "number_label": "議第15号",
+   "kind": "議案",
+   "title": "上牧町農業委員会委員の選任について",
+   "result": "原案同意",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "kanmaki-r8-june-17",
+   "session_id": "r8-june",
+   "number_label": "議第16号",
+   "kind": "議案",
+   "title": "上牧町農業委員会委員の選任について",
+   "result": "原案同意",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "kanmaki-r8-june-18",
+   "session_id": "r8-june",
+   "number_label": "議第17号",
+   "kind": "議案",
+   "title": "上牧町農業委員会委員の選任について",
+   "result": "原案同意",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 18
+  },
+  {
+   "id": "kanmaki-r8-june-19",
+   "session_id": "r8-june",
+   "number_label": "議第18号",
+   "kind": "議案",
+   "title": "上牧町農業委員会委員の選任について",
+   "result": "原案同意",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 19
+  },
+  {
+   "id": "kanmaki-r8-june-20",
+   "session_id": "r8-june",
+   "number_label": "議第19号",
+   "kind": "議案",
+   "title": "上牧町農業委員会委員の選任について",
+   "result": "原案同意",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 20
+  },
+  {
+   "id": "kanmaki-r8-june-21",
+   "session_id": "r8-june",
+   "number_label": "議第20号",
+   "kind": "議案",
+   "title": "上牧町農業委員会委員の選任について",
+   "result": "原案同意",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 21
+  },
+  {
+   "id": "kanmaki-r8-september-01",
+   "session_id": "r8-september",
+   "number_label": "報第1号",
+   "kind": "報告",
+   "title": "専決処分の報告について（物損事故による損害賠償額の決定及び和解について）",
+   "result": "報告",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "kanmaki-r8-september-02",
+   "session_id": "r8-september",
+   "number_label": "報第2号",
+   "kind": "報告",
+   "title": "専決処分の報告について（令和8年度上牧町一般会計補正予算（第2回）について）",
+   "result": "原案承認",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "kanmaki-r8-september-03",
+   "session_id": "r8-september",
+   "number_label": "認第1号",
+   "kind": "認定",
+   "title": "令和7年度上牧町一般会計歳入歳出決算認定について",
+   "result": "原案認定",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "kanmaki-r8-september-04",
+   "session_id": "r8-september",
+   "number_label": "認第2号",
+   "kind": "認定",
+   "title": "令和7年度上牧町国民健康保険特別会計歳入歳出決算認定について",
+   "result": "原案認定",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "kanmaki-r8-september-05",
+   "session_id": "r8-september",
+   "number_label": "認第3号",
+   "kind": "認定",
+   "title": "令和7年度上牧町後期高齢者医療特別会計歳入歳出決算認定について",
+   "result": "原案認定",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "kanmaki-r8-september-06",
+   "session_id": "r8-september",
+   "number_label": "認第4号",
+   "kind": "認定",
+   "title": "令和7年度上牧町住宅新築資金等貸付事業特別会計歳入歳出決算認定について",
+   "result": "原案認定",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "kanmaki-r8-september-07",
+   "session_id": "r8-september",
+   "number_label": "認第5号",
+   "kind": "認定",
+   "title": "令和7年度上牧町介護保険特別会計歳入歳出決算認定について",
+   "result": "原案認定",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "kanmaki-r8-september-08",
+   "session_id": "r8-september",
+   "number_label": "認第6号",
+   "kind": "認定",
+   "title": "令和7年度上牧町下水道事業会計決算認定について",
+   "result": "原案認定",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "kanmaki-r8-september-09",
+   "session_id": "r8-september",
+   "number_label": "議第1号",
+   "kind": "議案",
+   "title": "医療法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例について",
+   "result": "原案認定",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "kanmaki-r8-september-10",
+   "session_id": "r8-september",
+   "number_label": "議第2号",
+   "kind": "議案",
+   "title": "上牧町認可地縁団体印鑑条例の一部を改正する条例について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "kanmaki-r8-september-11",
+   "session_id": "r8-september",
+   "number_label": "議第3号",
+   "kind": "議案",
+   "title": "上牧町税条例の一部を改正する条例について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "kanmaki-r8-september-12",
+   "session_id": "r8-september",
+   "number_label": "議第4号",
+   "kind": "議案",
+   "title": "上牧町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "kanmaki-r8-september-13",
+   "session_id": "r8-september",
+   "number_label": "議第5号",
+   "kind": "議案",
+   "title": "上牧町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "kanmaki-r8-september-14",
+   "session_id": "r8-september",
+   "number_label": "議第6号",
+   "kind": "議案",
+   "title": "上牧町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "kanmaki-r8-september-15",
+   "session_id": "r8-september",
+   "number_label": "議第7号",
+   "kind": "議案",
+   "title": "上牧町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "kanmaki-r8-september-16",
+   "session_id": "r8-september",
+   "number_label": "議第8号",
+   "kind": "議案",
+   "title": "令和8年度上牧町一般会計補正予算（第3回）について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "kanmaki-r8-september-17",
+   "session_id": "r8-september",
+   "number_label": "議第9号",
+   "kind": "議案",
+   "title": "令和8年度上牧町国民健康保険特別会計補正予算（第1回）について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "kanmaki-r8-september-18",
+   "session_id": "r8-september",
+   "number_label": "議第10号",
+   "kind": "議案",
+   "title": "令和8年度上牧町後期高齢者医療特別会計補正予算（第1回）について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 18
+  },
+  {
+   "id": "kanmaki-r8-september-19",
+   "session_id": "r8-september",
+   "number_label": "議第11号",
+   "kind": "議案",
+   "title": "令和8年度上牧町介護保険特別会計補正予算（第2回）について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 19
+  },
+  {
+   "id": "kanmaki-r8-september-20",
+   "session_id": "r8-september",
+   "number_label": "議第12号",
+   "kind": "議案",
+   "title": "令和8年度上牧町住宅新築資金等貸付事業特別会計補正予算（第1回）について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 20
+  },
+  {
+   "id": "kanmaki-r8-september-21",
+   "session_id": "r8-september",
+   "number_label": "議第13号",
+   "kind": "議案",
+   "title": "令和8年度上牧町下水道事業会計補正予算（第1回）について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 21
+  },
+  {
+   "id": "kanmaki-r8-september-22",
+   "session_id": "r8-september",
+   "number_label": "議第14号",
+   "kind": "議案",
+   "title": "上牧第二小学校南側水路改修工事請負契約の締結について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 22
+  },
+  {
+   "id": "kanmaki-r8-september-23",
+   "session_id": "r8-september",
+   "number_label": "議第15号",
+   "kind": "議案",
+   "title": "上牧中学校旧校舎解体及び外構整備工事請負契約の締結について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 23
+  },
+  {
+   "id": "kanmaki-r8-september-24",
+   "session_id": "r8-september",
+   "number_label": "議第16号",
+   "kind": "議案",
+   "title": "塵芥焼却場跡地汚染土撤去工事請負変更契約の締結について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 24
+  },
+  {
+   "id": "kanmaki-r8-september-25",
+   "session_id": "r8-september",
+   "number_label": "議第17号",
+   "kind": "議案",
+   "title": "上牧町固定資産評価審査委員会委員の選任について",
+   "result": "原案同意",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 25
+  },
+  {
+   "id": "kanmaki-r8-september-26",
+   "session_id": "r8-september",
+   "number_label": "議第18号",
+   "kind": "議案",
+   "title": "教育委員会委員の任命について",
+   "result": "原案同意",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 26
+  },
+  {
+   "id": "kanmaki-r8-september-27",
+   "session_id": "r8-september",
+   "number_label": "議第19号",
+   "kind": "議案",
+   "title": "教育委員会委員の任命について",
+   "result": "原案同意",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 27
+  },
+  {
+   "id": "kanmaki-r8-september-28",
+   "session_id": "r8-september",
+   "number_label": "議第20号",
+   "kind": "議案",
+   "title": "上牧町監査委員に関する条例の一部を改正する条例について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 28
+  },
+  {
+   "id": "kanmaki-r8-september-29",
+   "session_id": "r8-september",
+   "number_label": "議第21号",
+   "kind": "議案",
+   "title": "上牧町公営企業の設置等に関する条例の一部を改正する条例について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 29
+  },
+  {
+   "id": "kanmaki-r8-september-30",
+   "session_id": "r8-september",
+   "number_label": "諮問第1号",
+   "kind": "諮問",
+   "title": "人権擁護委員候補者の推薦について",
+   "result": "適任",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 30
+  },
+  {
+   "id": "kanmaki-r8-september-31",
+   "session_id": "r8-september",
+   "number_label": "諮問第2号",
+   "kind": "諮問",
+   "title": "人権擁護委員候補者の推薦について",
+   "result": "適任",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 31
+  },
+  {
+   "id": "kanmaki-r8-september-32",
+   "session_id": "r8-september",
+   "number_label": "意見書案第1号",
+   "kind": "意見書",
+   "title": "非核三原則の堅持を求める意見書（案）",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 32
+  },
+  {
+   "id": "kanmaki-r8-september-33",
+   "session_id": "r8-september",
+   "number_label": "陳情第1号",
+   "kind": "陳情",
+   "title": "高齢者の買い物支援に関する「買い物くん方式」試行実施を求める陳情書",
+   "result": "不採択",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 33
+  },
+  {
+   "id": "kanmaki-r8-december-01",
+   "session_id": "r8-december",
+   "number_label": "報第1号",
+   "kind": "報告",
+   "title": "専決処分の報告について（上牧町廃棄物の処理及び再利用の促進に関する条例の一部を改正する条例について）",
+   "result": "原案承認",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "kanmaki-r8-december-02",
+   "session_id": "r8-december",
+   "number_label": "報第2号",
+   "kind": "報告",
+   "title": "専決処分の報告について（物損事故による損害賠償額の決定及び和解について）",
+   "result": "報告",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "kanmaki-r8-december-03",
+   "session_id": "r8-december",
+   "number_label": "議第1号",
+   "kind": "議案",
+   "title": "上牧町議会議員の議員報酬等に関する条例の一部を改正する条例について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "kanmaki-r8-december-04",
+   "session_id": "r8-december",
+   "number_label": "議第2号",
+   "kind": "議案",
+   "title": "特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "kanmaki-r8-december-05",
+   "session_id": "r8-december",
+   "number_label": "議第3号",
+   "kind": "議案",
+   "title": "一般職の職員の給与に関する条例の一部を改正する条例について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "kanmaki-r8-december-06",
+   "session_id": "r8-december",
+   "number_label": "議第4号",
+   "kind": "議案",
+   "title": "一般職の任期付職員の採用等に関する条例の一部を改正する条例について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "kanmaki-r8-december-07",
+   "session_id": "r8-december",
+   "number_label": "議第5号",
+   "kind": "議案",
+   "title": "上牧町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "kanmaki-r8-december-08",
+   "session_id": "r8-december",
+   "number_label": "議第6号",
+   "kind": "議案",
+   "title": "上牧町消防団員等公務災害補償条例の一部を改正する条例について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "kanmaki-r8-december-09",
+   "session_id": "r8-december",
+   "number_label": "議第7号",
+   "kind": "議案",
+   "title": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "kanmaki-r8-december-10",
+   "session_id": "r8-december",
+   "number_label": "議第8号",
+   "kind": "議案",
+   "title": "令和8年度上牧町一般会計補正予算（第4回）について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "kanmaki-r8-december-11",
+   "session_id": "r8-december",
+   "number_label": "議第9号",
+   "kind": "議案",
+   "title": "令和8年度上牧町国民健康保険特別会計補正予算（第2回）について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "kanmaki-r8-december-12",
+   "session_id": "r8-december",
+   "number_label": "議第10号",
+   "kind": "議案",
+   "title": "令和8年度上牧町介護保険特別会計補正予算（第3回）について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "kanmaki-r8-december-13",
+   "session_id": "r8-december",
+   "number_label": "議第11号",
+   "kind": "議案",
+   "title": "令和8年度上牧町下水道事業会計補正予算（第2回）について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "kanmaki-r8-december-14",
+   "session_id": "r8-december",
+   "number_label": "議員提出議案第1号",
+   "kind": "議案",
+   "title": "上牧町議会の個人情報の保護に関する条例の一部を改正する条例（案）",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  }
+ ],
+ "bill_contents": [
+  {
+   "bill_id": "kanmaki-r8-may-extra-01",
+   "level": "normal",
+   "summary": "「専決処分報告について（上牧町国民健康保険税条例の一部を改正する条例について）」は、令和8年第2回上牧町議会臨時会の公式資料（提出議案・審議結果一覧）に報第1号として掲載されています。結果は「原案承認」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「専決処分報告について（上牧町国民健康保険税条例の一部を改正する条例について）」は、令和8年第2回上牧町議会臨時会の公式資料（提出議案・審議結果一覧）に報第1号として掲載されています。結果は「原案承認」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_rinji.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-may-extra-02",
+   "level": "normal",
+   "summary": "「専決処分報告について（上牧町税条例の一部を改正する条例について）」は、令和8年第2回上牧町議会臨時会の公式資料（提出議案・審議結果一覧）に報第2号として掲載されています。結果は「原案承認」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「専決処分報告について（上牧町税条例の一部を改正する条例について）」は、令和8年第2回上牧町議会臨時会の公式資料（提出議案・審議結果一覧）に報第2号として掲載されています。結果は「原案承認」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_rinji.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-may-extra-03",
+   "level": "normal",
+   "summary": "「ペガサスホール空調機更新工事請負契約の締結について」は、令和8年第2回上牧町議会臨時会の公式資料（提出議案・審議結果一覧）に議第1号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「ペガサスホール空調機更新工事請負契約の締結について」は、令和8年第2回上牧町議会臨時会の公式資料（提出議案・審議結果一覧）に議第1号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_rinji.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-june-01",
+   "level": "normal",
+   "summary": "「令和7年度上牧町一般会計繰越明許費繰越計算書の報告について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に報第1号として掲載されています。結果は「報告」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和7年度上牧町一般会計繰越明許費繰越計算書の報告について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に報第1号として掲載されています。結果は「報告」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-june-02",
+   "level": "normal",
+   "summary": "「上牧町議会議員及び上牧町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第1号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「上牧町議会議員及び上牧町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第1号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-june-03",
+   "level": "normal",
+   "summary": "「令和8年度上牧町一般会計補正予算（第1回）について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第2号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和8年度上牧町一般会計補正予算（第1回）について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第2号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-june-04",
+   "level": "normal",
+   "summary": "「令和8年度上牧町介護保険特別会計補正予算（第1回）について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第3号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和8年度上牧町介護保険特別会計補正予算（第1回）について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第3号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-june-05",
+   "level": "normal",
+   "summary": "「上牧町共同浴場解体撤去工事請負契約の締結について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第4号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「上牧町共同浴場解体撤去工事請負契約の締結について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第4号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-june-06",
+   "level": "normal",
+   "summary": "「上牧町営第6住宅外部改修工事（1号棟）請負契約の締結について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第5号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「上牧町営第6住宅外部改修工事（1号棟）請負契約の締結について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第5号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-june-07",
+   "level": "normal",
+   "summary": "「旧上牧第二中学校舎等解体工事請負契約の締結について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第6号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「旧上牧第二中学校舎等解体工事請負契約の締結について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第6号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-june-08",
+   "level": "normal",
+   "summary": "「（仮称）新上牧中学校舎新築工事請負変更契約の締結について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第7号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「（仮称）新上牧中学校舎新築工事請負変更契約の締結について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第7号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-june-09",
+   "level": "normal",
+   "summary": "「上牧町固定資産評価審査委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第8号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「上牧町固定資産評価審査委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第8号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-june-10",
+   "level": "normal",
+   "summary": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第9号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第9号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-june-11",
+   "level": "normal",
+   "summary": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第10号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第10号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-june-12",
+   "level": "normal",
+   "summary": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第11号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第11号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-june-13",
+   "level": "normal",
+   "summary": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第12号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第12号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-june-14",
+   "level": "normal",
+   "summary": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第13号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第13号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-june-15",
+   "level": "normal",
+   "summary": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第14号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第14号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-june-16",
+   "level": "normal",
+   "summary": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第15号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第15号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-june-17",
+   "level": "normal",
+   "summary": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第16号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第16号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-june-18",
+   "level": "normal",
+   "summary": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第17号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第17号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-june-19",
+   "level": "normal",
+   "summary": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第18号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第18号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-june-20",
+   "level": "normal",
+   "summary": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第19号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第19号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-june-21",
+   "level": "normal",
+   "summary": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第20号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第20号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-september-01",
+   "level": "normal",
+   "summary": "「専決処分の報告について（物損事故による損害賠償額の決定及び和解について）」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に報第1号として掲載されています。結果は「報告」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「専決処分の報告について（物損事故による損害賠償額の決定及び和解について）」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に報第1号として掲載されています。結果は「報告」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-september-02",
+   "level": "normal",
+   "summary": "「専決処分の報告について（令和8年度上牧町一般会計補正予算（第2回）について）」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に報第2号として掲載されています。結果は「原案承認」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「専決処分の報告について（令和8年度上牧町一般会計補正予算（第2回）について）」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に報第2号として掲載されています。結果は「原案承認」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-september-03",
+   "level": "normal",
+   "summary": "「令和7年度上牧町一般会計歳入歳出決算認定について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に認第1号として掲載されています。結果は「原案認定」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和7年度上牧町一般会計歳入歳出決算認定について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に認第1号として掲載されています。結果は「原案認定」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-september-04",
+   "level": "normal",
+   "summary": "「令和7年度上牧町国民健康保険特別会計歳入歳出決算認定について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に認第2号として掲載されています。結果は「原案認定」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和7年度上牧町国民健康保険特別会計歳入歳出決算認定について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に認第2号として掲載されています。結果は「原案認定」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-september-05",
+   "level": "normal",
+   "summary": "「令和7年度上牧町後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に認第3号として掲載されています。結果は「原案認定」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和7年度上牧町後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に認第3号として掲載されています。結果は「原案認定」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-september-06",
+   "level": "normal",
+   "summary": "「令和7年度上牧町住宅新築資金等貸付事業特別会計歳入歳出決算認定について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に認第4号として掲載されています。結果は「原案認定」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和7年度上牧町住宅新築資金等貸付事業特別会計歳入歳出決算認定について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に認第4号として掲載されています。結果は「原案認定」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-september-07",
+   "level": "normal",
+   "summary": "「令和7年度上牧町介護保険特別会計歳入歳出決算認定について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に認第5号として掲載されています。結果は「原案認定」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和7年度上牧町介護保険特別会計歳入歳出決算認定について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に認第5号として掲載されています。結果は「原案認定」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-september-08",
+   "level": "normal",
+   "summary": "「令和7年度上牧町下水道事業会計決算認定について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に認第6号として掲載されています。結果は「原案認定」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和7年度上牧町下水道事業会計決算認定について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に認第6号として掲載されています。結果は「原案認定」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-september-09",
+   "level": "normal",
+   "summary": "「医療法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第1号として掲載されています。結果は「原案認定」です。公式一覧の審議結果欄は「原案認定」と表示されています（条例案件）。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「医療法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第1号として掲載されています。結果は「原案認定」です。公式一覧の審議結果欄は「原案認定」と表示されています（条例案件）。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-september-10",
+   "level": "normal",
+   "summary": "「上牧町認可地縁団体印鑑条例の一部を改正する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第2号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「上牧町認可地縁団体印鑑条例の一部を改正する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第2号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-september-11",
+   "level": "normal",
+   "summary": "「上牧町税条例の一部を改正する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第3号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「上牧町税条例の一部を改正する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第3号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-september-12",
+   "level": "normal",
+   "summary": "「上牧町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第4号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「上牧町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第4号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-september-13",
+   "level": "normal",
+   "summary": "「上牧町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第5号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「上牧町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第5号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-september-14",
+   "level": "normal",
+   "summary": "「上牧町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第6号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「上牧町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第6号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-september-15",
+   "level": "normal",
+   "summary": "「上牧町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第7号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「上牧町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第7号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-september-16",
+   "level": "normal",
+   "summary": "「令和8年度上牧町一般会計補正予算（第3回）について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第8号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和8年度上牧町一般会計補正予算（第3回）について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第8号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-september-17",
+   "level": "normal",
+   "summary": "「令和8年度上牧町国民健康保険特別会計補正予算（第1回）について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第9号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和8年度上牧町国民健康保険特別会計補正予算（第1回）について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第9号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-september-18",
+   "level": "normal",
+   "summary": "「令和8年度上牧町後期高齢者医療特別会計補正予算（第1回）について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第10号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和8年度上牧町後期高齢者医療特別会計補正予算（第1回）について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第10号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-september-19",
+   "level": "normal",
+   "summary": "「令和8年度上牧町介護保険特別会計補正予算（第2回）について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第11号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和8年度上牧町介護保険特別会計補正予算（第2回）について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第11号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-september-20",
+   "level": "normal",
+   "summary": "「令和8年度上牧町住宅新築資金等貸付事業特別会計補正予算（第1回）について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第12号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和8年度上牧町住宅新築資金等貸付事業特別会計補正予算（第1回）について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第12号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-september-21",
+   "level": "normal",
+   "summary": "「令和8年度上牧町下水道事業会計補正予算（第1回）について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第13号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和8年度上牧町下水道事業会計補正予算（第1回）について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第13号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-september-22",
+   "level": "normal",
+   "summary": "「上牧第二小学校南側水路改修工事請負契約の締結について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第14号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「上牧第二小学校南側水路改修工事請負契約の締結について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第14号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-september-23",
+   "level": "normal",
+   "summary": "「上牧中学校旧校舎解体及び外構整備工事請負契約の締結について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第15号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「上牧中学校旧校舎解体及び外構整備工事請負契約の締結について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第15号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-september-24",
+   "level": "normal",
+   "summary": "「塵芥焼却場跡地汚染土撤去工事請負変更契約の締結について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第16号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「塵芥焼却場跡地汚染土撤去工事請負変更契約の締結について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第16号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-september-25",
+   "level": "normal",
+   "summary": "「上牧町固定資産評価審査委員会委員の選任について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第17号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「上牧町固定資産評価審査委員会委員の選任について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第17号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-september-26",
+   "level": "normal",
+   "summary": "「教育委員会委員の任命について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第18号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「教育委員会委員の任命について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第18号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-september-27",
+   "level": "normal",
+   "summary": "「教育委員会委員の任命について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第19号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「教育委員会委員の任命について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第19号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-september-28",
+   "level": "normal",
+   "summary": "「上牧町監査委員に関する条例の一部を改正する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第20号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「上牧町監査委員に関する条例の一部を改正する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第20号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-september-29",
+   "level": "normal",
+   "summary": "「上牧町公営企業の設置等に関する条例の一部を改正する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第21号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「上牧町公営企業の設置等に関する条例の一部を改正する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第21号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-september-30",
+   "level": "normal",
+   "summary": "「人権擁護委員候補者の推薦について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に諮問第1号として掲載されています。結果は「適任」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「人権擁護委員候補者の推薦について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に諮問第1号として掲載されています。結果は「適任」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-september-31",
+   "level": "normal",
+   "summary": "「人権擁護委員候補者の推薦について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に諮問第2号として掲載されています。結果は「適任」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「人権擁護委員候補者の推薦について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に諮問第2号として掲載されています。結果は「適任」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-september-32",
+   "level": "normal",
+   "summary": "「非核三原則の堅持を求める意見書（案）」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に意見書案第1号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「非核三原則の堅持を求める意見書（案）」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に意見書案第1号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-september-33",
+   "level": "normal",
+   "summary": "「高齢者の買い物支援に関する「買い物くん方式」試行実施を求める陳情書」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に陳情第1号として掲載されています。結果は「不採択」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「高齢者の買い物支援に関する「買い物くん方式」試行実施を求める陳情書」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に陳情第1号として掲載されています。結果は「不採択」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-december-01",
+   "level": "normal",
+   "summary": "「専決処分の報告について（上牧町廃棄物の処理及び再利用の促進に関する条例の一部を改正する条例について）」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に報第1号として掲載されています。結果は「原案承認」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「専決処分の報告について（上牧町廃棄物の処理及び再利用の促進に関する条例の一部を改正する条例について）」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に報第1号として掲載されています。結果は「原案承認」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-december-02",
+   "level": "normal",
+   "summary": "「専決処分の報告について（物損事故による損害賠償額の決定及び和解について）」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に報第2号として掲載されています。結果は「報告」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「専決処分の報告について（物損事故による損害賠償額の決定及び和解について）」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に報第2号として掲載されています。結果は「報告」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-december-03",
+   "level": "normal",
+   "summary": "「上牧町議会議員の議員報酬等に関する条例の一部を改正する条例について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第1号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「上牧町議会議員の議員報酬等に関する条例の一部を改正する条例について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第1号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-december-04",
+   "level": "normal",
+   "summary": "「特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第2号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第2号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-december-05",
+   "level": "normal",
+   "summary": "「一般職の職員の給与に関する条例の一部を改正する条例について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第3号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「一般職の職員の給与に関する条例の一部を改正する条例について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第3号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-december-06",
+   "level": "normal",
+   "summary": "「一般職の任期付職員の採用等に関する条例の一部を改正する条例について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第4号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「一般職の任期付職員の採用等に関する条例の一部を改正する条例について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第4号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-december-07",
+   "level": "normal",
+   "summary": "「上牧町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第5号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「上牧町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第5号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-december-08",
+   "level": "normal",
+   "summary": "「上牧町消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第6号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「上牧町消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第6号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-december-09",
+   "level": "normal",
+   "summary": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第7号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第7号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-december-10",
+   "level": "normal",
+   "summary": "「令和8年度上牧町一般会計補正予算（第4回）について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第8号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和8年度上牧町一般会計補正予算（第4回）について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第8号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-december-11",
+   "level": "normal",
+   "summary": "「令和8年度上牧町国民健康保険特別会計補正予算（第2回）について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第9号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和8年度上牧町国民健康保険特別会計補正予算（第2回）について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第9号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-december-12",
+   "level": "normal",
+   "summary": "「令和8年度上牧町介護保険特別会計補正予算（第3回）について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第10号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和8年度上牧町介護保険特別会計補正予算（第3回）について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第10号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-december-13",
+   "level": "normal",
+   "summary": "「令和8年度上牧町下水道事業会計補正予算（第2回）について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第11号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「令和8年度上牧町下水道事業会計補正予算（第2回）について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第11号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf"
+  },
+  {
+   "bill_id": "kanmaki-r8-december-14",
+   "level": "normal",
+   "summary": "「上牧町議会の個人情報の保護に関する条例の一部を改正する条例（案）」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議員提出議案第1号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "body": "「上牧町議会の個人情報の保護に関する条例の一部を改正する条例（案）」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議員提出議案第1号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf"
+  }
+ ],
+ "general_questions": [
+  {
+   "session_id": "r8-june",
+   "member_name": "竹中亮造",
+   "faction": null,
+   "topics": [
+    "1. 片岡城跡と周辺里山の魅力創出について",
+    "2. 町内独居高齢者の現状と課題について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR806.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "牧浦秀俊",
+   "faction": null,
+   "topics": [
+    "地域消防団と昨今の山火事防止対策について",
+    "上牧町の防災士活用について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR806.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "服部公英",
+   "faction": null,
+   "topics": [
+    "環境衛生について",
+    "子ども・子育て支援事業計画について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR806.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "安中和",
+   "faction": null,
+   "topics": [
+    "子ども110番の家について",
+    "上牧音頭について",
+    "地域おこし協力隊について",
+    "上牧町の学校部活動の送迎について",
+    "ペガサスホール横の子ども広場について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR806.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "康村昌史",
+   "faction": null,
+   "topics": [
+    "学校適正化協議会の答申書について",
+    "特定外来生物 オオキンケイギクの駆除について",
+    "防災カマドベンチについて"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR806.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "氏原賢一",
+   "faction": null,
+   "topics": [
+    "地域生活支援事業について",
+    "電子投票の導入について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR806.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "東初子",
+   "faction": null,
+   "topics": [
+    "1. 独居高齢者の把握と支援体制について",
+    "2. 奈良県「思いやり駐車場利用証制度」の申請支援について",
+    "3. 桜ヶ丘二丁目東公園の暑さ対策と休憩環境整備について",
+    "4. 陣痛タクシー及び福祉タクシー利用券の活用について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR806.pdf",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "石丸典子",
+   "faction": null,
+   "topics": [
+    "1. 滝川沿い芝桜の維持管理について",
+    "2. スマートホンやパソコンを使用しない住民への対応について",
+    "3. 暑熱対策について",
+    "4. 幼稚園・中学校給食費の支援について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR806.pdf",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "竹之内剛",
+   "faction": null,
+   "topics": [
+    "放課後と夏休みにおける小学生の「遊び場・居場所」の拡充について",
+    "水害対策について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR806.pdf",
+   "sort_order": 9
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "木内利雄",
+   "faction": null,
+   "topics": [
+    "地元企業の育成について",
+    "財政指標について",
+    "町立小中学校のSPS認証取得について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR806.pdf",
+   "sort_order": 10
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "牧浦秀俊",
+   "faction": null,
+   "topics": [
+    "災害時における行政力の不足を補う地域防災体制の強化について",
+    "学校給食を核とした地産地消について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR809.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "竹中亮造",
+   "faction": null,
+   "topics": [
+    "1. ふるさと納税の現状と課題について",
+    "2. こども議会と主権者教育の重要性について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR809.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "服部公英",
+   "faction": null,
+   "topics": [
+    "防災対策について",
+    "教育環境整備について",
+    "地籍調査について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR809.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "安中和",
+   "faction": null,
+   "topics": [
+    "感震ブレーカーの購入設置について",
+    "災害時のペットの同伴避難場所及び関連事項について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR809.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "康村昌史",
+   "faction": null,
+   "topics": [
+    "上牧町公民館等集会施設補修補助金交付要綱について",
+    "上牧町の朝市について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR809.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "上村哲也",
+   "faction": null,
+   "topics": [
+    "住民参加型による「もっと住みよい上牧町」を実現するための仕組みづくりについて。",
+    "職員の夏季休暇の拡充について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR809.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "氏原賢一",
+   "faction": null,
+   "topics": [
+    "災害時における応援職員の受入れ体制について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR809.pdf",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "東初子",
+   "faction": null,
+   "topics": [
+    "1. 「けんしんGO！ポイント」を活用した健康づくりの推進について",
+    "2. 母子手帳アプリを活用した子育て支援の充実について",
+    "3. 自立支援医療（精神通院医療）の更新手続きの負担軽減について",
+    "4. 桜ヶ丘2丁目32番付近の歩道の安全確保について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR809.pdf",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "石丸典子",
+   "faction": null,
+   "topics": [
+    "1. 馬見丘陵公園駐車場の有料化について",
+    "2. 感震ブレーカー設置支援について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR809.pdf",
+   "sort_order": 9
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "竹之内剛",
+   "faction": null,
+   "topics": [
+    "本町における学校の水泳授業の在り方について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR809.pdf",
+   "sort_order": 10
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "木内利雄",
+   "faction": null,
+   "topics": [
+    "全国学力テストの成績とアンケート調査の分析結果について",
+    "障がい者の雇用状況について",
+    "金利上昇が財政に与える影響について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR809.pdf",
+   "sort_order": 11
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "牧浦秀俊",
+   "faction": null,
+   "topics": [
+    "小学校の教育環境の充実と学校間交流"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR812.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "安中和",
+   "faction": null,
+   "topics": [
+    "中学生の自転車登校について",
+    "草刈り機の貸し出しについて",
+    "町や自治会等にある看板について",
+    "公民館の今後について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR812.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "竹中亮造",
+   "faction": null,
+   "topics": [
+    "1. 有害鳥獣被害防除対策について",
+    "2. ペガサスホール西側広場整備事業について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR812.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "服部公英",
+   "faction": null,
+   "topics": [
+    "防災対策について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR812.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "康村昌史",
+   "faction": null,
+   "topics": [
+    "上牧町が実施する「特定健康診査（特定健診）」について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR812.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "東初子",
+   "faction": null,
+   "topics": [
+    "1. 桜ヶ丘老人憩の家の施設整備について",
+    "2. 桜ヶ丘2丁目の歩道の安全対策及び早急な改修について",
+    "3. 子どもたちを「闇バイト」などの犯罪から守るための取り組みについて"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR812.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "氏原賢一",
+   "faction": null,
+   "topics": [
+    "RSウイルス感染症について",
+    "こども性暴力防止法について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR812.pdf",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "石丸典子",
+   "faction": null,
+   "topics": [
+    "1. 災害対策費について",
+    "2. 令和9年度の公共料金の改定について",
+    "3. 生活道路・歩道整備計画の公表について",
+    "4. 「ペガサスホール西側広場整備事業」について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR812.pdf",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "竹之内剛",
+   "faction": null,
+   "topics": [
+    "外国人住民の日本語学習支援と地域交流の推進について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR812.pdf",
+   "sort_order": 9
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "木内利雄",
+   "faction": null,
+   "topics": [
+    "学校教育について",
+    "児童虐待の現状と対応について",
+    "県との協定締結について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR812.pdf",
+   "sort_order": 10
+  }
+ ],
+ "councilors": [
+  {
+   "seat_number": 1,
+   "name": "上村哲也",
+   "role": "副議長",
+   "faction": null,
+   "source_url": "https://www.town.kanmaki.nara.jp/soshiki/gikaijimu/gyomu/gikai/about_gikai/354.html"
+  },
+  {
+   "seat_number": 2,
+   "name": "氏原賢一",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.kanmaki.nara.jp/soshiki/gikaijimu/gyomu/gikai/about_gikai/354.html"
+  },
+  {
+   "seat_number": 3,
+   "name": "竹中亮造",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.kanmaki.nara.jp/soshiki/gikaijimu/gyomu/gikai/about_gikai/354.html"
+  },
+  {
+   "seat_number": 4,
+   "name": "安中和",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.kanmaki.nara.jp/soshiki/gikaijimu/gyomu/gikai/about_gikai/354.html"
+  },
+  {
+   "seat_number": 5,
+   "name": "東初子",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.kanmaki.nara.jp/soshiki/gikaijimu/gyomu/gikai/about_gikai/354.html"
+  },
+  {
+   "seat_number": 6,
+   "name": "牧浦秀俊",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.kanmaki.nara.jp/soshiki/gikaijimu/gyomu/gikai/about_gikai/354.html"
+  },
+  {
+   "seat_number": 7,
+   "name": "服部公英",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.kanmaki.nara.jp/soshiki/gikaijimu/gyomu/gikai/about_gikai/354.html"
+  },
+  {
+   "seat_number": 8,
+   "name": "竹之内剛",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.kanmaki.nara.jp/soshiki/gikaijimu/gyomu/gikai/about_gikai/354.html"
+  },
+  {
+   "seat_number": 9,
+   "name": "石丸典子",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.kanmaki.nara.jp/soshiki/gikaijimu/gyomu/gikai/about_gikai/354.html"
+  },
+  {
+   "seat_number": 10,
+   "name": "康村昌史",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.kanmaki.nara.jp/soshiki/gikaijimu/gyomu/gikai/about_gikai/354.html"
+  },
+  {
+   "seat_number": 11,
+   "name": "木内利雄",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.kanmaki.nara.jp/soshiki/gikaijimu/gyomu/gikai/about_gikai/354.html"
+  },
+  {
+   "seat_number": 12,
+   "name": "遠山健太郎",
+   "role": "議長",
+   "faction": null,
+   "source_url": "https://www.town.kanmaki.nara.jp/soshiki/gikaijimu/gyomu/gikai/about_gikai/354.html"
+  }
+ ]
 }
