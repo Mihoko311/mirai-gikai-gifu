@@ -1,2487 +1,2023 @@
 {
   "sessions": [
     {
-      "id": "r8-may-extra",
-      "name": "令和8年第2回（5月）臨時会",
-      "kind": "臨時会",
-      "starts_on": "2026-05-07",
-      "ends_on": "2026-05-07",
-      "status": "held",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9616.html",
-      "sort_order": 1,
-      "summary": "議決結果一覧に掲載された16件を収録。議長・副議長選挙あり。"
-    },
-    {
       "id": "r8-june",
-      "name": "令和8年第2回（6月）定例会",
+      "name": "令和8年第2回6月定例会",
       "kind": "定例会",
-      "starts_on": "2026-06-08",
-      "ends_on": "2026-06-26",
+      "starts_on": "2026-06-01",
+      "ends_on": "2026-06-24",
       "status": "held",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html",
-      "sort_order": 2,
-      "summary": "議決結果一覧に掲載された28件を収録。代表・一般質問5人の通告を収録。答弁要旨は議会だよりから転記待ち（12月分は未公表）。"
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_giketsunaiyou.pdf",
+      "sort_order": 1,
+      "summary": "報告7件・議案5件・同意1件・発議1件の計14件を収録。議員定数条例の改正案（発議第2号）は否決されました。一般質問は8人です。"
     },
     {
       "id": "r8-september",
-      "name": "令和8年第3回（9月）定例会",
+      "name": "令和8年第3回9月定例会",
       "kind": "定例会",
-      "starts_on": "2026-09-09",
+      "starts_on": "2026-09-01",
       "ends_on": "2026-09-30",
       "status": "held",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "sort_order": 3,
-      "summary": "議決結果一覧に掲載された47件を収録。代表・一般質問9人の通告を収録。答弁要旨は議会だよりから転記待ち（12月分は未公表）。"
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "sort_order": 2,
+      "summary": "報告8件・議案8件・決算認定8件・同意19件・発議2件の計45件を収録。令和7年度決算8件は認定されました。一般質問は9人です。"
     },
     {
       "id": "r8-december",
-      "name": "令和8年第4回（12月）定例会",
+      "name": "令和8年第4回12月定例会",
       "kind": "定例会",
-      "starts_on": "2026-12-02",
-      "ends_on": "2026-12-18",
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-23",
       "status": "held",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html",
-      "sort_order": 4,
-      "summary": "議決結果一覧に掲載された20件を収録。代表・一般質問10人の通告を収録。答弁要旨は議会だよりから転記待ち（12月分は未公表）。"
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf",
+      "sort_order": 3,
+      "summary": "報告5件・議案14件・同意1件・選挙等5件・発議1件の計26件を収録。議長・副議長選挙が行われ、議員定数条例の改正案（発議第5号）は否決されました。一般質問は8人です。"
     },
     {
       "id": "r9-march",
-      "name": "令和9年第1回（3月）定例会",
+      "name": "令和9年第1回3月定例会",
       "kind": "定例会",
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/1395753070777.html",
-      "sort_order": 5,
-      "summary": "開催予定。日程・議案・質問者は公式未公表。"
+      "source_url": "https://www.city.gojo.lg.jp/soshiki/gikai/9/index.html",
+      "sort_order": 4,
+      "summary": "開催予定です。日程・議案・一般質問は公式サイトで未公表です。"
     }
   ],
   "bills": [
     {
-      "id": "sakurai-r8-may-extra-01",
-      "session_id": "r8-may-extra",
-      "number_label": "報第3号",
+      "id": "gojo-r8-june-01",
+      "session_id": "r8-june",
+      "number_label": "報第7号",
       "kind": "報告",
-      "title": "専決処分の報告、承認を求めることについて（令和7年度桜井市一般会計補正予算（第7号））",
-      "result": "承認",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9616.html",
-      "source_is_pdf": false,
+      "title": "五條市土地開発公社の経営状況の報告について",
+      "result": "原案のとおり報告",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "sakurai-r8-may-extra-02",
-      "session_id": "r8-may-extra",
-      "number_label": "報第4号",
-      "kind": "報告",
-      "title": "専決処分の報告、承認を求めることについて（令和7年度桜井市国民健康保険特別会計補正予算（第5号））",
-      "result": "承認",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9616.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "sakurai-r8-may-extra-03",
-      "session_id": "r8-may-extra",
-      "number_label": "報第5号",
-      "kind": "報告",
-      "title": "専決処分の報告、承認を求めることについて（桜井市税条例の一部を改正する条例）",
-      "result": "承認",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9616.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "sakurai-r8-may-extra-04",
-      "session_id": "r8-may-extra",
-      "number_label": "報第6号",
-      "kind": "報告",
-      "title": "専決処分の報告、承認の求めることについて（桜井市都市計画税条例の一部を改正する条例）",
-      "result": "承認",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9616.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "sakurai-r8-may-extra-05",
-      "session_id": "r8-may-extra",
-      "number_label": "報第7号",
-      "kind": "報告",
-      "title": "専決処分の報告、承認の求めることについて（桜井市国民健康保険税条例の一部を改正する条例）",
-      "result": "承認",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9616.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "sakurai-r8-may-extra-06",
-      "session_id": "r8-may-extra",
-      "number_label": "議案第29号",
-      "kind": "議案",
-      "title": "桜井市職員の特殊勤務手当に関する条例の一部改正について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9616.html",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "sakurai-r8-may-extra-07",
-      "session_id": "r8-may-extra",
-      "number_label": "議案第30号",
-      "kind": "議案",
-      "title": "職員等の旅費に関する条例の一部改正について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9616.html",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "sakurai-r8-may-extra-08",
-      "session_id": "r8-may-extra",
-      "number_label": "議案第31号",
-      "kind": "議案",
-      "title": "工事請負契約の締結について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9616.html",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "sakurai-r8-may-extra-09",
-      "session_id": "r8-may-extra",
-      "number_label": "許第1号",
-      "kind": "許可",
-      "title": "議長辞職について",
-      "result": "許可",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9616.html",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "sakurai-r8-may-extra-10",
-      "session_id": "r8-may-extra",
-      "number_label": "選第1号",
-      "kind": "選挙",
-      "title": "議長選挙について",
-      "result": "当選",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9616.html",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "sakurai-r8-may-extra-11",
-      "session_id": "r8-may-extra",
-      "number_label": "許第2号",
-      "kind": "許可",
-      "title": "副議長辞職について",
-      "result": "許可",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9616.html",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "sakurai-r8-may-extra-12",
-      "session_id": "r8-may-extra",
-      "number_label": "選第2号",
-      "kind": "選挙",
-      "title": "副議長選挙について",
-      "result": "当選",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9616.html",
-      "source_is_pdf": false,
-      "sort_order": 12
-    },
-    {
-      "id": "sakurai-r8-may-extra-13",
-      "session_id": "r8-may-extra",
-      "number_label": "選第3号",
-      "kind": "選挙",
-      "title": "常任委員会委員の選任について",
-      "result": "選任",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9616.html",
-      "source_is_pdf": false,
-      "sort_order": 13
-    },
-    {
-      "id": "sakurai-r8-may-extra-14",
-      "session_id": "r8-may-extra",
-      "number_label": "選第4号",
-      "kind": "選挙",
-      "title": "議会運営委員会委員の選任について",
-      "result": "選任",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9616.html",
-      "source_is_pdf": false,
-      "sort_order": 14
-    },
-    {
-      "id": "sakurai-r8-may-extra-15",
-      "session_id": "r8-may-extra",
-      "number_label": "選第5号",
-      "kind": "選挙",
-      "title": "奈良県広域水道企業団議会議員の選挙について",
-      "result": "当選",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9616.html",
-      "source_is_pdf": false,
-      "sort_order": 15
-    },
-    {
-      "id": "sakurai-r8-may-extra-16",
-      "session_id": "r8-may-extra",
-      "number_label": "同第1号",
-      "kind": "同意",
-      "title": "監査委員の選任につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9616.html",
-      "source_is_pdf": false,
-      "sort_order": 16
-    },
-    {
-      "id": "sakurai-r8-june-01",
+      "id": "gojo-r8-june-02",
       "session_id": "r8-june",
       "number_label": "報第8号",
       "kind": "報告",
-      "title": "専決処分の報告、承認を求めることについて（損害賠償の額を定めることについて）",
-      "result": "承認",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html",
-      "source_is_pdf": false,
-      "sort_order": 1
+      "title": "五條市地域商社株式会社の経営状況の報告について",
+      "result": "原案のとおり報告",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
     },
     {
-      "id": "sakurai-r8-june-02",
+      "id": "gojo-r8-june-03",
       "session_id": "r8-june",
       "number_label": "報第9号",
       "kind": "報告",
-      "title": "専決処分の報告、承認を求めることについて（令和8年度桜井市駐車場事業特別会計補正予算（第1号））",
-      "result": "承認",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html",
-      "source_is_pdf": false,
-      "sort_order": 2
+      "title": "令和７年度五條市一般会計予算繰越計算書の報告について",
+      "result": "原案のとおり報告",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
     },
     {
-      "id": "sakurai-r8-june-03",
+      "id": "gojo-r8-june-04",
       "session_id": "r8-june",
       "number_label": "報第10号",
       "kind": "報告",
-      "title": "令和7年度桜井市繰越明許費繰越計算書の報告について",
-      "result": "報告",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html",
-      "source_is_pdf": false,
-      "sort_order": 3
+      "title": "専決処分の報告、承認を求めることについて（五條市税条例等の一部改正）",
+      "result": "原案のとおり承認",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
     },
     {
-      "id": "sakurai-r8-june-04",
+      "id": "gojo-r8-june-05",
       "session_id": "r8-june",
       "number_label": "報第11号",
       "kind": "報告",
-      "title": "令和7年度桜井市下水道事業会計予算繰越計算書の報告について",
-      "result": "報告",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html",
-      "source_is_pdf": false,
-      "sort_order": 4
+      "title": "専決処分の報告、承認を求めることについて（五條市国民健康保険税条例の一部改正）",
+      "result": "原案のとおり承認",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
     },
     {
-      "id": "sakurai-r8-june-05",
+      "id": "gojo-r8-june-06",
       "session_id": "r8-june",
       "number_label": "報第12号",
       "kind": "報告",
-      "title": "桜井市清掃公社の経営状況を説明する書類の提出について",
-      "result": "提出",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "sakurai-r8-june-06",
-      "session_id": "r8-june",
-      "number_label": "議案第32号",
-      "kind": "議案",
-      "title": "令和8年度桜井市一般会計補正予算（第1号）",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html",
-      "source_is_pdf": false,
+      "title": "専決処分の報告について（損害賠償に係る和解及び損害賠償の額の決定）",
+      "result": "原案のとおり報告",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "sakurai-r8-june-07",
+      "id": "gojo-r8-june-07",
       "session_id": "r8-june",
-      "number_label": "議案第33号",
-      "kind": "議案",
-      "title": "令和8年度桜井市介護保険特別会計補正予算（第1号）",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html",
-      "source_is_pdf": false,
+      "number_label": "報第13号",
+      "kind": "報告",
+      "title": "専決処分の報告について（損害賠償に係る和解及び損害賠償の額の決定）",
+      "result": "原案のとおり報告",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "sakurai-r8-june-08",
+      "id": "gojo-r8-june-08",
       "session_id": "r8-june",
-      "number_label": "議案第34号",
+      "number_label": "議第29号",
       "kind": "議案",
-      "title": "桜井市子ども一時預かり事業の実施に関する条例の一部改正について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html",
-      "source_is_pdf": false,
+      "title": "五條市バスターミナルの設置及び管理に関する条例の制定について",
+      "result": "原案のとおり可決",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "sakurai-r8-june-09",
+      "id": "gojo-r8-june-09",
       "session_id": "r8-june",
-      "number_label": "議案第35号",
+      "number_label": "議第30号",
       "kind": "議案",
-      "title": "桜井市地域子育て支援拠点設置条例の一部改正について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html",
-      "source_is_pdf": false,
+      "title": "五條市自転車等駐車場条例の一部改正について",
+      "result": "原案のとおり可決",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "sakurai-r8-june-10",
+      "id": "gojo-r8-june-10",
       "session_id": "r8-june",
-      "number_label": "議案第36号",
+      "number_label": "議第31号",
       "kind": "議案",
-      "title": "桜井市消防団員等公務災害補償条例の一部改正について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html",
-      "source_is_pdf": false,
+      "title": "五條市消防団員等公務災害補償条例の一部改正について",
+      "result": "原案のとおり可決",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "sakurai-r8-june-11",
+      "id": "gojo-r8-june-11",
       "session_id": "r8-june",
-      "number_label": "議案第37号",
+      "number_label": "議第32号",
       "kind": "議案",
-      "title": "調停の申立てについて",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html",
-      "source_is_pdf": false,
+      "title": "ＪＲ和歌山線五条構内南北橋補修の施行に関する協定の締結について",
+      "result": "原案のとおり可決",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "sakurai-r8-june-12",
+      "id": "gojo-r8-june-12",
       "session_id": "r8-june",
-      "number_label": "議案第38号",
+      "number_label": "議第33号",
       "kind": "議案",
-      "title": "市有財産の処分について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html",
-      "source_is_pdf": false,
+      "title": "令和8年度五條市一般会計補正予算（第1号）議定について",
+      "result": "原案のとおり可決",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "sakurai-r8-june-13",
-      "session_id": "r8-june",
-      "number_label": "発議案第1号",
-      "kind": "発議案",
-      "title": "すべてのケアラーに対する包括的な支援と法的枠組みの整備を求める意見書の提出について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html",
-      "source_is_pdf": false,
-      "sort_order": 13
-    },
-    {
-      "id": "sakurai-r8-june-14",
-      "session_id": "r8-june",
-      "number_label": "発議案第2号",
-      "kind": "発議案",
-      "title": "ドナーミルクの利用拡大を求める意見書の提出について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html",
-      "source_is_pdf": false,
-      "sort_order": 14
-    },
-    {
-      "id": "sakurai-r8-june-15",
-      "session_id": "r8-june",
-      "number_label": "同第2号",
-      "kind": "同意",
-      "title": "桜井市農業委員会の委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html",
-      "source_is_pdf": false,
-      "sort_order": 15
-    },
-    {
-      "id": "sakurai-r8-june-16",
+      "id": "gojo-r8-june-13",
       "session_id": "r8-june",
       "number_label": "同第3号",
       "kind": "同意",
-      "title": "桜井市農業委員会の委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html",
-      "source_is_pdf": false,
-      "sort_order": 16
+      "title": "五條市教育委員会委員の任命について",
+      "result": "原案のとおり同意",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
     },
     {
-      "id": "sakurai-r8-june-17",
+      "id": "gojo-r8-june-14",
       "session_id": "r8-june",
-      "number_label": "同第4号",
-      "kind": "同意",
-      "title": "桜井市農業委員会の委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html",
-      "source_is_pdf": false,
-      "sort_order": 17
+      "number_label": "発議第2号",
+      "kind": "発議",
+      "title": "五條市議会議員の定数を定める条例の一部改正について",
+      "result": "否決",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
     },
     {
-      "id": "sakurai-r8-june-18",
-      "session_id": "r8-june",
-      "number_label": "同第5号",
-      "kind": "同意",
-      "title": "桜井市農業委員会の委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html",
-      "source_is_pdf": false,
-      "sort_order": 18
-    },
-    {
-      "id": "sakurai-r8-june-19",
-      "session_id": "r8-june",
-      "number_label": "同第6号",
-      "kind": "同意",
-      "title": "桜井市農業委員会の委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html",
-      "source_is_pdf": false,
-      "sort_order": 19
-    },
-    {
-      "id": "sakurai-r8-june-20",
-      "session_id": "r8-june",
-      "number_label": "同第7号",
-      "kind": "同意",
-      "title": "桜井市農業委員会の委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html",
-      "source_is_pdf": false,
-      "sort_order": 20
-    },
-    {
-      "id": "sakurai-r8-june-21",
-      "session_id": "r8-june",
-      "number_label": "同第8号",
-      "kind": "同意",
-      "title": "桜井市農業委員会の委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html",
-      "source_is_pdf": false,
-      "sort_order": 21
-    },
-    {
-      "id": "sakurai-r8-june-22",
-      "session_id": "r8-june",
-      "number_label": "同第9号",
-      "kind": "同意",
-      "title": "桜井市農業委員会の委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html",
-      "source_is_pdf": false,
-      "sort_order": 22
-    },
-    {
-      "id": "sakurai-r8-june-23",
-      "session_id": "r8-june",
-      "number_label": "同第10号",
-      "kind": "同意",
-      "title": "桜井市農業委員会の委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html",
-      "source_is_pdf": false,
-      "sort_order": 23
-    },
-    {
-      "id": "sakurai-r8-june-24",
-      "session_id": "r8-june",
-      "number_label": "同第11号",
-      "kind": "同意",
-      "title": "桜井市農業委員会の委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html",
-      "source_is_pdf": false,
-      "sort_order": 24
-    },
-    {
-      "id": "sakurai-r8-june-25",
-      "session_id": "r8-june",
-      "number_label": "同第12号",
-      "kind": "同意",
-      "title": "桜井市農業委員会の委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html",
-      "source_is_pdf": false,
-      "sort_order": 25
-    },
-    {
-      "id": "sakurai-r8-june-26",
-      "session_id": "r8-june",
-      "number_label": "同第13号",
-      "kind": "同意",
-      "title": "桜井市農業委員会の委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html",
-      "source_is_pdf": false,
-      "sort_order": 26
-    },
-    {
-      "id": "sakurai-r8-june-27",
-      "session_id": "r8-june",
-      "number_label": "同第14号",
-      "kind": "同意",
-      "title": "桜井市農業委員会の委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html",
-      "source_is_pdf": false,
-      "sort_order": 27
-    },
-    {
-      "id": "sakurai-r8-june-28",
-      "session_id": "r8-june",
-      "number_label": "同第15号",
-      "kind": "同意",
-      "title": "桜井市農業委員会の委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html",
-      "source_is_pdf": false,
-      "sort_order": 28
-    },
-    {
-      "id": "sakurai-r8-september-01",
-      "session_id": "r8-september",
-      "number_label": "報第13号",
-      "kind": "報告",
-      "title": "専決処分の報告、承認を求めることについて （損害賠償の額を定めることについて）",
-      "result": "承認",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "sakurai-r8-september-02",
+      "id": "gojo-r8-september-01",
       "session_id": "r8-september",
       "number_label": "報第14号",
       "kind": "報告",
-      "title": "専決処分の報告、承認を求めることについて （損害賠償の額を定めることについて）",
-      "result": "承認",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "sakurai-r8-september-03",
-      "session_id": "r8-september",
-      "number_label": "報第15号",
-      "kind": "報告",
-      "title": "専決処分の報告、承認を求めることについて （損害賠償の額を定めることについて）",
-      "result": "承認",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "sakurai-r8-september-04",
-      "session_id": "r8-september",
-      "number_label": "報第16号",
-      "kind": "報告",
-      "title": "令和7年度桜井市土地開発基金、水洗便所改造資金貸付基金及び国民健康保険高額療養費貸付基金の運用状況を示す書類の提出について",
-      "result": "提出",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "sakurai-r8-september-05",
-      "session_id": "r8-september",
-      "number_label": "報第17号",
-      "kind": "報告",
-      "title": "令和7年度決算に基づく桜井市健全化判断比率及び資金不足比率の報告について",
-      "result": "報告",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "sakurai-r8-september-06",
-      "session_id": "r8-september",
-      "number_label": "認第1号",
-      "kind": "認定",
-      "title": "令和7年度桜井市一般会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "sakurai-r8-september-07",
-      "session_id": "r8-september",
-      "number_label": "認第2号",
-      "kind": "認定",
-      "title": "令和7年度桜井市住宅新築資金等貸付金特別会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "sakurai-r8-september-08",
-      "session_id": "r8-september",
-      "number_label": "認第3号",
-      "kind": "認定",
-      "title": "令和7年度桜井市国民健康保険特別会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "sakurai-r8-september-09",
-      "session_id": "r8-september",
-      "number_label": "認第4号",
-      "kind": "認定",
-      "title": "令和7年度桜井市駐車場事業特別会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "sakurai-r8-september-10",
-      "session_id": "r8-september",
-      "number_label": "認第5号",
-      "kind": "認定",
-      "title": "令和7年度桜井市介護保険特別会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "sakurai-r8-september-11",
-      "session_id": "r8-september",
-      "number_label": "認第6号",
-      "kind": "認定",
-      "title": "令和7年度桜井市後期高齢者医療特別会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "sakurai-r8-september-12",
-      "session_id": "r8-september",
-      "number_label": "認第7号",
-      "kind": "認定",
-      "title": "令和7年度桜井市下水道事業会計決算認定について",
-      "result": "認定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 12
-    },
-    {
-      "id": "sakurai-r8-september-13",
-      "session_id": "r8-september",
-      "number_label": "議案第39号",
-      "kind": "議案",
-      "title": "令和8年度桜井市一般会計補正予算（第2号）",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 13
-    },
-    {
-      "id": "sakurai-r8-september-14",
-      "session_id": "r8-september",
-      "number_label": "議案第40号",
-      "kind": "議案",
-      "title": "令和8年度桜井市国民健康保険特別会計補正予算（第1号）",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 14
-    },
-    {
-      "id": "sakurai-r8-september-15",
-      "session_id": "r8-september",
-      "number_label": "議案第41号",
-      "kind": "議案",
-      "title": "令和8年度桜井市介護保険特別会計補正予算（第2号）",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 15
-    },
-    {
-      "id": "sakurai-r8-september-16",
-      "session_id": "r8-september",
-      "number_label": "議案第42号",
-      "kind": "議案",
-      "title": "桜井市安心安全基金条例の制定について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 16
-    },
-    {
-      "id": "sakurai-r8-september-17",
-      "session_id": "r8-september",
-      "number_label": "議案第43号",
-      "kind": "議案",
-      "title": "桜井市纒向遺跡整備活用基金条例の制定について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 17
-    },
-    {
-      "id": "sakurai-r8-september-18",
-      "session_id": "r8-september",
-      "number_label": "議案第44号",
-      "kind": "議案",
-      "title": "桜井市3人乗り電動アシスト自転車の貸出しに関する条例の制定について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 18
-    },
-    {
-      "id": "sakurai-r8-september-19",
-      "session_id": "r8-september",
-      "number_label": "議案第45号",
-      "kind": "議案",
-      "title": "桜井市家庭的保育事業等の設備及び運営に関する基準を定める条例の全部改正について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 19
-    },
-    {
-      "id": "sakurai-r8-september-20",
-      "session_id": "r8-september",
-      "number_label": "議案第46号",
-      "kind": "議案",
-      "title": "桜井市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の全部改正について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 20
-    },
-    {
-      "id": "sakurai-r8-september-21",
-      "session_id": "r8-september",
-      "number_label": "議案第47号",
-      "kind": "議案",
-      "title": "桜井市印鑑登録及び証明に関する条例の一部改正について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 21
-    },
-    {
-      "id": "sakurai-r8-september-22",
-      "session_id": "r8-september",
-      "number_label": "議案第48号",
-      "kind": "議案",
-      "title": "桜井市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 22
-    },
-    {
-      "id": "sakurai-r8-september-23",
-      "session_id": "r8-september",
-      "number_label": "議案第49号",
-      "kind": "議案",
-      "title": "桜井市監査委員に関する条例及び桜井市下水道事業の設置等に関する条例の一部改正について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 23
-    },
-    {
-      "id": "sakurai-r8-september-24",
-      "session_id": "r8-september",
-      "number_label": "議案第50号",
-      "kind": "議案",
-      "title": "桜井市附属機関設置条例の一部改正について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 24
-    },
-    {
-      "id": "sakurai-r8-september-25",
-      "session_id": "r8-september",
-      "number_label": "議案第51号",
-      "kind": "議案",
-      "title": "桜井市手数料条例の一部改正について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 25
-    },
-    {
-      "id": "sakurai-r8-september-26",
-      "session_id": "r8-september",
-      "number_label": "議案第52号",
-      "kind": "議案",
-      "title": "桜井市子ども医療費助成条例等の一部改正について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 26
-    },
-    {
-      "id": "sakurai-r8-september-27",
-      "session_id": "r8-september",
-      "number_label": "議案第53号",
-      "kind": "議案",
-      "title": "財産の取得について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 27
-    },
-    {
-      "id": "sakurai-r8-september-28",
-      "session_id": "r8-september",
-      "number_label": "議案第54号",
-      "kind": "議案",
-      "title": "財産の取得について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 28
-    },
-    {
-      "id": "sakurai-r8-september-29",
-      "session_id": "r8-september",
-      "number_label": "議案第55号",
-      "kind": "議案",
-      "title": "市有財産の処分について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 29
-    },
-    {
-      "id": "sakurai-r8-september-30",
-      "session_id": "r8-september",
-      "number_label": "議案第56号",
-      "kind": "議案",
-      "title": "工事請負契約の締結について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 30
-    },
-    {
-      "id": "sakurai-r8-september-31",
-      "session_id": "r8-september",
-      "number_label": "議案第57号",
-      "kind": "議案",
-      "title": "市道路線の認定について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 31
-    },
-    {
-      "id": "sakurai-r8-september-32",
-      "session_id": "r8-september",
-      "number_label": "議案第58号",
-      "kind": "議案",
-      "title": "市道路線の認定について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 32
-    },
-    {
-      "id": "sakurai-r8-september-33",
-      "session_id": "r8-september",
-      "number_label": "議案第59号",
-      "kind": "議案",
-      "title": "市道路線の認定について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 33
-    },
-    {
-      "id": "sakurai-r8-september-34",
-      "session_id": "r8-september",
-      "number_label": "議案第60号",
-      "kind": "議案",
-      "title": "市道路線の認定について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 34
-    },
-    {
-      "id": "sakurai-r8-september-35",
-      "session_id": "r8-september",
-      "number_label": "議案第61号",
-      "kind": "議案",
-      "title": "市道路線の認定について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 35
-    },
-    {
-      "id": "sakurai-r8-september-36",
-      "session_id": "r8-september",
-      "number_label": "議案第62号",
-      "kind": "議案",
-      "title": "市道路線の認定について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 36
-    },
-    {
-      "id": "sakurai-r8-september-37",
-      "session_id": "r8-september",
-      "number_label": "議案第63号",
-      "kind": "議案",
-      "title": "市道路線の認定について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 37
-    },
-    {
-      "id": "sakurai-r8-september-38",
-      "session_id": "r8-september",
-      "number_label": "発議案第3号",
-      "kind": "発議案",
-      "title": "夏休み中の子どもの貧困対策および緊急セーフティネットの強化を求める意見書の提出について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 38
-    },
-    {
-      "id": "sakurai-r8-september-39",
-      "session_id": "r8-september",
-      "number_label": "発議案第4号",
-      "kind": "発議案",
-      "title": "化学物質過敏症に関する対策強化を求める意見書の提出について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 39
-    },
-    {
-      "id": "sakurai-r8-september-40",
-      "session_id": "r8-september",
-      "number_label": "発議案第5号",
-      "kind": "発議案",
-      "title": "働く者の声を尊重した労働時間法制の実現を求める意見書の提出について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 40
-    },
-    {
-      "id": "sakurai-r8-september-41",
-      "session_id": "r8-september",
-      "number_label": "発議案第6号",
-      "kind": "発議案",
-      "title": "議員派遣の件",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 41
-    },
-    {
-      "id": "sakurai-r8-september-42",
-      "session_id": "r8-september",
-      "number_label": "同第16号",
-      "kind": "同意",
-      "title": "教育委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 42
-    },
-    {
-      "id": "sakurai-r8-september-43",
-      "session_id": "r8-september",
-      "number_label": "同第17号",
-      "kind": "同意",
-      "title": "公平委員会委員の選任につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 43
-    },
-    {
-      "id": "sakurai-r8-september-44",
-      "session_id": "r8-september",
-      "number_label": "諮第1号",
-      "kind": "諮問",
-      "title": "人権擁護委員候補者の推薦について",
-      "result": "承認",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 44
-    },
-    {
-      "id": "sakurai-r8-september-45",
-      "session_id": "r8-september",
-      "number_label": "諮第2号",
-      "kind": "諮問",
-      "title": "人権擁護委員候補者の推薦について",
-      "result": "承認",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 45
-    },
-    {
-      "id": "sakurai-r8-september-46",
-      "session_id": "r8-september",
-      "number_label": "諮第3号",
-      "kind": "諮問",
-      "title": "人権擁護委員候補者の推薦について",
-      "result": "承認",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 46
-    },
-    {
-      "id": "sakurai-r8-september-47",
-      "session_id": "r8-september",
-      "number_label": "諮第4号",
-      "kind": "諮問",
-      "title": "人権擁護委員候補者の推薦について",
-      "result": "承認",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html",
-      "source_is_pdf": false,
-      "sort_order": 47
-    },
-    {
-      "id": "sakurai-r8-december-01",
-      "session_id": "r8-december",
-      "number_label": "報第18号",
-      "kind": "報告",
-      "title": "専決処分の報告、承認を求めることについて（損害賠償の額を定めることについて）",
-      "result": "承認",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html",
-      "source_is_pdf": false,
+      "title": "五條市地域商社株式会社の法人の清算について",
+      "result": "原案のとおり報告",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "sakurai-r8-december-02",
-      "session_id": "r8-december",
-      "number_label": "議案第64号",
-      "kind": "議案",
-      "title": "令和8年度桜井市一般会計補正予算（第3号）",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html",
-      "source_is_pdf": false,
+      "id": "gojo-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "報第15号",
+      "kind": "報告",
+      "title": "放棄した債権の報告について",
+      "result": "原案のとおり報告",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "sakurai-r8-december-03",
-      "session_id": "r8-december",
-      "number_label": "議案第65号",
-      "kind": "議案",
-      "title": "令和8年度桜井市国民健康保険特別会計補正予算（第2号）",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html",
-      "source_is_pdf": false,
+      "id": "gojo-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "報第16号",
+      "kind": "報告",
+      "title": "専決処分の報告について（五條市廃棄物の処理及び清掃に関する条例の一部改正）",
+      "result": "原案のとおり報告",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "sakurai-r8-december-04",
-      "session_id": "r8-december",
-      "number_label": "議案第66号",
-      "kind": "議案",
-      "title": "令和8年度桜井市介護保険特別会計補正予算（第3号）",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html",
-      "source_is_pdf": false,
+      "id": "gojo-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "報第17号",
+      "kind": "報告",
+      "title": "専決処分の報告について（五條市認可地縁団体印鑑条例の一部改正）",
+      "result": "原案のとおり報告",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "sakurai-r8-december-05",
-      "session_id": "r8-december",
-      "number_label": "議案第67号",
-      "kind": "議案",
-      "title": "令和8年度桜井市下水道事業会計補正予算（第1号）",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html",
-      "source_is_pdf": false,
+      "id": "gojo-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "報第18号",
+      "kind": "報告",
+      "title": "専決処分の報告について（損害賠償に係る和解及び損害賠償の額の決定）",
+      "result": "原案のとおり報告",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "sakurai-r8-december-06",
-      "session_id": "r8-december",
-      "number_label": "議案第68号",
-      "kind": "議案",
-      "title": "令和7年度桜井市下水道事業会計未処分利益剰余金の処分について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html",
-      "source_is_pdf": false,
+      "id": "gojo-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "報第19号",
+      "kind": "報告",
+      "title": "専決処分の報告について（損害賠償に係る和解及び損害賠償の額の決定）",
+      "result": "原案のとおり報告",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "sakurai-r8-december-07",
-      "session_id": "r8-december",
-      "number_label": "議案第69号",
-      "kind": "議案",
-      "title": "桜井市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の全部改正について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html",
-      "source_is_pdf": false,
+      "id": "gojo-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "報第20号",
+      "kind": "報告",
+      "title": "専決処分の報告、承認を求めることについて（令和８年度五條市一般会計補正予算（第２号））",
+      "result": "原案のとおり承認",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "sakurai-r8-december-08",
-      "session_id": "r8-december",
-      "number_label": "議案第70号",
-      "kind": "議案",
-      "title": "一般職の職員の給与に関する条例等の一部改正について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html",
-      "source_is_pdf": false,
+      "id": "gojo-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "報第21号",
+      "kind": "報告",
+      "title": "専決処分の報告、承認を求めることについて（令和８年度五條市一般会計補正予算（第３号））",
+      "result": "原案のとおり承認",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "sakurai-r8-december-09",
-      "session_id": "r8-december",
-      "number_label": "議案第71号",
+      "id": "gojo-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "議第34号",
       "kind": "議案",
-      "title": "特別職の職員で常勤のものの給与に関する条例及び教育長の給与、勤務時間その他の勤務条件に関する条例の一部改正について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html",
-      "source_is_pdf": false,
+      "title": "五條市子ども医療費助成条例等の一部改正について",
+      "result": "原案のとおり可決",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "sakurai-r8-december-10",
-      "session_id": "r8-december",
-      "number_label": "議案第72号",
+      "id": "gojo-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "議第35号",
       "kind": "議案",
-      "title": "桜井市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html",
-      "source_is_pdf": false,
+      "title": "五條市印鑑条例の一部改正について",
+      "result": "原案のとおり可決",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "sakurai-r8-december-11",
-      "session_id": "r8-december",
-      "number_label": "議案第73号",
+      "id": "gojo-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "議第36号",
       "kind": "議案",
-      "title": "桜井市税条例の一部改正について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html",
-      "source_is_pdf": false,
+      "title": "五條市手数料徴収条例の一部改正について",
+      "result": "原案のとおり可決",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "sakurai-r8-december-12",
-      "session_id": "r8-december",
-      "number_label": "議案第74号",
+      "id": "gojo-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "議第37号",
       "kind": "議案",
-      "title": "桜井市立学校設置条例の一部改正について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html",
-      "source_is_pdf": false,
+      "title": "五條市新町まちなみ伝承館条例の廃止について",
+      "result": "原案のとおり可決",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "sakurai-r8-december-13",
-      "session_id": "r8-december",
-      "number_label": "議案第75号",
+      "id": "gojo-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "議第38号",
       "kind": "議案",
-      "title": "桜井市中和幹線沿道大福地区企業誘致条例の一部改正について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html",
-      "source_is_pdf": false,
+      "title": "五條市滞在体験型観光施設条例の廃止について",
+      "result": "原案のとおり可決",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "sakurai-r8-december-14",
-      "session_id": "r8-december",
-      "number_label": "議案第76号",
+      "id": "gojo-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "議第39号",
       "kind": "議案",
-      "title": "工事請負契約の締結について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html",
-      "source_is_pdf": false,
+      "title": "令和８年度五條市一般会計補正予算（第４号）議定について",
+      "result": "原案のとおり可決",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "sakurai-r8-december-15",
-      "session_id": "r8-december",
-      "number_label": "議案第77号",
+      "id": "gojo-r8-september-15",
+      "session_id": "r8-september",
+      "number_label": "議第40号",
       "kind": "議案",
-      "title": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html",
-      "source_is_pdf": false,
+      "title": "令和８年度五條市国民健康保険特別会計補正予算（第１号）議定について",
+      "result": "原案のとおり可決",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "sakurai-r8-december-16",
-      "session_id": "r8-december",
-      "number_label": "発議案第7号",
-      "kind": "発議案",
-      "title": "火葬場の整備等に対する国の財政支援を求める意見書の提出について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html",
-      "source_is_pdf": false,
+      "id": "gojo-r8-september-16",
+      "session_id": "r8-september",
+      "number_label": "議第41号",
+      "kind": "議案",
+      "title": "令和８年度五條市介護保険特別会計補正予算（第１号）議定について",
+      "result": "原案のとおり可決",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "sakurai-r8-december-17",
-      "session_id": "r8-december",
-      "number_label": "発議案第8号",
-      "kind": "発議案",
-      "title": "特別児童扶養手当の所得制限の撤廃を求める意見書の提出について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html",
-      "source_is_pdf": false,
+      "id": "gojo-r8-september-17",
+      "session_id": "r8-september",
+      "number_label": "認第1号",
+      "kind": "認定",
+      "title": "令和７年度五條市一般会計歳入歳出決算認定について",
+      "result": "原案のとおり認定",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "sakurai-r8-december-18",
-      "session_id": "r8-december",
-      "number_label": "選第6号",
-      "kind": "選挙",
-      "title": "奈良県広域水道企業団議会議員の選挙について",
-      "result": "当選",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html",
-      "source_is_pdf": false,
+      "id": "gojo-r8-september-18",
+      "session_id": "r8-september",
+      "number_label": "認第2号",
+      "kind": "認定",
+      "title": "令和７年度五條市国民健康保険特別会計歳入歳出決算認定について",
+      "result": "原案のとおり認定",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "sakurai-r8-december-19",
-      "session_id": "r8-december",
-      "number_label": "委員会提出議案第1号",
-      "kind": "委員会提出議案",
-      "title": "桜井市議会の個人情報の保護に関する条例の一部改正について",
-      "result": "原案可決確定",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html",
-      "source_is_pdf": false,
+      "id": "gojo-r8-september-19",
+      "session_id": "r8-september",
+      "number_label": "認第3号",
+      "kind": "認定",
+      "title": "令和７年度五條市墓地事業特別会計歳入歳出決算認定について",
+      "result": "原案のとおり認定",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "sakurai-r8-december-20",
-      "session_id": "r8-december",
+      "id": "gojo-r8-september-20",
+      "session_id": "r8-september",
+      "number_label": "認第4号",
+      "kind": "認定",
+      "title": "令和７年度五條市介護保険特別会計歳入歳出決算認定について",
+      "result": "原案のとおり認定",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "gojo-r8-september-21",
+      "session_id": "r8-september",
+      "number_label": "認第5号",
+      "kind": "認定",
+      "title": "令和７年度五條市大塔診療所特別会計歳入歳出決算認定について",
+      "result": "原案のとおり認定",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "gojo-r8-september-22",
+      "session_id": "r8-september",
+      "number_label": "認第6号",
+      "kind": "認定",
+      "title": "令和７年度五條市農業集落排水事業特別会計歳入歳出決算認定について",
+      "result": "原案のとおり認定",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "gojo-r8-september-23",
+      "session_id": "r8-september",
+      "number_label": "認第7号",
+      "kind": "認定",
+      "title": "令和７年度五條市後期高齢者医療特別会計歳入歳出決算認定について",
+      "result": "原案のとおり認定",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "gojo-r8-september-24",
+      "session_id": "r8-september",
+      "number_label": "認第8号",
+      "kind": "認定",
+      "title": "令和７年度五條市下水道事業会計剰余金の処分及び決算認定について",
+      "result": "原案のとおり認定",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "gojo-r8-september-25",
+      "session_id": "r8-september",
+      "number_label": "同第4号",
+      "kind": "同意",
+      "title": "五條市農業委員会委員の任命について",
+      "result": "原案のとおり同意",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "gojo-r8-september-26",
+      "session_id": "r8-september",
+      "number_label": "同第5号",
+      "kind": "同意",
+      "title": "五條市農業委員会委員の任命について",
+      "result": "原案のとおり同意",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "gojo-r8-september-27",
+      "session_id": "r8-september",
+      "number_label": "同第6号",
+      "kind": "同意",
+      "title": "五條市農業委員会委員の任命について",
+      "result": "原案のとおり同意",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "gojo-r8-september-28",
+      "session_id": "r8-september",
+      "number_label": "同第7号",
+      "kind": "同意",
+      "title": "五條市農業委員会委員の任命について",
+      "result": "原案のとおり同意",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
+    },
+    {
+      "id": "gojo-r8-september-29",
+      "session_id": "r8-september",
+      "number_label": "同第8号",
+      "kind": "同意",
+      "title": "五條市農業委員会委員の任命について",
+      "result": "原案のとおり同意",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 29
+    },
+    {
+      "id": "gojo-r8-september-30",
+      "session_id": "r8-september",
+      "number_label": "同第9号",
+      "kind": "同意",
+      "title": "五條市農業委員会委員の任命について",
+      "result": "原案のとおり同意",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 30
+    },
+    {
+      "id": "gojo-r8-september-31",
+      "session_id": "r8-september",
+      "number_label": "同第10号",
+      "kind": "同意",
+      "title": "五條市農業委員会委員の任命について",
+      "result": "原案のとおり同意",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 31
+    },
+    {
+      "id": "gojo-r8-september-32",
+      "session_id": "r8-september",
+      "number_label": "同第11号",
+      "kind": "同意",
+      "title": "五條市農業委員会委員の任命について",
+      "result": "原案のとおり同意",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 32
+    },
+    {
+      "id": "gojo-r8-september-33",
+      "session_id": "r8-september",
+      "number_label": "同第12号",
+      "kind": "同意",
+      "title": "五條市農業委員会委員の任命について",
+      "result": "原案のとおり同意",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 33
+    },
+    {
+      "id": "gojo-r8-september-34",
+      "session_id": "r8-september",
+      "number_label": "同第13号",
+      "kind": "同意",
+      "title": "五條市農業委員会委員の任命について",
+      "result": "原案のとおり同意",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 34
+    },
+    {
+      "id": "gojo-r8-september-35",
+      "session_id": "r8-september",
+      "number_label": "同第14号",
+      "kind": "同意",
+      "title": "五條市農業委員会委員の任命について",
+      "result": "原案のとおり同意",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 35
+    },
+    {
+      "id": "gojo-r8-september-36",
+      "session_id": "r8-september",
+      "number_label": "同第15号",
+      "kind": "同意",
+      "title": "五條市農業委員会委員の任命について",
+      "result": "原案のとおり同意",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 36
+    },
+    {
+      "id": "gojo-r8-september-37",
+      "session_id": "r8-september",
+      "number_label": "同第16号",
+      "kind": "同意",
+      "title": "五條市農業委員会委員の任命について",
+      "result": "原案のとおり同意",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 37
+    },
+    {
+      "id": "gojo-r8-september-38",
+      "session_id": "r8-september",
+      "number_label": "同第17号",
+      "kind": "同意",
+      "title": "五條市農業委員会委員の任命について",
+      "result": "原案のとおり同意",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 38
+    },
+    {
+      "id": "gojo-r8-september-39",
+      "session_id": "r8-september",
       "number_label": "同第18号",
       "kind": "同意",
-      "title": "固定資産評価審査委員会委員の選任につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html",
-      "source_is_pdf": false,
+      "title": "五條市農業委員会委員の任命について",
+      "result": "原案のとおり同意",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 39
+    },
+    {
+      "id": "gojo-r8-september-40",
+      "session_id": "r8-september",
+      "number_label": "同第19号",
+      "kind": "同意",
+      "title": "五條市農業委員会委員の任命について",
+      "result": "原案のとおり同意",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 40
+    },
+    {
+      "id": "gojo-r8-september-41",
+      "session_id": "r8-september",
+      "number_label": "同第20号",
+      "kind": "同意",
+      "title": "五條市農業委員会委員の任命について",
+      "result": "原案のとおり同意",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 41
+    },
+    {
+      "id": "gojo-r8-september-42",
+      "session_id": "r8-september",
+      "number_label": "同第21号",
+      "kind": "同意",
+      "title": "五條市農業委員会委員の任命について",
+      "result": "原案のとおり同意",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 42
+    },
+    {
+      "id": "gojo-r8-september-43",
+      "session_id": "r8-september",
+      "number_label": "同第22号",
+      "kind": "同意",
+      "title": "五條市農業委員会委員の任命について",
+      "result": "原案のとおり同意",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 43
+    },
+    {
+      "id": "gojo-r8-september-44",
+      "session_id": "r8-september",
+      "number_label": "発議第3号",
+      "kind": "発議",
+      "title": "「防災庁」発足を見据えた地方自治体との連携強化および防災体制の抜本的強化を求める意見書について",
+      "result": "原案のとおり可決",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 44
+    },
+    {
+      "id": "gojo-r8-september-45",
+      "session_id": "r8-september",
+      "number_label": "発議第4号",
+      "kind": "発議",
+      "title": "五條市議会議員の議員報酬等に関する条例の一部改正について",
+      "result": "原案のとおり可決",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 45
+    },
+    {
+      "id": "gojo-r8-december-01",
+      "session_id": "r8-december",
+      "number_label": "報第22号",
+      "kind": "報告",
+      "title": "専決処分の報告について（損害賠償に係る和解及び損害賠償の額の決定）",
+      "result": "原案のとおり報告",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "gojo-r8-december-02",
+      "session_id": "r8-december",
+      "number_label": "報第23号",
+      "kind": "報告",
+      "title": "専決処分の報告について（損害賠償に係る和解及び損害賠償の額の決定）",
+      "result": "原案のとおり報告",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "gojo-r8-december-03",
+      "session_id": "r8-december",
+      "number_label": "報第24号",
+      "kind": "報告",
+      "title": "専決処分の報告について（損害賠償に係る和解及び損害賠償の額の決定）",
+      "result": "原案のとおり報告",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "gojo-r8-december-04",
+      "session_id": "r8-december",
+      "number_label": "報第25号",
+      "kind": "報告",
+      "title": "専決処分の報告について（損害賠償に係る和解及び損害賠償の額の決定）",
+      "result": "原案のとおり報告",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "gojo-r8-december-05",
+      "session_id": "r8-december",
+      "number_label": "報第26号",
+      "kind": "報告",
+      "title": "専決処分の報告について（損害賠償に係る和解及び損害賠償の額の決定）",
+      "result": "原案のとおり報告",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "gojo-r8-december-06",
+      "session_id": "r8-december",
+      "number_label": "議第42号",
+      "kind": "議案",
+      "title": "五條市支所設置条例の一部改正について",
+      "result": "原案のとおり可決",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "gojo-r8-december-07",
+      "session_id": "r8-december",
+      "number_label": "議第43号",
+      "kind": "議案",
+      "title": "五條市議会議員の議員報酬等に関する条例の一部改正について",
+      "result": "原案のとおり可決",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "gojo-r8-december-08",
+      "session_id": "r8-december",
+      "number_label": "議第44号",
+      "kind": "議案",
+      "title": "特別職の職員で常勤のものの給与等に関する条例の一部改正について",
+      "result": "原案のとおり可決",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "gojo-r8-december-09",
+      "session_id": "r8-december",
+      "number_label": "議第45号",
+      "kind": "議案",
+      "title": "一般職の職員の給与に関する条例等の一部改正について",
+      "result": "原案のとおり可決",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "gojo-r8-december-10",
+      "session_id": "r8-december",
+      "number_label": "議第46号",
+      "kind": "議案",
+      "title": "五條市子ども医療費助成条例等の一部改正について",
+      "result": "原案のとおり可決",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "gojo-r8-december-11",
+      "session_id": "r8-december",
+      "number_label": "議第47号",
+      "kind": "議案",
+      "title": "五條市移住体験型住宅の設置及び管理に関する条例の廃止について",
+      "result": "原案のとおり可決",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "gojo-r8-december-12",
+      "session_id": "r8-december",
+      "number_label": "議第48号",
+      "kind": "議案",
+      "title": "五條市立民俗資料館に係る指定管理者の指定について",
+      "result": "原案のとおり可決",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "gojo-r8-december-13",
+      "session_id": "r8-december",
+      "number_label": "議第49号",
+      "kind": "議案",
+      "title": "五條市賀名生の里歴史民俗資料館に係る指定管理者の指定について",
+      "result": "原案のとおり可決",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "gojo-r8-december-14",
+      "session_id": "r8-december",
+      "number_label": "議第50号",
+      "kind": "議案",
+      "title": "五條市新町まちや館に係る指定管理者の指定について",
+      "result": "原案のとおり可決",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "gojo-r8-december-15",
+      "session_id": "r8-december",
+      "number_label": "議第51号",
+      "kind": "議案",
+      "title": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について",
+      "result": "原案のとおり可決",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "gojo-r8-december-16",
+      "session_id": "r8-december",
+      "number_label": "議第52号",
+      "kind": "議案",
+      "title": "令和８年度五條市一般会計補正予算（第５号）議定について",
+      "result": "原案のとおり可決",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "gojo-r8-december-17",
+      "session_id": "r8-december",
+      "number_label": "議第53号",
+      "kind": "議案",
+      "title": "令和８年度五條市国民健康保険特別会計補正予算（第２号）議定について",
+      "result": "原案のとおり可決",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "gojo-r8-december-18",
+      "session_id": "r8-december",
+      "number_label": "議第54号",
+      "kind": "議案",
+      "title": "令和８年度五條市墓地事業特別会計補正予算（第１号）議定について",
+      "result": "原案のとおり可決",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "gojo-r8-december-19",
+      "session_id": "r8-december",
+      "number_label": "議第55号",
+      "kind": "議案",
+      "title": "令和８年度五條市介護保険特別会計補正予算（第２号）議定について",
+      "result": "原案のとおり可決",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "gojo-r8-december-20",
+      "session_id": "r8-december",
+      "number_label": "同第23号",
+      "kind": "同意",
+      "title": "五條市監査委員の選任について",
+      "result": "原案のとおり同意",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
       "sort_order": 20
+    },
+    {
+      "id": "gojo-r8-december-21",
+      "session_id": "r8-december",
+      "number_label": "選第1号",
+      "kind": "選挙",
+      "title": "奈良県広域水道企業団の議会の議員の選挙について",
+      "result": "指名推選",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "gojo-r8-december-22",
+      "session_id": "r8-december",
+      "number_label": "選第2号",
+      "kind": "選挙",
+      "title": "議長の選挙について",
+      "result": "投票により当選",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "gojo-r8-december-23",
+      "session_id": "r8-december",
+      "number_label": "選第3号",
+      "kind": "選挙",
+      "title": "副議長の選挙について",
+      "result": "投票により当選",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "gojo-r8-december-24",
+      "session_id": "r8-december",
+      "number_label": "選第4号",
+      "kind": "選任",
+      "title": "常任委員会委員の所属変更について",
+      "result": "議長指名",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "gojo-r8-december-25",
+      "session_id": "r8-december",
+      "number_label": "選第5号",
+      "kind": "選任",
+      "title": "議会運営委員会委員の選任について",
+      "result": "議長指名",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "gojo-r8-december-26",
+      "session_id": "r8-december",
+      "number_label": "発議第5号",
+      "kind": "発議",
+      "title": "五條市議会議員の定数を定める条例の一部改正について",
+      "result": "否決",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "sakurai-r8-may-extra-01",
+      "bill_id": "gojo-r8-june-01",
       "level": "normal",
-      "summary": "「専決処分の報告、承認を求めることについて（令和7年度桜井市一般会計補正予算（第7号））」は、令和8年第2回（5月）臨時会の公式議決結果一覧に報第3号として掲載されています。議決日は令和8年5月7日、結果は「承認」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告、承認を求めることについて（令和7年度桜井市一般会計補正予算（第7号））」は、令和8年第2回（5月）臨時会の公式議決結果一覧に報第3号として掲載されています。議決日は令和8年5月7日、結果は「承認」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9616.html"
+      "summary": "「五條市土地開発公社の経営状況の報告について」は、令和8年第2回6月定例会の公式議決内容に報第7号として掲載されています。結果は「原案のとおり報告」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市土地開発公社の経営状況の報告について」は、令和8年第2回6月定例会の公式議決内容に報第7号として掲載されています。結果は「原案のとおり報告」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-may-extra-02",
+      "bill_id": "gojo-r8-june-02",
       "level": "normal",
-      "summary": "「専決処分の報告、承認を求めることについて（令和7年度桜井市国民健康保険特別会計補正予算（第5号））」は、令和8年第2回（5月）臨時会の公式議決結果一覧に報第4号として掲載されています。議決日は令和8年5月7日、結果は「承認」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告、承認を求めることについて（令和7年度桜井市国民健康保険特別会計補正予算（第5号））」は、令和8年第2回（5月）臨時会の公式議決結果一覧に報第4号として掲載されています。議決日は令和8年5月7日、結果は「承認」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9616.html"
+      "summary": "「五條市地域商社株式会社の経営状況の報告について」は、令和8年第2回6月定例会の公式議決内容に報第8号として掲載されています。結果は「原案のとおり報告」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市地域商社株式会社の経営状況の報告について」は、令和8年第2回6月定例会の公式議決内容に報第8号として掲載されています。結果は「原案のとおり報告」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-may-extra-03",
+      "bill_id": "gojo-r8-june-03",
       "level": "normal",
-      "summary": "「専決処分の報告、承認を求めることについて（桜井市税条例の一部を改正する条例）」は、令和8年第2回（5月）臨時会の公式議決結果一覧に報第5号として掲載されています。議決日は令和8年5月7日、結果は「承認」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告、承認を求めることについて（桜井市税条例の一部を改正する条例）」は、令和8年第2回（5月）臨時会の公式議決結果一覧に報第5号として掲載されています。議決日は令和8年5月7日、結果は「承認」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9616.html"
+      "summary": "「令和７年度五條市一般会計予算繰越計算書の報告について」は、令和8年第2回6月定例会の公式議決内容に報第9号として掲載されています。結果は「原案のとおり報告」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度五條市一般会計予算繰越計算書の報告について」は、令和8年第2回6月定例会の公式議決内容に報第9号として掲載されています。結果は「原案のとおり報告」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-may-extra-04",
+      "bill_id": "gojo-r8-june-04",
       "level": "normal",
-      "summary": "「専決処分の報告、承認の求めることについて（桜井市都市計画税条例の一部を改正する条例）」は、令和8年第2回（5月）臨時会の公式議決結果一覧に報第6号として掲載されています。議決日は令和8年5月7日、結果は「承認」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告、承認の求めることについて（桜井市都市計画税条例の一部を改正する条例）」は、令和8年第2回（5月）臨時会の公式議決結果一覧に報第6号として掲載されています。議決日は令和8年5月7日、結果は「承認」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9616.html"
+      "summary": "「専決処分の報告、承認を求めることについて（五條市税条例等の一部改正）」は、令和8年第2回6月定例会の公式議決内容に報第10号として掲載されています。結果は「原案のとおり承認」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告、承認を求めることについて（五條市税条例等の一部改正）」は、令和8年第2回6月定例会の公式議決内容に報第10号として掲載されています。結果は「原案のとおり承認」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-may-extra-05",
+      "bill_id": "gojo-r8-june-05",
       "level": "normal",
-      "summary": "「専決処分の報告、承認の求めることについて（桜井市国民健康保険税条例の一部を改正する条例）」は、令和8年第2回（5月）臨時会の公式議決結果一覧に報第7号として掲載されています。議決日は令和8年5月7日、結果は「承認」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告、承認の求めることについて（桜井市国民健康保険税条例の一部を改正する条例）」は、令和8年第2回（5月）臨時会の公式議決結果一覧に報第7号として掲載されています。議決日は令和8年5月7日、結果は「承認」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9616.html"
+      "summary": "「専決処分の報告、承認を求めることについて（五條市国民健康保険税条例の一部改正）」は、令和8年第2回6月定例会の公式議決内容に報第11号として掲載されています。結果は「原案のとおり承認」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告、承認を求めることについて（五條市国民健康保険税条例の一部改正）」は、令和8年第2回6月定例会の公式議決内容に報第11号として掲載されています。結果は「原案のとおり承認」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-may-extra-06",
+      "bill_id": "gojo-r8-june-06",
       "level": "normal",
-      "summary": "「桜井市職員の特殊勤務手当に関する条例の一部改正について」は、令和8年第2回（5月）臨時会の公式議決結果一覧に議案第29号として掲載されています。議決日は令和8年5月7日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市職員の特殊勤務手当に関する条例の一部改正について」は、令和8年第2回（5月）臨時会の公式議決結果一覧に議案第29号として掲載されています。議決日は令和8年5月7日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9616.html"
+      "summary": "「専決処分の報告について（損害賠償に係る和解及び損害賠償の額の決定）」は、令和8年第2回6月定例会の公式議決内容に報第12号として掲載されています。結果は「原案のとおり報告」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について（損害賠償に係る和解及び損害賠償の額の決定）」は、令和8年第2回6月定例会の公式議決内容に報第12号として掲載されています。結果は「原案のとおり報告」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-may-extra-07",
+      "bill_id": "gojo-r8-june-07",
       "level": "normal",
-      "summary": "「職員等の旅費に関する条例の一部改正について」は、令和8年第2回（5月）臨時会の公式議決結果一覧に議案第30号として掲載されています。議決日は令和8年5月7日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「職員等の旅費に関する条例の一部改正について」は、令和8年第2回（5月）臨時会の公式議決結果一覧に議案第30号として掲載されています。議決日は令和8年5月7日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9616.html"
+      "summary": "「専決処分の報告について（損害賠償に係る和解及び損害賠償の額の決定）」は、令和8年第2回6月定例会の公式議決内容に報第13号として掲載されています。結果は「原案のとおり報告」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について（損害賠償に係る和解及び損害賠償の額の決定）」は、令和8年第2回6月定例会の公式議決内容に報第13号として掲載されています。結果は「原案のとおり報告」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-may-extra-08",
+      "bill_id": "gojo-r8-june-08",
       "level": "normal",
-      "summary": "「工事請負契約の締結について」は、令和8年第2回（5月）臨時会の公式議決結果一覧に議案第31号として掲載されています。議決日は令和8年5月7日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「工事請負契約の締結について」は、令和8年第2回（5月）臨時会の公式議決結果一覧に議案第31号として掲載されています。議決日は令和8年5月7日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9616.html"
+      "summary": "「五條市バスターミナルの設置及び管理に関する条例の制定について」は、令和8年第2回6月定例会の公式議決内容に議第29号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市バスターミナルの設置及び管理に関する条例の制定について」は、令和8年第2回6月定例会の公式議決内容に議第29号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-may-extra-09",
+      "bill_id": "gojo-r8-june-09",
       "level": "normal",
-      "summary": "「議長辞職について」は、令和8年第2回（5月）臨時会の公式議決結果一覧に許第1号として掲載されています。議決日は令和8年5月7日、結果は「許可」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議長辞職について」は、令和8年第2回（5月）臨時会の公式議決結果一覧に許第1号として掲載されています。議決日は令和8年5月7日、結果は「許可」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9616.html"
+      "summary": "「五條市自転車等駐車場条例の一部改正について」は、令和8年第2回6月定例会の公式議決内容に議第30号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市自転車等駐車場条例の一部改正について」は、令和8年第2回6月定例会の公式議決内容に議第30号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-may-extra-10",
+      "bill_id": "gojo-r8-june-10",
       "level": "normal",
-      "summary": "「議長選挙について」は、令和8年第2回（5月）臨時会の公式議決結果一覧に選第1号として掲載されています。議決日は令和8年5月7日、結果は「当選」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議長選挙について」は、令和8年第2回（5月）臨時会の公式議決結果一覧に選第1号として掲載されています。議決日は令和8年5月7日、結果は「当選」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9616.html"
+      "summary": "「五條市消防団員等公務災害補償条例の一部改正について」は、令和8年第2回6月定例会の公式議決内容に議第31号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市消防団員等公務災害補償条例の一部改正について」は、令和8年第2回6月定例会の公式議決内容に議第31号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-may-extra-11",
+      "bill_id": "gojo-r8-june-11",
       "level": "normal",
-      "summary": "「副議長辞職について」は、令和8年第2回（5月）臨時会の公式議決結果一覧に許第2号として掲載されています。議決日は令和8年5月7日、結果は「許可」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「副議長辞職について」は、令和8年第2回（5月）臨時会の公式議決結果一覧に許第2号として掲載されています。議決日は令和8年5月7日、結果は「許可」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9616.html"
+      "summary": "「ＪＲ和歌山線五条構内南北橋補修の施行に関する協定の締結について」は、令和8年第2回6月定例会の公式議決内容に議第32号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「ＪＲ和歌山線五条構内南北橋補修の施行に関する協定の締結について」は、令和8年第2回6月定例会の公式議決内容に議第32号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-may-extra-12",
+      "bill_id": "gojo-r8-june-12",
       "level": "normal",
-      "summary": "「副議長選挙について」は、令和8年第2回（5月）臨時会の公式議決結果一覧に選第2号として掲載されています。議決日は令和8年5月7日、結果は「当選」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「副議長選挙について」は、令和8年第2回（5月）臨時会の公式議決結果一覧に選第2号として掲載されています。議決日は令和8年5月7日、結果は「当選」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9616.html"
+      "summary": "「令和8年度五條市一般会計補正予算（第1号）議定について」は、令和8年第2回6月定例会の公式議決内容に議第33号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度五條市一般会計補正予算（第1号）議定について」は、令和8年第2回6月定例会の公式議決内容に議第33号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-may-extra-13",
+      "bill_id": "gojo-r8-june-13",
       "level": "normal",
-      "summary": "「常任委員会委員の選任について」は、令和8年第2回（5月）臨時会の公式議決結果一覧に選第3号として掲載されています。議決日は令和8年5月7日、結果は「選任」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「常任委員会委員の選任について」は、令和8年第2回（5月）臨時会の公式議決結果一覧に選第3号として掲載されています。議決日は令和8年5月7日、結果は「選任」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9616.html"
+      "summary": "「五條市教育委員会委員の任命について」は、令和8年第2回6月定例会の公式議決内容に同第3号として掲載されています。結果は「原案のとおり同意」でした。井田栄子氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市教育委員会委員の任命について」は、令和8年第2回6月定例会の公式議決内容に同第3号として掲載されています。結果は「原案のとおり同意」でした。井田栄子氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-may-extra-14",
+      "bill_id": "gojo-r8-june-14",
       "level": "normal",
-      "summary": "「議会運営委員会委員の選任について」は、令和8年第2回（5月）臨時会の公式議決結果一覧に選第4号として掲載されています。議決日は令和8年5月7日、結果は「選任」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議会運営委員会委員の選任について」は、令和8年第2回（5月）臨時会の公式議決結果一覧に選第4号として掲載されています。議決日は令和8年5月7日、結果は「選任」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9616.html"
+      "summary": "「五條市議会議員の定数を定める条例の一部改正について」は、令和8年第2回6月定例会の公式議決内容に発議第2号として掲載されています。結果は「否決」でした。議員定数に関する条例改正案は否決されました。賛否数は公式資料で未確認です。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市議会議員の定数を定める条例の一部改正について」は、令和8年第2回6月定例会の公式議決内容に発議第2号として掲載されています。結果は「否決」でした。議員定数に関する条例改正案は否決されました。賛否数は公式資料で未確認です。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-may-extra-15",
+      "bill_id": "gojo-r8-september-01",
       "level": "normal",
-      "summary": "「奈良県広域水道企業団議会議員の選挙について」は、令和8年第2回（5月）臨時会の公式議決結果一覧に選第5号として掲載されています。議決日は令和8年5月7日、結果は「当選」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「奈良県広域水道企業団議会議員の選挙について」は、令和8年第2回（5月）臨時会の公式議決結果一覧に選第5号として掲載されています。議決日は令和8年5月7日、結果は「当選」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9616.html"
+      "summary": "「五條市地域商社株式会社の法人の清算について」は、令和8年第3回9月定例会の公式議決内容に報第14号として掲載されています。結果は「原案のとおり報告」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市地域商社株式会社の法人の清算について」は、令和8年第3回9月定例会の公式議決内容に報第14号として掲載されています。結果は「原案のとおり報告」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-may-extra-16",
+      "bill_id": "gojo-r8-september-02",
       "level": "normal",
-      "summary": "「監査委員の選任につき同意を求めることについて」は、令和8年第2回（5月）臨時会の公式議決結果一覧に同第1号として掲載されています。議決日は令和8年5月7日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「監査委員の選任につき同意を求めることについて」は、令和8年第2回（5月）臨時会の公式議決結果一覧に同第1号として掲載されています。議決日は令和8年5月7日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9616.html"
+      "summary": "「放棄した債権の報告について」は、令和8年第3回9月定例会の公式議決内容に報第15号として掲載されています。結果は「原案のとおり報告」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「放棄した債権の報告について」は、令和8年第3回9月定例会の公式議決内容に報第15号として掲載されています。結果は「原案のとおり報告」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-june-01",
+      "bill_id": "gojo-r8-september-03",
       "level": "normal",
-      "summary": "「専決処分の報告、承認を求めることについて（損害賠償の額を定めることについて）」は、令和8年第2回（6月）定例会の公式議決結果一覧に報第8号として掲載されています。議決日は令和8年6月26日、結果は「承認」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告、承認を求めることについて（損害賠償の額を定めることについて）」は、令和8年第2回（6月）定例会の公式議決結果一覧に報第8号として掲載されています。議決日は令和8年6月26日、結果は「承認」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html"
+      "summary": "「専決処分の報告について（五條市廃棄物の処理及び清掃に関する条例の一部改正）」は、令和8年第3回9月定例会の公式議決内容に報第16号として掲載されています。結果は「原案のとおり報告」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について（五條市廃棄物の処理及び清掃に関する条例の一部改正）」は、令和8年第3回9月定例会の公式議決内容に報第16号として掲載されています。結果は「原案のとおり報告」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-june-02",
+      "bill_id": "gojo-r8-september-04",
       "level": "normal",
-      "summary": "「専決処分の報告、承認を求めることについて（令和8年度桜井市駐車場事業特別会計補正予算（第1号））」は、令和8年第2回（6月）定例会の公式議決結果一覧に報第9号として掲載されています。議決日は令和8年6月26日、結果は「承認」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告、承認を求めることについて（令和8年度桜井市駐車場事業特別会計補正予算（第1号））」は、令和8年第2回（6月）定例会の公式議決結果一覧に報第9号として掲載されています。議決日は令和8年6月26日、結果は「承認」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html"
+      "summary": "「専決処分の報告について（五條市認可地縁団体印鑑条例の一部改正）」は、令和8年第3回9月定例会の公式議決内容に報第17号として掲載されています。結果は「原案のとおり報告」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について（五條市認可地縁団体印鑑条例の一部改正）」は、令和8年第3回9月定例会の公式議決内容に報第17号として掲載されています。結果は「原案のとおり報告」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-june-03",
+      "bill_id": "gojo-r8-september-05",
       "level": "normal",
-      "summary": "「令和7年度桜井市繰越明許費繰越計算書の報告について」は、令和8年第2回（6月）定例会の公式議決結果一覧に報第10号として掲載されています。議決日は令和8年6月19日、結果は「報告」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度桜井市繰越明許費繰越計算書の報告について」は、令和8年第2回（6月）定例会の公式議決結果一覧に報第10号として掲載されています。議決日は令和8年6月19日、結果は「報告」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html"
+      "summary": "「専決処分の報告について（損害賠償に係る和解及び損害賠償の額の決定）」は、令和8年第3回9月定例会の公式議決内容に報第18号として掲載されています。結果は「原案のとおり報告」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について（損害賠償に係る和解及び損害賠償の額の決定）」は、令和8年第3回9月定例会の公式議決内容に報第18号として掲載されています。結果は「原案のとおり報告」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-june-04",
+      "bill_id": "gojo-r8-september-06",
       "level": "normal",
-      "summary": "「令和7年度桜井市下水道事業会計予算繰越計算書の報告について」は、令和8年第2回（6月）定例会の公式議決結果一覧に報第11号として掲載されています。議決日は令和8年6月19日、結果は「報告」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度桜井市下水道事業会計予算繰越計算書の報告について」は、令和8年第2回（6月）定例会の公式議決結果一覧に報第11号として掲載されています。議決日は令和8年6月19日、結果は「報告」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html"
+      "summary": "「専決処分の報告について（損害賠償に係る和解及び損害賠償の額の決定）」は、令和8年第3回9月定例会の公式議決内容に報第19号として掲載されています。結果は「原案のとおり報告」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について（損害賠償に係る和解及び損害賠償の額の決定）」は、令和8年第3回9月定例会の公式議決内容に報第19号として掲載されています。結果は「原案のとおり報告」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-june-05",
+      "bill_id": "gojo-r8-september-07",
       "level": "normal",
-      "summary": "「桜井市清掃公社の経営状況を説明する書類の提出について」は、令和8年第2回（6月）定例会の公式議決結果一覧に報第12号として掲載されています。議決日は令和8年6月19日、結果は「提出」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市清掃公社の経営状況を説明する書類の提出について」は、令和8年第2回（6月）定例会の公式議決結果一覧に報第12号として掲載されています。議決日は令和8年6月19日、結果は「提出」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html"
+      "summary": "「専決処分の報告、承認を求めることについて（令和８年度五條市一般会計補正予算（第２号））」は、令和8年第3回9月定例会の公式議決内容に報第20号として掲載されています。結果は「原案のとおり承認」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告、承認を求めることについて（令和８年度五條市一般会計補正予算（第２号））」は、令和8年第3回9月定例会の公式議決内容に報第20号として掲載されています。結果は「原案のとおり承認」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-june-06",
+      "bill_id": "gojo-r8-september-08",
       "level": "normal",
-      "summary": "「令和8年度桜井市一般会計補正予算（第1号）」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第32号として掲載されています。議決日は令和8年6月26日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度桜井市一般会計補正予算（第1号）」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第32号として掲載されています。議決日は令和8年6月26日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html"
+      "summary": "「専決処分の報告、承認を求めることについて（令和８年度五條市一般会計補正予算（第３号））」は、令和8年第3回9月定例会の公式議決内容に報第21号として掲載されています。結果は「原案のとおり承認」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告、承認を求めることについて（令和８年度五條市一般会計補正予算（第３号））」は、令和8年第3回9月定例会の公式議決内容に報第21号として掲載されています。結果は「原案のとおり承認」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-june-07",
+      "bill_id": "gojo-r8-september-09",
       "level": "normal",
-      "summary": "「令和8年度桜井市介護保険特別会計補正予算（第1号）」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第33号として掲載されています。議決日は令和8年6月26日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度桜井市介護保険特別会計補正予算（第1号）」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第33号として掲載されています。議決日は令和8年6月26日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html"
+      "summary": "「五條市子ども医療費助成条例等の一部改正について」は、令和8年第3回9月定例会の公式議決内容に議第34号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市子ども医療費助成条例等の一部改正について」は、令和8年第3回9月定例会の公式議決内容に議第34号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-june-08",
+      "bill_id": "gojo-r8-september-10",
       "level": "normal",
-      "summary": "「桜井市子ども一時預かり事業の実施に関する条例の一部改正について」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第34号として掲載されています。議決日は令和8年6月26日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市子ども一時預かり事業の実施に関する条例の一部改正について」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第34号として掲載されています。議決日は令和8年6月26日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html"
+      "summary": "「五條市印鑑条例の一部改正について」は、令和8年第3回9月定例会の公式議決内容に議第35号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市印鑑条例の一部改正について」は、令和8年第3回9月定例会の公式議決内容に議第35号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-june-09",
+      "bill_id": "gojo-r8-september-11",
       "level": "normal",
-      "summary": "「桜井市地域子育て支援拠点設置条例の一部改正について」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第35号として掲載されています。議決日は令和8年6月26日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市地域子育て支援拠点設置条例の一部改正について」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第35号として掲載されています。議決日は令和8年6月26日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html"
+      "summary": "「五條市手数料徴収条例の一部改正について」は、令和8年第3回9月定例会の公式議決内容に議第36号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市手数料徴収条例の一部改正について」は、令和8年第3回9月定例会の公式議決内容に議第36号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-june-10",
+      "bill_id": "gojo-r8-september-12",
       "level": "normal",
-      "summary": "「桜井市消防団員等公務災害補償条例の一部改正について」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第36号として掲載されています。議決日は令和8年6月26日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市消防団員等公務災害補償条例の一部改正について」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第36号として掲載されています。議決日は令和8年6月26日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html"
+      "summary": "「五條市新町まちなみ伝承館条例の廃止について」は、令和8年第3回9月定例会の公式議決内容に議第37号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市新町まちなみ伝承館条例の廃止について」は、令和8年第3回9月定例会の公式議決内容に議第37号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-june-11",
+      "bill_id": "gojo-r8-september-13",
       "level": "normal",
-      "summary": "「調停の申立てについて」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第37号として掲載されています。議決日は令和8年6月26日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「調停の申立てについて」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第37号として掲載されています。議決日は令和8年6月26日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html"
+      "summary": "「五條市滞在体験型観光施設条例の廃止について」は、令和8年第3回9月定例会の公式議決内容に議第38号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市滞在体験型観光施設条例の廃止について」は、令和8年第3回9月定例会の公式議決内容に議第38号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-june-12",
+      "bill_id": "gojo-r8-september-14",
       "level": "normal",
-      "summary": "「市有財産の処分について」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第38号として掲載されています。議決日は令和8年6月26日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「市有財産の処分について」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第38号として掲載されています。議決日は令和8年6月26日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html"
+      "summary": "「令和８年度五條市一般会計補正予算（第４号）議定について」は、令和8年第3回9月定例会の公式議決内容に議第39号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度五條市一般会計補正予算（第４号）議定について」は、令和8年第3回9月定例会の公式議決内容に議第39号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-june-13",
+      "bill_id": "gojo-r8-september-15",
       "level": "normal",
-      "summary": "「すべてのケアラーに対する包括的な支援と法的枠組みの整備を求める意見書の提出について」は、令和8年第2回（6月）定例会の公式議決結果一覧に発議案第1号として掲載されています。議決日は令和8年6月19日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「すべてのケアラーに対する包括的な支援と法的枠組みの整備を求める意見書の提出について」は、令和8年第2回（6月）定例会の公式議決結果一覧に発議案第1号として掲載されています。議決日は令和8年6月19日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html"
+      "summary": "「令和８年度五條市国民健康保険特別会計補正予算（第１号）議定について」は、令和8年第3回9月定例会の公式議決内容に議第40号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度五條市国民健康保険特別会計補正予算（第１号）議定について」は、令和8年第3回9月定例会の公式議決内容に議第40号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-june-14",
+      "bill_id": "gojo-r8-september-16",
       "level": "normal",
-      "summary": "「ドナーミルクの利用拡大を求める意見書の提出について」は、令和8年第2回（6月）定例会の公式議決結果一覧に発議案第2号として掲載されています。議決日は令和8年6月19日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「ドナーミルクの利用拡大を求める意見書の提出について」は、令和8年第2回（6月）定例会の公式議決結果一覧に発議案第2号として掲載されています。議決日は令和8年6月19日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html"
+      "summary": "「令和８年度五條市介護保険特別会計補正予算（第１号）議定について」は、令和8年第3回9月定例会の公式議決内容に議第41号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度五條市介護保険特別会計補正予算（第１号）議定について」は、令和8年第3回9月定例会の公式議決内容に議第41号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-june-15",
+      "bill_id": "gojo-r8-september-17",
       "level": "normal",
-      "summary": "「桜井市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果一覧に同第2号として掲載されています。議決日は令和8年6月26日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果一覧に同第2号として掲載されています。議決日は令和8年6月26日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html"
+      "summary": "「令和７年度五條市一般会計歳入歳出決算認定について」は、令和8年第3回9月定例会の公式議決内容に認第1号として掲載されています。結果は「原案のとおり認定」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度五條市一般会計歳入歳出決算認定について」は、令和8年第3回9月定例会の公式議決内容に認第1号として掲載されています。結果は「原案のとおり認定」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-june-16",
+      "bill_id": "gojo-r8-september-18",
       "level": "normal",
-      "summary": "「桜井市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果一覧に同第3号として掲載されています。議決日は令和8年6月26日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果一覧に同第3号として掲載されています。議決日は令和8年6月26日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html"
+      "summary": "「令和７年度五條市国民健康保険特別会計歳入歳出決算認定について」は、令和8年第3回9月定例会の公式議決内容に認第2号として掲載されています。結果は「原案のとおり認定」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度五條市国民健康保険特別会計歳入歳出決算認定について」は、令和8年第3回9月定例会の公式議決内容に認第2号として掲載されています。結果は「原案のとおり認定」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-june-17",
+      "bill_id": "gojo-r8-september-19",
       "level": "normal",
-      "summary": "「桜井市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果一覧に同第4号として掲載されています。議決日は令和8年6月26日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果一覧に同第4号として掲載されています。議決日は令和8年6月26日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html"
+      "summary": "「令和７年度五條市墓地事業特別会計歳入歳出決算認定について」は、令和8年第3回9月定例会の公式議決内容に認第3号として掲載されています。結果は「原案のとおり認定」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度五條市墓地事業特別会計歳入歳出決算認定について」は、令和8年第3回9月定例会の公式議決内容に認第3号として掲載されています。結果は「原案のとおり認定」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-june-18",
+      "bill_id": "gojo-r8-september-20",
       "level": "normal",
-      "summary": "「桜井市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果一覧に同第5号として掲載されています。議決日は令和8年6月26日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果一覧に同第5号として掲載されています。議決日は令和8年6月26日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html"
+      "summary": "「令和７年度五條市介護保険特別会計歳入歳出決算認定について」は、令和8年第3回9月定例会の公式議決内容に認第4号として掲載されています。結果は「原案のとおり認定」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度五條市介護保険特別会計歳入歳出決算認定について」は、令和8年第3回9月定例会の公式議決内容に認第4号として掲載されています。結果は「原案のとおり認定」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-june-19",
+      "bill_id": "gojo-r8-september-21",
       "level": "normal",
-      "summary": "「桜井市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果一覧に同第6号として掲載されています。議決日は令和8年6月26日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果一覧に同第6号として掲載されています。議決日は令和8年6月26日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html"
+      "summary": "「令和７年度五條市大塔診療所特別会計歳入歳出決算認定について」は、令和8年第3回9月定例会の公式議決内容に認第5号として掲載されています。結果は「原案のとおり認定」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度五條市大塔診療所特別会計歳入歳出決算認定について」は、令和8年第3回9月定例会の公式議決内容に認第5号として掲載されています。結果は「原案のとおり認定」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-june-20",
+      "bill_id": "gojo-r8-september-22",
       "level": "normal",
-      "summary": "「桜井市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果一覧に同第7号として掲載されています。議決日は令和8年6月26日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果一覧に同第7号として掲載されています。議決日は令和8年6月26日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html"
+      "summary": "「令和７年度五條市農業集落排水事業特別会計歳入歳出決算認定について」は、令和8年第3回9月定例会の公式議決内容に認第6号として掲載されています。結果は「原案のとおり認定」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度五條市農業集落排水事業特別会計歳入歳出決算認定について」は、令和8年第3回9月定例会の公式議決内容に認第6号として掲載されています。結果は「原案のとおり認定」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-june-21",
+      "bill_id": "gojo-r8-september-23",
       "level": "normal",
-      "summary": "「桜井市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果一覧に同第8号として掲載されています。議決日は令和8年6月26日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果一覧に同第8号として掲載されています。議決日は令和8年6月26日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html"
+      "summary": "「令和７年度五條市後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年第3回9月定例会の公式議決内容に認第7号として掲載されています。結果は「原案のとおり認定」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度五條市後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年第3回9月定例会の公式議決内容に認第7号として掲載されています。結果は「原案のとおり認定」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-june-22",
+      "bill_id": "gojo-r8-september-24",
       "level": "normal",
-      "summary": "「桜井市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果一覧に同第9号として掲載されています。議決日は令和8年6月26日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果一覧に同第9号として掲載されています。議決日は令和8年6月26日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html"
+      "summary": "「令和７年度五條市下水道事業会計剰余金の処分及び決算認定について」は、令和8年第3回9月定例会の公式議決内容に認第8号として掲載されています。結果は「原案のとおり認定」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度五條市下水道事業会計剰余金の処分及び決算認定について」は、令和8年第3回9月定例会の公式議決内容に認第8号として掲載されています。結果は「原案のとおり認定」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-june-23",
+      "bill_id": "gojo-r8-september-25",
       "level": "normal",
-      "summary": "「桜井市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果一覧に同第10号として掲載されています。議決日は令和8年6月26日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果一覧に同第10号として掲載されています。議決日は令和8年6月26日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html"
+      "summary": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第4号として掲載されています。結果は「原案のとおり同意」でした。西岡直美氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第4号として掲載されています。結果は「原案のとおり同意」でした。西岡直美氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-june-24",
+      "bill_id": "gojo-r8-september-26",
       "level": "normal",
-      "summary": "「桜井市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果一覧に同第11号として掲載されています。議決日は令和8年6月26日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果一覧に同第11号として掲載されています。議決日は令和8年6月26日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html"
+      "summary": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第5号として掲載されています。結果は「原案のとおり同意」でした。礒田幸一郎氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第5号として掲載されています。結果は「原案のとおり同意」でした。礒田幸一郎氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-june-25",
+      "bill_id": "gojo-r8-september-27",
       "level": "normal",
-      "summary": "「桜井市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果一覧に同第12号として掲載されています。議決日は令和8年6月26日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果一覧に同第12号として掲載されています。議決日は令和8年6月26日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html"
+      "summary": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第6号として掲載されています。結果は「原案のとおり同意」でした。中村正和氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第6号として掲載されています。結果は「原案のとおり同意」でした。中村正和氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-june-26",
+      "bill_id": "gojo-r8-september-28",
       "level": "normal",
-      "summary": "「桜井市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果一覧に同第13号として掲載されています。議決日は令和8年6月26日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果一覧に同第13号として掲載されています。議決日は令和8年6月26日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html"
+      "summary": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第7号として掲載されています。結果は「原案のとおり同意」でした。新城忠次氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第7号として掲載されています。結果は「原案のとおり同意」でした。新城忠次氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-june-27",
+      "bill_id": "gojo-r8-september-29",
       "level": "normal",
-      "summary": "「桜井市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果一覧に同第14号として掲載されています。議決日は令和8年6月26日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果一覧に同第14号として掲載されています。議決日は令和8年6月26日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html"
+      "summary": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第8号として掲載されています。結果は「原案のとおり同意」でした。寺本保英氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第8号として掲載されています。結果は「原案のとおり同意」でした。寺本保英氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-june-28",
+      "bill_id": "gojo-r8-september-30",
       "level": "normal",
-      "summary": "「桜井市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果一覧に同第15号として掲載されています。議決日は令和8年6月26日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果一覧に同第15号として掲載されています。議決日は令和8年6月26日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9617.html"
+      "summary": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第9号として掲載されています。結果は「原案のとおり同意」でした。福浦実氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第9号として掲載されています。結果は「原案のとおり同意」でした。福浦実氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-01",
+      "bill_id": "gojo-r8-september-31",
       "level": "normal",
-      "summary": "「専決処分の報告、承認を求めることについて （損害賠償の額を定めることについて）」は、令和8年第3回（9月）定例会の公式議決結果一覧に報第13号として掲載されています。議決日は令和8年9月18日、結果は「承認」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告、承認を求めることについて （損害賠償の額を定めることについて）」は、令和8年第3回（9月）定例会の公式議決結果一覧に報第13号として掲載されています。議決日は令和8年9月18日、結果は「承認」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第10号として掲載されています。結果は「原案のとおり同意」でした。森本昇氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第10号として掲載されています。結果は「原案のとおり同意」でした。森本昇氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-02",
+      "bill_id": "gojo-r8-september-32",
       "level": "normal",
-      "summary": "「専決処分の報告、承認を求めることについて （損害賠償の額を定めることについて）」は、令和8年第3回（9月）定例会の公式議決結果一覧に報第14号として掲載されています。議決日は令和8年9月18日、結果は「承認」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告、承認を求めることについて （損害賠償の額を定めることについて）」は、令和8年第3回（9月）定例会の公式議決結果一覧に報第14号として掲載されています。議決日は令和8年9月18日、結果は「承認」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第11号として掲載されています。結果は「原案のとおり同意」でした。辻本輝彦氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第11号として掲載されています。結果は「原案のとおり同意」でした。辻本輝彦氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-03",
+      "bill_id": "gojo-r8-september-33",
       "level": "normal",
-      "summary": "「専決処分の報告、承認を求めることについて （損害賠償の額を定めることについて）」は、令和8年第3回（9月）定例会の公式議決結果一覧に報第15号として掲載されています。議決日は令和8年9月18日、結果は「承認」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告、承認を求めることについて （損害賠償の額を定めることについて）」は、令和8年第3回（9月）定例会の公式議決結果一覧に報第15号として掲載されています。議決日は令和8年9月18日、結果は「承認」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第12号として掲載されています。結果は「原案のとおり同意」でした。逵本䭾胤氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第12号として掲載されています。結果は「原案のとおり同意」でした。逵本䭾胤氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-04",
+      "bill_id": "gojo-r8-september-34",
       "level": "normal",
-      "summary": "「令和7年度桜井市土地開発基金、水洗便所改造資金貸付基金及び国民健康保険高額療養費貸付基金の運用状況を示す書類の提出について」は、令和8年第3回（9月）定例会の公式議決結果一覧に報第16号として掲載されています。議決日は令和8年9月18日、結果は「提出」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度桜井市土地開発基金、水洗便所改造資金貸付基金及び国民健康保険高額療養費貸付基金の運用状況を示す書類の提出について」は、令和8年第3回（9月）定例会の公式議決結果一覧に報第16号として掲載されています。議決日は令和8年9月18日、結果は「提出」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第13号として掲載されています。結果は「原案のとおり同意」でした。坂田昇氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第13号として掲載されています。結果は「原案のとおり同意」でした。坂田昇氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-05",
+      "bill_id": "gojo-r8-september-35",
       "level": "normal",
-      "summary": "「令和7年度決算に基づく桜井市健全化判断比率及び資金不足比率の報告について」は、令和8年第3回（9月）定例会の公式議決結果一覧に報第17号として掲載されています。議決日は令和8年9月18日、結果は「報告」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度決算に基づく桜井市健全化判断比率及び資金不足比率の報告について」は、令和8年第3回（9月）定例会の公式議決結果一覧に報第17号として掲載されています。議決日は令和8年9月18日、結果は「報告」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第14号として掲載されています。結果は「原案のとおり同意」でした。井上伸浩氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第14号として掲載されています。結果は「原案のとおり同意」でした。井上伸浩氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-06",
+      "bill_id": "gojo-r8-september-36",
       "level": "normal",
-      "summary": "「令和7年度桜井市一般会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に認第1号として掲載されています。議決日は令和8年9月30日、結果は「認定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度桜井市一般会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に認第1号として掲載されています。議決日は令和8年9月30日、結果は「認定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第15号として掲載されています。結果は「原案のとおり同意」でした。小原加代子氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第15号として掲載されています。結果は「原案のとおり同意」でした。小原加代子氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-07",
+      "bill_id": "gojo-r8-september-37",
       "level": "normal",
-      "summary": "「令和7年度桜井市住宅新築資金等貸付金特別会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に認第2号として掲載されています。議決日は令和8年9月30日、結果は「認定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度桜井市住宅新築資金等貸付金特別会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に認第2号として掲載されています。議決日は令和8年9月30日、結果は「認定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第16号として掲載されています。結果は「原案のとおり同意」でした。岡本純幸氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第16号として掲載されています。結果は「原案のとおり同意」でした。岡本純幸氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-08",
+      "bill_id": "gojo-r8-september-38",
       "level": "normal",
-      "summary": "「令和7年度桜井市国民健康保険特別会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に認第3号として掲載されています。議決日は令和8年9月30日、結果は「認定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度桜井市国民健康保険特別会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に認第3号として掲載されています。議決日は令和8年9月30日、結果は「認定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第17号として掲載されています。結果は「原案のとおり同意」でした。北山高嗣氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第17号として掲載されています。結果は「原案のとおり同意」でした。北山高嗣氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-09",
+      "bill_id": "gojo-r8-september-39",
       "level": "normal",
-      "summary": "「令和7年度桜井市駐車場事業特別会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に認第4号として掲載されています。議決日は令和8年9月30日、結果は「認定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度桜井市駐車場事業特別会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に認第4号として掲載されています。議決日は令和8年9月30日、結果は「認定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第18号として掲載されています。結果は「原案のとおり同意」でした。北田哲也氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第18号として掲載されています。結果は「原案のとおり同意」でした。北田哲也氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-10",
+      "bill_id": "gojo-r8-september-40",
       "level": "normal",
-      "summary": "「令和7年度桜井市介護保険特別会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に認第5号として掲載されています。議決日は令和8年9月30日、結果は「認定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度桜井市介護保険特別会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に認第5号として掲載されています。議決日は令和8年9月30日、結果は「認定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第19号として掲載されています。結果は「原案のとおり同意」でした。辻内稚賀氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第19号として掲載されています。結果は「原案のとおり同意」でした。辻内稚賀氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-11",
+      "bill_id": "gojo-r8-september-41",
       "level": "normal",
-      "summary": "「令和7年度桜井市後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に認第6号として掲載されています。議決日は令和8年9月30日、結果は「認定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度桜井市後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に認第6号として掲載されています。議決日は令和8年9月30日、結果は「認定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第20号として掲載されています。結果は「原案のとおり同意」でした。東秀一氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第20号として掲載されています。結果は「原案のとおり同意」でした。東秀一氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-12",
+      "bill_id": "gojo-r8-september-42",
       "level": "normal",
-      "summary": "「令和7年度桜井市下水道事業会計決算認定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に認第7号として掲載されています。議決日は令和8年9月30日、結果は「認定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度桜井市下水道事業会計決算認定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に認第7号として掲載されています。議決日は令和8年9月30日、結果は「認定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第21号として掲載されています。結果は「原案のとおり同意」でした。桝田義文氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第21号として掲載されています。結果は「原案のとおり同意」でした。桝田義文氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-13",
+      "bill_id": "gojo-r8-september-43",
       "level": "normal",
-      "summary": "「令和8年度桜井市一般会計補正予算（第2号）」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第39号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度桜井市一般会計補正予算（第2号）」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第39号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第22号として掲載されています。結果は「原案のとおり同意」でした。櫻井佳津子氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市農業委員会委員の任命について」は、令和8年第3回9月定例会の公式議決内容に同第22号として掲載されています。結果は「原案のとおり同意」でした。櫻井佳津子氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-14",
+      "bill_id": "gojo-r8-september-44",
       "level": "normal",
-      "summary": "「令和8年度桜井市国民健康保険特別会計補正予算（第1号）」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第40号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度桜井市国民健康保険特別会計補正予算（第1号）」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第40号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「「防災庁」発足を見据えた地方自治体との連携強化および防災体制の抜本的強化を求める意見書について」は、令和8年第3回9月定例会の公式議決内容に発議第3号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「「防災庁」発足を見据えた地方自治体との連携強化および防災体制の抜本的強化を求める意見書について」は、令和8年第3回9月定例会の公式議決内容に発議第3号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-15",
+      "bill_id": "gojo-r8-september-45",
       "level": "normal",
-      "summary": "「令和8年度桜井市介護保険特別会計補正予算（第2号）」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第41号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度桜井市介護保険特別会計補正予算（第2号）」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第41号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「五條市議会議員の議員報酬等に関する条例の一部改正について」は、令和8年第3回9月定例会の公式議決内容に発議第4号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市議会議員の議員報酬等に関する条例の一部改正について」は、令和8年第3回9月定例会の公式議決内容に発議第4号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-16",
+      "bill_id": "gojo-r8-december-01",
       "level": "normal",
-      "summary": "「桜井市安心安全基金条例の制定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第42号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市安心安全基金条例の制定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第42号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「専決処分の報告について（損害賠償に係る和解及び損害賠償の額の決定）」は、令和8年第4回12月定例会の公式議決内容に報第22号として掲載されています。結果は「原案のとおり報告」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について（損害賠償に係る和解及び損害賠償の額の決定）」は、令和8年第4回12月定例会の公式議決内容に報第22号として掲載されています。結果は「原案のとおり報告」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-17",
+      "bill_id": "gojo-r8-december-02",
       "level": "normal",
-      "summary": "「桜井市纒向遺跡整備活用基金条例の制定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第43号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市纒向遺跡整備活用基金条例の制定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第43号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「専決処分の報告について（損害賠償に係る和解及び損害賠償の額の決定）」は、令和8年第4回12月定例会の公式議決内容に報第23号として掲載されています。結果は「原案のとおり報告」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について（損害賠償に係る和解及び損害賠償の額の決定）」は、令和8年第4回12月定例会の公式議決内容に報第23号として掲載されています。結果は「原案のとおり報告」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-18",
+      "bill_id": "gojo-r8-december-03",
       "level": "normal",
-      "summary": "「桜井市3人乗り電動アシスト自転車の貸出しに関する条例の制定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第44号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市3人乗り電動アシスト自転車の貸出しに関する条例の制定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第44号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「専決処分の報告について（損害賠償に係る和解及び損害賠償の額の決定）」は、令和8年第4回12月定例会の公式議決内容に報第24号として掲載されています。結果は「原案のとおり報告」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について（損害賠償に係る和解及び損害賠償の額の決定）」は、令和8年第4回12月定例会の公式議決内容に報第24号として掲載されています。結果は「原案のとおり報告」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-19",
+      "bill_id": "gojo-r8-december-04",
       "level": "normal",
-      "summary": "「桜井市家庭的保育事業等の設備及び運営に関する基準を定める条例の全部改正について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第45号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市家庭的保育事業等の設備及び運営に関する基準を定める条例の全部改正について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第45号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「専決処分の報告について（損害賠償に係る和解及び損害賠償の額の決定）」は、令和8年第4回12月定例会の公式議決内容に報第25号として掲載されています。結果は「原案のとおり報告」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について（損害賠償に係る和解及び損害賠償の額の決定）」は、令和8年第4回12月定例会の公式議決内容に報第25号として掲載されています。結果は「原案のとおり報告」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-20",
+      "bill_id": "gojo-r8-december-05",
       "level": "normal",
-      "summary": "「桜井市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の全部改正について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第46号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の全部改正について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第46号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「専決処分の報告について（損害賠償に係る和解及び損害賠償の額の決定）」は、令和8年第4回12月定例会の公式議決内容に報第26号として掲載されています。結果は「原案のとおり報告」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について（損害賠償に係る和解及び損害賠償の額の決定）」は、令和8年第4回12月定例会の公式議決内容に報第26号として掲載されています。結果は「原案のとおり報告」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-21",
+      "bill_id": "gojo-r8-december-06",
       "level": "normal",
-      "summary": "「桜井市印鑑登録及び証明に関する条例の一部改正について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第47号として掲載されています。議決日は令和8年9月18日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市印鑑登録及び証明に関する条例の一部改正について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第47号として掲載されています。議決日は令和8年9月18日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「五條市支所設置条例の一部改正について」は、令和8年第4回12月定例会の公式議決内容に議第42号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市支所設置条例の一部改正について」は、令和8年第4回12月定例会の公式議決内容に議第42号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-22",
+      "bill_id": "gojo-r8-december-07",
       "level": "normal",
-      "summary": "「桜井市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第48号として掲載されています。議決日は令和8年9月18日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第48号として掲載されています。議決日は令和8年9月18日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「五條市議会議員の議員報酬等に関する条例の一部改正について」は、令和8年第4回12月定例会の公式議決内容に議第43号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市議会議員の議員報酬等に関する条例の一部改正について」は、令和8年第4回12月定例会の公式議決内容に議第43号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-23",
+      "bill_id": "gojo-r8-december-08",
       "level": "normal",
-      "summary": "「桜井市監査委員に関する条例及び桜井市下水道事業の設置等に関する条例の一部改正について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第49号として掲載されています。議決日は令和8年9月18日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市監査委員に関する条例及び桜井市下水道事業の設置等に関する条例の一部改正について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第49号として掲載されています。議決日は令和8年9月18日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「特別職の職員で常勤のものの給与等に関する条例の一部改正について」は、令和8年第4回12月定例会の公式議決内容に議第44号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「特別職の職員で常勤のものの給与等に関する条例の一部改正について」は、令和8年第4回12月定例会の公式議決内容に議第44号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-24",
+      "bill_id": "gojo-r8-december-09",
       "level": "normal",
-      "summary": "「桜井市附属機関設置条例の一部改正について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第50号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市附属機関設置条例の一部改正について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第50号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「一般職の職員の給与に関する条例等の一部改正について」は、令和8年第4回12月定例会の公式議決内容に議第45号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「一般職の職員の給与に関する条例等の一部改正について」は、令和8年第4回12月定例会の公式議決内容に議第45号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-25",
+      "bill_id": "gojo-r8-december-10",
       "level": "normal",
-      "summary": "「桜井市手数料条例の一部改正について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第51号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市手数料条例の一部改正について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第51号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「五條市子ども医療費助成条例等の一部改正について」は、令和8年第4回12月定例会の公式議決内容に議第46号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市子ども医療費助成条例等の一部改正について」は、令和8年第4回12月定例会の公式議決内容に議第46号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-26",
+      "bill_id": "gojo-r8-december-11",
       "level": "normal",
-      "summary": "「桜井市子ども医療費助成条例等の一部改正について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第52号として掲載されています。議決日は令和8年9月18日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市子ども医療費助成条例等の一部改正について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第52号として掲載されています。議決日は令和8年9月18日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「五條市移住体験型住宅の設置及び管理に関する条例の廃止について」は、令和8年第4回12月定例会の公式議決内容に議第47号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市移住体験型住宅の設置及び管理に関する条例の廃止について」は、令和8年第4回12月定例会の公式議決内容に議第47号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-27",
+      "bill_id": "gojo-r8-december-12",
       "level": "normal",
-      "summary": "「財産の取得について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第53号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「財産の取得について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第53号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「五條市立民俗資料館に係る指定管理者の指定について」は、令和8年第4回12月定例会の公式議決内容に議第48号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市立民俗資料館に係る指定管理者の指定について」は、令和8年第4回12月定例会の公式議決内容に議第48号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-28",
+      "bill_id": "gojo-r8-december-13",
       "level": "normal",
-      "summary": "「財産の取得について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第54号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「財産の取得について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第54号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「五條市賀名生の里歴史民俗資料館に係る指定管理者の指定について」は、令和8年第4回12月定例会の公式議決内容に議第49号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市賀名生の里歴史民俗資料館に係る指定管理者の指定について」は、令和8年第4回12月定例会の公式議決内容に議第49号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-29",
+      "bill_id": "gojo-r8-december-14",
       "level": "normal",
-      "summary": "「市有財産の処分について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第55号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「市有財産の処分について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第55号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「五條市新町まちや館に係る指定管理者の指定について」は、令和8年第4回12月定例会の公式議決内容に議第50号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市新町まちや館に係る指定管理者の指定について」は、令和8年第4回12月定例会の公式議決内容に議第50号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-30",
+      "bill_id": "gojo-r8-december-15",
       "level": "normal",
-      "summary": "「工事請負契約の締結について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第56号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「工事請負契約の締結について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第56号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回12月定例会の公式議決内容に議第51号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回12月定例会の公式議決内容に議第51号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-31",
+      "bill_id": "gojo-r8-december-16",
       "level": "normal",
-      "summary": "「市道路線の認定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第57号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「市道路線の認定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第57号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「令和８年度五條市一般会計補正予算（第５号）議定について」は、令和8年第4回12月定例会の公式議決内容に議第52号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度五條市一般会計補正予算（第５号）議定について」は、令和8年第4回12月定例会の公式議決内容に議第52号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-32",
+      "bill_id": "gojo-r8-december-17",
       "level": "normal",
-      "summary": "「市道路線の認定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第58号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「市道路線の認定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第58号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「令和８年度五條市国民健康保険特別会計補正予算（第２号）議定について」は、令和8年第4回12月定例会の公式議決内容に議第53号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度五條市国民健康保険特別会計補正予算（第２号）議定について」は、令和8年第4回12月定例会の公式議決内容に議第53号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-33",
+      "bill_id": "gojo-r8-december-18",
       "level": "normal",
-      "summary": "「市道路線の認定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第59号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「市道路線の認定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第59号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「令和８年度五條市墓地事業特別会計補正予算（第１号）議定について」は、令和8年第4回12月定例会の公式議決内容に議第54号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度五條市墓地事業特別会計補正予算（第１号）議定について」は、令和8年第4回12月定例会の公式議決内容に議第54号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-34",
+      "bill_id": "gojo-r8-december-19",
       "level": "normal",
-      "summary": "「市道路線の認定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第60号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「市道路線の認定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第60号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「令和８年度五條市介護保険特別会計補正予算（第２号）議定について」は、令和8年第4回12月定例会の公式議決内容に議第55号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度五條市介護保険特別会計補正予算（第２号）議定について」は、令和8年第4回12月定例会の公式議決内容に議第55号として掲載されています。結果は「原案のとおり可決」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-35",
+      "bill_id": "gojo-r8-december-20",
       "level": "normal",
-      "summary": "「市道路線の認定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第61号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「市道路線の認定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第61号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「五條市監査委員の選任について」は、令和8年第4回12月定例会の公式議決内容に同第23号として掲載されています。結果は「原案のとおり同意」でした。吉田雅範氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市監査委員の選任について」は、令和8年第4回12月定例会の公式議決内容に同第23号として掲載されています。結果は「原案のとおり同意」でした。吉田雅範氏が同意されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-36",
+      "bill_id": "gojo-r8-december-21",
       "level": "normal",
-      "summary": "「市道路線の認定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第62号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「市道路線の認定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第62号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「奈良県広域水道企業団の議会の議員の選挙について」は、令和8年第4回12月定例会の公式議決内容に選第1号として掲載されています。結果は「指名推選」でした。小笠原由子氏が指名推選されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「奈良県広域水道企業団の議会の議員の選挙について」は、令和8年第4回12月定例会の公式議決内容に選第1号として掲載されています。結果は「指名推選」でした。小笠原由子氏が指名推選されました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-37",
+      "bill_id": "gojo-r8-december-22",
       "level": "normal",
-      "summary": "「市道路線の認定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第63号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「市道路線の認定について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第63号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「議長の選挙について」は、令和8年第4回12月定例会の公式議決内容に選第2号として掲載されています。結果は「投票により当選」でした。窪佳秀氏が当選しました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「議長の選挙について」は、令和8年第4回12月定例会の公式議決内容に選第2号として掲載されています。結果は「投票により当選」でした。窪佳秀氏が当選しました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-38",
+      "bill_id": "gojo-r8-december-23",
       "level": "normal",
-      "summary": "「夏休み中の子どもの貧困対策および緊急セーフティネットの強化を求める意見書の提出について」は、令和8年第3回（9月）定例会の公式議決結果一覧に発議案第3号として掲載されています。議決日は令和8年9月18日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「夏休み中の子どもの貧困対策および緊急セーフティネットの強化を求める意見書の提出について」は、令和8年第3回（9月）定例会の公式議決結果一覧に発議案第3号として掲載されています。議決日は令和8年9月18日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「副議長の選挙について」は、令和8年第4回12月定例会の公式議決内容に選第3号として掲載されています。結果は「投票により当選」でした。中本賢二氏が当選しました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「副議長の選挙について」は、令和8年第4回12月定例会の公式議決内容に選第3号として掲載されています。結果は「投票により当選」でした。中本賢二氏が当選しました。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-39",
+      "bill_id": "gojo-r8-december-24",
       "level": "normal",
-      "summary": "「化学物質過敏症に関する対策強化を求める意見書の提出について」は、令和8年第3回（9月）定例会の公式議決結果一覧に発議案第4号として掲載されています。議決日は令和8年9月18日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「化学物質過敏症に関する対策強化を求める意見書の提出について」は、令和8年第3回（9月）定例会の公式議決結果一覧に発議案第4号として掲載されています。議決日は令和8年9月18日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「常任委員会委員の所属変更について」は、令和8年第4回12月定例会の公式議決内容に選第4号として掲載されています。結果は「議長指名」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「常任委員会委員の所属変更について」は、令和8年第4回12月定例会の公式議決内容に選第4号として掲載されています。結果は「議長指名」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-40",
+      "bill_id": "gojo-r8-december-25",
       "level": "normal",
-      "summary": "「働く者の声を尊重した労働時間法制の実現を求める意見書の提出について」は、令和8年第3回（9月）定例会の公式議決結果一覧に発議案第5号として掲載されています。議決日は令和8年9月18日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「働く者の声を尊重した労働時間法制の実現を求める意見書の提出について」は、令和8年第3回（9月）定例会の公式議決結果一覧に発議案第5号として掲載されています。議決日は令和8年9月18日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
+      "summary": "「議会運営委員会委員の選任について」は、令和8年第4回12月定例会の公式議決内容に選第5号として掲載されています。結果は「議長指名」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「議会運営委員会委員の選任について」は、令和8年第4回12月定例会の公式議決内容に選第5号として掲載されています。結果は「議長指名」でした。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf"
     },
     {
-      "bill_id": "sakurai-r8-september-41",
+      "bill_id": "gojo-r8-december-26",
       "level": "normal",
-      "summary": "「議員派遣の件」は、令和8年第3回（9月）定例会の公式議決結果一覧に発議案第6号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議員派遣の件」は、令和8年第3回（9月）定例会の公式議決結果一覧に発議案第6号として掲載されています。議決日は令和8年9月30日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
-    },
-    {
-      "bill_id": "sakurai-r8-september-42",
-      "level": "normal",
-      "summary": "「教育委員会委員の任命につき同意を求めることについて」は、令和8年第3回（9月）定例会の公式議決結果一覧に同第16号として掲載されています。議決日は令和8年9月30日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「教育委員会委員の任命につき同意を求めることについて」は、令和8年第3回（9月）定例会の公式議決結果一覧に同第16号として掲載されています。議決日は令和8年9月30日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
-    },
-    {
-      "bill_id": "sakurai-r8-september-43",
-      "level": "normal",
-      "summary": "「公平委員会委員の選任につき同意を求めることについて」は、令和8年第3回（9月）定例会の公式議決結果一覧に同第17号として掲載されています。議決日は令和8年9月30日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「公平委員会委員の選任につき同意を求めることについて」は、令和8年第3回（9月）定例会の公式議決結果一覧に同第17号として掲載されています。議決日は令和8年9月30日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
-    },
-    {
-      "bill_id": "sakurai-r8-september-44",
-      "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦について」は、令和8年第3回（9月）定例会の公式議決結果一覧に諮第1号として掲載されています。議決日は令和8年9月30日、結果は「承認」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「人権擁護委員候補者の推薦について」は、令和8年第3回（9月）定例会の公式議決結果一覧に諮第1号として掲載されています。議決日は令和8年9月30日、結果は「承認」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
-    },
-    {
-      "bill_id": "sakurai-r8-september-45",
-      "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦について」は、令和8年第3回（9月）定例会の公式議決結果一覧に諮第2号として掲載されています。議決日は令和8年9月30日、結果は「承認」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「人権擁護委員候補者の推薦について」は、令和8年第3回（9月）定例会の公式議決結果一覧に諮第2号として掲載されています。議決日は令和8年9月30日、結果は「承認」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
-    },
-    {
-      "bill_id": "sakurai-r8-september-46",
-      "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦について」は、令和8年第3回（9月）定例会の公式議決結果一覧に諮第3号として掲載されています。議決日は令和8年9月30日、結果は「承認」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「人権擁護委員候補者の推薦について」は、令和8年第3回（9月）定例会の公式議決結果一覧に諮第3号として掲載されています。議決日は令和8年9月30日、結果は「承認」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
-    },
-    {
-      "bill_id": "sakurai-r8-september-47",
-      "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦について」は、令和8年第3回（9月）定例会の公式議決結果一覧に諮第4号として掲載されています。議決日は令和8年9月30日、結果は「承認」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「人権擁護委員候補者の推薦について」は、令和8年第3回（9月）定例会の公式議決結果一覧に諮第4号として掲載されています。議決日は令和8年9月30日、結果は「承認」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9618.html"
-    },
-    {
-      "bill_id": "sakurai-r8-december-01",
-      "level": "normal",
-      "summary": "「専決処分の報告、承認を求めることについて（損害賠償の額を定めることについて）」は、令和8年第4回（12月）定例会の公式議決結果一覧に報第18号として掲載されています。議決日は令和8年12月11日、結果は「承認」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告、承認を求めることについて（損害賠償の額を定めることについて）」は、令和8年第4回（12月）定例会の公式議決結果一覧に報第18号として掲載されています。議決日は令和8年12月11日、結果は「承認」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html"
-    },
-    {
-      "bill_id": "sakurai-r8-december-02",
-      "level": "normal",
-      "summary": "「令和8年度桜井市一般会計補正予算（第3号）」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第64号として掲載されています。議決日は令和8年12月18日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度桜井市一般会計補正予算（第3号）」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第64号として掲載されています。議決日は令和8年12月18日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html"
-    },
-    {
-      "bill_id": "sakurai-r8-december-03",
-      "level": "normal",
-      "summary": "「令和8年度桜井市国民健康保険特別会計補正予算（第2号）」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第65号として掲載されています。議決日は令和8年12月18日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度桜井市国民健康保険特別会計補正予算（第2号）」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第65号として掲載されています。議決日は令和8年12月18日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html"
-    },
-    {
-      "bill_id": "sakurai-r8-december-04",
-      "level": "normal",
-      "summary": "「令和8年度桜井市介護保険特別会計補正予算（第3号）」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第66号として掲載されています。議決日は令和8年12月18日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度桜井市介護保険特別会計補正予算（第3号）」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第66号として掲載されています。議決日は令和8年12月18日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html"
-    },
-    {
-      "bill_id": "sakurai-r8-december-05",
-      "level": "normal",
-      "summary": "「令和8年度桜井市下水道事業会計補正予算（第1号）」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第67号として掲載されています。議決日は令和8年12月11日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度桜井市下水道事業会計補正予算（第1号）」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第67号として掲載されています。議決日は令和8年12月11日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html"
-    },
-    {
-      "bill_id": "sakurai-r8-december-06",
-      "level": "normal",
-      "summary": "「令和7年度桜井市下水道事業会計未処分利益剰余金の処分について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第68号として掲載されています。議決日は令和8年12月11日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度桜井市下水道事業会計未処分利益剰余金の処分について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第68号として掲載されています。議決日は令和8年12月11日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html"
-    },
-    {
-      "bill_id": "sakurai-r8-december-07",
-      "level": "normal",
-      "summary": "「桜井市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の全部改正について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第69号として掲載されています。議決日は令和8年12月18日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の全部改正について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第69号として掲載されています。議決日は令和8年12月18日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html"
-    },
-    {
-      "bill_id": "sakurai-r8-december-08",
-      "level": "normal",
-      "summary": "「一般職の職員の給与に関する条例等の一部改正について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第70号として掲載されています。議決日は令和8年12月11日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「一般職の職員の給与に関する条例等の一部改正について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第70号として掲載されています。議決日は令和8年12月11日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html"
-    },
-    {
-      "bill_id": "sakurai-r8-december-09",
-      "level": "normal",
-      "summary": "「特別職の職員で常勤のものの給与に関する条例及び教育長の給与、勤務時間その他の勤務条件に関する条例の一部改正について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第71号として掲載されています。議決日は令和8年12月18日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「特別職の職員で常勤のものの給与に関する条例及び教育長の給与、勤務時間その他の勤務条件に関する条例の一部改正について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第71号として掲載されています。議決日は令和8年12月18日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html"
-    },
-    {
-      "bill_id": "sakurai-r8-december-10",
-      "level": "normal",
-      "summary": "「桜井市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第72号として掲載されています。議決日は令和8年12月18日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第72号として掲載されています。議決日は令和8年12月18日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html"
-    },
-    {
-      "bill_id": "sakurai-r8-december-11",
-      "level": "normal",
-      "summary": "「桜井市税条例の一部改正について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第73号として掲載されています。議決日は令和8年12月18日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市税条例の一部改正について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第73号として掲載されています。議決日は令和8年12月18日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html"
-    },
-    {
-      "bill_id": "sakurai-r8-december-12",
-      "level": "normal",
-      "summary": "「桜井市立学校設置条例の一部改正について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第74号として掲載されています。議決日は令和8年12月18日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市立学校設置条例の一部改正について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第74号として掲載されています。議決日は令和8年12月18日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html"
-    },
-    {
-      "bill_id": "sakurai-r8-december-13",
-      "level": "normal",
-      "summary": "「桜井市中和幹線沿道大福地区企業誘致条例の一部改正について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第75号として掲載されています。議決日は令和8年12月11日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市中和幹線沿道大福地区企業誘致条例の一部改正について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第75号として掲載されています。議決日は令和8年12月11日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html"
-    },
-    {
-      "bill_id": "sakurai-r8-december-14",
-      "level": "normal",
-      "summary": "「工事請負契約の締結について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第76号として掲載されています。議決日は令和8年12月18日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「工事請負契約の締結について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第76号として掲載されています。議決日は令和8年12月18日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html"
-    },
-    {
-      "bill_id": "sakurai-r8-december-15",
-      "level": "normal",
-      "summary": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第77号として掲載されています。議決日は令和8年12月11日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第77号として掲載されています。議決日は令和8年12月11日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html"
-    },
-    {
-      "bill_id": "sakurai-r8-december-16",
-      "level": "normal",
-      "summary": "「火葬場の整備等に対する国の財政支援を求める意見書の提出について」は、令和8年第4回（12月）定例会の公式議決結果一覧に発議案第7号として掲載されています。議決日は令和8年12月11日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「火葬場の整備等に対する国の財政支援を求める意見書の提出について」は、令和8年第4回（12月）定例会の公式議決結果一覧に発議案第7号として掲載されています。議決日は令和8年12月11日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html"
-    },
-    {
-      "bill_id": "sakurai-r8-december-17",
-      "level": "normal",
-      "summary": "「特別児童扶養手当の所得制限の撤廃を求める意見書の提出について」は、令和8年第4回（12月）定例会の公式議決結果一覧に発議案第8号として掲載されています。議決日は令和8年12月11日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「特別児童扶養手当の所得制限の撤廃を求める意見書の提出について」は、令和8年第4回（12月）定例会の公式議決結果一覧に発議案第8号として掲載されています。議決日は令和8年12月11日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html"
-    },
-    {
-      "bill_id": "sakurai-r8-december-18",
-      "level": "normal",
-      "summary": "「奈良県広域水道企業団議会議員の選挙について」は、令和8年第4回（12月）定例会の公式議決結果一覧に選第6号として掲載されています。議決日は令和8年12月11日、結果は「当選」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「奈良県広域水道企業団議会議員の選挙について」は、令和8年第4回（12月）定例会の公式議決結果一覧に選第6号として掲載されています。議決日は令和8年12月11日、結果は「当選」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html"
-    },
-    {
-      "bill_id": "sakurai-r8-december-19",
-      "level": "normal",
-      "summary": "「桜井市議会の個人情報の保護に関する条例の一部改正について」は、令和8年第4回（12月）定例会の公式議決結果一覧に委員会提出議案第1号として掲載されています。議決日は令和8年12月11日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「桜井市議会の個人情報の保護に関する条例の一部改正について」は、令和8年第4回（12月）定例会の公式議決結果一覧に委員会提出議案第1号として掲載されています。議決日は令和8年12月11日、結果は「原案可決確定」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html"
-    },
-    {
-      "bill_id": "sakurai-r8-december-20",
-      "level": "normal",
-      "summary": "「固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年第4回（12月）定例会の公式議決結果一覧に同第18号として掲載されています。議決日は令和8年12月18日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年第4回（12月）定例会の公式議決結果一覧に同第18号として掲載されています。議決日は令和8年12月18日、結果は「同意」です。公式資料（桜井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/gianitiran/giketsuankenjiko/reiwa8nen/9619.html"
+      "summary": "「五條市議会議員の定数を定める条例の一部改正について」は、令和8年第4回12月定例会の公式議決内容に発議第5号として掲載されています。結果は「否決」でした。議員定数に関する条例改正案は否決されました。賛否数は公式資料で未確認です。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「五條市議会議員の定数を定める条例の一部改正について」は、令和8年第4回12月定例会の公式議決内容に発議第5号として掲載されています。結果は「否決」でした。議員定数に関する条例改正案は否決されました。賛否数は公式資料で未確認です。公式資料（五條市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_giketsunaiyou.pdf"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-june",
-      "member_name": "井戸良美",
-      "faction": "新政自民クラブ",
+      "member_name": "秋本直嗣",
+      "faction": null,
       "topics": [
-        "桜井市の観光戦略について",
-        "国民スポーツ大会 奈良開催の桜井市の対応について"
+        "小学校のトイレの改修状況について",
+        "子育て支援について",
+        "空き家の利活用と現状について",
+        "使用していない田や農地の取扱いについて",
+        "豪雨災害を見据えたマイ・タイムラインについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/ipanshitsumontsukoku/reiwa8nen/9775.html",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_shitsumon__.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-june",
-      "member_name": "岡田光司",
-      "faction": "桜井黎明の会",
+      "member_name": "田中隆史",
+      "faction": null,
       "topics": [
-        "新たな時代の地方自治への取り組みについて",
-        "独居高齢者の安全を守る緊急通報体制について"
+        "登下校における児童・生徒の安全対策について",
+        "歴史観光資源について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/ipanshitsumontsukoku/reiwa8nen/9775.html",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_shitsumon__.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-june",
-      "member_name": "大西亘",
-      "faction": "公明党",
+      "member_name": "山口耕司",
+      "faction": null,
       "topics": [
-        "通級指導教室、かがやき教室の整備充実について",
-        "若年層の献血啓発と協力拡大について",
-        "視覚障がい者等の移動と情報取得を支えるナビレンスの導入について"
+        "住民活動を支援する補助金について",
+        "五條駅周辺整備基本構想について",
+        "人口減少について",
+        "３月議会で附帯決議された案件のその後について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/ipanshitsumontsukoku/reiwa8nen/9775.html",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_shitsumon__.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-june",
-      "member_name": "杉山歳和",
-      "faction": "青垣まほろばの会",
+      "member_name": "吉田正",
+      "faction": null,
       "topics": [
-        "桜井市のスポーツ普及と市民の健康づくり"
+        "防犯灯の設置状況について",
+        "学校の校舎及び設備の老朽化について",
+        "部活動の地域移行について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/ipanshitsumontsukoku/reiwa8nen/9775.html",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_shitsumon__.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-june",
-      "member_name": "鍛治結花",
+      "member_name": "小笠原由子",
       "faction": null,
       "topics": [
-        "多頭飼育崩壊などへの包括的な支援体制について",
-        "支援を必要とする方への福祉的な対応を含めた管理不全な状態の建物、いわゆるごみ屋敷問題への対策について"
+        "中学校における部活動の地域移行について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/ipanshitsumontsukoku/reiwa8nen/9775.html",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_shitsumon__.pdf",
       "sort_order": 5
     },
     {
-      "session_id": "r8-september",
-      "member_name": "札辻輝巳",
-      "faction": "新政自民クラブ",
-      "topics": [
-        "松井市長4期目の成果と課題について",
-        "上之郷地域における小さな拠点整備・上之郷公民館のリニューアルについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/ipanshitsumontsukoku/reiwa8nen/9776.html",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "大西亘",
-      "faction": "公明党",
-      "topics": [
-        "学校給食費無償化の継続と安定的な制度設計について",
-        "地域防災計画の見直しと個別避難計画の推進体制及び防災訓練の充実について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/ipanshitsumontsukoku/reiwa8nen/9776.html",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "島岡誠",
-      "faction": "青垣まほろばの会",
-      "topics": [
-        "来年度の予算編成及び事業の方針について",
-        "高齢者施策の取組について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/ipanshitsumontsukoku/reiwa8nen/9776.html",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "岡田光司",
-      "faction": "桜井黎明の会",
-      "topics": [
-        "実効性ある防災対策とBCPの構築について",
-        "保育士・幼稚園教諭が安心して働ける環境づくりについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/ipanshitsumontsukoku/reiwa8nen/9776.html",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "久保田裕一",
+      "session_id": "r8-june",
+      "member_name": "仲山嘉",
       "faction": null,
       "topics": [
-        "倉橋ため池周辺整備等について",
-        "義務教育についての制服等の無償化について"
+        "タクシーチケットの代用案について",
+        "ベストラインシダーアリーナ付近の新駅について",
+        "防犯カメラ補助金について",
+        "若者の雇用創出と企業誘致について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/ipanshitsumontsukoku/reiwa8nen/9776.html",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "山岡康了",
-      "faction": "桜井黎明の会",
-      "topics": [
-        "災害時の避難所機能の維持"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/ipanshitsumontsukoku/reiwa8nen/9776.html",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_shitsumon__.pdf",
       "sort_order": 6
     },
     {
-      "session_id": "r8-september",
-      "member_name": "工藤敏太郎",
+      "session_id": "r8-june",
+      "member_name": "中本賢二",
       "faction": null,
       "topics": [
-        "人口減少時代における持続可能な組織運営について"
+        "生成ＡＩの活用とＤＸの推進について",
+        "地域資源を生かした観光振興について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/ipanshitsumontsukoku/reiwa8nen/9776.html",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_shitsumon__.pdf",
       "sort_order": 7
     },
     {
-      "session_id": "r8-september",
-      "member_name": "東俊克",
-      "faction": "新政自民クラブ",
+      "session_id": "r8-june",
+      "member_name": "谷勝啓",
+      "faction": null,
       "topics": [
-        "市内の浸水冠水対応について"
+        "市道の補修対応について",
+        "犯罪被害の市民への通知について",
+        "建設工事の入札制度について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/ipanshitsumontsukoku/reiwa8nen/9776.html",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_06teireikai_shitsumon__.pdf",
       "sort_order": 8
     },
     {
       "session_id": "r8-september",
-      "member_name": "鍛治結花",
+      "member_name": "秋本直嗣",
       "faction": null,
       "topics": [
-        "第10期介護保険事業計画について",
-        "クビアカツヤカミキリから桜井市の桜を守る対策について",
-        "災害・渇水時における市民の生活用水の確保について"
+        "吉野川祭りについて",
+        "五條市における観光と地域経済について",
+        "学校給食における食物アレルギー対応について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/ipanshitsumontsukoku/reiwa8nen/9776.html",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_shitsumon_.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "吉田雅範",
+      "faction": null,
+      "topics": [
+        "クビアカツヤカミキリについて",
+        "公園の管理体制について",
+        "市長の政治姿勢について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_shitsumon_.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "田中隆史",
+      "faction": null,
+      "topics": [
+        "防災対策について",
+        "人権に対する取組について",
+        "公民連携の現状と推進について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_shitsumon_.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "中本賢二",
+      "faction": null,
+      "topics": [
+        "防災気象情報について",
+        "避難所（多様な避難者）対応について",
+        "南部中核拠点（五條県有地）整備について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_shitsumon_.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "小笠原由子",
+      "faction": null,
+      "topics": [
+        "中学校部活動平日拠点校化について",
+        "育児休業中の学童保育利用について",
+        "感震ブレーカーの設置促進について",
+        "クビアカツヤカミキリ対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_shitsumon_.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "山口耕司",
+      "faction": null,
+      "topics": [
+        "市民の健康を守る予防接種事業について",
+        "災害に備える事業について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_shitsumon_.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "仲山嘉",
+      "faction": null,
+      "topics": [
+        "若い世代に選ばれる五條市について",
+        "若い世代が働き続けられる五條市について",
+        "生成ＡＩを活用した行政サービスと業務改革について",
+        "次世代につなぐ五條市の農業振興について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_shitsumon_.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "福塚実",
+      "faction": null,
+      "topics": [
+        "五條市の防災について",
+        "五條市の定住促進について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_shitsumon_.pdf",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "谷勝啓",
+      "faction": null,
+      "topics": [
+        "大野新田町の宅地造成の現状について",
+        "市道の補修対応について",
+        "建設・測量工事の入札制度について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_09teireikai_shitsumon_.pdf",
       "sort_order": 9
     },
     {
       "session_id": "r8-december",
-      "member_name": "阪口豊",
-      "faction": "新政自民クラブ",
+      "member_name": "吉田雅範",
+      "faction": null,
       "topics": [
-        "市街化調整区域における土地利用制度の運用見直しについて",
-        "第6次桜井市総合計画後期基本計画及び第3期まち・ひと・しごと総合戦略について",
-        "公共施設の最適化について"
+        "クビアカツヤカミキリの被害対策について",
+        "五條市バイオマス構想の取組状況について",
+        "ＬＥＤ照明の導入について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/ipanshitsumontsukoku/reiwa8nen/9777.html",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_shitsumon.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-december",
-      "member_name": "杉山歳和",
-      "faction": "青垣まほろばの会",
+      "member_name": "田中隆史",
+      "faction": null,
       "topics": [
-        "世界遺産登録を契機とした観光振興とスポーツツーリズムによる地域活性化について"
+        "五條市の財政状況と今後の健全な財政運営について",
+        "高齢者が安心して暮らせる介護福祉と健康長寿のまちづくりについて",
+        "交流人口を増やすことについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/ipanshitsumontsukoku/reiwa8nen/9777.html",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_shitsumon.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-december",
-      "member_name": "岡田光司",
-      "faction": "桜井黎明の会",
+      "member_name": "小笠原由子",
+      "faction": null,
       "topics": [
-        "ふるさと寄附金を生かした「選ばれるまち桜井」づくりについて"
+        "ｅスポーツの活用について",
+        "電子投票について",
+        "学習用端末の適正な運用について",
+        "将来を見据えた小・中学校の再編について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/ipanshitsumontsukoku/reiwa8nen/9777.html",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_shitsumon.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-december",
-      "member_name": "大西亘",
-      "faction": "公明党",
+      "member_name": "山口耕司",
+      "faction": null,
       "topics": [
-        "若者の定住促進に向けた奨学金返済支援について",
-        "ふるさと住民登録制度の導入について",
-        "5歳児健診の導入と切れ目のない発達支援について"
+        "帯状疱疹ワクチンについて",
+        "投票区再編に伴う投票環境の充実について",
+        "蓄電池事業について",
+        "頼れる人がいない時代における地域福祉の充実と社会福祉協議会との連携について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/ipanshitsumontsukoku/reiwa8nen/9777.html",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_shitsumon.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-december",
-      "member_name": "東俊克",
-      "faction": "新政自民クラブ",
+      "member_name": "吉田正",
+      "faction": null,
       "topics": [
-        "学校における校外活動時の安全確保について"
+        "有害鳥獣対策及び運営について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/ipanshitsumontsukoku/reiwa8nen/9777.html",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_shitsumon.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-december",
-      "member_name": "鍛治結花",
+      "member_name": "中本賢二",
       "faction": null,
       "topics": [
-        "子どもたちの多様化に対応した教育環境とすべての子どもの育ちと学びの保障について",
-        "子どもの人権を守り、自分らしく幸せに生きるための包括的性教育について",
-        "部活動の地域展開の現状と今後の方向性について"
+        "五條市における熊対策と農業被害への対応について",
+        "高齢者等の買物支援について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/ipanshitsumontsukoku/reiwa8nen/9777.html",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_shitsumon.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-december",
-      "member_name": "久保田裕一",
+      "member_name": "藤冨美恵子",
       "faction": null,
       "topics": [
-        "移住定住について",
-        "有害鳥獣による被害について",
-        "第85回国民スポーツ大会開催について"
+        "ＪＲ五条駅前整備について",
+        "大腸がん検診について",
+        "粗大ごみの収集について",
+        "猫塚古墳について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/ipanshitsumontsukoku/reiwa8nen/9777.html",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_shitsumon.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-december",
-      "member_name": "土家靖起",
+      "member_name": "谷勝啓",
       "faction": null,
       "topics": [
-        "防災対策・災害への備えについて",
-        "山田寺跡の世界遺産登録を活かす方策について",
-        "人口減少を踏まえた持続可能な自治体運営について"
+        "大野新田町の産業廃棄物の山について",
+        "市街化調整区域の規制緩和について",
+        "五條東中学校及び周辺地域に下水道管が整備されていないことについて",
+        "市道の補修対応について",
+        "二見地区の市道崩壊について",
+        "建設・測量工事の入札制度について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/ipanshitsumontsukoku/reiwa8nen/9777.html",
+      "source_url": "https://www.city.gojo.lg.jp/material/files/group/44/R08_12teireikai_shitsumon.pdf",
       "sort_order": 8
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "山岡康了",
-      "faction": "桜井黎明の会",
-      "topics": [
-        "学童保育における学習支援の充実と放課後子ども教室との連携について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/ipanshitsumontsukoku/reiwa8nen/9777.html",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "小西誠次",
-      "faction": null,
-      "topics": [
-        "学童保育の適正化と長期休暇中の昼食支援について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/kaigi/ipanshitsumontsukoku/reiwa8nen/9777.html",
-      "sort_order": 10
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "鍛治結花",
+      "name": "田中隆史",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/giinmeibo/ginmeibo/index.html"
+      "faction": "五星会",
+      "source_url": "https://www.city.gojo.lg.jp/soshiki/gikai/3/13826.html"
     },
     {
       "seat_number": 2,
-      "name": "久保田裕一",
-      "role": "副議長",
-      "faction": null,
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/giinmeibo/ginmeibo/index.html"
+      "name": "小笠原由子",
+      "role": null,
+      "faction": "女性あたらしい風の会",
+      "source_url": "https://www.city.gojo.lg.jp/soshiki/gikai/3/13826.html"
     },
     {
       "seat_number": 3,
-      "name": "島岡誠",
-      "role": null,
-      "faction": "青垣まほろばの会",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/giinmeibo/ginmeibo/index.html"
+      "name": "中本賢二",
+      "role": "副議長",
+      "faction": "五星会",
+      "source_url": "https://www.city.gojo.lg.jp/soshiki/gikai/3/13826.html"
     },
     {
       "seat_number": 4,
-      "name": "杉山歳和",
+      "name": "仲山嘉",
       "role": null,
-      "faction": "青垣まほろばの会",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/giinmeibo/ginmeibo/index.html"
+      "faction": "無所属の会",
+      "source_url": "https://www.city.gojo.lg.jp/soshiki/gikai/3/13826.html"
     },
     {
       "seat_number": 5,
-      "name": "山岡康了",
+      "name": "秋本直嗣",
       "role": null,
-      "faction": "桜井黎明の会",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/giinmeibo/ginmeibo/index.html"
+      "faction": "五星会",
+      "source_url": "https://www.city.gojo.lg.jp/soshiki/gikai/3/13826.html"
     },
     {
       "seat_number": 6,
-      "name": "工藤敏太郎",
+      "name": "谷勝啓",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/giinmeibo/ginmeibo/index.html"
+      "faction": "無所属の会",
+      "source_url": "https://www.city.gojo.lg.jp/soshiki/gikai/3/13826.html"
     },
     {
       "seat_number": 7,
-      "name": "小西誠次",
+      "name": "吉田正",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/giinmeibo/ginmeibo/index.html"
+      "faction": "創新クラブ",
+      "source_url": "https://www.city.gojo.lg.jp/soshiki/gikai/3/13826.html"
     },
     {
       "seat_number": 8,
-      "name": "大園光昭",
+      "name": "窪佳秀",
       "role": "議長",
-      "faction": "公明党",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/giinmeibo/ginmeibo/index.html"
+      "faction": "清志会",
+      "source_url": "https://www.city.gojo.lg.jp/soshiki/gikai/3/13826.html"
     },
     {
       "seat_number": 9,
-      "name": "井戸良美",
+      "name": "福塚実",
       "role": null,
-      "faction": "新政自民クラブ",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/giinmeibo/ginmeibo/index.html"
+      "faction": "清志会",
+      "source_url": "https://www.city.gojo.lg.jp/soshiki/gikai/3/13826.html"
     },
     {
       "seat_number": 10,
-      "name": "大西亘",
+      "name": "山口耕司",
       "role": null,
-      "faction": "公明党",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/giinmeibo/ginmeibo/index.html"
+      "faction": "創新クラブ",
+      "source_url": "https://www.city.gojo.lg.jp/soshiki/gikai/3/13826.html"
     },
     {
       "seat_number": 11,
-      "name": "阪口豊",
+      "name": "吉田雅範",
       "role": null,
-      "faction": "新政自民クラブ",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/giinmeibo/ginmeibo/index.html"
+      "faction": "清志会",
+      "source_url": "https://www.city.gojo.lg.jp/soshiki/gikai/3/13826.html"
     },
     {
       "seat_number": 12,
-      "name": "西忠吉",
+      "name": "藤冨美恵子",
       "role": null,
-      "faction": "桜井黎明の会",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/giinmeibo/ginmeibo/index.html"
-    },
-    {
-      "seat_number": 13,
-      "name": "岡田光司",
-      "role": null,
-      "faction": "桜井黎明の会",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/giinmeibo/ginmeibo/index.html"
-    },
-    {
-      "seat_number": 14,
-      "name": "土家靖起",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/giinmeibo/ginmeibo/index.html"
-    },
-    {
-      "seat_number": 15,
-      "name": "東俊克",
-      "role": null,
-      "faction": "新政自民クラブ",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/giinmeibo/ginmeibo/index.html"
-    },
-    {
-      "seat_number": 16,
-      "name": "札辻輝巳",
-      "role": null,
-      "faction": "新政自民クラブ",
-      "source_url": "https://www.city.sakurai.lg.jp/sosiki/gikaijimukyoku/giinmeibo/ginmeibo/index.html"
+      "faction": "女性あたらしい風の会",
+      "source_url": "https://www.city.gojo.lg.jp/soshiki/gikai/3/13826.html"
     }
   ]
 }
