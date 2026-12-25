@@ -2,735 +2,492 @@
  "sessions": [
   {
    "id": "r8-may-extra",
-   "name": "令和8年第3回川上村議会臨時会",
+   "name": "令和8年第2回東吉野村議会臨時会",
    "kind": "臨時会",
    "starts_on": "2026-05-08",
    "ends_on": "2026-05-08",
    "status": "held",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/2026-6.pdf",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/05/広報東吉野2026-6月号_no638-P1-11.pdf",
    "sort_order": 1,
-   "summary": "議長・副議長の選出と委員会委員等の選出が行われました（広報かわかみ2026年6月号）。"
+   "summary": "5月8日に召集され、専決処分報告3件と議会役員の選任等が行われました。専決処分は全会一致で承認されました。出典は広報ひがしよしの2026年6月号No.638です。"
   },
   {
    "id": "r8-june",
-   "name": "令和8年第3回川上村議会定例会（6月）",
+   "name": "令和8年第3回東吉野村議会定例会",
    "kind": "定例会",
-   "starts_on": "2026-06-09",
-   "ends_on": null,
+   "starts_on": "2026-06-19",
+   "ends_on": "2026-06-25",
    "status": "held",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/08/広報東吉野2026-9月号_no641-P1-23.pdf",
    "sort_order": 2,
-   "summary": "13議案が上程され、いずれも承認・可決されました（広報かわかみ2026年7月号）。見出し単位で8件を収録しており、農業委員会委員7名の選任の数え方等により公式の13議案とは件数が一致しません。一般質問2人。会期番号は広報の表示どおりで、5月臨時会も第3回と表示されています。"
-  },
-  {
-   "id": "r8-august-extra",
-   "name": "令和8年第5回川上村議会臨時会",
-   "kind": "臨時会",
-   "starts_on": "2026-08-28",
-   "ends_on": "2026-08-28",
-   "status": "held",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
-   "sort_order": 3,
-   "summary": "2議案が上程され、条例の制定については否決、補正予算については可決されました（広報かわかみ2026年10月号）。"
+   "summary": "6月19日から25日までの7日間の会期で開かれ、条例の一部改正、一般会計・特別会計・簡易水道事業会計の補正予算などが審議され、いずれも原案どおり可決・承認されました。見出し単位で9件を収録しています。一般質問の掲載は広報で確認できません。出典は広報ひがしよしの2026年9月号No.641です。"
   },
   {
    "id": "r8-september",
-   "name": "令和8年第6回川上村議会定例会（9月）",
+   "name": "令和8年第4回東吉野村議会定例会",
    "kind": "定例会",
-   "starts_on": "2026-09-08",
-   "ends_on": "2026-09-14",
+   "starts_on": "2026-09-04",
+   "ends_on": "2026-09-11",
    "status": "held",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
-   "sort_order": 4,
-   "summary": "令和7年度決算の認定など15議案並びに追加議件3議案が上程され、いずれも承認・可決・認定・同意されました（広報かわかみ2026年10月号）。議員定数を8人から7人に改める発議が可決されました。一般質問3人。"
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/09/広報東吉野2026-10月号_no642-P1-17.pdf",
+   "sort_order": 3,
+   "summary": "9月4日から11日までの8日間の会期で開かれ、令和7年度歳入歳出決算、令和8年度一般会計補正予算などが審議され、いずれも原案どおり可決・承認されました。見出し単位で7件を収録しています。一般質問の掲載は広報で確認できません。出典は広報ひがしよしの2026年10月号No.642です。"
   },
   {
    "id": "r8-december",
-   "name": "令和8年12月川上村議会定例会",
+   "name": "令和8年12月東吉野村議会定例会",
    "kind": "定例会",
    "starts_on": null,
    "ends_on": null,
    "status": "held",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/",
-   "sort_order": 5,
-   "summary": "議案一覧・審議結果・一般質問は公式サイトで未公表のため収録していません（広報かわかみ最新2026年12月号に議会記事なし）。"
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/pr/",
+   "sort_order": 4,
+   "summary": "2026年12月25日確認時点で、議案一覧・審議結果・一般質問は公式サイトで未公表です（広報最新号は2026年12月号No.644で議会記事の掲載なし）。報道の内容は公式確認まで掲載しません。"
   },
   {
    "id": "r9-march",
-   "name": "令和9年3月川上村議会定例会",
+   "name": "令和9年3月東吉野村議会定例会",
    "kind": "定例会",
    "starts_on": null,
    "ends_on": null,
    "status": "scheduled",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800229/",
-   "sort_order": 6,
-   "summary": "開催予定です。日程・議案は公式サイトで未公表です。"
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/pr/",
+   "sort_order": 5,
+   "summary": "開催予定です。日程・議案・質問者は公式サイトで未公表です。"
   }
  ],
  "bills": [
   {
-   "id": "kawakami-r8-may-extra-01",
+   "id": "higashiyoshino-r8-may-extra-01",
    "session_id": "r8-may-extra",
-   "number_label": "選挙",
-   "kind": "選挙",
-   "title": "川上村議会議長の選出について",
-   "result": "選出",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/2026-6.pdf",
+   "number_label": "選任",
+   "kind": "選任",
+   "title": "議長の選任について",
+   "result": "選任",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/05/広報東吉野2026-6月号_no638-P1-11.pdf",
    "source_is_pdf": true,
    "sort_order": 1
   },
   {
-   "id": "kawakami-r8-may-extra-02",
+   "id": "higashiyoshino-r8-may-extra-02",
    "session_id": "r8-may-extra",
-   "number_label": "選挙",
-   "kind": "選挙",
-   "title": "川上村議会副議長の選出について",
-   "result": "選出",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/2026-6.pdf",
+   "number_label": "選任",
+   "kind": "選任",
+   "title": "副議長の選任について",
+   "result": "選任",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/05/広報東吉野2026-6月号_no638-P1-11.pdf",
    "source_is_pdf": true,
    "sort_order": 2
   },
   {
-   "id": "kawakami-r8-june-01",
-   "session_id": "r8-june",
+   "id": "higashiyoshino-r8-may-extra-03",
+   "session_id": "r8-may-extra",
    "number_label": "承認",
    "kind": "承認",
-   "title": "専決処分の承認を求めることについて（令和7年度川上村一般会計予算補正（第7号）について）",
+   "title": "東吉野村村税条例の一部改正（専決処分）",
    "result": "承認",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "kawakami-r8-june-02",
-   "session_id": "r8-june",
-   "number_label": "承認",
-   "kind": "承認",
-   "title": "専決処分の承認を求めることについて（川上村税条例等の一部改正について）",
-   "result": "承認",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "kawakami-r8-june-03",
-   "session_id": "r8-june",
-   "number_label": "承認",
-   "kind": "承認",
-   "title": "専決処分の承認を求めることについて（川上村介護保険条例の一部改正について）",
-   "result": "承認",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/05/広報東吉野2026-6月号_no638-P1-11.pdf",
    "source_is_pdf": true,
    "sort_order": 3
   },
   {
-   "id": "kawakami-r8-june-04",
-   "session_id": "r8-june",
-   "number_label": "議案",
-   "kind": "議案",
-   "title": "川上村消防団員等公務災害補償に関する一部改正について",
-   "result": "可決",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf",
+   "id": "higashiyoshino-r8-may-extra-04",
+   "session_id": "r8-may-extra",
+   "number_label": "承認",
+   "kind": "承認",
+   "title": "東吉野村国民健康保険税条例の一部改正（専決処分）",
+   "result": "承認",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/05/広報東吉野2026-6月号_no638-P1-11.pdf",
    "source_is_pdf": true,
    "sort_order": 4
   },
   {
-   "id": "kawakami-r8-june-05",
-   "session_id": "r8-june",
-   "number_label": "議案",
-   "kind": "議案",
-   "title": "令和8年度川上村一般会計予算補正（第1号）について",
-   "result": "可決",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf",
+   "id": "higashiyoshino-r8-may-extra-05",
+   "session_id": "r8-may-extra",
+   "number_label": "承認",
+   "kind": "承認",
+   "title": "令和7年度東吉野村一般会計補正予算（第7号）（専決処分）",
+   "result": "承認",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/05/広報東吉野2026-6月号_no638-P1-11.pdf",
    "source_is_pdf": true,
    "sort_order": 5
   },
   {
-   "id": "kawakami-r8-june-06",
+   "id": "higashiyoshino-r8-june-01",
    "session_id": "r8-june",
    "number_label": "議案",
    "kind": "議案",
-   "title": "令和8年度川上村介護保険事業特別会計予算補正（第1号）について",
+   "title": "東吉野村介護保険条例の一部改正",
    "result": "可決",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "kawakami-r8-june-07",
-   "session_id": "r8-june",
-   "number_label": "議案",
-   "kind": "議案",
-   "title": "令和8年度川上村国民健康保険事業特別会計予算補正（第1号）について",
-   "result": "可決",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "kawakami-r8-june-08",
-   "session_id": "r8-june",
-   "number_label": "同意",
-   "kind": "同意",
-   "title": "農業委員会委員の選任について",
-   "result": "同意",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "kawakami-r8-august-extra-01",
-   "session_id": "r8-august-extra",
-   "number_label": "議案",
-   "kind": "議案",
-   "title": "川上村特別職の職員で常勤のものの給料の特例に関する条例の制定",
-   "result": "否決",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/08/広報東吉野2026-9月号_no641-P1-23.pdf",
    "source_is_pdf": true,
    "sort_order": 1
   },
   {
-   "id": "kawakami-r8-august-extra-02",
-   "session_id": "r8-august-extra",
+   "id": "higashiyoshino-r8-june-02",
+   "session_id": "r8-june",
    "number_label": "議案",
    "kind": "議案",
-   "title": "令和8年度川上村一般会計予算補正（第4号）について",
+   "title": "東吉野村消防団員等公務災害補償条例の一部改正",
    "result": "可決",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/08/広報東吉野2026-9月号_no641-P1-23.pdf",
    "source_is_pdf": true,
    "sort_order": 2
   },
   {
-   "id": "kawakami-r8-september-01",
-   "session_id": "r8-september",
-   "number_label": "認定",
-   "kind": "認定",
-   "title": "令和7年度川上村一般会計決算",
-   "result": "認定",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "kawakami-r8-september-02",
-   "session_id": "r8-september",
-   "number_label": "認定",
-   "kind": "認定",
-   "title": "令和7年度川上村村営林野事業特別会計決算",
-   "result": "認定",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "kawakami-r8-september-03",
-   "session_id": "r8-september",
-   "number_label": "認定",
-   "kind": "認定",
-   "title": "令和7年度川上村国民健康保険事業（事業勘定）特別会計決算",
-   "result": "認定",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "id": "higashiyoshino-r8-june-03",
+   "session_id": "r8-june",
+   "number_label": "議案",
+   "kind": "議案",
+   "title": "令和8年度東吉野村一般会計補正予算（第1号）",
+   "result": "可決",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/08/広報東吉野2026-9月号_no641-P1-23.pdf",
    "source_is_pdf": true,
    "sort_order": 3
   },
   {
-   "id": "kawakami-r8-september-04",
-   "session_id": "r8-september",
-   "number_label": "認定",
-   "kind": "認定",
-   "title": "令和7年度川上村国民健康保険事業（直診勘定）特別会計決算",
-   "result": "認定",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "id": "higashiyoshino-r8-june-04",
+   "session_id": "r8-june",
+   "number_label": "議案",
+   "kind": "議案",
+   "title": "令和8年度東吉野村学校給食事業費特別会計補正予算（第1号）",
+   "result": "可決",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/08/広報東吉野2026-9月号_no641-P1-23.pdf",
    "source_is_pdf": true,
    "sort_order": 4
   },
   {
-   "id": "kawakami-r8-september-05",
-   "session_id": "r8-september",
-   "number_label": "認定",
-   "kind": "認定",
-   "title": "令和7年度川上村水没者生活再建対策事業特別会計決算",
-   "result": "認定",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "id": "higashiyoshino-r8-june-05",
+   "session_id": "r8-june",
+   "number_label": "議案",
+   "kind": "議案",
+   "title": "令和8年度東吉野村介護保険特別会計補正予算（第1号）",
+   "result": "可決",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/08/広報東吉野2026-9月号_no641-P1-23.pdf",
    "source_is_pdf": true,
    "sort_order": 5
   },
   {
-   "id": "kawakami-r8-september-06",
-   "session_id": "r8-september",
-   "number_label": "認定",
-   "kind": "認定",
-   "title": "令和7年度川上村歯科診療所特別会計決算",
-   "result": "認定",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "id": "higashiyoshino-r8-june-06",
+   "session_id": "r8-june",
+   "number_label": "議案",
+   "kind": "議案",
+   "title": "令和8年度東吉野村簡易水道事業会計補正予算（第1号）",
+   "result": "可決",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/08/広報東吉野2026-9月号_no641-P1-23.pdf",
    "source_is_pdf": true,
    "sort_order": 6
   },
   {
-   "id": "kawakami-r8-september-07",
-   "session_id": "r8-september",
-   "number_label": "認定",
-   "kind": "認定",
-   "title": "令和7年度川上村介護保険事業（保険事業勘定）特別会計決算",
-   "result": "認定",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "id": "higashiyoshino-r8-june-07",
+   "session_id": "r8-june",
+   "number_label": "報告",
+   "kind": "報告",
+   "title": "有限会社小さな道の駅ひよしのさとの経営状況の報告",
+   "result": "報告",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/08/広報東吉野2026-9月号_no641-P1-23.pdf",
    "source_is_pdf": true,
    "sort_order": 7
   },
   {
-   "id": "kawakami-r8-september-08",
-   "session_id": "r8-september",
-   "number_label": "認定",
-   "kind": "認定",
-   "title": "令和7年度川上村介護保険事業（サービス事業勘定）特別会計決算",
-   "result": "認定",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "id": "higashiyoshino-r8-june-08",
+   "session_id": "r8-june",
+   "number_label": "報告",
+   "kind": "報告",
+   "title": "繰越明許費繰越計算書の報告",
+   "result": "報告",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/08/広報東吉野2026-9月号_no641-P1-23.pdf",
    "source_is_pdf": true,
    "sort_order": 8
   },
   {
-   "id": "kawakami-r8-september-09",
-   "session_id": "r8-september",
-   "number_label": "認定",
-   "kind": "認定",
-   "title": "令和7年度川上村後期高齢者医療特別会計決算",
-   "result": "認定",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "id": "higashiyoshino-r8-june-09",
+   "session_id": "r8-june",
+   "number_label": "報告",
+   "kind": "報告",
+   "title": "簡易水道事業の繰越の報告",
+   "result": "報告",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/08/広報東吉野2026-9月号_no641-P1-23.pdf",
    "source_is_pdf": true,
    "sort_order": 9
   },
   {
-   "id": "kawakami-r8-september-10",
+   "id": "higashiyoshino-r8-september-01",
+   "session_id": "r8-september",
+   "number_label": "同意",
+   "kind": "同意",
+   "title": "人権擁護委員候補者の推薦",
+   "result": "同意",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/09/広報東吉野2026-10月号_no642-P1-17.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "higashiyoshino-r8-september-02",
+   "session_id": "r8-september",
+   "number_label": "報告",
+   "kind": "報告",
+   "title": "令和7年度決算に基づく健全化判断比率及び資金不足比率の報告",
+   "result": "報告",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/09/広報東吉野2026-10月号_no642-P1-17.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "higashiyoshino-r8-september-03",
+   "session_id": "r8-september",
+   "number_label": "議案",
+   "kind": "議案",
+   "title": "東吉野村心身障害者医療費助成条例、東吉野村子ども医療費助成条例、東吉野村ひとり親家庭等医療費助成条例の一部を改正する条例",
+   "result": "可決",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/09/広報東吉野2026-10月号_no642-P1-17.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "higashiyoshino-r8-september-04",
+   "session_id": "r8-september",
+   "number_label": "議案",
+   "kind": "議案",
+   "title": "東吉野村過疎地域持続的発展計画の変更",
+   "result": "可決",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/09/広報東吉野2026-10月号_no642-P1-17.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "higashiyoshino-r8-september-05",
    "session_id": "r8-september",
    "number_label": "認定",
    "kind": "認定",
-   "title": "令和7年度川上村簡易水道事業企業会計決算",
+   "title": "令和7年度東吉野村歳入歳出決算の認定",
    "result": "認定",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/09/広報東吉野2026-10月号_no642-P1-17.pdf",
    "source_is_pdf": true,
-   "sort_order": 10
+   "sort_order": 5
   },
   {
-   "id": "kawakami-r8-september-11",
+   "id": "higashiyoshino-r8-september-06",
    "session_id": "r8-september",
    "number_label": "議案",
    "kind": "議案",
-   "title": "令和8年度川上村一般会計予算補正（第3号）について",
+   "title": "令和8年度東吉野村一般会計補正予算（第2号）",
    "result": "可決",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/09/広報東吉野2026-10月号_no642-P1-17.pdf",
    "source_is_pdf": true,
-   "sort_order": 11
+   "sort_order": 6
   },
   {
-   "id": "kawakami-r8-september-12",
-   "session_id": "r8-september",
-   "number_label": "同意",
-   "kind": "同意",
-   "title": "川上村固定資産評価審査委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "kawakami-r8-september-13",
-   "session_id": "r8-september",
-   "number_label": "同意",
-   "kind": "同意",
-   "title": "教育委員会教育委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "kawakami-r8-september-14",
+   "id": "higashiyoshino-r8-september-07",
    "session_id": "r8-september",
    "number_label": "議案",
    "kind": "議案",
-   "title": "川上村介護保険事業特別会計予算補正（第1号）について",
+   "title": "令和8年度東吉野村介護保険特別会計補正予算（第2号）",
    "result": "可決",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/09/広報東吉野2026-10月号_no642-P1-17.pdf",
    "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "kawakami-r8-september-15",
-   "session_id": "r8-september",
-   "number_label": "議案",
-   "kind": "議案",
-   "title": "川上村特別職の職員で常勤のものの給料の特例に関する条例の制定",
-   "result": "可決",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "kawakami-r8-september-16",
-   "session_id": "r8-september",
-   "number_label": "議案",
-   "kind": "議案",
-   "title": "村道西河東川線鍛掛橋修繕について",
-   "result": "可決",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "kawakami-r8-september-17",
-   "session_id": "r8-september",
-   "number_label": "議案",
-   "kind": "議案",
-   "title": "消防団詰所・地域防災拠点施設整備工事について",
-   "result": "可決",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "kawakami-r8-september-18",
-   "session_id": "r8-september",
-   "number_label": "発議",
-   "kind": "発議",
-   "title": "川上村議会の議員定数条例の一部を改正する条例について",
-   "result": "可決",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
+   "sort_order": 7
   }
  ],
  "bill_contents": [
   {
-   "bill_id": "kawakami-r8-may-extra-01",
+   "bill_id": "higashiyoshino-r8-may-extra-01",
    "level": "normal",
-   "summary": "「川上村議会議長の選出について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「選出」です。議案番号は公式資料に掲載がありません。",
-   "body": "「川上村議会議長の選出について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「選出」です。議案番号は公式資料に掲載がありません。",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/2026-6.pdf"
+   "summary": "「議長の選任について」は、令和8年第2回東吉野村議会臨時会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「選任」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "body": "「議長の選任について」は、令和8年第2回東吉野村議会臨時会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「選任」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/05/広報東吉野2026-6月号_no638-P1-11.pdf"
   },
   {
-   "bill_id": "kawakami-r8-may-extra-02",
+   "bill_id": "higashiyoshino-r8-may-extra-02",
    "level": "normal",
-   "summary": "「川上村議会副議長の選出について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「選出」です。議案番号は公式資料に掲載がありません。",
-   "body": "「川上村議会副議長の選出について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「選出」です。議案番号は公式資料に掲載がありません。",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/2026-6.pdf"
+   "summary": "「副議長の選任について」は、令和8年第2回東吉野村議会臨時会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「選任」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "body": "「副議長の選任について」は、令和8年第2回東吉野村議会臨時会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「選任」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/05/広報東吉野2026-6月号_no638-P1-11.pdf"
   },
   {
-   "bill_id": "kawakami-r8-june-01",
+   "bill_id": "higashiyoshino-r8-may-extra-03",
    "level": "normal",
-   "summary": "「専決処分の承認を求めることについて（令和7年度川上村一般会計予算補正（第7号）について）」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「承認」です。議案番号は公式資料に掲載がありません。",
-   "body": "「専決処分の承認を求めることについて（令和7年度川上村一般会計予算補正（第7号）について）」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「承認」です。議案番号は公式資料に掲載がありません。",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf"
+   "summary": "「東吉野村村税条例の一部改正（専決処分）」は、令和8年第2回東吉野村議会臨時会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「承認」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "body": "「東吉野村村税条例の一部改正（専決処分）」は、令和8年第2回東吉野村議会臨時会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「承認」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/05/広報東吉野2026-6月号_no638-P1-11.pdf"
   },
   {
-   "bill_id": "kawakami-r8-june-02",
+   "bill_id": "higashiyoshino-r8-may-extra-04",
    "level": "normal",
-   "summary": "「専決処分の承認を求めることについて（川上村税条例等の一部改正について）」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「承認」です。議案番号は公式資料に掲載がありません。",
-   "body": "「専決処分の承認を求めることについて（川上村税条例等の一部改正について）」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「承認」です。議案番号は公式資料に掲載がありません。",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf"
+   "summary": "「東吉野村国民健康保険税条例の一部改正（専決処分）」は、令和8年第2回東吉野村議会臨時会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「承認」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "body": "「東吉野村国民健康保険税条例の一部改正（専決処分）」は、令和8年第2回東吉野村議会臨時会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「承認」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/05/広報東吉野2026-6月号_no638-P1-11.pdf"
   },
   {
-   "bill_id": "kawakami-r8-june-03",
+   "bill_id": "higashiyoshino-r8-may-extra-05",
    "level": "normal",
-   "summary": "「専決処分の承認を求めることについて（川上村介護保険条例の一部改正について）」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「承認」です。議案番号は公式資料に掲載がありません。",
-   "body": "「専決処分の承認を求めることについて（川上村介護保険条例の一部改正について）」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「承認」です。議案番号は公式資料に掲載がありません。",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf"
+   "summary": "「令和7年度東吉野村一般会計補正予算（第7号）（専決処分）」は、令和8年第2回東吉野村議会臨時会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「承認」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "body": "「令和7年度東吉野村一般会計補正予算（第7号）（専決処分）」は、令和8年第2回東吉野村議会臨時会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「承認」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/05/広報東吉野2026-6月号_no638-P1-11.pdf"
   },
   {
-   "bill_id": "kawakami-r8-june-04",
+   "bill_id": "higashiyoshino-r8-june-01",
    "level": "normal",
-   "summary": "「川上村消防団員等公務災害補償に関する一部改正について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
-   "body": "「川上村消防団員等公務災害補償に関する一部改正について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf"
+   "summary": "「東吉野村介護保険条例の一部改正」は、令和8年第3回東吉野村議会定例会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「可決」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "body": "「東吉野村介護保険条例の一部改正」は、令和8年第3回東吉野村議会定例会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「可決」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/08/広報東吉野2026-9月号_no641-P1-23.pdf"
   },
   {
-   "bill_id": "kawakami-r8-june-05",
+   "bill_id": "higashiyoshino-r8-june-02",
    "level": "normal",
-   "summary": "「令和8年度川上村一般会計予算補正（第1号）について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
-   "body": "「令和8年度川上村一般会計予算補正（第1号）について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf"
+   "summary": "「東吉野村消防団員等公務災害補償条例の一部改正」は、令和8年第3回東吉野村議会定例会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「可決」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "body": "「東吉野村消防団員等公務災害補償条例の一部改正」は、令和8年第3回東吉野村議会定例会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「可決」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/08/広報東吉野2026-9月号_no641-P1-23.pdf"
   },
   {
-   "bill_id": "kawakami-r8-june-06",
+   "bill_id": "higashiyoshino-r8-june-03",
    "level": "normal",
-   "summary": "「令和8年度川上村介護保険事業特別会計予算補正（第1号）について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
-   "body": "「令和8年度川上村介護保険事業特別会計予算補正（第1号）について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf"
+   "summary": "「令和8年度東吉野村一般会計補正予算（第1号）」は、令和8年第3回東吉野村議会定例会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「可決」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "body": "「令和8年度東吉野村一般会計補正予算（第1号）」は、令和8年第3回東吉野村議会定例会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「可決」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/08/広報東吉野2026-9月号_no641-P1-23.pdf"
   },
   {
-   "bill_id": "kawakami-r8-june-07",
+   "bill_id": "higashiyoshino-r8-june-04",
    "level": "normal",
-   "summary": "「令和8年度川上村国民健康保険事業特別会計予算補正（第1号）について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
-   "body": "「令和8年度川上村国民健康保険事業特別会計予算補正（第1号）について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf"
+   "summary": "「令和8年度東吉野村学校給食事業費特別会計補正予算（第1号）」は、令和8年第3回東吉野村議会定例会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「可決」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "body": "「令和8年度東吉野村学校給食事業費特別会計補正予算（第1号）」は、令和8年第3回東吉野村議会定例会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「可決」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/08/広報東吉野2026-9月号_no641-P1-23.pdf"
   },
   {
-   "bill_id": "kawakami-r8-june-08",
+   "bill_id": "higashiyoshino-r8-june-05",
    "level": "normal",
-   "summary": "「農業委員会委員の選任について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「同意」です。議案番号は公式資料に掲載がありません。",
-   "body": "「農業委員会委員の選任について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「同意」です。議案番号は公式資料に掲載がありません。",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf"
+   "summary": "「令和8年度東吉野村介護保険特別会計補正予算（第1号）」は、令和8年第3回東吉野村議会定例会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「可決」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "body": "「令和8年度東吉野村介護保険特別会計補正予算（第1号）」は、令和8年第3回東吉野村議会定例会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「可決」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/08/広報東吉野2026-9月号_no641-P1-23.pdf"
   },
   {
-   "bill_id": "kawakami-r8-august-extra-01",
+   "bill_id": "higashiyoshino-r8-june-06",
    "level": "normal",
-   "summary": "「川上村特別職の職員で常勤のものの給料の特例に関する条例の制定」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「否決」です。議案番号は公式資料に掲載がありません。",
-   "body": "「川上村特別職の職員で常勤のものの給料の特例に関する条例の制定」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「否決」です。議案番号は公式資料に掲載がありません。",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
+   "summary": "「令和8年度東吉野村簡易水道事業会計補正予算（第1号）」は、令和8年第3回東吉野村議会定例会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「可決」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "body": "「令和8年度東吉野村簡易水道事業会計補正予算（第1号）」は、令和8年第3回東吉野村議会定例会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「可決」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/08/広報東吉野2026-9月号_no641-P1-23.pdf"
   },
   {
-   "bill_id": "kawakami-r8-august-extra-02",
+   "bill_id": "higashiyoshino-r8-june-07",
    "level": "normal",
-   "summary": "「令和8年度川上村一般会計予算補正（第4号）について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
-   "body": "「令和8年度川上村一般会計予算補正（第4号）について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
+   "summary": "「有限会社小さな道の駅ひよしのさとの経営状況の報告」は、令和8年第3回東吉野村議会定例会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「報告」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "body": "「有限会社小さな道の駅ひよしのさとの経営状況の報告」は、令和8年第3回東吉野村議会定例会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「報告」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/08/広報東吉野2026-9月号_no641-P1-23.pdf"
   },
   {
-   "bill_id": "kawakami-r8-september-01",
+   "bill_id": "higashiyoshino-r8-june-08",
    "level": "normal",
-   "summary": "「令和7年度川上村一般会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
-   "body": "「令和7年度川上村一般会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
+   "summary": "「繰越明許費繰越計算書の報告」は、令和8年第3回東吉野村議会定例会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「報告」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "body": "「繰越明許費繰越計算書の報告」は、令和8年第3回東吉野村議会定例会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「報告」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/08/広報東吉野2026-9月号_no641-P1-23.pdf"
   },
   {
-   "bill_id": "kawakami-r8-september-02",
+   "bill_id": "higashiyoshino-r8-june-09",
    "level": "normal",
-   "summary": "「令和7年度川上村村営林野事業特別会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
-   "body": "「令和7年度川上村村営林野事業特別会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
+   "summary": "「簡易水道事業の繰越の報告」は、令和8年第3回東吉野村議会定例会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「報告」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "body": "「簡易水道事業の繰越の報告」は、令和8年第3回東吉野村議会定例会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「報告」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/08/広報東吉野2026-9月号_no641-P1-23.pdf"
   },
   {
-   "bill_id": "kawakami-r8-september-03",
+   "bill_id": "higashiyoshino-r8-september-01",
    "level": "normal",
-   "summary": "「令和7年度川上村国民健康保険事業（事業勘定）特別会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
-   "body": "「令和7年度川上村国民健康保険事業（事業勘定）特別会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
+   "summary": "「人権擁護委員候補者の推薦」は、令和8年第4回東吉野村議会定例会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「同意」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "body": "「人権擁護委員候補者の推薦」は、令和8年第4回東吉野村議会定例会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「同意」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/09/広報東吉野2026-10月号_no642-P1-17.pdf"
   },
   {
-   "bill_id": "kawakami-r8-september-04",
+   "bill_id": "higashiyoshino-r8-september-02",
    "level": "normal",
-   "summary": "「令和7年度川上村国民健康保険事業（直診勘定）特別会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
-   "body": "「令和7年度川上村国民健康保険事業（直診勘定）特別会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
+   "summary": "「令和7年度決算に基づく健全化判断比率及び資金不足比率の報告」は、令和8年第4回東吉野村議会定例会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「報告」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "body": "「令和7年度決算に基づく健全化判断比率及び資金不足比率の報告」は、令和8年第4回東吉野村議会定例会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「報告」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/09/広報東吉野2026-10月号_no642-P1-17.pdf"
   },
   {
-   "bill_id": "kawakami-r8-september-05",
+   "bill_id": "higashiyoshino-r8-september-03",
    "level": "normal",
-   "summary": "「令和7年度川上村水没者生活再建対策事業特別会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
-   "body": "「令和7年度川上村水没者生活再建対策事業特別会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
+   "summary": "「東吉野村心身障害者医療費助成条例、東吉野村子ども医療費助成条例、東吉野村ひとり親家庭等医療費助成条例の一部を改正する条例」は、令和8年第4回東吉野村議会定例会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「可決」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "body": "「東吉野村心身障害者医療費助成条例、東吉野村子ども医療費助成条例、東吉野村ひとり親家庭等医療費助成条例の一部を改正する条例」は、令和8年第4回東吉野村議会定例会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「可決」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/09/広報東吉野2026-10月号_no642-P1-17.pdf"
   },
   {
-   "bill_id": "kawakami-r8-september-06",
+   "bill_id": "higashiyoshino-r8-september-04",
    "level": "normal",
-   "summary": "「令和7年度川上村歯科診療所特別会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
-   "body": "「令和7年度川上村歯科診療所特別会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
+   "summary": "「東吉野村過疎地域持続的発展計画の変更」は、令和8年第4回東吉野村議会定例会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「可決」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "body": "「東吉野村過疎地域持続的発展計画の変更」は、令和8年第4回東吉野村議会定例会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「可決」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/09/広報東吉野2026-10月号_no642-P1-17.pdf"
   },
   {
-   "bill_id": "kawakami-r8-september-07",
+   "bill_id": "higashiyoshino-r8-september-05",
    "level": "normal",
-   "summary": "「令和7年度川上村介護保険事業（保険事業勘定）特別会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
-   "body": "「令和7年度川上村介護保険事業（保険事業勘定）特別会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
+   "summary": "「令和7年度東吉野村歳入歳出決算の認定」は、令和8年第4回東吉野村議会定例会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「認定」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "body": "「令和7年度東吉野村歳入歳出決算の認定」は、令和8年第4回東吉野村議会定例会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「認定」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/09/広報東吉野2026-10月号_no642-P1-17.pdf"
   },
   {
-   "bill_id": "kawakami-r8-september-08",
+   "bill_id": "higashiyoshino-r8-september-06",
    "level": "normal",
-   "summary": "「令和7年度川上村介護保険事業（サービス事業勘定）特別会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
-   "body": "「令和7年度川上村介護保険事業（サービス事業勘定）特別会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
+   "summary": "「令和8年度東吉野村一般会計補正予算（第2号）」は、令和8年第4回東吉野村議会定例会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「可決」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "body": "「令和8年度東吉野村一般会計補正予算（第2号）」は、令和8年第4回東吉野村議会定例会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「可決」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/09/広報東吉野2026-10月号_no642-P1-17.pdf"
   },
   {
-   "bill_id": "kawakami-r8-september-09",
+   "bill_id": "higashiyoshino-r8-september-07",
    "level": "normal",
-   "summary": "「令和7年度川上村後期高齢者医療特別会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
-   "body": "「令和7年度川上村後期高齢者医療特別会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
-  },
-  {
-   "bill_id": "kawakami-r8-september-10",
-   "level": "normal",
-   "summary": "「令和7年度川上村簡易水道事業企業会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
-   "body": "「令和7年度川上村簡易水道事業企業会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
-  },
-  {
-   "bill_id": "kawakami-r8-september-11",
-   "level": "normal",
-   "summary": "「令和8年度川上村一般会計予算補正（第3号）について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
-   "body": "「令和8年度川上村一般会計予算補正（第3号）について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
-  },
-  {
-   "bill_id": "kawakami-r8-september-12",
-   "level": "normal",
-   "summary": "「川上村固定資産評価審査委員会委員の任命につき同意を求めることについて」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「同意」です。議案番号は公式資料に掲載がありません。",
-   "body": "「川上村固定資産評価審査委員会委員の任命につき同意を求めることについて」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「同意」です。議案番号は公式資料に掲載がありません。",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
-  },
-  {
-   "bill_id": "kawakami-r8-september-13",
-   "level": "normal",
-   "summary": "「教育委員会教育委員の任命につき同意を求めることについて」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「同意」です。議案番号は公式資料に掲載がありません。",
-   "body": "「教育委員会教育委員の任命につき同意を求めることについて」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「同意」です。議案番号は公式資料に掲載がありません。",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
-  },
-  {
-   "bill_id": "kawakami-r8-september-14",
-   "level": "normal",
-   "summary": "「川上村介護保険事業特別会計予算補正（第1号）について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
-   "body": "「川上村介護保険事業特別会計予算補正（第1号）について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
-  },
-  {
-   "bill_id": "kawakami-r8-september-15",
-   "level": "normal",
-   "summary": "「川上村特別職の職員で常勤のものの給料の特例に関する条例の制定」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
-   "body": "「川上村特別職の職員で常勤のものの給料の特例に関する条例の制定」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
-  },
-  {
-   "bill_id": "kawakami-r8-september-16",
-   "level": "normal",
-   "summary": "「村道西河東川線鍛掛橋修繕について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
-   "body": "「村道西河東川線鍛掛橋修繕について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
-  },
-  {
-   "bill_id": "kawakami-r8-september-17",
-   "level": "normal",
-   "summary": "「消防団詰所・地域防災拠点施設整備工事について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
-   "body": "「消防団詰所・地域防災拠点施設整備工事について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
-  },
-  {
-   "bill_id": "kawakami-r8-september-18",
-   "level": "normal",
-   "summary": "「川上村議会の議員定数条例の一部を改正する条例について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
-   "body": "「川上村議会の議員定数条例の一部を改正する条例について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
+   "summary": "「令和8年度東吉野村介護保険特別会計補正予算（第2号）」は、令和8年第4回東吉野村議会定例会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「可決」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "body": "「令和8年度東吉野村介護保険特別会計補正予算（第2号）」は、令和8年第4回東吉野村議会定例会の公式資料（広報ひがしよしの議会記事）に掲載されています。結果は「可決」です。議案番号は公式掲載がないため種別のみ記録しています。",
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/09/広報東吉野2026-10月号_no642-P1-17.pdf"
   }
  ],
- "general_questions": [
-  {
-   "session_id": "r8-june",
-   "member_name": "塩谷章次",
-   "faction": null,
-   "topics": [
-    "物価高に伴う本村の弱者、高齢者への対策について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "辻晋司",
-   "faction": null,
-   "topics": [
-    "村の食育と今後の展開について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "辻晋司",
-   "faction": null,
-   "topics": [
-    "今後の公共施設の維持管理について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "大谷祐子",
-   "faction": null,
-   "topics": [
-    "観光施設・景勝地へのアクセス向上と案内サイン整備の考え方について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "塩谷章次",
-   "faction": null,
-   "topics": [
-    "核兵器廃絶を求める国際署名について",
-    "自然再生可能エネルギーの本村の水力発電の必要性について",
-    "新規古代名勝探索地巡りについて"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
-   "sort_order": 5
-  }
- ],
+ "general_questions": [],
  "councilors": [
   {
    "seat_number": 1,
-   "name": "塩谷章次",
-   "role": null,
+   "name": "丸井雅弘",
+   "role": "議長",
    "faction": null,
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800212/"
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/05/広報東吉野2026-6月号_no638-P1-11.pdf"
   },
   {
    "seat_number": 2,
-   "name": "栗山秀夫",
+   "name": "松谷忠則",
    "role": "副議長",
    "faction": null,
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800212/"
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/05/広報東吉野2026-6月号_no638-P1-11.pdf"
   },
   {
    "seat_number": 3,
-   "name": "山本強",
+   "name": "井上宣之",
    "role": null,
    "faction": null,
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800212/"
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/05/広報東吉野2026-6月号_no638-P1-11.pdf"
   },
   {
    "seat_number": 4,
-   "name": "大谷祐子",
+   "name": "辻本惠則",
    "role": null,
    "faction": null,
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800212/"
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/05/広報東吉野2026-6月号_no638-P1-11.pdf"
   },
   {
    "seat_number": 5,
-   "name": "辻晋司",
+   "name": "津川幸雄",
    "role": null,
    "faction": null,
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800212/"
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/05/広報東吉野2026-6月号_no638-P1-11.pdf"
   },
   {
    "seat_number": 6,
-   "name": "中平木由造",
+   "name": "阪本理恵",
    "role": null,
    "faction": null,
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800212/"
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/05/広報東吉野2026-6月号_no638-P1-11.pdf"
   },
   {
    "seat_number": 7,
-   "name": "松本博行",
-   "role": "議長",
-   "faction": null,
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800212/"
-  },
-  {
-   "seat_number": 8,
-   "name": "春増薰",
+   "name": "妙代和也",
    "role": null,
    "faction": null,
-   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800212/"
+   "source_url": "https://vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2026/05/広報東吉野2026-6月号_no638-P1-11.pdf"
   }
  ]
 }
