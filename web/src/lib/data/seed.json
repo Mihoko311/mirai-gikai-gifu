@@ -1,37 +1,59 @@
 {
   "sessions": [
     {
-      "id": "r8-june",
-      "name": "令和8年第2回定例会（6月）",
-      "kind": "定例会",
-      "starts_on": "2026-06-15",
-      "ends_on": "2026-07-02",
+      "id": "r8-may-extra",
+      "name": "令和8年第3回議会臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-05-11",
+      "ends_on": "2026-05-11",
       "status": "held",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/05/kohokurotaki202606.pdf",
       "sort_order": 1,
-      "summary": "議決結果一覧の13件（報告1・承認3・議案5・同意4）と、会議録に記録された追加日程6件（議長・副議長の辞職と選挙、常任委員・議会運営委員の選任）の計19件を収録。一般質問8人。承認第3号は賛成多数、その他は全会一致でした。議長選挙は尾﨑久泰議員4票・小西章裕議員3票・無効2票、副議長選挙は吉川磨佐弘議員4票・森本唯史議員1票・小西章裕議員1票・無効3票でした。"
+      "summary": "6議案を収録。議長・副議長・常任委員が選出されました。"
     },
     {
-      "id": "r8-sept",
-      "name": "令和8年第3回定例会（9月）",
+      "id": "r8-june",
+      "name": "令和8年第4回議会定例会",
       "kind": "定例会",
-      "starts_on": "2026-09-03",
-      "ends_on": "2026-09-18",
+      "starts_on": "2026-06-05",
+      "ends_on": "2026-06-19",
       "status": "held",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
       "sort_order": 2,
-      "summary": "24件（報告4・承認1・認定8・議案6・同意2・諮問4）を収録。令和7年度決算認定8件はすべて原案認定（全会一致）。一般質問は9月8日に実施されましたが、質問者・質問項目は会議録・議会だよりが未公表・未確認のため収録できていません。"
+      "summary": "19議案と報告1件・請願1件を収録。一般質問2人。請願は会期を9日間延長して審査され採択されました。"
     },
     {
-      "id": "r8-dec",
-      "name": "令和8年第4回定例会（12月）",
+      "id": "r8-september",
+      "name": "令和8年第5回議会定例会",
       "kind": "定例会",
-      "starts_on": "2026-12-01",
-      "ends_on": "2026-12-18",
+      "starts_on": "2026-09-04",
+      "ends_on": "2026-09-10",
       "status": "held",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
       "sort_order": 3,
-      "summary": "15件（発委1・議案14）を収録。議案第36号・第37号の補正予算は賛成多数、その他は全会一致で原案可決されました。一般質問は12月8日に実施されましたが、質問者・質問項目は公式資料で未公表・未確認のため収録できていません。"
+      "summary": "27議案と報告1件を収録。一般質問1人。"
+    },
+    {
+      "id": "r8-november-extra",
+      "name": "令和8年第6回議会臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-11-06",
+      "ends_on": "2026-11-06",
+      "status": "held",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/11/kohokurotaki202612.pdf",
+      "sort_order": 4,
+      "summary": "2議案を収録。"
+    },
+    {
+      "id": "r8-december",
+      "name": "令和8年第7回議会定例会",
+      "kind": "定例会",
+      "starts_on": "2026-11-30",
+      "ends_on": null,
+      "status": "held",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/11/kohokurotaki202612.pdf",
+      "sort_order": 5,
+      "summary": "11月30日開会が議会活動状況に掲載されていますが、議案一覧・審議結果・一般質問は公式サイトで未公表のため収録していません。"
     },
     {
       "id": "r9-march",
@@ -40,1235 +62,1121 @@
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_honkaigi.html",
-      "sort_order": 4,
-      "summary": "開催予定です。日程・議案は公式サイトで未公表です。"
+      "source_url": "https://www.vill.kurotaki.nara.jp/gyosei/village_council/",
+      "sort_order": 6,
+      "summary": "開催予定です。日程は公式サイトで未公表です。"
     }
   ],
   "bills": [
     {
-      "id": "asuka-r8-june-01",
-      "session_id": "r8-june",
-      "number_label": "報告第1号",
-      "kind": "報告",
-      "title": "令和7年度明日香村一般会計繰越明許費繰越計算書の報告について",
-      "result": "報告受理",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html",
-      "source_is_pdf": false,
+      "id": "kurotaki-r8-may-extra-01",
+      "session_id": "r8-may-extra",
+      "number_label": "議案第1号",
+      "kind": "承認",
+      "title": "黒滝村税条例の一部を改正する条例について",
+      "result": "承認",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/05/kohokurotaki202606.pdf",
+      "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "asuka-r8-june-02",
-      "session_id": "r8-june",
-      "number_label": "承認第2号",
+      "id": "kurotaki-r8-may-extra-02",
+      "session_id": "r8-may-extra",
+      "number_label": "議案第2号",
       "kind": "承認",
-      "title": "明日香村税条例の一部を改正する条例の専決処分の報告について",
-      "result": "原案承認",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html",
-      "source_is_pdf": false,
+      "title": "黒滝村国民健康保険税条例の一部を改正する条例について",
+      "result": "承認",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/05/kohokurotaki202606.pdf",
+      "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "asuka-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "承認第3号",
+      "id": "kurotaki-r8-may-extra-03",
+      "session_id": "r8-may-extra",
+      "number_label": "議案第3号",
       "kind": "承認",
-      "title": "明日香村国民健康保険税条例の一部を改正する条例の専決処分の報告について",
-      "result": "原案承認",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html",
-      "source_is_pdf": false,
+      "title": "令和7年度黒滝村一般会計補正予算（第9号）について",
+      "result": "承認",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/05/kohokurotaki202606.pdf",
+      "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "asuka-r8-june-04",
-      "session_id": "r8-june",
-      "number_label": "承認第4号",
-      "kind": "承認",
-      "title": "令和8年度明日香村一般会計補正予算（第1号）の専決処分の報告について",
-      "result": "原案承認",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html",
-      "source_is_pdf": false,
+      "id": "kurotaki-r8-may-extra-04",
+      "session_id": "r8-may-extra",
+      "number_label": "議案第4号",
+      "kind": "議案",
+      "title": "令和8年度黒滝村一般会計補正予算（第1号）について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/05/kohokurotaki202606.pdf",
+      "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "asuka-r8-june-05",
+      "id": "kurotaki-r8-may-extra-05",
+      "session_id": "r8-may-extra",
+      "number_label": "議案第5号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（黒滝村学校給食調理室改修工事）",
+      "result": "原案可決",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/05/kohokurotaki202606.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "kurotaki-r8-may-extra-06",
+      "session_id": "r8-may-extra",
+      "number_label": "議案第6号",
+      "kind": "同意",
+      "title": "監査委員の選任につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/05/kohokurotaki202606.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "kurotaki-r8-june-01",
+      "session_id": "r8-june",
+      "number_label": "議案第1号",
+      "kind": "同意",
+      "title": "黒滝村農業委員会の委員の選任つき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "kurotaki-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "議案第2号",
+      "kind": "議案",
+      "title": "南和広域衛生組合規約の変更について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "kurotaki-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "議案第3号",
+      "kind": "議案",
+      "title": "黒滝村印鑑条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "kurotaki-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "議案第4号",
+      "kind": "議案",
+      "title": "黒滝村議会議員及び黒滝村長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "kurotaki-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "議案第5号",
+      "kind": "議案",
+      "title": "固定資産評価審査委員会条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "kurotaki-r8-june-06",
+      "session_id": "r8-june",
+      "number_label": "議案第6号",
+      "kind": "議案",
+      "title": "職員の勤務時間、休暇等に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "kurotaki-r8-june-07",
+      "session_id": "r8-june",
+      "number_label": "議案第7号",
+      "kind": "議案",
+      "title": "過疎地域の持続的発展の支援に関する特別措置法に係る村税の特別措置条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "kurotaki-r8-june-08",
+      "session_id": "r8-june",
+      "number_label": "議案第8号",
+      "kind": "議案",
+      "title": "黒滝村手数料徴収条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "kurotaki-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "議案第9号",
+      "kind": "議案",
+      "title": "黒滝村放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "kurotaki-r8-june-10",
+      "session_id": "r8-june",
+      "number_label": "議案第10号",
+      "kind": "議案",
+      "title": "黒滝村家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "kurotaki-r8-june-11",
+      "session_id": "r8-june",
+      "number_label": "議案第11号",
+      "kind": "議案",
+      "title": "黒滝村特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "kurotaki-r8-june-12",
+      "session_id": "r8-june",
+      "number_label": "議案第12号",
+      "kind": "議案",
+      "title": "黒滝村ひとり親家庭等医療費助成条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "kurotaki-r8-june-13",
+      "session_id": "r8-june",
+      "number_label": "議案第13号",
+      "kind": "議案",
+      "title": "黒滝村後期高齢者医療に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "kurotaki-r8-june-14",
+      "session_id": "r8-june",
+      "number_label": "議案第14号",
+      "kind": "議案",
+      "title": "黒滝村介護保険条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "kurotaki-r8-june-15",
+      "session_id": "r8-june",
+      "number_label": "議案第15号",
+      "kind": "議案",
+      "title": "黒滝村指定居宅介護支援等の事業の人員及び運営の基準等に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "kurotaki-r8-june-16",
+      "session_id": "r8-june",
+      "number_label": "議案第16号",
+      "kind": "議案",
+      "title": "黒滝村指定地域密着型介護予防サービスの事業の人員、設備及び運営並びに指定地域密着型介護予防サービスに係る介護予防のための効果的な支援の方法の基準に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "kurotaki-r8-june-17",
+      "session_id": "r8-june",
+      "number_label": "議案第17号",
+      "kind": "議案",
+      "title": "黒滝村消防団員等公務災害補償条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "kurotaki-r8-june-18",
+      "session_id": "r8-june",
+      "number_label": "議案第18号",
+      "kind": "議案",
+      "title": "令和8年度黒滝村一般会計補正予算（第2号）について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "kurotaki-r8-june-19",
       "session_id": "r8-june",
       "number_label": "議案第19号",
       "kind": "議案",
-      "title": "明日香村消防団員等公務災害補償条例の一部を改正する条例案について",
+      "title": "令和8年度黒滝村国民健康保険事業特別会計補正予算（第1号）について",
       "result": "原案可決",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "asuka-r8-june-06",
-      "session_id": "r8-june",
-      "number_label": "議案第20号",
-      "kind": "議案",
-      "title": "明日香村立認定こども園設置条例の制定について",
-      "result": "原案可決",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "asuka-r8-june-07",
-      "session_id": "r8-june",
-      "number_label": "議案第21号",
-      "kind": "議案",
-      "title": "令和8年度明日香村一般会計補正予算（第2号）について",
-      "result": "原案可決",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "asuka-r8-june-08",
-      "session_id": "r8-june",
-      "number_label": "議案第22号",
-      "kind": "議案",
-      "title": "令和8年度明日香村国民健康保険特別会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "asuka-r8-june-09",
-      "session_id": "r8-june",
-      "number_label": "議案第23号",
-      "kind": "議案",
-      "title": "令和8年度明日香村介護保険特別会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "asuka-r8-june-10",
-      "session_id": "r8-june",
-      "number_label": "同意第7号",
-      "kind": "同意",
-      "title": "明日香村農業委員会委員の任命同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "asuka-r8-june-11",
-      "session_id": "r8-june",
-      "number_label": "同意第8号",
-      "kind": "同意",
-      "title": "明日香村教育委員会委員の任命同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "asuka-r8-june-12",
-      "session_id": "r8-june",
-      "number_label": "同意第9号",
-      "kind": "同意",
-      "title": "明日香村名誉村民の顕彰につき同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html",
-      "source_is_pdf": false,
-      "sort_order": 12
-    },
-    {
-      "id": "asuka-r8-june-13",
-      "session_id": "r8-june",
-      "number_label": "議長辞職の件",
-      "kind": "辞職",
-      "title": "議長辞職の件（石田雅則議員）",
-      "result": "辞職を許可",
-      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
       "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "asuka-r8-june-14",
-      "session_id": "r8-june",
-      "number_label": "議長の選挙",
-      "kind": "選挙",
-      "title": "議長の選挙",
-      "result": "尾﨑久泰議員が当選",
-      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "asuka-r8-june-15",
-      "session_id": "r8-june",
-      "number_label": "副議長辞職の件",
-      "kind": "辞職",
-      "title": "副議長辞職の件（吉川磨佐弘議員）",
-      "result": "辞職を許可",
-      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "asuka-r8-june-16",
-      "session_id": "r8-june",
-      "number_label": "副議長の選挙",
-      "kind": "選挙",
-      "title": "副議長の選挙",
-      "result": "吉川磨佐弘議員が当選",
-      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "asuka-r8-june-17",
-      "session_id": "r8-june",
-      "number_label": "常任委員の選任",
-      "kind": "選任",
-      "title": "常任委員の選任",
-      "result": "指名のとおり選任",
-      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "asuka-r8-june-18",
-      "session_id": "r8-june",
-      "number_label": "議会運営委員の選任",
-      "kind": "選任",
-      "title": "議会運営委員の選任",
-      "result": "指名のとおり選任",
-      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "asuka-r8-june-19",
-      "session_id": "r8-june",
-      "number_label": "同意第10号",
-      "kind": "同意",
-      "title": "明日香村監査委員の選任同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html",
-      "source_is_pdf": false,
       "sort_order": 19
     },
     {
-      "id": "asuka-r8-sept-01",
-      "session_id": "r8-sept",
-      "number_label": "報告第2号",
+      "id": "kurotaki-r8-june-20",
+      "session_id": "r8-june",
+      "number_label": "報告第1号",
       "kind": "報告",
-      "title": "明日香村教育委員会事務事業点検評価報告",
-      "result": "報告受理",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "asuka-r8-sept-02",
-      "session_id": "r8-sept",
-      "number_label": "承認第5号",
-      "kind": "承認",
-      "title": "明日香村介護保険条例の一部を改正する条例の専決処分の報告について",
-      "result": "原案承認",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "asuka-r8-sept-03",
-      "session_id": "r8-sept",
-      "number_label": "認定第1号",
-      "kind": "認定",
-      "title": "令和7年度明日香村一般会計決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "asuka-r8-sept-04",
-      "session_id": "r8-sept",
-      "number_label": "認定第2号",
-      "kind": "認定",
-      "title": "令和7年度明日香村整備基金特別会計決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "asuka-r8-sept-05",
-      "session_id": "r8-sept",
-      "number_label": "認定第3号",
-      "kind": "認定",
-      "title": "令和7年度明日香村国民健康保険特別会計決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "asuka-r8-sept-06",
-      "session_id": "r8-sept",
-      "number_label": "認定第4号",
-      "kind": "認定",
-      "title": "令和7年度明日香村後期高齢者医療特別会計決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "asuka-r8-sept-07",
-      "session_id": "r8-sept",
-      "number_label": "認定第5号",
-      "kind": "認定",
-      "title": "令和7年度明日香村介護保険特別会計決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "asuka-r8-sept-08",
-      "session_id": "r8-sept",
-      "number_label": "認定第6号",
-      "kind": "認定",
-      "title": "令和7年度明日香村飲料水供給施設事業特別会計決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "asuka-r8-sept-09",
-      "session_id": "r8-sept",
-      "number_label": "認定第7号",
-      "kind": "認定",
-      "title": "令和7年度明日香村公有地等住宅開発事業特別会計決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "asuka-r8-sept-10",
-      "session_id": "r8-sept",
-      "number_label": "認定第8号",
-      "kind": "認定",
-      "title": "令和7年度明日香村下水道事業会計決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "asuka-r8-sept-11",
-      "session_id": "r8-sept",
-      "number_label": "報告第3号",
-      "kind": "報告",
-      "title": "令和7年度明日香村健全化判断比率及び資金不足比率の報告",
-      "result": "報告受理",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "asuka-r8-sept-12",
-      "session_id": "r8-sept",
-      "number_label": "報告第4号",
-      "kind": "報告",
-      "title": "令和7年度明日香村土地開発公社事業報告",
-      "result": "報告受理",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
-      "source_is_pdf": false,
-      "sort_order": 12
-    },
-    {
-      "id": "asuka-r8-sept-13",
-      "session_id": "r8-sept",
-      "number_label": "報告第5号",
-      "kind": "報告",
-      "title": "令和7事業年度一般財団法人明日香村地域振興公社事業報告",
-      "result": "報告受理",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
-      "source_is_pdf": false,
-      "sort_order": 13
-    },
-    {
-      "id": "asuka-r8-sept-14",
-      "session_id": "r8-sept",
-      "number_label": "議案第24号",
-      "kind": "議案",
-      "title": "明日香村税条例の一部を改正する条例案について",
-      "result": "原案可決",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
-      "source_is_pdf": false,
-      "sort_order": 14
-    },
-    {
-      "id": "asuka-r8-sept-15",
-      "session_id": "r8-sept",
-      "number_label": "議案第25号",
-      "kind": "議案",
-      "title": "明日香村立認定こども園延長保育事業等の実施に関する条例の制定について",
-      "result": "原案可決",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
-      "source_is_pdf": false,
-      "sort_order": 15
-    },
-    {
-      "id": "asuka-r8-sept-16",
-      "session_id": "r8-sept",
-      "number_label": "議案第26号",
-      "kind": "議案",
-      "title": "令和8年度明日香村一般会計補正予算（第3号）について",
-      "result": "原案可決",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
-      "source_is_pdf": false,
-      "sort_order": 16
-    },
-    {
-      "id": "asuka-r8-sept-17",
-      "session_id": "r8-sept",
-      "number_label": "議案第27号",
-      "kind": "議案",
-      "title": "令和8年度明日香村国民健康保険特別会計補正予算（第2号）について",
-      "result": "原案可決",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
-      "source_is_pdf": false,
-      "sort_order": 17
-    },
-    {
-      "id": "asuka-r8-sept-18",
-      "session_id": "r8-sept",
-      "number_label": "議案第28号",
-      "kind": "議案",
-      "title": "令和8年度明日香村介護保険特別会計補正予算（第2号）について",
-      "result": "原案可決",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
-      "source_is_pdf": false,
-      "sort_order": 18
-    },
-    {
-      "id": "asuka-r8-sept-19",
-      "session_id": "r8-sept",
-      "number_label": "議案第29号",
-      "kind": "議案",
-      "title": "塵芥収集車の取得について",
-      "result": "原案可決",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
-      "source_is_pdf": false,
-      "sort_order": 19
-    },
-    {
-      "id": "asuka-r8-sept-20",
-      "session_id": "r8-sept",
-      "number_label": "同意第11号",
-      "kind": "同意",
-      "title": "明日香村監査委員の選任同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
-      "source_is_pdf": false,
+      "title": "繰越明許費繰越計算書の報告について（令和7年度黒滝村一般会計）",
+      "result": "報告",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
+      "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "asuka-r8-sept-21",
-      "session_id": "r8-sept",
-      "number_label": "同意第12号",
-      "kind": "同意",
-      "title": "明日香村固定資産評価審査委員会委員の選任同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
-      "source_is_pdf": false,
+      "id": "kurotaki-r8-june-21",
+      "session_id": "r8-june",
+      "number_label": "請願第1号",
+      "kind": "請願",
+      "title": "くろたきテレビ放送に関する請願書について",
+      "result": "採択",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
+      "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "asuka-r8-sept-22",
-      "session_id": "r8-sept",
-      "number_label": "諮問第2号",
-      "kind": "諮問",
-      "title": "人権擁護委員の推薦につき意見を求めることについて",
-      "result": "適任答申",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
-      "source_is_pdf": false,
-      "sort_order": 22
-    },
-    {
-      "id": "asuka-r8-sept-23",
-      "session_id": "r8-sept",
-      "number_label": "諮問第3号",
-      "kind": "諮問",
-      "title": "人権擁護委員の推薦につき意見を求めることについて",
-      "result": "適任答申",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
-      "source_is_pdf": false,
-      "sort_order": 23
-    },
-    {
-      "id": "asuka-r8-sept-24",
-      "session_id": "r8-sept",
-      "number_label": "諮問第4号",
-      "kind": "諮問",
-      "title": "人権擁護委員の推薦につき意見を求めることについて",
-      "result": "適任答申",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
-      "source_is_pdf": false,
-      "sort_order": 24
-    },
-    {
-      "id": "asuka-r8-dec-01",
-      "session_id": "r8-dec",
-      "number_label": "発委第1号",
-      "kind": "発委",
-      "title": "明日香村議会の個人情報の保護に関する条例の一部を改正する条例案について",
-      "result": "原案可決",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html",
-      "source_is_pdf": false,
+      "id": "kurotaki-r8-september-01",
+      "session_id": "r8-september",
+      "number_label": "専決処分",
+      "kind": "承認",
+      "title": "黒滝村固定資産評価員の選任",
+      "result": "承認",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "asuka-r8-dec-02",
-      "session_id": "r8-dec",
-      "number_label": "議案第30号",
-      "kind": "議案",
-      "title": "明日香村個人情報保護法施行条例の一部を改正する条例案について",
-      "result": "原案可決",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html",
-      "source_is_pdf": false,
+      "id": "kurotaki-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "専決処分",
+      "kind": "承認",
+      "title": "令和8年度黒滝村一般会計補正予算（第3号）",
+      "result": "承認",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "asuka-r8-dec-03",
-      "session_id": "r8-dec",
-      "number_label": "議案第31号",
+      "id": "kurotaki-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "規約変更",
       "kind": "議案",
-      "title": "明日香村の一般職の職員の給与に関する条例等の一部を改正する条例案について",
+      "title": "南和広域衛生組合の解散",
       "result": "原案可決",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html",
-      "source_is_pdf": false,
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "asuka-r8-dec-04",
-      "session_id": "r8-dec",
-      "number_label": "議案第32号",
+      "id": "kurotaki-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "規約変更",
       "kind": "議案",
-      "title": "財政状況の公表に関する条例の一部を改正する条例案について",
+      "title": "南和広域衛生組合の解散に伴う財産処分",
       "result": "原案可決",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html",
-      "source_is_pdf": false,
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "asuka-r8-dec-05",
-      "session_id": "r8-dec",
-      "number_label": "議案第33号",
+      "id": "kurotaki-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "条例制定・改正",
       "kind": "議案",
-      "title": "明日香村健康福祉センター設置及び管理条例の一部を改正する条例案について",
+      "title": "黒滝村水源地域の保全に関する条例の制定",
       "result": "原案可決",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html",
-      "source_is_pdf": false,
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "asuka-r8-dec-06",
-      "session_id": "r8-dec",
-      "number_label": "議案第34号",
+      "id": "kurotaki-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "条例制定・改正",
       "kind": "議案",
-      "title": "明日香村下水道事業の設置等に関する条例の一部を改正する条例案について",
+      "title": "黒滝村認可地縁団体印鑑登録及び証明に関する条例の制定",
       "result": "原案可決",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html",
-      "source_is_pdf": false,
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "asuka-r8-dec-07",
-      "session_id": "r8-dec",
-      "number_label": "議案第35号",
+      "id": "kurotaki-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "条例制定・改正",
       "kind": "議案",
-      "title": "明日香村消防団員の定員・任免・給与・服務等に関する条例の一部を改正する条例案について",
+      "title": "黒滝村空家等の適正管理に関する条例の一部を改正する条例",
       "result": "原案可決",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html",
-      "source_is_pdf": false,
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "asuka-r8-dec-08",
-      "session_id": "r8-dec",
-      "number_label": "議案第36号",
+      "id": "kurotaki-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "条例制定・改正",
       "kind": "議案",
-      "title": "令和8年度明日香村一般会計補正予算（第4号）について",
+      "title": "黒滝村防災会議条例の一部を改正する条例",
       "result": "原案可決",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html",
-      "source_is_pdf": false,
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "asuka-r8-dec-09",
-      "session_id": "r8-dec",
-      "number_label": "議案第37号",
+      "id": "kurotaki-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "条例制定・改正",
       "kind": "議案",
-      "title": "令和8年度明日香村整備基金特別会計補正予算（第1号）について",
+      "title": "黒滝村監査委員に関する条例の一部を改正する条例",
       "result": "原案可決",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html",
-      "source_is_pdf": false,
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "asuka-r8-dec-10",
-      "session_id": "r8-dec",
-      "number_label": "議案第38号",
+      "id": "kurotaki-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "条例制定・改正",
       "kind": "議案",
-      "title": "令和8年度明日香村国民健康保険特別会計補正予算（第3号）について",
+      "title": "一般職の職員の給与に関する条例の一部を改正する条例",
       "result": "原案可決",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html",
-      "source_is_pdf": false,
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "asuka-r8-dec-11",
-      "session_id": "r8-dec",
-      "number_label": "議案第39号",
+      "id": "kurotaki-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "条例制定・改正",
       "kind": "議案",
-      "title": "令和8年度明日香村介護保険特別会計補正予算（第3号）について",
+      "title": "黒滝村第1号会計年度任用職員の報酬、期末手当及び費用弁償に関する条例の一部を改正する条例",
       "result": "原案可決",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html",
-      "source_is_pdf": false,
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "asuka-r8-dec-12",
-      "session_id": "r8-dec",
-      "number_label": "議案第40号",
+      "id": "kurotaki-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "条例制定・改正",
       "kind": "議案",
-      "title": "令和8年度明日香村下水道事業会計補正予算（第1号）について",
+      "title": "黒滝村村道の構造基準に関する条例の一部を改正する条例",
       "result": "原案可決",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html",
-      "source_is_pdf": false,
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "asuka-r8-dec-13",
-      "session_id": "r8-dec",
-      "number_label": "議案第41号",
+      "id": "kurotaki-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "条例制定・改正",
       "kind": "議案",
-      "title": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について",
+      "title": "黒滝村消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例",
       "result": "原案可決",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html",
-      "source_is_pdf": false,
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "asuka-r8-dec-14",
-      "session_id": "r8-dec",
-      "number_label": "議案第42号",
+      "id": "kurotaki-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "条例制定・改正",
       "kind": "議案",
-      "title": "明日香村健康福祉センター指定管理者の指定について",
+      "title": "黒滝村簡易水道事業及び下水道事業の設置等に関する条例の一部を改正する条例",
       "result": "原案可決",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html",
-      "source_is_pdf": false,
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "asuka-r8-dec-15",
-      "session_id": "r8-dec",
-      "number_label": "議案第43号",
+      "id": "kurotaki-r8-september-15",
+      "session_id": "r8-september",
+      "number_label": "補正予算",
       "kind": "議案",
-      "title": "明日香村幼保連携型認定こども園整備工事変更請負契約の締結について",
+      "title": "令和8年度黒滝村一般会計補正予算（第4号）",
       "result": "原案可決",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html",
-      "source_is_pdf": false,
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "source_is_pdf": true,
       "sort_order": 15
+    },
+    {
+      "id": "kurotaki-r8-september-16",
+      "session_id": "r8-september",
+      "number_label": "補正予算",
+      "kind": "議案",
+      "title": "令和8年度黒滝村国民健康保険事業特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "kurotaki-r8-september-17",
+      "session_id": "r8-september",
+      "number_label": "補正予算",
+      "kind": "議案",
+      "title": "令和8年度黒滝村介護保険特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "kurotaki-r8-september-18",
+      "session_id": "r8-september",
+      "number_label": "補正予算",
+      "kind": "議案",
+      "title": "令和8年度黒滝村簡易水道事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "kurotaki-r8-september-19",
+      "session_id": "r8-september",
+      "number_label": "補正予算",
+      "kind": "議案",
+      "title": "令和8年度黒滝村下水道事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "kurotaki-r8-september-20",
+      "session_id": "r8-september",
+      "number_label": "決算認定",
+      "kind": "認定",
+      "title": "令和7年度黒滝村一般会計歳入歳出決算の認定",
+      "result": "認定",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "kurotaki-r8-september-21",
+      "session_id": "r8-september",
+      "number_label": "決算認定",
+      "kind": "認定",
+      "title": "令和7年度黒滝村国民健康保険事業特別会計歳入歳出決算の認定",
+      "result": "認定",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "kurotaki-r8-september-22",
+      "session_id": "r8-september",
+      "number_label": "決算認定",
+      "kind": "認定",
+      "title": "令和7年度黒滝村介護保険特別会計歳入歳出決算の認定",
+      "result": "認定",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "kurotaki-r8-september-23",
+      "session_id": "r8-september",
+      "number_label": "決算認定",
+      "kind": "認定",
+      "title": "令和7年度黒滝村後期高齢者医療特別会計歳入歳出決算の認定",
+      "result": "認定",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "kurotaki-r8-september-24",
+      "session_id": "r8-september",
+      "number_label": "決算認定",
+      "kind": "認定",
+      "title": "令和7年度黒滝村簡易水道事業会計決算の認定",
+      "result": "認定",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "kurotaki-r8-september-25",
+      "session_id": "r8-september",
+      "number_label": "決算認定",
+      "kind": "認定",
+      "title": "令和7年度黒滝村下水道事業会計決算の認定",
+      "result": "認定",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "kurotaki-r8-september-26",
+      "session_id": "r8-september",
+      "number_label": "その他",
+      "kind": "議案",
+      "title": "黒滝村過疎地域持続的発展計画の変更",
+      "result": "原案可決",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "kurotaki-r8-september-27",
+      "session_id": "r8-september",
+      "number_label": "その他",
+      "kind": "議案",
+      "title": "工事請負契約の締結（観光施設（黒滝森物語村）電気設備改修工事）",
+      "result": "原案可決",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "kurotaki-r8-september-28",
+      "session_id": "r8-september",
+      "number_label": "その他",
+      "kind": "報告",
+      "title": "令和7年度財政健全化判断比率の報告",
+      "result": "報告",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
+    },
+    {
+      "id": "kurotaki-r8-november-extra-01",
+      "session_id": "r8-november-extra",
+      "number_label": "補正予算",
+      "kind": "議案",
+      "title": "令和8年度黒滝村一般会計補正予算（第5号）",
+      "result": "原案可決",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/11/kohokurotaki202612.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "kurotaki-r8-november-extra-02",
+      "session_id": "r8-november-extra",
+      "number_label": "その他",
+      "kind": "議案",
+      "title": "工事請負変更契約の締結について（黒滝村学校給食調理室改修工事）",
+      "result": "原案可決",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/11/kohokurotaki202612.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "asuka-r8-june-01",
+      "bill_id": "kurotaki-r8-may-extra-01",
       "level": "normal",
-      "summary": "「令和7年度明日香村一般会計繰越明許費繰越計算書の報告について」は、令和8年第2回定例会（6月）の公式資料に報告第1号として掲載されています。結果は「報告受理」です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度明日香村一般会計繰越明許費繰越計算書の報告について」は、令和8年第2回定例会（6月）の公式資料に報告第1号として掲載されています。結果は「報告受理」です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html"
+      "summary": "「黒滝村税条例の一部を改正する条例について」は、令和8年第3回議会臨時会の公式資料（広報くろたき議会だより）に議案第1号として掲載されています。結果は「承認」でした。",
+      "body": "「黒滝村税条例の一部を改正する条例について」は、令和8年第3回議会臨時会の公式資料（広報くろたき議会だより）に議案第1号として掲載されています。結果は「承認」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/05/kohokurotaki202606.pdf"
     },
     {
-      "bill_id": "asuka-r8-june-02",
+      "bill_id": "kurotaki-r8-may-extra-02",
       "level": "normal",
-      "summary": "「明日香村税条例の一部を改正する条例の専決処分の報告について」は、令和8年第2回定例会（6月）の公式資料に承認第2号として掲載されています。結果は「原案承認」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「明日香村税条例の一部を改正する条例の専決処分の報告について」は、令和8年第2回定例会（6月）の公式資料に承認第2号として掲載されています。結果は「原案承認」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html"
+      "summary": "「黒滝村国民健康保険税条例の一部を改正する条例について」は、令和8年第3回議会臨時会の公式資料（広報くろたき議会だより）に議案第2号として掲載されています。結果は「承認」でした。",
+      "body": "「黒滝村国民健康保険税条例の一部を改正する条例について」は、令和8年第3回議会臨時会の公式資料（広報くろたき議会だより）に議案第2号として掲載されています。結果は「承認」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/05/kohokurotaki202606.pdf"
     },
     {
-      "bill_id": "asuka-r8-june-03",
+      "bill_id": "kurotaki-r8-may-extra-03",
       "level": "normal",
-      "summary": "「明日香村国民健康保険税条例の一部を改正する条例の専決処分の報告について」は、令和8年第2回定例会（6月）の公式資料に承認第3号として掲載されています。結果は「原案承認」（賛成多数）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「明日香村国民健康保険税条例の一部を改正する条例の専決処分の報告について」は、令和8年第2回定例会（6月）の公式資料に承認第3号として掲載されています。結果は「原案承認」（賛成多数）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html"
+      "summary": "「令和7年度黒滝村一般会計補正予算（第9号）について」は、令和8年第3回議会臨時会の公式資料（広報くろたき議会だより）に議案第3号として掲載されています。結果は「承認」でした。",
+      "body": "「令和7年度黒滝村一般会計補正予算（第9号）について」は、令和8年第3回議会臨時会の公式資料（広報くろたき議会だより）に議案第3号として掲載されています。結果は「承認」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/05/kohokurotaki202606.pdf"
     },
     {
-      "bill_id": "asuka-r8-june-04",
+      "bill_id": "kurotaki-r8-may-extra-04",
       "level": "normal",
-      "summary": "「令和8年度明日香村一般会計補正予算（第1号）の専決処分の報告について」は、令和8年第2回定例会（6月）の公式資料に承認第4号として掲載されています。結果は「原案承認」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度明日香村一般会計補正予算（第1号）の専決処分の報告について」は、令和8年第2回定例会（6月）の公式資料に承認第4号として掲載されています。結果は「原案承認」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html"
+      "summary": "「令和8年度黒滝村一般会計補正予算（第1号）について」は、令和8年第3回議会臨時会の公式資料（広報くろたき議会だより）に議案第4号として掲載されています。結果は「原案可決」でした。",
+      "body": "「令和8年度黒滝村一般会計補正予算（第1号）について」は、令和8年第3回議会臨時会の公式資料（広報くろたき議会だより）に議案第4号として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/05/kohokurotaki202606.pdf"
     },
     {
-      "bill_id": "asuka-r8-june-05",
+      "bill_id": "kurotaki-r8-may-extra-05",
       "level": "normal",
-      "summary": "「明日香村消防団員等公務災害補償条例の一部を改正する条例案について」は、令和8年第2回定例会（6月）の公式資料に議案第19号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「明日香村消防団員等公務災害補償条例の一部を改正する条例案について」は、令和8年第2回定例会（6月）の公式資料に議案第19号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html"
+      "summary": "「工事請負契約の締結について（黒滝村学校給食調理室改修工事）」は、令和8年第3回議会臨時会の公式資料（広報くろたき議会だより）に議案第5号として掲載されています。結果は「原案可決」でした。",
+      "body": "「工事請負契約の締結について（黒滝村学校給食調理室改修工事）」は、令和8年第3回議会臨時会の公式資料（広報くろたき議会だより）に議案第5号として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/05/kohokurotaki202606.pdf"
     },
     {
-      "bill_id": "asuka-r8-june-06",
+      "bill_id": "kurotaki-r8-may-extra-06",
       "level": "normal",
-      "summary": "「明日香村立認定こども園設置条例の制定について」は、令和8年第2回定例会（6月）の公式資料に議案第20号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「明日香村立認定こども園設置条例の制定について」は、令和8年第2回定例会（6月）の公式資料に議案第20号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html"
+      "summary": "「監査委員の選任につき同意を求めることについて」は、令和8年第3回議会臨時会の公式資料（広報くろたき議会だより）に議案第6号として掲載されています。結果は「同意」でした。",
+      "body": "「監査委員の選任につき同意を求めることについて」は、令和8年第3回議会臨時会の公式資料（広報くろたき議会だより）に議案第6号として掲載されています。結果は「同意」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/05/kohokurotaki202606.pdf"
     },
     {
-      "bill_id": "asuka-r8-june-07",
+      "bill_id": "kurotaki-r8-june-01",
       "level": "normal",
-      "summary": "「令和8年度明日香村一般会計補正予算（第2号）について」は、令和8年第2回定例会（6月）の公式資料に議案第21号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度明日香村一般会計補正予算（第2号）について」は、令和8年第2回定例会（6月）の公式資料に議案第21号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html"
+      "summary": "「黒滝村農業委員会の委員の選任つき同意を求めることについて」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第1号として掲載されています。結果は「同意」でした。",
+      "body": "「黒滝村農業委員会の委員の選任つき同意を求めることについて」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第1号として掲載されています。結果は「同意」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
     },
     {
-      "bill_id": "asuka-r8-june-08",
+      "bill_id": "kurotaki-r8-june-02",
       "level": "normal",
-      "summary": "「令和8年度明日香村国民健康保険特別会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式資料に議案第22号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度明日香村国民健康保険特別会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式資料に議案第22号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html"
+      "summary": "「南和広域衛生組合規約の変更について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第2号として掲載されています。結果は「原案可決」でした。",
+      "body": "「南和広域衛生組合規約の変更について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第2号として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
     },
     {
-      "bill_id": "asuka-r8-june-09",
+      "bill_id": "kurotaki-r8-june-03",
       "level": "normal",
-      "summary": "「令和8年度明日香村介護保険特別会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式資料に議案第23号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度明日香村介護保険特別会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式資料に議案第23号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html"
+      "summary": "「黒滝村印鑑条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第3号として掲載されています。結果は「原案可決」でした。",
+      "body": "「黒滝村印鑑条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第3号として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
     },
     {
-      "bill_id": "asuka-r8-june-10",
+      "bill_id": "kurotaki-r8-june-04",
       "level": "normal",
-      "summary": "「明日香村農業委員会委員の任命同意を求めることについて」は、令和8年第2回定例会（6月）の公式資料に同意第7号として掲載されています。結果は「原案同意」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「明日香村農業委員会委員の任命同意を求めることについて」は、令和8年第2回定例会（6月）の公式資料に同意第7号として掲載されています。結果は「原案同意」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html"
+      "summary": "「黒滝村議会議員及び黒滝村長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第4号として掲載されています。結果は「原案可決」でした。",
+      "body": "「黒滝村議会議員及び黒滝村長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第4号として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
     },
     {
-      "bill_id": "asuka-r8-june-11",
+      "bill_id": "kurotaki-r8-june-05",
       "level": "normal",
-      "summary": "「明日香村教育委員会委員の任命同意を求めることについて」は、令和8年第2回定例会（6月）の公式資料に同意第8号として掲載されています。結果は「原案同意」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「明日香村教育委員会委員の任命同意を求めることについて」は、令和8年第2回定例会（6月）の公式資料に同意第8号として掲載されています。結果は「原案同意」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html"
+      "summary": "「固定資産評価審査委員会条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第5号として掲載されています。結果は「原案可決」でした。",
+      "body": "「固定資産評価審査委員会条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第5号として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
     },
     {
-      "bill_id": "asuka-r8-june-12",
+      "bill_id": "kurotaki-r8-june-06",
       "level": "normal",
-      "summary": "「明日香村名誉村民の顕彰につき同意を求めることについて」は、令和8年第2回定例会（6月）の公式資料に同意第9号として掲載されています。結果は「原案同意」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「明日香村名誉村民の顕彰につき同意を求めることについて」は、令和8年第2回定例会（6月）の公式資料に同意第9号として掲載されています。結果は「原案同意」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html"
+      "summary": "「職員の勤務時間、休暇等に関する条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第6号として掲載されています。結果は「原案可決」でした。",
+      "body": "「職員の勤務時間、休暇等に関する条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第6号として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
     },
     {
-      "bill_id": "asuka-r8-june-13",
+      "bill_id": "kurotaki-r8-june-07",
       "level": "normal",
-      "summary": "「議長辞職の件（石田雅則議員）」は、令和8年第2回定例会（6月）の公式資料に議長辞職の件として掲載されています。結果は「辞職を許可」（異議なし）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議長辞職の件（石田雅則議員）」は、令和8年第2回定例会（6月）の公式資料に議長辞職の件として掲載されています。結果は「辞職を許可」（異議なし）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf"
+      "summary": "「過疎地域の持続的発展の支援に関する特別措置法に係る村税の特別措置条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第7号として掲載されています。結果は「原案可決」でした。",
+      "body": "「過疎地域の持続的発展の支援に関する特別措置法に係る村税の特別措置条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第7号として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
     },
     {
-      "bill_id": "asuka-r8-june-14",
+      "bill_id": "kurotaki-r8-june-08",
       "level": "normal",
-      "summary": "「議長の選挙」は、令和8年第2回定例会（6月）の公式資料に議長の選挙として掲載されています。結果は「尾﨑久泰議員が当選」（投票総数9票・有効7票（尾﨑久泰議員4票、小西章裕議員3票）・無効2票）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議長の選挙」は、令和8年第2回定例会（6月）の公式資料に議長の選挙として掲載されています。結果は「尾﨑久泰議員が当選」（投票総数9票・有効7票（尾﨑久泰議員4票、小西章裕議員3票）・無効2票）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf"
+      "summary": "「黒滝村手数料徴収条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第8号として掲載されています。結果は「原案可決」でした。",
+      "body": "「黒滝村手数料徴収条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第8号として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
     },
     {
-      "bill_id": "asuka-r8-june-15",
+      "bill_id": "kurotaki-r8-june-09",
       "level": "normal",
-      "summary": "「副議長辞職の件（吉川磨佐弘議員）」は、令和8年第2回定例会（6月）の公式資料に副議長辞職の件として掲載されています。結果は「辞職を許可」（異議なし）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「副議長辞職の件（吉川磨佐弘議員）」は、令和8年第2回定例会（6月）の公式資料に副議長辞職の件として掲載されています。結果は「辞職を許可」（異議なし）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf"
+      "summary": "「黒滝村放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第9号として掲載されています。結果は「原案可決」でした。",
+      "body": "「黒滝村放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第9号として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
     },
     {
-      "bill_id": "asuka-r8-june-16",
+      "bill_id": "kurotaki-r8-june-10",
       "level": "normal",
-      "summary": "「副議長の選挙」は、令和8年第2回定例会（6月）の公式資料に副議長の選挙として掲載されています。結果は「吉川磨佐弘議員が当選」（投票総数9票・有効6票（吉川磨佐弘議員4票、森本唯史議員1票、小西章裕議員1票）・無効3票）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「副議長の選挙」は、令和8年第2回定例会（6月）の公式資料に副議長の選挙として掲載されています。結果は「吉川磨佐弘議員が当選」（投票総数9票・有効6票（吉川磨佐弘議員4票、森本唯史議員1票、小西章裕議員1票）・無効3票）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf"
+      "summary": "「黒滝村家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第10号として掲載されています。結果は「原案可決」でした。",
+      "body": "「黒滝村家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第10号として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
     },
     {
-      "bill_id": "asuka-r8-june-17",
+      "bill_id": "kurotaki-r8-june-11",
       "level": "normal",
-      "summary": "「常任委員の選任」は、令和8年第2回定例会（6月）の公式資料に常任委員の選任として掲載されています。結果は「指名のとおり選任」（異議なし）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「常任委員の選任」は、令和8年第2回定例会（6月）の公式資料に常任委員の選任として掲載されています。結果は「指名のとおり選任」（異議なし）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf"
+      "summary": "「黒滝村特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第11号として掲載されています。結果は「原案可決」でした。",
+      "body": "「黒滝村特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第11号として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
     },
     {
-      "bill_id": "asuka-r8-june-18",
+      "bill_id": "kurotaki-r8-june-12",
       "level": "normal",
-      "summary": "「議会運営委員の選任」は、令和8年第2回定例会（6月）の公式資料に議会運営委員の選任として掲載されています。結果は「指名のとおり選任」（異議なし）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議会運営委員の選任」は、令和8年第2回定例会（6月）の公式資料に議会運営委員の選任として掲載されています。結果は「指名のとおり選任」（異議なし）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf"
+      "summary": "「黒滝村ひとり親家庭等医療費助成条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第12号として掲載されています。結果は「原案可決」でした。",
+      "body": "「黒滝村ひとり親家庭等医療費助成条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第12号として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
     },
     {
-      "bill_id": "asuka-r8-june-19",
+      "bill_id": "kurotaki-r8-june-13",
       "level": "normal",
-      "summary": "「明日香村監査委員の選任同意を求めることについて」は、令和8年第2回定例会（6月）の公式資料に同意第10号として掲載されています。結果は「原案同意」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「明日香村監査委員の選任同意を求めることについて」は、令和8年第2回定例会（6月）の公式資料に同意第10号として掲載されています。結果は「原案同意」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html"
+      "summary": "「黒滝村後期高齢者医療に関する条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第13号として掲載されています。結果は「原案可決」でした。",
+      "body": "「黒滝村後期高齢者医療に関する条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第13号として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
     },
     {
-      "bill_id": "asuka-r8-sept-01",
+      "bill_id": "kurotaki-r8-june-14",
       "level": "normal",
-      "summary": "「明日香村教育委員会事務事業点検評価報告」は、令和8年第3回定例会（9月）の公式資料に報告第2号として掲載されています。結果は「報告受理」です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「明日香村教育委員会事務事業点検評価報告」は、令和8年第3回定例会（9月）の公式資料に報告第2号として掲載されています。結果は「報告受理」です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
+      "summary": "「黒滝村介護保険条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第14号として掲載されています。結果は「原案可決」でした。",
+      "body": "「黒滝村介護保険条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第14号として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
     },
     {
-      "bill_id": "asuka-r8-sept-02",
+      "bill_id": "kurotaki-r8-june-15",
       "level": "normal",
-      "summary": "「明日香村介護保険条例の一部を改正する条例の専決処分の報告について」は、令和8年第3回定例会（9月）の公式資料に承認第5号として掲載されています。結果は「原案承認」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「明日香村介護保険条例の一部を改正する条例の専決処分の報告について」は、令和8年第3回定例会（9月）の公式資料に承認第5号として掲載されています。結果は「原案承認」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
+      "summary": "「黒滝村指定居宅介護支援等の事業の人員及び運営の基準等に関する条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第15号として掲載されています。結果は「原案可決」でした。",
+      "body": "「黒滝村指定居宅介護支援等の事業の人員及び運営の基準等に関する条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第15号として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
     },
     {
-      "bill_id": "asuka-r8-sept-03",
+      "bill_id": "kurotaki-r8-june-16",
       "level": "normal",
-      "summary": "「令和7年度明日香村一般会計決算認定について」は、令和8年第3回定例会（9月）の公式資料に認定第1号として掲載されています。結果は「原案認定」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度明日香村一般会計決算認定について」は、令和8年第3回定例会（9月）の公式資料に認定第1号として掲載されています。結果は「原案認定」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
+      "summary": "「黒滝村指定地域密着型介護予防サービスの事業の人員、設備及び運営並びに指定地域密着型介護予防サービスに係る介護予防のための効果的な支援の方法の基準に関する条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第16号として掲載されています。結果は「原案可決」でした。",
+      "body": "「黒滝村指定地域密着型介護予防サービスの事業の人員、設備及び運営並びに指定地域密着型介護予防サービスに係る介護予防のための効果的な支援の方法の基準に関する条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第16号として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
     },
     {
-      "bill_id": "asuka-r8-sept-04",
+      "bill_id": "kurotaki-r8-june-17",
       "level": "normal",
-      "summary": "「令和7年度明日香村整備基金特別会計決算認定について」は、令和8年第3回定例会（9月）の公式資料に認定第2号として掲載されています。結果は「原案認定」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度明日香村整備基金特別会計決算認定について」は、令和8年第3回定例会（9月）の公式資料に認定第2号として掲載されています。結果は「原案認定」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
+      "summary": "「黒滝村消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第17号として掲載されています。結果は「原案可決」でした。",
+      "body": "「黒滝村消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第17号として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
     },
     {
-      "bill_id": "asuka-r8-sept-05",
+      "bill_id": "kurotaki-r8-june-18",
       "level": "normal",
-      "summary": "「令和7年度明日香村国民健康保険特別会計決算認定について」は、令和8年第3回定例会（9月）の公式資料に認定第3号として掲載されています。結果は「原案認定」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度明日香村国民健康保険特別会計決算認定について」は、令和8年第3回定例会（9月）の公式資料に認定第3号として掲載されています。結果は「原案認定」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
+      "summary": "「令和8年度黒滝村一般会計補正予算（第2号）について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第18号として掲載されています。結果は「原案可決」でした。",
+      "body": "「令和8年度黒滝村一般会計補正予算（第2号）について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第18号として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
     },
     {
-      "bill_id": "asuka-r8-sept-06",
+      "bill_id": "kurotaki-r8-june-19",
       "level": "normal",
-      "summary": "「令和7年度明日香村後期高齢者医療特別会計決算認定について」は、令和8年第3回定例会（9月）の公式資料に認定第4号として掲載されています。結果は「原案認定」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度明日香村後期高齢者医療特別会計決算認定について」は、令和8年第3回定例会（9月）の公式資料に認定第4号として掲載されています。結果は「原案認定」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
+      "summary": "「令和8年度黒滝村国民健康保険事業特別会計補正予算（第1号）について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第19号として掲載されています。結果は「原案可決」でした。",
+      "body": "「令和8年度黒滝村国民健康保険事業特別会計補正予算（第1号）について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に議案第19号として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
     },
     {
-      "bill_id": "asuka-r8-sept-07",
+      "bill_id": "kurotaki-r8-june-20",
       "level": "normal",
-      "summary": "「令和7年度明日香村介護保険特別会計決算認定について」は、令和8年第3回定例会（9月）の公式資料に認定第5号として掲載されています。結果は「原案認定」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度明日香村介護保険特別会計決算認定について」は、令和8年第3回定例会（9月）の公式資料に認定第5号として掲載されています。結果は「原案認定」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
+      "summary": "「繰越明許費繰越計算書の報告について（令和7年度黒滝村一般会計）」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に報告第1号として掲載されています。結果は「報告」でした。",
+      "body": "「繰越明許費繰越計算書の報告について（令和7年度黒滝村一般会計）」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に報告第1号として掲載されています。結果は「報告」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
     },
     {
-      "bill_id": "asuka-r8-sept-08",
+      "bill_id": "kurotaki-r8-june-21",
       "level": "normal",
-      "summary": "「令和7年度明日香村飲料水供給施設事業特別会計決算認定について」は、令和8年第3回定例会（9月）の公式資料に認定第6号として掲載されています。結果は「原案認定」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度明日香村飲料水供給施設事業特別会計決算認定について」は、令和8年第3回定例会（9月）の公式資料に認定第6号として掲載されています。結果は「原案認定」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
+      "summary": "「くろたきテレビ放送に関する請願書について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に請願第1号として掲載されています。結果は「採択」でした。",
+      "body": "「くろたきテレビ放送に関する請願書について」は、令和8年第4回議会定例会の公式資料（広報くろたき議会だより）に請願第1号として掲載されています。結果は「採択」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf"
     },
     {
-      "bill_id": "asuka-r8-sept-09",
+      "bill_id": "kurotaki-r8-september-01",
       "level": "normal",
-      "summary": "「令和7年度明日香村公有地等住宅開発事業特別会計決算認定について」は、令和8年第3回定例会（9月）の公式資料に認定第7号として掲載されています。結果は「原案認定」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度明日香村公有地等住宅開発事業特別会計決算認定について」は、令和8年第3回定例会（9月）の公式資料に認定第7号として掲載されています。結果は「原案認定」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
+      "summary": "「黒滝村固定資産評価員の選任」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に専決処分として掲載されています。結果は「承認」でした。",
+      "body": "「黒滝村固定資産評価員の選任」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に専決処分として掲載されています。結果は「承認」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
     },
     {
-      "bill_id": "asuka-r8-sept-10",
+      "bill_id": "kurotaki-r8-september-02",
       "level": "normal",
-      "summary": "「令和7年度明日香村下水道事業会計決算認定について」は、令和8年第3回定例会（9月）の公式資料に認定第8号として掲載されています。結果は「原案認定」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度明日香村下水道事業会計決算認定について」は、令和8年第3回定例会（9月）の公式資料に認定第8号として掲載されています。結果は「原案認定」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
+      "summary": "「令和8年度黒滝村一般会計補正予算（第3号）」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に専決処分として掲載されています。結果は「承認」でした。",
+      "body": "「令和8年度黒滝村一般会計補正予算（第3号）」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に専決処分として掲載されています。結果は「承認」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
     },
     {
-      "bill_id": "asuka-r8-sept-11",
+      "bill_id": "kurotaki-r8-september-03",
       "level": "normal",
-      "summary": "「令和7年度明日香村健全化判断比率及び資金不足比率の報告」は、令和8年第3回定例会（9月）の公式資料に報告第3号として掲載されています。結果は「報告受理」です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度明日香村健全化判断比率及び資金不足比率の報告」は、令和8年第3回定例会（9月）の公式資料に報告第3号として掲載されています。結果は「報告受理」です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
+      "summary": "「南和広域衛生組合の解散」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に規約変更として掲載されています。結果は「原案可決」でした。",
+      "body": "「南和広域衛生組合の解散」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に規約変更として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
     },
     {
-      "bill_id": "asuka-r8-sept-12",
+      "bill_id": "kurotaki-r8-september-04",
       "level": "normal",
-      "summary": "「令和7年度明日香村土地開発公社事業報告」は、令和8年第3回定例会（9月）の公式資料に報告第4号として掲載されています。結果は「報告受理」です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度明日香村土地開発公社事業報告」は、令和8年第3回定例会（9月）の公式資料に報告第4号として掲載されています。結果は「報告受理」です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
+      "summary": "「南和広域衛生組合の解散に伴う財産処分」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に規約変更として掲載されています。結果は「原案可決」でした。",
+      "body": "「南和広域衛生組合の解散に伴う財産処分」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に規約変更として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
     },
     {
-      "bill_id": "asuka-r8-sept-13",
+      "bill_id": "kurotaki-r8-september-05",
       "level": "normal",
-      "summary": "「令和7事業年度一般財団法人明日香村地域振興公社事業報告」は、令和8年第3回定例会（9月）の公式資料に報告第5号として掲載されています。結果は「報告受理」です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7事業年度一般財団法人明日香村地域振興公社事業報告」は、令和8年第3回定例会（9月）の公式資料に報告第5号として掲載されています。結果は「報告受理」です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
+      "summary": "「黒滝村水源地域の保全に関する条例の制定」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
+      "body": "「黒滝村水源地域の保全に関する条例の制定」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
     },
     {
-      "bill_id": "asuka-r8-sept-14",
+      "bill_id": "kurotaki-r8-september-06",
       "level": "normal",
-      "summary": "「明日香村税条例の一部を改正する条例案について」は、令和8年第3回定例会（9月）の公式資料に議案第24号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「明日香村税条例の一部を改正する条例案について」は、令和8年第3回定例会（9月）の公式資料に議案第24号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
+      "summary": "「黒滝村認可地縁団体印鑑登録及び証明に関する条例の制定」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
+      "body": "「黒滝村認可地縁団体印鑑登録及び証明に関する条例の制定」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
     },
     {
-      "bill_id": "asuka-r8-sept-15",
+      "bill_id": "kurotaki-r8-september-07",
       "level": "normal",
-      "summary": "「明日香村立認定こども園延長保育事業等の実施に関する条例の制定について」は、令和8年第3回定例会（9月）の公式資料に議案第25号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「明日香村立認定こども園延長保育事業等の実施に関する条例の制定について」は、令和8年第3回定例会（9月）の公式資料に議案第25号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
+      "summary": "「黒滝村空家等の適正管理に関する条例の一部を改正する条例」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
+      "body": "「黒滝村空家等の適正管理に関する条例の一部を改正する条例」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
     },
     {
-      "bill_id": "asuka-r8-sept-16",
+      "bill_id": "kurotaki-r8-september-08",
       "level": "normal",
-      "summary": "「令和8年度明日香村一般会計補正予算（第3号）について」は、令和8年第3回定例会（9月）の公式資料に議案第26号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度明日香村一般会計補正予算（第3号）について」は、令和8年第3回定例会（9月）の公式資料に議案第26号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
+      "summary": "「黒滝村防災会議条例の一部を改正する条例」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
+      "body": "「黒滝村防災会議条例の一部を改正する条例」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
     },
     {
-      "bill_id": "asuka-r8-sept-17",
+      "bill_id": "kurotaki-r8-september-09",
       "level": "normal",
-      "summary": "「令和8年度明日香村国民健康保険特別会計補正予算（第2号）について」は、令和8年第3回定例会（9月）の公式資料に議案第27号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度明日香村国民健康保険特別会計補正予算（第2号）について」は、令和8年第3回定例会（9月）の公式資料に議案第27号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
+      "summary": "「黒滝村監査委員に関する条例の一部を改正する条例」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
+      "body": "「黒滝村監査委員に関する条例の一部を改正する条例」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
     },
     {
-      "bill_id": "asuka-r8-sept-18",
+      "bill_id": "kurotaki-r8-september-10",
       "level": "normal",
-      "summary": "「令和8年度明日香村介護保険特別会計補正予算（第2号）について」は、令和8年第3回定例会（9月）の公式資料に議案第28号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度明日香村介護保険特別会計補正予算（第2号）について」は、令和8年第3回定例会（9月）の公式資料に議案第28号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
+      "summary": "「一般職の職員の給与に関する条例の一部を改正する条例」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
+      "body": "「一般職の職員の給与に関する条例の一部を改正する条例」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
     },
     {
-      "bill_id": "asuka-r8-sept-19",
+      "bill_id": "kurotaki-r8-september-11",
       "level": "normal",
-      "summary": "「塵芥収集車の取得について」は、令和8年第3回定例会（9月）の公式資料に議案第29号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「塵芥収集車の取得について」は、令和8年第3回定例会（9月）の公式資料に議案第29号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
+      "summary": "「黒滝村第1号会計年度任用職員の報酬、期末手当及び費用弁償に関する条例の一部を改正する条例」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
+      "body": "「黒滝村第1号会計年度任用職員の報酬、期末手当及び費用弁償に関する条例の一部を改正する条例」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
     },
     {
-      "bill_id": "asuka-r8-sept-20",
+      "bill_id": "kurotaki-r8-september-12",
       "level": "normal",
-      "summary": "「明日香村監査委員の選任同意を求めることについて」は、令和8年第3回定例会（9月）の公式資料に同意第11号として掲載されています。結果は「原案同意」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「明日香村監査委員の選任同意を求めることについて」は、令和8年第3回定例会（9月）の公式資料に同意第11号として掲載されています。結果は「原案同意」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
+      "summary": "「黒滝村村道の構造基準に関する条例の一部を改正する条例」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
+      "body": "「黒滝村村道の構造基準に関する条例の一部を改正する条例」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
     },
     {
-      "bill_id": "asuka-r8-sept-21",
+      "bill_id": "kurotaki-r8-september-13",
       "level": "normal",
-      "summary": "「明日香村固定資産評価審査委員会委員の選任同意を求めることについて」は、令和8年第3回定例会（9月）の公式資料に同意第12号として掲載されています。結果は「原案同意」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「明日香村固定資産評価審査委員会委員の選任同意を求めることについて」は、令和8年第3回定例会（9月）の公式資料に同意第12号として掲載されています。結果は「原案同意」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
+      "summary": "「黒滝村消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
+      "body": "「黒滝村消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
     },
     {
-      "bill_id": "asuka-r8-sept-22",
+      "bill_id": "kurotaki-r8-september-14",
       "level": "normal",
-      "summary": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第3回定例会（9月）の公式資料に諮問第2号として掲載されています。結果は「適任答申」です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第3回定例会（9月）の公式資料に諮問第2号として掲載されています。結果は「適任答申」です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
+      "summary": "「黒滝村簡易水道事業及び下水道事業の設置等に関する条例の一部を改正する条例」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
+      "body": "「黒滝村簡易水道事業及び下水道事業の設置等に関する条例の一部を改正する条例」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に条例制定・改正として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
     },
     {
-      "bill_id": "asuka-r8-sept-23",
+      "bill_id": "kurotaki-r8-september-15",
       "level": "normal",
-      "summary": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第3回定例会（9月）の公式資料に諮問第3号として掲載されています。結果は「適任答申」です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第3回定例会（9月）の公式資料に諮問第3号として掲載されています。結果は「適任答申」です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
+      "summary": "「令和8年度黒滝村一般会計補正予算（第4号）」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に補正予算として掲載されています。結果は「原案可決」でした。",
+      "body": "「令和8年度黒滝村一般会計補正予算（第4号）」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に補正予算として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
     },
     {
-      "bill_id": "asuka-r8-sept-24",
+      "bill_id": "kurotaki-r8-september-16",
       "level": "normal",
-      "summary": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第3回定例会（9月）の公式資料に諮問第4号として掲載されています。結果は「適任答申」です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第3回定例会（9月）の公式資料に諮問第4号として掲載されています。結果は「適任答申」です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
+      "summary": "「令和8年度黒滝村国民健康保険事業特別会計補正予算（第2号）」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に補正予算として掲載されています。結果は「原案可決」でした。",
+      "body": "「令和8年度黒滝村国民健康保険事業特別会計補正予算（第2号）」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に補正予算として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
     },
     {
-      "bill_id": "asuka-r8-dec-01",
+      "bill_id": "kurotaki-r8-september-17",
       "level": "normal",
-      "summary": "「明日香村議会の個人情報の保護に関する条例の一部を改正する条例案について」は、令和8年第4回定例会（12月）の公式資料に発委第1号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「明日香村議会の個人情報の保護に関する条例の一部を改正する条例案について」は、令和8年第4回定例会（12月）の公式資料に発委第1号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html"
+      "summary": "「令和8年度黒滝村介護保険特別会計補正予算（第1号）」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に補正予算として掲載されています。結果は「原案可決」でした。",
+      "body": "「令和8年度黒滝村介護保険特別会計補正予算（第1号）」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に補正予算として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
     },
     {
-      "bill_id": "asuka-r8-dec-02",
+      "bill_id": "kurotaki-r8-september-18",
       "level": "normal",
-      "summary": "「明日香村個人情報保護法施行条例の一部を改正する条例案について」は、令和8年第4回定例会（12月）の公式資料に議案第30号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「明日香村個人情報保護法施行条例の一部を改正する条例案について」は、令和8年第4回定例会（12月）の公式資料に議案第30号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html"
+      "summary": "「令和8年度黒滝村簡易水道事業会計補正予算（第1号）」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に補正予算として掲載されています。結果は「原案可決」でした。",
+      "body": "「令和8年度黒滝村簡易水道事業会計補正予算（第1号）」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に補正予算として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
     },
     {
-      "bill_id": "asuka-r8-dec-03",
+      "bill_id": "kurotaki-r8-september-19",
       "level": "normal",
-      "summary": "「明日香村の一般職の職員の給与に関する条例等の一部を改正する条例案について」は、令和8年第4回定例会（12月）の公式資料に議案第31号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「明日香村の一般職の職員の給与に関する条例等の一部を改正する条例案について」は、令和8年第4回定例会（12月）の公式資料に議案第31号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html"
+      "summary": "「令和8年度黒滝村下水道事業会計補正予算（第1号）」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に補正予算として掲載されています。結果は「原案可決」でした。",
+      "body": "「令和8年度黒滝村下水道事業会計補正予算（第1号）」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に補正予算として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
     },
     {
-      "bill_id": "asuka-r8-dec-04",
+      "bill_id": "kurotaki-r8-september-20",
       "level": "normal",
-      "summary": "「財政状況の公表に関する条例の一部を改正する条例案について」は、令和8年第4回定例会（12月）の公式資料に議案第32号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「財政状況の公表に関する条例の一部を改正する条例案について」は、令和8年第4回定例会（12月）の公式資料に議案第32号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html"
+      "summary": "「令和7年度黒滝村一般会計歳入歳出決算の認定」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に決算認定として掲載されています。結果は「認定」でした。",
+      "body": "「令和7年度黒滝村一般会計歳入歳出決算の認定」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に決算認定として掲載されています。結果は「認定」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
     },
     {
-      "bill_id": "asuka-r8-dec-05",
+      "bill_id": "kurotaki-r8-september-21",
       "level": "normal",
-      "summary": "「明日香村健康福祉センター設置及び管理条例の一部を改正する条例案について」は、令和8年第4回定例会（12月）の公式資料に議案第33号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「明日香村健康福祉センター設置及び管理条例の一部を改正する条例案について」は、令和8年第4回定例会（12月）の公式資料に議案第33号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html"
+      "summary": "「令和7年度黒滝村国民健康保険事業特別会計歳入歳出決算の認定」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に決算認定として掲載されています。結果は「認定」でした。",
+      "body": "「令和7年度黒滝村国民健康保険事業特別会計歳入歳出決算の認定」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に決算認定として掲載されています。結果は「認定」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
     },
     {
-      "bill_id": "asuka-r8-dec-06",
+      "bill_id": "kurotaki-r8-september-22",
       "level": "normal",
-      "summary": "「明日香村下水道事業の設置等に関する条例の一部を改正する条例案について」は、令和8年第4回定例会（12月）の公式資料に議案第34号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「明日香村下水道事業の設置等に関する条例の一部を改正する条例案について」は、令和8年第4回定例会（12月）の公式資料に議案第34号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html"
+      "summary": "「令和7年度黒滝村介護保険特別会計歳入歳出決算の認定」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に決算認定として掲載されています。結果は「認定」でした。",
+      "body": "「令和7年度黒滝村介護保険特別会計歳入歳出決算の認定」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に決算認定として掲載されています。結果は「認定」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
     },
     {
-      "bill_id": "asuka-r8-dec-07",
+      "bill_id": "kurotaki-r8-september-23",
       "level": "normal",
-      "summary": "「明日香村消防団員の定員・任免・給与・服務等に関する条例の一部を改正する条例案について」は、令和8年第4回定例会（12月）の公式資料に議案第35号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「明日香村消防団員の定員・任免・給与・服務等に関する条例の一部を改正する条例案について」は、令和8年第4回定例会（12月）の公式資料に議案第35号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html"
+      "summary": "「令和7年度黒滝村後期高齢者医療特別会計歳入歳出決算の認定」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に決算認定として掲載されています。結果は「認定」でした。",
+      "body": "「令和7年度黒滝村後期高齢者医療特別会計歳入歳出決算の認定」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に決算認定として掲載されています。結果は「認定」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
     },
     {
-      "bill_id": "asuka-r8-dec-08",
+      "bill_id": "kurotaki-r8-september-24",
       "level": "normal",
-      "summary": "「令和8年度明日香村一般会計補正予算（第4号）について」は、令和8年第4回定例会（12月）の公式資料に議案第36号として掲載されています。結果は「原案可決」（賛成多数）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度明日香村一般会計補正予算（第4号）について」は、令和8年第4回定例会（12月）の公式資料に議案第36号として掲載されています。結果は「原案可決」（賛成多数）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html"
+      "summary": "「令和7年度黒滝村簡易水道事業会計決算の認定」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に決算認定として掲載されています。結果は「認定」でした。",
+      "body": "「令和7年度黒滝村簡易水道事業会計決算の認定」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に決算認定として掲載されています。結果は「認定」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
     },
     {
-      "bill_id": "asuka-r8-dec-09",
+      "bill_id": "kurotaki-r8-september-25",
       "level": "normal",
-      "summary": "「令和8年度明日香村整備基金特別会計補正予算（第1号）について」は、令和8年第4回定例会（12月）の公式資料に議案第37号として掲載されています。結果は「原案可決」（賛成多数）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度明日香村整備基金特別会計補正予算（第1号）について」は、令和8年第4回定例会（12月）の公式資料に議案第37号として掲載されています。結果は「原案可決」（賛成多数）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html"
+      "summary": "「令和7年度黒滝村下水道事業会計決算の認定」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に決算認定として掲載されています。結果は「認定」でした。",
+      "body": "「令和7年度黒滝村下水道事業会計決算の認定」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）に決算認定として掲載されています。結果は「認定」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
     },
     {
-      "bill_id": "asuka-r8-dec-10",
+      "bill_id": "kurotaki-r8-september-26",
       "level": "normal",
-      "summary": "「令和8年度明日香村国民健康保険特別会計補正予算（第3号）について」は、令和8年第4回定例会（12月）の公式資料に議案第38号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度明日香村国民健康保険特別会計補正予算（第3号）について」は、令和8年第4回定例会（12月）の公式資料に議案第38号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html"
+      "summary": "「黒滝村過疎地域持続的発展計画の変更」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）にその他として掲載されています。結果は「原案可決」でした。",
+      "body": "「黒滝村過疎地域持続的発展計画の変更」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）にその他として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
     },
     {
-      "bill_id": "asuka-r8-dec-11",
+      "bill_id": "kurotaki-r8-september-27",
       "level": "normal",
-      "summary": "「令和8年度明日香村介護保険特別会計補正予算（第3号）について」は、令和8年第4回定例会（12月）の公式資料に議案第39号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度明日香村介護保険特別会計補正予算（第3号）について」は、令和8年第4回定例会（12月）の公式資料に議案第39号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html"
+      "summary": "「工事請負契約の締結（観光施設（黒滝森物語村）電気設備改修工事）」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）にその他として掲載されています。結果は「原案可決」でした。",
+      "body": "「工事請負契約の締結（観光施設（黒滝森物語村）電気設備改修工事）」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）にその他として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
     },
     {
-      "bill_id": "asuka-r8-dec-12",
+      "bill_id": "kurotaki-r8-september-28",
       "level": "normal",
-      "summary": "「令和8年度明日香村下水道事業会計補正予算（第1号）について」は、令和8年第4回定例会（12月）の公式資料に議案第40号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度明日香村下水道事業会計補正予算（第1号）について」は、令和8年第4回定例会（12月）の公式資料に議案第40号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html"
+      "summary": "「令和7年度財政健全化判断比率の報告」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）にその他として掲載されています。結果は「報告」でした。",
+      "body": "「令和7年度財政健全化判断比率の報告」は、令和8年第5回議会定例会の公式資料（広報くろたき議会だより）にその他として掲載されています。結果は「報告」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf"
     },
     {
-      "bill_id": "asuka-r8-dec-13",
+      "bill_id": "kurotaki-r8-november-extra-01",
       "level": "normal",
-      "summary": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回定例会（12月）の公式資料に議案第41号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回定例会（12月）の公式資料に議案第41号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html"
+      "summary": "「令和8年度黒滝村一般会計補正予算（第5号）」は、令和8年第6回議会臨時会の公式資料（広報くろたき議会だより）に補正予算として掲載されています。結果は「原案可決」でした。",
+      "body": "「令和8年度黒滝村一般会計補正予算（第5号）」は、令和8年第6回議会臨時会の公式資料（広報くろたき議会だより）に補正予算として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/11/kohokurotaki202612.pdf"
     },
     {
-      "bill_id": "asuka-r8-dec-14",
+      "bill_id": "kurotaki-r8-november-extra-02",
       "level": "normal",
-      "summary": "「明日香村健康福祉センター指定管理者の指定について」は、令和8年第4回定例会（12月）の公式資料に議案第42号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「明日香村健康福祉センター指定管理者の指定について」は、令和8年第4回定例会（12月）の公式資料に議案第42号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html"
-    },
-    {
-      "bill_id": "asuka-r8-dec-15",
-      "level": "normal",
-      "summary": "「明日香村幼保連携型認定こども園整備工事変更請負契約の締結について」は、令和8年第4回定例会（12月）の公式資料に議案第43号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「明日香村幼保連携型認定こども園整備工事変更請負契約の締結について」は、令和8年第4回定例会（12月）の公式資料に議案第43号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html"
+      "summary": "「工事請負変更契約の締結について（黒滝村学校給食調理室改修工事）」は、令和8年第6回議会臨時会の公式資料（広報くろたき議会だより）にその他として掲載されています。結果は「原案可決」でした。",
+      "body": "「工事請負変更契約の締結について（黒滝村学校給食調理室改修工事）」は、令和8年第6回議会臨時会の公式資料（広報くろたき議会だより）にその他として掲載されています。結果は「原案可決」でした。",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/11/kohokurotaki202612.pdf"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-june",
-      "member_name": "森本唯史",
+      "member_name": "岡﨑しのぶ",
       "faction": null,
       "topics": [
-        "新体制における各課の課題認識と今後の方向性について",
-        "世界遺産登録後の村民生活との調和について",
-        "複雑化する住民課題への対応について"
+        "新校『黒滝やまなみ小中学校』図書室の木質化について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-june",
-      "member_name": "小西章裕",
+      "member_name": "前田剛宏",
       "faction": null,
       "topics": [
-        "世界遺産登録を目前にして、オーバーツーリズム対策",
-        "明日香村来訪地醸成計画について"
+        "カスタマーハラスメント対策について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf",
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/06/kohokurotaki202607.pdf",
       "sort_order": 2
     },
     {
-      "session_id": "r8-june",
-      "member_name": "森川昌彦",
+      "session_id": "r8-september",
+      "member_name": "岡﨑しのぶ",
       "faction": null,
       "topics": [
-        "村内にある駐車場の有料化（庁舎も含む）",
-        "小学校のランチルームのところから庁舎の駐車場の間の横断歩道をつけられないものか",
-        "子ども見守りシステムの導入はできないものか",
-        "県道桜井・明日香・吉野線の二輪車の日曜・祝日の通行止め解除はできないものか",
-        "公共工事（建築・土木）についてインフレスライドの対応はできているのか"
+        "「若者に選ばれる村・黒滝村」の実現に向けた三本柱の政策について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "吉川磨佐弘",
-      "faction": null,
-      "topics": [
-        "オーバーツーリズム対策",
-        "世界遺産登録後の明日香村が抱えている問題",
-        "明日香村から日本を取り戻す明日香モデル"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "柳谷信子",
-      "faction": null,
-      "topics": [
-        "子どもたちの安全について",
-        "クビアカツヤカミキリについて",
-        "世界遺産登録を見据えて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "尾﨑久泰",
-      "faction": null,
-      "topics": [
-        "3月議会で要望させていただいた事項についてのその後の行政側のご対応について",
-        "世界遺産登録に関する事項全般について",
-        "村の公共施設の効率的な管理・運営いわゆるファシリティマネジメントと本村におけるLED化への対応、そして村民さんへのLED化の補助について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "森本吉秀",
-      "faction": null,
-      "topics": [
-        "「飛鳥・藤原の宮都」のイコモス評価結果と勧告について",
-        "世界遺産登録を機会に明日香法の見直しと整備計画事業の総括を",
-        "世界遺産登録にふさわしい村づくりを"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "松本年史",
-      "faction": null,
-      "topics": [
-        "世界遺産について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf",
-      "sort_order": 8
+      "source_url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/09/kohokurotaki202610.pdf",
+      "sort_order": 1
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "森本唯史",
-      "role": null,
+      "name": "阪中隆一",
+      "role": "議長",
       "faction": null,
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_meibo.html"
+      "source_url": "https://www.vill.kurotaki.nara.jp/gyosei/village_council/"
     },
     {
       "seat_number": 2,
-      "name": "小西章裕",
+      "name": "岡﨑しのぶ",
       "role": null,
       "faction": null,
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_meibo.html"
+      "source_url": "https://www.vill.kurotaki.nara.jp/gyosei/village_council/"
     },
     {
       "seat_number": 3,
-      "name": "森川昌彦",
-      "role": null,
+      "name": "前田剛宏",
+      "role": "副議長",
       "faction": null,
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_meibo.html"
+      "source_url": "https://www.vill.kurotaki.nara.jp/gyosei/village_council/"
     },
     {
       "seat_number": 4,
-      "name": "吉川磨佐弘",
-      "role": "副議長",
+      "name": "中勝洋",
+      "role": null,
       "faction": null,
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_meibo.html"
+      "source_url": "https://www.vill.kurotaki.nara.jp/gyosei/village_council/"
     },
     {
       "seat_number": 5,
-      "name": "柳谷信子",
+      "name": "脇坂博",
       "role": null,
       "faction": null,
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_meibo.html"
+      "source_url": "https://www.vill.kurotaki.nara.jp/gyosei/village_council/"
     },
     {
       "seat_number": 6,
-      "name": "尾﨑久泰",
-      "role": "議長",
-      "faction": null,
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_meibo.html"
-    },
-    {
-      "seat_number": 7,
-      "name": "石田雅則",
+      "name": "九鬼良三",
       "role": null,
       "faction": null,
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_meibo.html"
-    },
-    {
-      "seat_number": 8,
-      "name": "松本年史",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_meibo.html"
-    },
-    {
-      "seat_number": 9,
-      "name": "森本吉秀",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.asukamura.jp/gyosei_gikai_meibo.html"
+      "source_url": "https://www.vill.kurotaki.nara.jp/gyosei/village_council/"
     }
   ]
 }
