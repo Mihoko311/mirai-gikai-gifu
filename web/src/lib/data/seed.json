@@ -1,1765 +1,1995 @@
 {
   "sessions": [
     {
-      "id": "r8-april-extra",
-      "name": "令和8年第1回臨時会",
-      "kind": "臨時会",
-      "starts_on": "2026-04-21",
-      "ends_on": "2026-04-21",
+      "id": "r8-june",
+      "name": "令和8年6月定例会",
+      "kind": "定例会",
+      "starts_on": "2026-06-05",
+      "ends_on": "2026-06-24",
       "status": "held",
-      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/archives/singikekka_ichiran/reiwa8/15542.html",
+      "source_url": "https://www.city.kashihara.nara.jp/shiseijoho/gikai/6/24/20733.html",
       "sort_order": 1,
-      "summary": "議長・副議長の辞職許可と選挙を含む12件を収録。議長は榎堀秀樹議員、副議長は鳥山淳一議員が選出されました。"
+      "summary": "6月5日から24日までの20日間の会期で開催。議案9件・承認2件・報告2件・意見書5件・同意1件の計19件を収録。一般質問は10人。答弁要旨は議会広報誌「かしはら市議会のいま」第238号に掲載あるが未転記です。"
     },
     {
-      "id": "r8-june",
-      "name": "令和8年第2回定例会",
-      "kind": "定例会",
-      "starts_on": "2026-06-08",
-      "ends_on": "2026-06-23",
+      "id": "r8-august-extra",
+      "name": "令和8年第3回（8月）臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-08-03",
+      "ends_on": "2026-08-03",
       "status": "held",
-      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/archives/singikekka_ichiran/reiwa8/15665.html",
+      "source_url": "https://www.city.kashihara.nara.jp/shiseijoho/gikai/6/24/20935.html",
       "sort_order": 2,
-      "summary": "報告・同意・議案・決議案の計14件を収録。一般質問は8人。意見書2件が原案可決されました。会期の開始・終了日は議決結果一覧の議決日から記録しています。"
+      "summary": "8月3日の1日間の会期で開催。議案2件・意見書1件の計3件を収録し、いずれも原案可決されました。"
     },
     {
       "id": "r8-september",
-      "name": "令和8年第3回定例会",
+      "name": "令和8年9月定例会",
       "kind": "定例会",
       "starts_on": "2026-09-01",
-      "ends_on": "2026-09-17",
+      "ends_on": "2026-09-28",
       "status": "held",
-      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/archives/singikekka_ichiran/reiwa8/15832.html",
+      "source_url": "https://www.city.kashihara.nara.jp/shiseijoho/gikai/6/24/21299.html",
       "sort_order": 3,
-      "summary": "令和7年度決算認定6件を含む20件を収録。一般質問は5人。カスタマーハラスメント防止条例が制定されました。会期の開始・終了日は議決結果一覧の議決日から記録しています。"
+      "summary": "9月1日から28日までの28日間の会期で開催。議案14件・認定6件・報告3件・同意1件・意見書3件・決議1件の計28件を収録。亀田市長に対する問責決議が賛成多数で可決されました。一般質問は11人。答弁要旨は議会広報誌第239号に掲載あるが未転記です。"
     },
     {
       "id": "r8-december",
-      "name": "令和8年第4回定例会",
+      "name": "令和8年12月定例会",
       "kind": "定例会",
-      "starts_on": "2026-12-03",
-      "ends_on": "2026-12-17",
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-23",
       "status": "held",
-      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/archives/singikekka_ichiran/reiwa8/16002.html",
+      "source_url": "https://www.city.kashihara.nara.jp/shiseijoho/gikai/6/24/19743.html",
       "sort_order": 4,
-      "summary": "補正予算・条例改正・指定管理者の指定など24件を収録。代表質問2人・一般質問8人。会期の開始・終了日は議決結果一覧の議決日から記録しています。"
+      "summary": "12月1日に開会し、12月23日に最終日を迎えました。議案23件・意見書1件・同意1件の計25件を議事日程から収録。議決結果は公式サイトで未公表です。一般質問は12人で、答弁要旨は未公表です。"
     },
     {
       "id": "r9-march",
-      "name": "令和9年第1回定例会",
+      "name": "令和9年3月定例会",
       "kind": "定例会",
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/archives/singikekka_ichiran/index.html",
+      "source_url": "https://www.city.kashihara.nara.jp/shiseijoho/gikai/index.html",
       "sort_order": 5,
       "summary": "開催予定です。日程・議案・質問者は公式サイトで未公表です。"
     }
   ],
   "bills": [
     {
-      "id": "tenri-r8-april-extra-01",
-      "session_id": "r8-april-extra",
-      "number_label": "議会議案第3号",
-      "kind": "議会議案",
-      "title": "議会議長の辞職許可について",
-      "result": "原案承認",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8gg3.pdf",
+      "id": "kashihara-r8-june-01",
+      "session_id": "r8-june",
+      "number_label": "議第30号",
+      "kind": "議案",
+      "title": "橿原市監査委員に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "tenri-r8-april-extra-02",
-      "session_id": "r8-april-extra",
-      "number_label": "選挙案第1号",
-      "kind": "選挙案",
-      "title": "議会議長の選挙について",
-      "result": "選挙",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8senkyo1.pdf",
+      "id": "kashihara-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "議第31号",
+      "kind": "議案",
+      "title": "橿原市印鑑条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "tenri-r8-april-extra-03",
-      "session_id": "r8-april-extra",
-      "number_label": "議会議案第4号",
-      "kind": "議会議案",
-      "title": "議会副議長の辞職許可について",
-      "result": "原案承認",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8gg4.pdf",
+      "id": "kashihara-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "議第32号",
+      "kind": "議案",
+      "title": "橿原市消防団員等公務災害補償条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "tenri-r8-april-extra-04",
-      "session_id": "r8-april-extra",
-      "number_label": "選挙案第2号",
-      "kind": "選挙案",
-      "title": "議会副議長の選挙について",
-      "result": "選挙",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8senkyo2.pdf",
+      "id": "kashihara-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "議第33号",
+      "kind": "議案",
+      "title": "橿原市国民健康保険税条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "tenri-r8-april-extra-05",
-      "session_id": "r8-april-extra",
-      "number_label": "同意案第3号",
-      "kind": "同意案",
-      "title": "天理市監査委員の選任につき同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/archives/singikekka_ichiran/reiwa8/15542.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "tenri-r8-april-extra-06",
-      "session_id": "r8-april-extra",
-      "number_label": "発議案第1号",
-      "kind": "発議案",
-      "title": "天理市議会常任委員会及び議会運営委員会の委員の選任について",
-      "result": "指名",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8hatsugi1.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "tenri-r8-april-extra-07",
-      "session_id": "r8-april-extra",
-      "number_label": "議会議案第1号",
-      "kind": "議会議案",
-      "title": "奈良県広域消防組合議会議員の選出について",
-      "result": "指名選出",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8gg1.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "tenri-r8-april-extra-08",
-      "session_id": "r8-april-extra",
-      "number_label": "議会議案第2号",
-      "kind": "議会議案",
-      "title": "山辺・県北西部広域環境衛生組合議会議員の選出について",
-      "result": "指名選出",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8gg2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "tenri-r8-april-extra-09",
-      "session_id": "r8-april-extra",
-      "number_label": "報告第2号",
-      "kind": "報告",
-      "title": "損害賠償の専決処分の報告について",
-      "result": "原案了承",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8h2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "tenri-r8-april-extra-10",
-      "session_id": "r8-april-extra",
-      "number_label": "承認案第2号",
-      "kind": "承認案",
-      "title": "専決処分の承認を求めることについて",
-      "result": "原案承認",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8s2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "tenri-r8-april-extra-11",
-      "session_id": "r8-april-extra",
-      "number_label": "議案第27号",
+      "id": "kashihara-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "議第34号",
       "kind": "議案",
-      "title": "令和8年度天理市一般会計補正予算（第1号）",
+      "title": "工事請負契約の締結について（市道路改良工事（橋梁上部工））",
       "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g27.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "tenri-r8-april-extra-12",
-      "session_id": "r8-april-extra",
-      "number_label": "議案第28号",
-      "kind": "議案",
-      "title": "天理市行政手続条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g28.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "tenri-r8-june-01",
-      "session_id": "r8-june",
-      "number_label": "報告第3号",
-      "kind": "報告",
-      "title": "令和7年度天理市繰越明許費繰越計算書",
-      "result": "原案了承",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8h3.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "tenri-r8-june-02",
-      "session_id": "r8-june",
-      "number_label": "報告第4号",
-      "kind": "報告",
-      "title": "令和7年度天理市下水道事業会計予算繰越計算書",
-      "result": "原案了承",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8h4.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "tenri-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "同意案第4号",
-      "kind": "同意案",
-      "title": "天理市公平委員会の委員の選任につき同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/archives/singikekka_ichiran/reiwa8/15665.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "tenri-r8-june-04",
-      "session_id": "r8-june",
-      "number_label": "同意案第5号",
-      "kind": "同意案",
-      "title": "天理市農業委員会の委員の任命につき同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/archives/singikekka_ichiran/reiwa8/15665.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "tenri-r8-june-05",
-      "session_id": "r8-june",
-      "number_label": "議案第29号",
-      "kind": "議案",
-      "title": "令和8年度天理市一般会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g29.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "tenri-r8-june-06",
+      "id": "kashihara-r8-june-06",
       "session_id": "r8-june",
-      "number_label": "議案第30号",
+      "number_label": "議第35号",
       "kind": "議案",
-      "title": "天理市監査委員に関する条例及び天理市下水道事業の設置等に関する条例の一部改正について",
+      "title": "工事請負契約の締結について（曽我川緑地体育館空調設備改修工事）",
       "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g30.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "tenri-r8-june-07",
+      "id": "kashihara-r8-june-07",
       "session_id": "r8-june",
-      "number_label": "議案第31号",
+      "number_label": "議第36号",
       "kind": "議案",
-      "title": "天理市立山の辺小学校校舎1棟解体工事請負契約について",
+      "title": "訴えの提起について（開発道路の所有権移転登記手続請求事件）",
       "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g31.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "tenri-r8-june-08",
+      "id": "kashihara-r8-june-08",
       "session_id": "r8-june",
-      "number_label": "議案第32号",
+      "number_label": "議第37号",
       "kind": "議案",
-      "title": "天理市立柳本小学校校舎6・12・19・20棟解体工事請負契約について",
+      "title": "市道路線の認定について",
       "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g32.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "tenri-r8-june-09",
+      "id": "kashihara-r8-june-09",
       "session_id": "r8-june",
-      "number_label": "議案第33号",
+      "number_label": "議第38号",
       "kind": "議案",
-      "title": "天理市消防団員等公務災害補償条例の一部改正について",
+      "title": "令和８年度橿原市一般会計補正予算（第１号）について",
       "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g33.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "tenri-r8-june-10",
+      "id": "kashihara-r8-june-10",
       "session_id": "r8-june",
-      "number_label": "議案第34号",
-      "kind": "議案",
-      "title": "令和8年度 天理市一般会計補正予算（第3号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g34.pdf",
+      "number_label": "承第2号",
+      "kind": "承認",
+      "title": "橿原市税条例の一部を改正する条例に関する専決処分の報告について",
+      "result": "承認",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "tenri-r8-june-11",
+      "id": "kashihara-r8-june-11",
       "session_id": "r8-june",
-      "number_label": "議案第35号",
-      "kind": "議案",
-      "title": "天理市印鑑条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g35.pdf",
+      "number_label": "承第3号",
+      "kind": "承認",
+      "title": "橿原市国民健康保険税条例の一部を改正する条例に関する専決処分の報告について",
+      "result": "承認",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "tenri-r8-june-12",
+      "id": "kashihara-r8-june-12",
       "session_id": "r8-june",
-      "number_label": "議案第36号",
-      "kind": "議案",
-      "title": "建物明渡等請求事件に係る訴訟の和解について",
-      "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g36.pdf",
+      "number_label": "報第2号",
+      "kind": "報告",
+      "title": "令和７年度橿原市一般会計予算繰越明許費繰越計算書の報告について",
+      "result": "報告",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "tenri-r8-june-13",
+      "id": "kashihara-r8-june-13",
       "session_id": "r8-june",
-      "number_label": "決議案第1号",
-      "kind": "決議案",
-      "title": "すべてのケアラーに対する包括的な支援と法的枠組みの整備を求める意見書について",
-      "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8k1.pdf",
+      "number_label": "報第3号",
+      "kind": "報告",
+      "title": "令和７年度橿原市下水道事業会計予算繰越計算書の報告について",
+      "result": "報告",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "tenri-r8-june-14",
+      "id": "kashihara-r8-june-14",
       "session_id": "r8-june",
-      "number_label": "決議案第2号",
-      "kind": "決議案",
-      "title": "ドナーミルクの利用拡大を求める意見書について",
+      "number_label": "決第1号",
+      "kind": "意見書",
+      "title": "核兵器禁止条約第1回再検討会議へのオブザーバー参加を求める意見書",
       "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8k2.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "tenri-r8-september-01",
-      "session_id": "r8-september",
-      "number_label": "報告第5号",
-      "kind": "報告",
-      "title": "出資法人の経営状況の報告について",
-      "result": "原案了承",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8h5.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "tenri-r8-september-02",
-      "session_id": "r8-september",
-      "number_label": "報告第6号",
-      "kind": "報告",
-      "title": "令和7年度決算に基づく天理市健全化判断比率及び資金不足比率の報告について",
-      "result": "原案了承",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8h6.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "tenri-r8-september-03",
-      "session_id": "r8-september",
-      "number_label": "報告第7号",
-      "kind": "報告",
-      "title": "損害賠償の専決処分の報告について",
-      "result": "原案了承",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8h7.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "tenri-r8-september-04",
-      "session_id": "r8-september",
-      "number_label": "諮問案第2号",
-      "kind": "諮問案",
-      "title": "人権擁護委員の推薦につき意見を求めることについて",
-      "result": "原案承認",
-      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/archives/singikekka_ichiran/reiwa8/15832.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "tenri-r8-september-05",
-      "session_id": "r8-september",
-      "number_label": "同意案第6号",
-      "kind": "同意案",
-      "title": "天理市教育委員会の委員の任命につき同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/archives/singikekka_ichiran/reiwa8/15832.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "tenri-r8-september-06",
-      "session_id": "r8-september",
-      "number_label": "同意案第7号",
-      "kind": "同意案",
-      "title": "天理市固定資産評価審査委員会の委員の選任につき同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/archives/singikekka_ichiran/reiwa8/15832.html",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "tenri-r8-september-07",
-      "session_id": "r8-september",
-      "number_label": "議案第37号",
-      "kind": "議案",
-      "title": "令和8年度天理市一般会計補正予算(第4号)",
+      "id": "kashihara-r8-june-15",
+      "session_id": "r8-june",
+      "number_label": "決第2号",
+      "kind": "意見書",
+      "title": "ドナーミルクの利用拡大を求める意見書",
       "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g37.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "tenri-r8-september-08",
-      "session_id": "r8-september",
-      "number_label": "議案第38号",
-      "kind": "議案",
-      "title": "令和8年度天理市介護保険特別会計補正予算(第1号)",
-      "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g38.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "tenri-r8-september-09",
-      "session_id": "r8-september",
-      "number_label": "議案第39号",
-      "kind": "議案",
-      "title": "天理市認可地縁団体印鑑条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g39.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "tenri-r8-september-10",
-      "session_id": "r8-september",
-      "number_label": "議案第40号",
-      "kind": "議案",
-      "title": "天理市税賦課徴収条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g40.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "tenri-r8-september-11",
-      "session_id": "r8-september",
-      "number_label": "議案第41号",
-      "kind": "議案",
-      "title": "天理市ひとり親家庭等医療費助成条例等の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g41.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "tenri-r8-september-12",
-      "session_id": "r8-september",
-      "number_label": "議案第42号",
-      "kind": "議案",
-      "title": "天理市カスタマーハラスメント防止条例の制定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g42.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "tenri-r8-september-13",
-      "session_id": "r8-september",
-      "number_label": "議案第43号",
-      "kind": "議案",
-      "title": "天理市環境クリーンセンター解体工事請負契約について",
-      "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g43.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "tenri-r8-september-14",
-      "session_id": "r8-september",
-      "number_label": "議案第44号",
-      "kind": "議案",
-      "title": "和解について",
-      "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g44.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "tenri-r8-september-15",
-      "session_id": "r8-september",
-      "number_label": "認定案1号",
-      "kind": "認定案",
-      "title": "令和7年度天理市一般会計決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8n1.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "tenri-r8-september-16",
-      "session_id": "r8-september",
-      "number_label": "認定案2号",
-      "kind": "認定案",
-      "title": "令和7年度天理市国民健康保険特別会計決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8n2.pdf",
+      "id": "kashihara-r8-june-16",
+      "session_id": "r8-june",
+      "number_label": "決第3号",
+      "kind": "意見書",
+      "title": "イラン戦争がもたらす物価高・資材不足から暮らしと営業を守るための緊急対策を求める意見書",
+      "result": "原案可決",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "tenri-r8-september-17",
-      "session_id": "r8-september",
-      "number_label": "認定案3号",
-      "kind": "認定案",
-      "title": "令和7年度天理市介護保険特別会計決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8n3.pdf",
+      "id": "kashihara-r8-june-17",
+      "session_id": "r8-june",
+      "number_label": "決第4号",
+      "kind": "意見書",
+      "title": "医療機関の経営改善及び医療・介護人材確保のための診療報酬・介護報酬等の再改定、財政支援の充実を求める意見書",
+      "result": "原案可決",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "tenri-r8-september-18",
-      "session_id": "r8-september",
-      "number_label": "認定案4号",
-      "kind": "認定案",
-      "title": "令和7年度天理市後期高齢者医療特別会計決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8n4.pdf",
+      "id": "kashihara-r8-june-18",
+      "session_id": "r8-june",
+      "number_label": "決第5号",
+      "kind": "意見書",
+      "title": "中東地域における軍事衝突の停止と外交による平和的解決を求める意見書",
+      "result": "原案可決",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "tenri-r8-september-19",
-      "session_id": "r8-september",
-      "number_label": "認定案5号",
-      "kind": "認定案",
-      "title": "令和7年度天理市土地区画整理事業特別会計決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8n5.pdf",
+      "id": "kashihara-r8-june-19",
+      "session_id": "r8-june",
+      "number_label": "同意第4号",
+      "kind": "同意",
+      "title": "教育委員会の委員任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "tenri-r8-september-20",
-      "session_id": "r8-september",
-      "number_label": "認定案6号",
-      "kind": "認定案",
-      "title": "令和7年度天理市下水道事業会計決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8n6.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "tenri-r8-december-01",
-      "session_id": "r8-december",
-      "number_label": "報告第8号",
-      "kind": "報告",
-      "title": "損害賠償等の専決処分の報告について",
-      "result": "原案了承",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8h8.pdf",
+      "id": "kashihara-r8-august-extra-01",
+      "session_id": "r8-august-extra",
+      "number_label": "議第39号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（各小学校屋内運動場空調設備改修工事（１期１工区））",
+      "result": "原案可決",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/rinnjikaikekka20260803.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "tenri-r8-december-02",
-      "session_id": "r8-december",
-      "number_label": "選挙案第3号",
-      "kind": "選挙案",
-      "title": "奈良県広域水道企業団議会議員の選挙について",
-      "result": "選挙",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8senkyo3.pdf",
+      "id": "kashihara-r8-august-extra-02",
+      "session_id": "r8-august-extra",
+      "number_label": "議第40号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（各小学校屋内運動場空調設備改修工事（１期２工区））",
+      "result": "原案可決",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/rinnjikaikekka20260803.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "tenri-r8-december-03",
-      "session_id": "r8-december",
-      "number_label": "議案第45号",
-      "kind": "議案",
-      "title": "令和8年度天理市一般会計補正予算(第5号)",
+      "id": "kashihara-r8-august-extra-03",
+      "session_id": "r8-august-extra",
+      "number_label": "決第6号",
+      "kind": "意見書",
+      "title": "藤原宮跡の国営公園化の早期実現を求める意見書",
       "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g45.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/rinnjikaikekka20260803.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "tenri-r8-december-04",
-      "session_id": "r8-december",
-      "number_label": "議案第46号",
+      "id": "kashihara-r8-september-01",
+      "session_id": "r8-september",
+      "number_label": "議第41号",
       "kind": "議案",
-      "title": "令和8年度天理市国民健康保険特別会計補正予算(第1号)",
+      "title": "橿原市役所行政組織条例の一部改正について",
       "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g46.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "kashihara-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "議第42号",
+      "kind": "議案",
+      "title": "橿原市税条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "kashihara-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "議第43号",
+      "kind": "議案",
+      "title": "橿原市認可地縁団体印鑑条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "kashihara-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "議第44号",
+      "kind": "議案",
+      "title": "橿原市心身障害者医療費の助成に関する条例等の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "tenri-r8-december-05",
-      "session_id": "r8-december",
-      "number_label": "議案第47号",
+      "id": "kashihara-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "議第45号",
       "kind": "議案",
-      "title": "令和8年度天理市介護保険特別会計補正予算(第2号)",
+      "title": "橿原市工場立地法準則条例の制定について",
       "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g47.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "tenri-r8-december-06",
-      "session_id": "r8-december",
-      "number_label": "議案第48号",
+      "id": "kashihara-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "議第46号",
       "kind": "議案",
-      "title": "令和8年度天理市土地区画整理事業特別会計補正予算(第1号)",
+      "title": "橿原市景観条例の一部改正について",
       "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g48.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "tenri-r8-december-07",
-      "session_id": "r8-december",
-      "number_label": "議案第49号",
+      "id": "kashihara-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "議第47号",
       "kind": "議案",
-      "title": "天理市個人番号の利用及び特定個人情報の提供に関する条例の一部改正について",
+      "title": "橿原市世界遺産条例の一部改正について",
       "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g49.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "tenri-r8-december-08",
-      "session_id": "r8-december",
-      "number_label": "議案第50号",
+      "id": "kashihara-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "議第48号",
       "kind": "議案",
-      "title": "天理市火葬場条例の一部改正について",
+      "title": "財産の取得について（災害用備品購入（自動ラップ式トイレ一式））",
       "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g50.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "tenri-r8-december-09",
-      "session_id": "r8-december",
-      "number_label": "議案第51号",
+      "id": "kashihara-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "議第49号",
       "kind": "議案",
-      "title": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について",
+      "title": "工事請負契約の変更について",
       "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g51.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "tenri-r8-december-10",
-      "session_id": "r8-december",
-      "number_label": "議案第52号",
+      "id": "kashihara-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "議第50号",
       "kind": "議案",
-      "title": "山添村との定住自立圏形成協定の一部変更について",
+      "title": "令和８年度橿原市一般会計補正予算（第２号）について",
       "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g52.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "tenri-r8-december-11",
-      "session_id": "r8-december",
-      "number_label": "議案第53号",
+      "id": "kashihara-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "議第51号",
       "kind": "議案",
-      "title": "川西町との定住自立圏形成協定の一部変更について",
+      "title": "令和８年度橿原市介護保険特別会計補正予算（第１号）について",
       "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g53.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "tenri-r8-december-12",
-      "session_id": "r8-december",
-      "number_label": "議案第54号",
+      "id": "kashihara-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "議第52号",
       "kind": "議案",
-      "title": "三宅町との定住自立圏形成協定の一部変更について",
+      "title": "工事請負契約の締結について",
       "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g54.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "tenri-r8-december-13",
-      "session_id": "r8-december",
-      "number_label": "議案第55号",
+      "id": "kashihara-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "議第53号",
       "kind": "議案",
-      "title": "田原本町との定住自立圏形成協定の一部変更について",
+      "title": "財産の取得について（災害用備品購入（ワンタッチパーテーション））",
       "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g55.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "tenri-r8-december-14",
-      "session_id": "r8-december",
-      "number_label": "議案第56号",
+      "id": "kashihara-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "議第54号",
       "kind": "議案",
-      "title": "天理市体育施設の指定管理者の指定について",
+      "title": "世界遺産登録に関する特別委員会の名称及び付議事件の変更について",
       "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g56.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "tenri-r8-december-15",
-      "session_id": "r8-december",
-      "number_label": "議案第57号",
-      "kind": "議案",
-      "title": "天理市柳本駅舎の指定管理者の指定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g57.pdf",
+      "id": "kashihara-r8-september-15",
+      "session_id": "r8-september",
+      "number_label": "認第1号",
+      "kind": "認定",
+      "title": "令和７年度橿原市一般会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "tenri-r8-december-16",
-      "session_id": "r8-december",
-      "number_label": "議案第58号",
-      "kind": "議案",
-      "title": "天理市トレイルセンターの指定管理者の指定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g58.pdf",
+      "id": "kashihara-r8-september-16",
+      "session_id": "r8-september",
+      "number_label": "認第2号",
+      "kind": "認定",
+      "title": "令和７年度橿原市国民健康保険特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "tenri-r8-december-17",
-      "session_id": "r8-december",
-      "number_label": "議案第59号",
-      "kind": "議案",
-      "title": "財産の無償貸付けについて",
-      "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g59.pdf",
+      "id": "kashihara-r8-september-17",
+      "session_id": "r8-september",
+      "number_label": "認第3号",
+      "kind": "認定",
+      "title": "令和７年度橿原市後期高齢者医療特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "tenri-r8-december-18",
-      "session_id": "r8-december",
-      "number_label": "議案第60号",
-      "kind": "議案",
-      "title": "天理市ひとり親家庭等医療費助成条例等の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g60.pdf",
+      "id": "kashihara-r8-september-18",
+      "session_id": "r8-september",
+      "number_label": "認第4号",
+      "kind": "認定",
+      "title": "令和７年度橿原市介護保険特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "tenri-r8-december-19",
-      "session_id": "r8-december",
-      "number_label": "議案第61号",
-      "kind": "議案",
-      "title": "令和8年度天理市一般会計補正予算（第6号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g61.pdf",
+      "id": "kashihara-r8-september-19",
+      "session_id": "r8-september",
+      "number_label": "認第5号",
+      "kind": "認定",
+      "title": "令和７年度橿原市共有財産処分特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "tenri-r8-december-20",
-      "session_id": "r8-december",
-      "number_label": "議案第62号",
-      "kind": "議案",
-      "title": "令和8年度 天理市国民健康保険特別会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g62.pdf",
+      "id": "kashihara-r8-september-20",
+      "session_id": "r8-september",
+      "number_label": "認第6号",
+      "kind": "認定",
+      "title": "令和７年度橿原市下水道事業会計決算認定について",
+      "result": "認定",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf",
       "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "tenri-r8-december-21",
-      "session_id": "r8-december",
-      "number_label": "議案第63号",
-      "kind": "議案",
-      "title": "令和8年度天理市土地区画整理事業特別会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g63.pdf",
+      "id": "kashihara-r8-september-21",
+      "session_id": "r8-september",
+      "number_label": "報第4号",
+      "kind": "報告",
+      "title": "令和７年度橿原市健全化判断比率及び資金不足比率の報告について",
+      "result": "報告",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf",
       "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "tenri-r8-december-22",
-      "session_id": "r8-december",
-      "number_label": "議案第64号",
-      "kind": "議案",
-      "title": "天理市一般職の任期付職員の採用等に関する条例及び天理市一般職の職員の給与に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g64.pdf",
+      "id": "kashihara-r8-september-22",
+      "session_id": "r8-september",
+      "number_label": "報第5号",
+      "kind": "報告",
+      "title": "令和７年度橿原市土地開発公社の経営状況の報告について",
+      "result": "報告",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf",
       "source_is_pdf": true,
       "sort_order": 22
     },
     {
-      "id": "tenri-r8-december-23",
-      "session_id": "r8-december",
-      "number_label": "議案第65号",
-      "kind": "議案",
-      "title": "天理市議会議員の議員報酬、費用弁償及び期末手当に関する条例等の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g65.pdf",
+      "id": "kashihara-r8-september-23",
+      "session_id": "r8-september",
+      "number_label": "報第6号",
+      "kind": "報告",
+      "title": "橿原市第４次総合計画の前期基本計画に係る令和７年度実施状況及び後期基本計画に係る令和８年度実施計画並びに第２期橿原市まち・ひと・しごと創生総合戦略に係る令和７年度実施状況の報告について",
+      "result": "報告",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf",
       "source_is_pdf": true,
       "sort_order": 23
     },
     {
-      "id": "tenri-r8-december-24",
-      "session_id": "r8-december",
-      "number_label": "発議案第2号",
-      "kind": "発議案",
-      "title": "天理市議会の個人情報の保護に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8hatsugi2.pdf",
+      "id": "kashihara-r8-september-24",
+      "session_id": "r8-september",
+      "number_label": "同意第5号",
+      "kind": "同意",
+      "title": "人権擁護委員の委員候補者の推薦について",
+      "result": "同意",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf",
       "source_is_pdf": true,
       "sort_order": 24
+    },
+    {
+      "id": "kashihara-r8-september-25",
+      "session_id": "r8-september",
+      "number_label": "決第7号",
+      "kind": "意見書",
+      "title": "「防災庁」発足を見据えた国主導による防災体制の抜本的強化および地方自治体との連携強化を求める意見書",
+      "result": "原案可決",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "kashihara-r8-september-26",
+      "session_id": "r8-september",
+      "number_label": "決第8号",
+      "kind": "意見書",
+      "title": "加齢性難聴者の補聴器購入に対する公的助成制度を創設することを求める意見書",
+      "result": "原案可決",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "kashihara-r8-september-27",
+      "session_id": "r8-september",
+      "number_label": "決第9号",
+      "kind": "意見書",
+      "title": "働く者の声を尊重した労働時間法制の実現とＩＬＯ三者構成原則の堅持を求める意見書",
+      "result": "原案可決",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "kashihara-r8-september-28",
+      "session_id": "r8-september",
+      "number_label": "決第10号",
+      "kind": "決議",
+      "title": "亀田市長に対する問責決議",
+      "result": "原案可決",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
+    },
+    {
+      "id": "kashihara-r8-december-01",
+      "session_id": "r8-december",
+      "number_label": "議第55号",
+      "kind": "議案",
+      "title": "橿原市役所行政組織条例の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "kashihara-r8-december-02",
+      "session_id": "r8-december",
+      "number_label": "議第56号",
+      "kind": "議案",
+      "title": "橿原市の常勤の特別職の職員の給与等に関する条例の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "kashihara-r8-december-03",
+      "session_id": "r8-december",
+      "number_label": "議第57号",
+      "kind": "議案",
+      "title": "橿原市の一般職の職員の給与に関する条例等の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "kashihara-r8-december-04",
+      "session_id": "r8-december",
+      "number_label": "議第58号",
+      "kind": "議案",
+      "title": "橿原市青少年問題協議会設置条例の廃止等について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "kashihara-r8-december-05",
+      "session_id": "r8-december",
+      "number_label": "議第59号",
+      "kind": "議案",
+      "title": "橿原市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の全部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "kashihara-r8-december-06",
+      "session_id": "r8-december",
+      "number_label": "議第60号",
+      "kind": "議案",
+      "title": "橿原市まちなみ交流センター条例の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "kashihara-r8-december-07",
+      "session_id": "r8-december",
+      "number_label": "議第61号",
+      "kind": "議案",
+      "title": "橿原市国民健康保険条例の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "kashihara-r8-december-08",
+      "session_id": "r8-december",
+      "number_label": "議第62号",
+      "kind": "議案",
+      "title": "橿原市廃棄物の処理及び再利用の促進に関する条例の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "kashihara-r8-december-09",
+      "session_id": "r8-december",
+      "number_label": "議第63号",
+      "kind": "議案",
+      "title": "橿原市が設置する一般廃棄物処理施設に係る生活環境影響調査結果の縦覧等の手続に関する条例の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "kashihara-r8-december-10",
+      "session_id": "r8-december",
+      "number_label": "議第64号",
+      "kind": "議案",
+      "title": "橿原市下水道事業の設置等に関する条例の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "kashihara-r8-december-11",
+      "session_id": "r8-december",
+      "number_label": "議第65号",
+      "kind": "議案",
+      "title": "工事請負契約の変更について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "kashihara-r8-december-12",
+      "session_id": "r8-december",
+      "number_label": "議第66号",
+      "kind": "議案",
+      "title": "特定事業契約の変更について（八木駅南市有地活用事業）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "kashihara-r8-december-13",
+      "session_id": "r8-december",
+      "number_label": "議第67号",
+      "kind": "議案",
+      "title": "特定事業契約の変更について（橿原市営斎場改修・運営事業）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "kashihara-r8-december-14",
+      "session_id": "r8-december",
+      "number_label": "議第68号",
+      "kind": "議案",
+      "title": "訴えの提起について（休日夜間応急診療所診療料及び診断書発行手数料支払請求）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "kashihara-r8-december-15",
+      "session_id": "r8-december",
+      "number_label": "議第69号",
+      "kind": "議案",
+      "title": "訴訟上の和解について（損害賠償請求事件）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "kashihara-r8-december-16",
+      "session_id": "r8-december",
+      "number_label": "議第70号",
+      "kind": "議案",
+      "title": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "kashihara-r8-december-17",
+      "session_id": "r8-december",
+      "number_label": "議第71号",
+      "kind": "議案",
+      "title": "市道路線の認定について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "kashihara-r8-december-18",
+      "session_id": "r8-december",
+      "number_label": "議第72号",
+      "kind": "議案",
+      "title": "令和８年度橿原市一般会計補正予算（第３号）について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "kashihara-r8-december-19",
+      "session_id": "r8-december",
+      "number_label": "議第73号",
+      "kind": "議案",
+      "title": "令和８年度橿原市国民健康保険特別会計補正予算（第１号）について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "kashihara-r8-december-20",
+      "session_id": "r8-december",
+      "number_label": "議第74号",
+      "kind": "議案",
+      "title": "令和８年度橿原市後期高齢者医療特別会計補正予算（第１号）について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "kashihara-r8-december-21",
+      "session_id": "r8-december",
+      "number_label": "議第75号",
+      "kind": "議案",
+      "title": "令和８年度橿原市介護保険特別会計補正予算（第２号）について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "kashihara-r8-december-22",
+      "session_id": "r8-december",
+      "number_label": "議第76号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（各小学校屋内運動場空調設備改修工事（２期１工区））",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "kashihara-r8-december-23",
+      "session_id": "r8-december",
+      "number_label": "議第77号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（各小学校屋内運動場空調設備改修工事（２期２工区））",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "kashihara-r8-december-24",
+      "session_id": "r8-december",
+      "number_label": "決第11号",
+      "kind": "意見書",
+      "title": "「ならならお得キャンペーン２０２６」における周知方法及び申込制度の改善に関する意見書",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "kashihara-r8-december-25",
+      "session_id": "r8-december",
+      "number_label": "同意第6号",
+      "kind": "同意",
+      "title": "固定資産評価審査委員会の委員選任につき同意を求めることについて",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "tenri-r8-april-extra-01",
+      "bill_id": "kashihara-r8-june-01",
       "level": "normal",
-      "summary": "「議会議長の辞職許可について」は、令和8年第1回臨時会の公式議決結果一覧に議会議案第3号として掲載されています。結果は「原案承認」（令和8年4月21日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議会議長の辞職許可について」は、令和8年第1回臨時会の公式議決結果一覧に議会議案第3号として掲載されています。結果は「原案承認」（令和8年4月21日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8gg3.pdf"
+      "summary": "「橿原市監査委員に関する条例の一部改正について」は、令和8年6月定例会の公式議決結果一覧に議第30号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「橿原市監査委員に関する条例の一部改正について」は、令和8年6月定例会の公式議決結果一覧に議第30号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf"
     },
     {
-      "bill_id": "tenri-r8-april-extra-02",
+      "bill_id": "kashihara-r8-june-02",
       "level": "normal",
-      "summary": "「議会議長の選挙について」は、令和8年第1回臨時会の公式議決結果一覧に選挙案第1号として掲載されています。結果は「選挙」（令和8年4月21日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議会議長の選挙について」は、令和8年第1回臨時会の公式議決結果一覧に選挙案第1号として掲載されています。結果は「選挙」（令和8年4月21日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8senkyo1.pdf"
+      "summary": "「橿原市印鑑条例の一部改正について」は、令和8年6月定例会の公式議決結果一覧に議第31号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「橿原市印鑑条例の一部改正について」は、令和8年6月定例会の公式議決結果一覧に議第31号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf"
     },
     {
-      "bill_id": "tenri-r8-april-extra-03",
+      "bill_id": "kashihara-r8-june-03",
       "level": "normal",
-      "summary": "「議会副議長の辞職許可について」は、令和8年第1回臨時会の公式議決結果一覧に議会議案第4号として掲載されています。結果は「原案承認」（令和8年4月21日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議会副議長の辞職許可について」は、令和8年第1回臨時会の公式議決結果一覧に議会議案第4号として掲載されています。結果は「原案承認」（令和8年4月21日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8gg4.pdf"
+      "summary": "「橿原市消防団員等公務災害補償条例の一部改正について」は、令和8年6月定例会の公式議決結果一覧に議第32号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「橿原市消防団員等公務災害補償条例の一部改正について」は、令和8年6月定例会の公式議決結果一覧に議第32号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf"
     },
     {
-      "bill_id": "tenri-r8-april-extra-04",
+      "bill_id": "kashihara-r8-june-04",
       "level": "normal",
-      "summary": "「議会副議長の選挙について」は、令和8年第1回臨時会の公式議決結果一覧に選挙案第2号として掲載されています。結果は「選挙」（令和8年4月21日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議会副議長の選挙について」は、令和8年第1回臨時会の公式議決結果一覧に選挙案第2号として掲載されています。結果は「選挙」（令和8年4月21日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8senkyo2.pdf"
+      "summary": "「橿原市国民健康保険税条例の一部改正について」は、令和8年6月定例会の公式議決結果一覧に議第33号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「橿原市国民健康保険税条例の一部改正について」は、令和8年6月定例会の公式議決結果一覧に議第33号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf"
     },
     {
-      "bill_id": "tenri-r8-april-extra-05",
+      "bill_id": "kashihara-r8-june-05",
       "level": "normal",
-      "summary": "「天理市監査委員の選任につき同意を求めることについて」は、令和8年第1回臨時会の公式議決結果一覧に同意案第3号として掲載されています。結果は「原案同意」（令和8年4月21日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「天理市監査委員の選任につき同意を求めることについて」は、令和8年第1回臨時会の公式議決結果一覧に同意案第3号として掲載されています。結果は「原案同意」（令和8年4月21日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/archives/singikekka_ichiran/reiwa8/15542.html"
+      "summary": "「工事請負契約の締結について（市道路改良工事（橋梁上部工））」は、令和8年6月定例会の公式議決結果一覧に議第34号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「工事請負契約の締結について（市道路改良工事（橋梁上部工））」は、令和8年6月定例会の公式議決結果一覧に議第34号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf"
     },
     {
-      "bill_id": "tenri-r8-april-extra-06",
+      "bill_id": "kashihara-r8-june-06",
       "level": "normal",
-      "summary": "「天理市議会常任委員会及び議会運営委員会の委員の選任について」は、令和8年第1回臨時会の公式議決結果一覧に発議案第1号として掲載されています。結果は「指名」（令和8年4月21日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「天理市議会常任委員会及び議会運営委員会の委員の選任について」は、令和8年第1回臨時会の公式議決結果一覧に発議案第1号として掲載されています。結果は「指名」（令和8年4月21日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8hatsugi1.pdf"
+      "summary": "「工事請負契約の締結について（曽我川緑地体育館空調設備改修工事）」は、令和8年6月定例会の公式議決結果一覧に議第35号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「工事請負契約の締結について（曽我川緑地体育館空調設備改修工事）」は、令和8年6月定例会の公式議決結果一覧に議第35号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf"
     },
     {
-      "bill_id": "tenri-r8-april-extra-07",
+      "bill_id": "kashihara-r8-june-07",
       "level": "normal",
-      "summary": "「奈良県広域消防組合議会議員の選出について」は、令和8年第1回臨時会の公式議決結果一覧に議会議案第1号として掲載されています。結果は「指名選出」（令和8年4月21日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「奈良県広域消防組合議会議員の選出について」は、令和8年第1回臨時会の公式議決結果一覧に議会議案第1号として掲載されています。結果は「指名選出」（令和8年4月21日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8gg1.pdf"
+      "summary": "「訴えの提起について（開発道路の所有権移転登記手続請求事件）」は、令和8年6月定例会の公式議決結果一覧に議第36号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「訴えの提起について（開発道路の所有権移転登記手続請求事件）」は、令和8年6月定例会の公式議決結果一覧に議第36号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf"
     },
     {
-      "bill_id": "tenri-r8-april-extra-08",
+      "bill_id": "kashihara-r8-june-08",
       "level": "normal",
-      "summary": "「山辺・県北西部広域環境衛生組合議会議員の選出について」は、令和8年第1回臨時会の公式議決結果一覧に議会議案第2号として掲載されています。結果は「指名選出」（令和8年4月21日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「山辺・県北西部広域環境衛生組合議会議員の選出について」は、令和8年第1回臨時会の公式議決結果一覧に議会議案第2号として掲載されています。結果は「指名選出」（令和8年4月21日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8gg2.pdf"
+      "summary": "「市道路線の認定について」は、令和8年6月定例会の公式議決結果一覧に議第37号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「市道路線の認定について」は、令和8年6月定例会の公式議決結果一覧に議第37号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf"
     },
     {
-      "bill_id": "tenri-r8-april-extra-09",
+      "bill_id": "kashihara-r8-june-09",
       "level": "normal",
-      "summary": "「損害賠償の専決処分の報告について」は、令和8年第1回臨時会の公式議決結果一覧に報告第2号として掲載されています。結果は「原案了承」（令和8年4月21日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「損害賠償の専決処分の報告について」は、令和8年第1回臨時会の公式議決結果一覧に報告第2号として掲載されています。結果は「原案了承」（令和8年4月21日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8h2.pdf"
+      "summary": "「令和８年度橿原市一般会計補正予算（第１号）について」は、令和8年6月定例会の公式議決結果一覧に議第38号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和８年度橿原市一般会計補正予算（第１号）について」は、令和8年6月定例会の公式議決結果一覧に議第38号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf"
     },
     {
-      "bill_id": "tenri-r8-april-extra-10",
+      "bill_id": "kashihara-r8-june-10",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて」は、令和8年第1回臨時会の公式議決結果一覧に承認案第2号として掲載されています。結果は「原案承認」（令和8年4月21日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認を求めることについて」は、令和8年第1回臨時会の公式議決結果一覧に承認案第2号として掲載されています。結果は「原案承認」（令和8年4月21日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8s2.pdf"
+      "summary": "「橿原市税条例の一部を改正する条例に関する専決処分の報告について」は、令和8年6月定例会の公式議決結果一覧に承第2号として掲載されています。結果は「承認」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「橿原市税条例の一部を改正する条例に関する専決処分の報告について」は、令和8年6月定例会の公式議決結果一覧に承第2号として掲載されています。結果は「承認」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf"
     },
     {
-      "bill_id": "tenri-r8-april-extra-11",
+      "bill_id": "kashihara-r8-june-11",
       "level": "normal",
-      "summary": "「令和8年度天理市一般会計補正予算（第1号）」は、令和8年第1回臨時会の公式議決結果一覧に議案第27号として掲載されています。結果は「原案可決」（令和8年4月21日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度天理市一般会計補正予算（第1号）」は、令和8年第1回臨時会の公式議決結果一覧に議案第27号として掲載されています。結果は「原案可決」（令和8年4月21日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g27.pdf"
+      "summary": "「橿原市国民健康保険税条例の一部を改正する条例に関する専決処分の報告について」は、令和8年6月定例会の公式議決結果一覧に承第3号として掲載されています。結果は「承認」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「橿原市国民健康保険税条例の一部を改正する条例に関する専決処分の報告について」は、令和8年6月定例会の公式議決結果一覧に承第3号として掲載されています。結果は「承認」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf"
     },
     {
-      "bill_id": "tenri-r8-april-extra-12",
+      "bill_id": "kashihara-r8-june-12",
       "level": "normal",
-      "summary": "「天理市行政手続条例の一部改正について」は、令和8年第1回臨時会の公式議決結果一覧に議案第28号として掲載されています。結果は「原案可決」（令和8年4月21日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「天理市行政手続条例の一部改正について」は、令和8年第1回臨時会の公式議決結果一覧に議案第28号として掲載されています。結果は「原案可決」（令和8年4月21日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g28.pdf"
+      "summary": "「令和７年度橿原市一般会計予算繰越明許費繰越計算書の報告について」は、令和8年6月定例会の公式議決結果一覧に報第2号として掲載されています。結果は「報告」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和７年度橿原市一般会計予算繰越明許費繰越計算書の報告について」は、令和8年6月定例会の公式議決結果一覧に報第2号として掲載されています。結果は「報告」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf"
     },
     {
-      "bill_id": "tenri-r8-june-01",
+      "bill_id": "kashihara-r8-june-13",
       "level": "normal",
-      "summary": "「令和7年度天理市繰越明許費繰越計算書」は、令和8年第2回定例会の公式議決結果一覧に報告第3号として掲載されています。結果は「原案了承」（令和8年6月8日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度天理市繰越明許費繰越計算書」は、令和8年第2回定例会の公式議決結果一覧に報告第3号として掲載されています。結果は「原案了承」（令和8年6月8日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8h3.pdf"
+      "summary": "「令和７年度橿原市下水道事業会計予算繰越計算書の報告について」は、令和8年6月定例会の公式議決結果一覧に報第3号として掲載されています。結果は「報告」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和７年度橿原市下水道事業会計予算繰越計算書の報告について」は、令和8年6月定例会の公式議決結果一覧に報第3号として掲載されています。結果は「報告」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf"
     },
     {
-      "bill_id": "tenri-r8-june-02",
+      "bill_id": "kashihara-r8-june-14",
       "level": "normal",
-      "summary": "「令和7年度天理市下水道事業会計予算繰越計算書」は、令和8年第2回定例会の公式議決結果一覧に報告第4号として掲載されています。結果は「原案了承」（令和8年6月8日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度天理市下水道事業会計予算繰越計算書」は、令和8年第2回定例会の公式議決結果一覧に報告第4号として掲載されています。結果は「原案了承」（令和8年6月8日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8h4.pdf"
+      "summary": "「核兵器禁止条約第1回再検討会議へのオブザーバー参加を求める意見書」は、令和8年6月定例会の公式議決結果一覧に決第1号として掲載されています。結果は「原案可決」です。議決状態は「賛成多数」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「核兵器禁止条約第1回再検討会議へのオブザーバー参加を求める意見書」は、令和8年6月定例会の公式議決結果一覧に決第1号として掲載されています。結果は「原案可決」です。議決状態は「賛成多数」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf"
     },
     {
-      "bill_id": "tenri-r8-june-03",
+      "bill_id": "kashihara-r8-june-15",
       "level": "normal",
-      "summary": "「天理市公平委員会の委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に同意案第4号として掲載されています。結果は「原案同意」（令和8年6月23日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「天理市公平委員会の委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に同意案第4号として掲載されています。結果は「原案同意」（令和8年6月23日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/archives/singikekka_ichiran/reiwa8/15665.html"
+      "summary": "「ドナーミルクの利用拡大を求める意見書」は、令和8年6月定例会の公式議決結果一覧に決第2号として掲載されています。結果は「原案可決」です。議決状態は「総員起立」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「ドナーミルクの利用拡大を求める意見書」は、令和8年6月定例会の公式議決結果一覧に決第2号として掲載されています。結果は「原案可決」です。議決状態は「総員起立」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf"
     },
     {
-      "bill_id": "tenri-r8-june-04",
+      "bill_id": "kashihara-r8-june-16",
       "level": "normal",
-      "summary": "「天理市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に同意案第5号として掲載されています。結果は「原案同意」（令和8年6月23日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「天理市農業委員会の委員の任命につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に同意案第5号として掲載されています。結果は「原案同意」（令和8年6月23日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/archives/singikekka_ichiran/reiwa8/15665.html"
+      "summary": "「イラン戦争がもたらす物価高・資材不足から暮らしと営業を守るための緊急対策を求める意見書」は、令和8年6月定例会の公式議決結果一覧に決第3号として掲載されています。結果は「原案可決」です。議決状態は「賛成多数」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「イラン戦争がもたらす物価高・資材不足から暮らしと営業を守るための緊急対策を求める意見書」は、令和8年6月定例会の公式議決結果一覧に決第3号として掲載されています。結果は「原案可決」です。議決状態は「賛成多数」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf"
     },
     {
-      "bill_id": "tenri-r8-june-05",
+      "bill_id": "kashihara-r8-june-17",
       "level": "normal",
-      "summary": "「令和8年度天理市一般会計補正予算（第2号）」は、令和8年第2回定例会の公式議決結果一覧に議案第29号として掲載されています。結果は「原案可決」（令和8年6月23日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度天理市一般会計補正予算（第2号）」は、令和8年第2回定例会の公式議決結果一覧に議案第29号として掲載されています。結果は「原案可決」（令和8年6月23日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g29.pdf"
+      "summary": "「医療機関の経営改善及び医療・介護人材確保のための診療報酬・介護報酬等の再改定、財政支援の充実を求める意見書」は、令和8年6月定例会の公式議決結果一覧に決第4号として掲載されています。結果は「原案可決」です。議決状態は「賛成多数」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「医療機関の経営改善及び医療・介護人材確保のための診療報酬・介護報酬等の再改定、財政支援の充実を求める意見書」は、令和8年6月定例会の公式議決結果一覧に決第4号として掲載されています。結果は「原案可決」です。議決状態は「賛成多数」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf"
     },
     {
-      "bill_id": "tenri-r8-june-06",
+      "bill_id": "kashihara-r8-june-18",
       "level": "normal",
-      "summary": "「天理市監査委員に関する条例及び天理市下水道事業の設置等に関する条例の一部改正について」は、令和8年第2回定例会の公式議決結果一覧に議案第30号として掲載されています。結果は「原案可決」（令和8年6月23日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「天理市監査委員に関する条例及び天理市下水道事業の設置等に関する条例の一部改正について」は、令和8年第2回定例会の公式議決結果一覧に議案第30号として掲載されています。結果は「原案可決」（令和8年6月23日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g30.pdf"
+      "summary": "「中東地域における軍事衝突の停止と外交による平和的解決を求める意見書」は、令和8年6月定例会の公式議決結果一覧に決第5号として掲載されています。結果は「原案可決」です。議決状態は「総員起立」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「中東地域における軍事衝突の停止と外交による平和的解決を求める意見書」は、令和8年6月定例会の公式議決結果一覧に決第5号として掲載されています。結果は「原案可決」です。議決状態は「総員起立」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf"
     },
     {
-      "bill_id": "tenri-r8-june-07",
+      "bill_id": "kashihara-r8-june-19",
       "level": "normal",
-      "summary": "「天理市立山の辺小学校校舎1棟解体工事請負契約について」は、令和8年第2回定例会の公式議決結果一覧に議案第31号として掲載されています。結果は「原案可決」（令和8年6月23日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「天理市立山の辺小学校校舎1棟解体工事請負契約について」は、令和8年第2回定例会の公式議決結果一覧に議案第31号として掲載されています。結果は「原案可決」（令和8年6月23日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g31.pdf"
+      "summary": "「教育委員会の委員任命につき同意を求めることについて」は、令和8年6月定例会の公式議決結果一覧に同意第4号として掲載されています。結果は「同意」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「教育委員会の委員任命につき同意を求めることについて」は、令和8年6月定例会の公式議決結果一覧に同意第4号として掲載されています。結果は「同意」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/teireikaikekka202606.pdf"
     },
     {
-      "bill_id": "tenri-r8-june-08",
+      "bill_id": "kashihara-r8-august-extra-01",
       "level": "normal",
-      "summary": "「天理市立柳本小学校校舎6・12・19・20棟解体工事請負契約について」は、令和8年第2回定例会の公式議決結果一覧に議案第32号として掲載されています。結果は「原案可決」（令和8年6月23日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「天理市立柳本小学校校舎6・12・19・20棟解体工事請負契約について」は、令和8年第2回定例会の公式議決結果一覧に議案第32号として掲載されています。結果は「原案可決」（令和8年6月23日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g32.pdf"
+      "summary": "「工事請負契約の締結について（各小学校屋内運動場空調設備改修工事（１期１工区））」は、令和8年第3回（8月）臨時会の公式議決結果一覧に議第39号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「工事請負契約の締結について（各小学校屋内運動場空調設備改修工事（１期１工区））」は、令和8年第3回（8月）臨時会の公式議決結果一覧に議第39号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/rinnjikaikekka20260803.pdf"
     },
     {
-      "bill_id": "tenri-r8-june-09",
+      "bill_id": "kashihara-r8-august-extra-02",
       "level": "normal",
-      "summary": "「天理市消防団員等公務災害補償条例の一部改正について」は、令和8年第2回定例会の公式議決結果一覧に議案第33号として掲載されています。結果は「原案可決」（令和8年6月23日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「天理市消防団員等公務災害補償条例の一部改正について」は、令和8年第2回定例会の公式議決結果一覧に議案第33号として掲載されています。結果は「原案可決」（令和8年6月23日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g33.pdf"
+      "summary": "「工事請負契約の締結について（各小学校屋内運動場空調設備改修工事（１期２工区））」は、令和8年第3回（8月）臨時会の公式議決結果一覧に議第40号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「工事請負契約の締結について（各小学校屋内運動場空調設備改修工事（１期２工区））」は、令和8年第3回（8月）臨時会の公式議決結果一覧に議第40号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/rinnjikaikekka20260803.pdf"
     },
     {
-      "bill_id": "tenri-r8-june-10",
+      "bill_id": "kashihara-r8-august-extra-03",
       "level": "normal",
-      "summary": "「令和8年度 天理市一般会計補正予算（第3号）」は、令和8年第2回定例会の公式議決結果一覧に議案第34号として掲載されています。結果は「原案可決」（令和8年6月23日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度 天理市一般会計補正予算（第3号）」は、令和8年第2回定例会の公式議決結果一覧に議案第34号として掲載されています。結果は「原案可決」（令和8年6月23日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g34.pdf"
+      "summary": "「藤原宮跡の国営公園化の早期実現を求める意見書」は、令和8年第3回（8月）臨時会の公式議決結果一覧に決第6号として掲載されています。結果は「原案可決」です。議決状態は「総員起立」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「藤原宮跡の国営公園化の早期実現を求める意見書」は、令和8年第3回（8月）臨時会の公式議決結果一覧に決第6号として掲載されています。結果は「原案可決」です。議決状態は「総員起立」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/rinnjikaikekka20260803.pdf"
     },
     {
-      "bill_id": "tenri-r8-june-11",
+      "bill_id": "kashihara-r8-september-01",
       "level": "normal",
-      "summary": "「天理市印鑑条例の一部改正について」は、令和8年第2回定例会の公式議決結果一覧に議案第35号として掲載されています。結果は「原案可決」（令和8年6月23日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「天理市印鑑条例の一部改正について」は、令和8年第2回定例会の公式議決結果一覧に議案第35号として掲載されています。結果は「原案可決」（令和8年6月23日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g35.pdf"
+      "summary": "「橿原市役所行政組織条例の一部改正について」は、令和8年9月定例会の公式議決結果一覧に議第41号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「橿原市役所行政組織条例の一部改正について」は、令和8年9月定例会の公式議決結果一覧に議第41号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf"
     },
     {
-      "bill_id": "tenri-r8-june-12",
+      "bill_id": "kashihara-r8-september-02",
       "level": "normal",
-      "summary": "「建物明渡等請求事件に係る訴訟の和解について」は、令和8年第2回定例会の公式議決結果一覧に議案第36号として掲載されています。結果は「原案可決」（令和8年6月23日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「建物明渡等請求事件に係る訴訟の和解について」は、令和8年第2回定例会の公式議決結果一覧に議案第36号として掲載されています。結果は「原案可決」（令和8年6月23日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g36.pdf"
+      "summary": "「橿原市税条例の一部改正について」は、令和8年9月定例会の公式議決結果一覧に議第42号として掲載されています。結果は「原案可決」です。議決状態は「賛成多数」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「橿原市税条例の一部改正について」は、令和8年9月定例会の公式議決結果一覧に議第42号として掲載されています。結果は「原案可決」です。議決状態は「賛成多数」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf"
     },
     {
-      "bill_id": "tenri-r8-june-13",
+      "bill_id": "kashihara-r8-september-03",
       "level": "normal",
-      "summary": "「すべてのケアラーに対する包括的な支援と法的枠組みの整備を求める意見書について」は、令和8年第2回定例会の公式議決結果一覧に決議案第1号として掲載されています。結果は「原案可決」（令和8年6月23日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「すべてのケアラーに対する包括的な支援と法的枠組みの整備を求める意見書について」は、令和8年第2回定例会の公式議決結果一覧に決議案第1号として掲載されています。結果は「原案可決」（令和8年6月23日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8k1.pdf"
+      "summary": "「橿原市認可地縁団体印鑑条例の一部改正について」は、令和8年9月定例会の公式議決結果一覧に議第43号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「橿原市認可地縁団体印鑑条例の一部改正について」は、令和8年9月定例会の公式議決結果一覧に議第43号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf"
     },
     {
-      "bill_id": "tenri-r8-june-14",
+      "bill_id": "kashihara-r8-september-04",
       "level": "normal",
-      "summary": "「ドナーミルクの利用拡大を求める意見書について」は、令和8年第2回定例会の公式議決結果一覧に決議案第2号として掲載されています。結果は「原案可決」（令和8年6月23日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「ドナーミルクの利用拡大を求める意見書について」は、令和8年第2回定例会の公式議決結果一覧に決議案第2号として掲載されています。結果は「原案可決」（令和8年6月23日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8k2.pdf"
+      "summary": "「橿原市心身障害者医療費の助成に関する条例等の一部改正について」は、令和8年9月定例会の公式議決結果一覧に議第44号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「橿原市心身障害者医療費の助成に関する条例等の一部改正について」は、令和8年9月定例会の公式議決結果一覧に議第44号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf"
     },
     {
-      "bill_id": "tenri-r8-september-01",
+      "bill_id": "kashihara-r8-september-05",
       "level": "normal",
-      "summary": "「出資法人の経営状況の報告について」は、令和8年第3回定例会の公式議決結果一覧に報告第5号として掲載されています。結果は「原案了承」（令和8年9月1日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「出資法人の経営状況の報告について」は、令和8年第3回定例会の公式議決結果一覧に報告第5号として掲載されています。結果は「原案了承」（令和8年9月1日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8h5.pdf"
+      "summary": "「橿原市工場立地法準則条例の制定について」は、令和8年9月定例会の公式議決結果一覧に議第45号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「橿原市工場立地法準則条例の制定について」は、令和8年9月定例会の公式議決結果一覧に議第45号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf"
     },
     {
-      "bill_id": "tenri-r8-september-02",
+      "bill_id": "kashihara-r8-september-06",
       "level": "normal",
-      "summary": "「令和7年度決算に基づく天理市健全化判断比率及び資金不足比率の報告について」は、令和8年第3回定例会の公式議決結果一覧に報告第6号として掲載されています。結果は「原案了承」（令和8年9月1日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度決算に基づく天理市健全化判断比率及び資金不足比率の報告について」は、令和8年第3回定例会の公式議決結果一覧に報告第6号として掲載されています。結果は「原案了承」（令和8年9月1日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8h6.pdf"
+      "summary": "「橿原市景観条例の一部改正について」は、令和8年9月定例会の公式議決結果一覧に議第46号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「橿原市景観条例の一部改正について」は、令和8年9月定例会の公式議決結果一覧に議第46号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf"
     },
     {
-      "bill_id": "tenri-r8-september-03",
+      "bill_id": "kashihara-r8-september-07",
       "level": "normal",
-      "summary": "「損害賠償の専決処分の報告について」は、令和8年第3回定例会の公式議決結果一覧に報告第7号として掲載されています。結果は「原案了承」（令和8年9月1日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「損害賠償の専決処分の報告について」は、令和8年第3回定例会の公式議決結果一覧に報告第7号として掲載されています。結果は「原案了承」（令和8年9月1日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8h7.pdf"
+      "summary": "「橿原市世界遺産条例の一部改正について」は、令和8年9月定例会の公式議決結果一覧に議第47号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「橿原市世界遺産条例の一部改正について」は、令和8年9月定例会の公式議決結果一覧に議第47号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf"
     },
     {
-      "bill_id": "tenri-r8-september-04",
+      "bill_id": "kashihara-r8-september-08",
       "level": "normal",
-      "summary": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第3回定例会の公式議決結果一覧に諮問案第2号として掲載されています。結果は「原案承認」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第3回定例会の公式議決結果一覧に諮問案第2号として掲載されています。結果は「原案承認」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/archives/singikekka_ichiran/reiwa8/15832.html"
+      "summary": "「財産の取得について（災害用備品購入（自動ラップ式トイレ一式））」は、令和8年9月定例会の公式議決結果一覧に議第48号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「財産の取得について（災害用備品購入（自動ラップ式トイレ一式））」は、令和8年9月定例会の公式議決結果一覧に議第48号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf"
     },
     {
-      "bill_id": "tenri-r8-september-05",
+      "bill_id": "kashihara-r8-september-09",
       "level": "normal",
-      "summary": "「天理市教育委員会の委員の任命につき同意を求めることについて」は、令和8年第3回定例会の公式議決結果一覧に同意案第6号として掲載されています。結果は「原案同意」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「天理市教育委員会の委員の任命につき同意を求めることについて」は、令和8年第3回定例会の公式議決結果一覧に同意案第6号として掲載されています。結果は「原案同意」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/archives/singikekka_ichiran/reiwa8/15832.html"
+      "summary": "「工事請負契約の変更について」は、令和8年9月定例会の公式議決結果一覧に議第49号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「工事請負契約の変更について」は、令和8年9月定例会の公式議決結果一覧に議第49号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf"
     },
     {
-      "bill_id": "tenri-r8-september-06",
+      "bill_id": "kashihara-r8-september-10",
       "level": "normal",
-      "summary": "「天理市固定資産評価審査委員会の委員の選任につき同意を求めることについて」は、令和8年第3回定例会の公式議決結果一覧に同意案第7号として掲載されています。結果は「原案同意」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「天理市固定資産評価審査委員会の委員の選任につき同意を求めることについて」は、令和8年第3回定例会の公式議決結果一覧に同意案第7号として掲載されています。結果は「原案同意」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/archives/singikekka_ichiran/reiwa8/15832.html"
+      "summary": "「令和８年度橿原市一般会計補正予算（第２号）について」は、令和8年9月定例会の公式議決結果一覧に議第50号として掲載されています。結果は「原案可決」です。議決状態は「賛成多数」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和８年度橿原市一般会計補正予算（第２号）について」は、令和8年9月定例会の公式議決結果一覧に議第50号として掲載されています。結果は「原案可決」です。議決状態は「賛成多数」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf"
     },
     {
-      "bill_id": "tenri-r8-september-07",
+      "bill_id": "kashihara-r8-september-11",
       "level": "normal",
-      "summary": "「令和8年度天理市一般会計補正予算(第4号)」は、令和8年第3回定例会の公式議決結果一覧に議案第37号として掲載されています。結果は「原案可決」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度天理市一般会計補正予算(第4号)」は、令和8年第3回定例会の公式議決結果一覧に議案第37号として掲載されています。結果は「原案可決」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g37.pdf"
+      "summary": "「令和８年度橿原市介護保険特別会計補正予算（第１号）について」は、令和8年9月定例会の公式議決結果一覧に議第51号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和８年度橿原市介護保険特別会計補正予算（第１号）について」は、令和8年9月定例会の公式議決結果一覧に議第51号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf"
     },
     {
-      "bill_id": "tenri-r8-september-08",
+      "bill_id": "kashihara-r8-september-12",
       "level": "normal",
-      "summary": "「令和8年度天理市介護保険特別会計補正予算(第1号)」は、令和8年第3回定例会の公式議決結果一覧に議案第38号として掲載されています。結果は「原案可決」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度天理市介護保険特別会計補正予算(第1号)」は、令和8年第3回定例会の公式議決結果一覧に議案第38号として掲載されています。結果は「原案可決」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g38.pdf"
+      "summary": "「工事請負契約の締結について」は、令和8年9月定例会の公式議決結果一覧に議第52号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「工事請負契約の締結について」は、令和8年9月定例会の公式議決結果一覧に議第52号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf"
     },
     {
-      "bill_id": "tenri-r8-september-09",
+      "bill_id": "kashihara-r8-september-13",
       "level": "normal",
-      "summary": "「天理市認可地縁団体印鑑条例の一部改正について」は、令和8年第3回定例会の公式議決結果一覧に議案第39号として掲載されています。結果は「原案可決」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「天理市認可地縁団体印鑑条例の一部改正について」は、令和8年第3回定例会の公式議決結果一覧に議案第39号として掲載されています。結果は「原案可決」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g39.pdf"
+      "summary": "「財産の取得について（災害用備品購入（ワンタッチパーテーション））」は、令和8年9月定例会の公式議決結果一覧に議第53号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「財産の取得について（災害用備品購入（ワンタッチパーテーション））」は、令和8年9月定例会の公式議決結果一覧に議第53号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf"
     },
     {
-      "bill_id": "tenri-r8-september-10",
+      "bill_id": "kashihara-r8-september-14",
       "level": "normal",
-      "summary": "「天理市税賦課徴収条例の一部改正について」は、令和8年第3回定例会の公式議決結果一覧に議案第40号として掲載されています。結果は「原案可決」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「天理市税賦課徴収条例の一部改正について」は、令和8年第3回定例会の公式議決結果一覧に議案第40号として掲載されています。結果は「原案可決」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g40.pdf"
+      "summary": "「世界遺産登録に関する特別委員会の名称及び付議事件の変更について」は、令和8年9月定例会の公式議決結果一覧に議第54号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「世界遺産登録に関する特別委員会の名称及び付議事件の変更について」は、令和8年9月定例会の公式議決結果一覧に議第54号として掲載されています。結果は「原案可決」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf"
     },
     {
-      "bill_id": "tenri-r8-september-11",
+      "bill_id": "kashihara-r8-september-15",
       "level": "normal",
-      "summary": "「天理市ひとり親家庭等医療費助成条例等の一部改正について」は、令和8年第3回定例会の公式議決結果一覧に議案第41号として掲載されています。結果は「原案可決」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「天理市ひとり親家庭等医療費助成条例等の一部改正について」は、令和8年第3回定例会の公式議決結果一覧に議案第41号として掲載されています。結果は「原案可決」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g41.pdf"
+      "summary": "「令和７年度橿原市一般会計歳入歳出決算認定について」は、令和8年9月定例会の公式議決結果一覧に認第1号として掲載されています。結果は「認定」です。議決状態は「賛成多数」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和７年度橿原市一般会計歳入歳出決算認定について」は、令和8年9月定例会の公式議決結果一覧に認第1号として掲載されています。結果は「認定」です。議決状態は「賛成多数」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf"
     },
     {
-      "bill_id": "tenri-r8-september-12",
+      "bill_id": "kashihara-r8-september-16",
       "level": "normal",
-      "summary": "「天理市カスタマーハラスメント防止条例の制定について」は、令和8年第3回定例会の公式議決結果一覧に議案第42号として掲載されています。結果は「原案可決」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「天理市カスタマーハラスメント防止条例の制定について」は、令和8年第3回定例会の公式議決結果一覧に議案第42号として掲載されています。結果は「原案可決」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g42.pdf"
+      "summary": "「令和７年度橿原市国民健康保険特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式議決結果一覧に認第2号として掲載されています。結果は「認定」です。議決状態は「賛成多数」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和７年度橿原市国民健康保険特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式議決結果一覧に認第2号として掲載されています。結果は「認定」です。議決状態は「賛成多数」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf"
     },
     {
-      "bill_id": "tenri-r8-september-13",
+      "bill_id": "kashihara-r8-september-17",
       "level": "normal",
-      "summary": "「天理市環境クリーンセンター解体工事請負契約について」は、令和8年第3回定例会の公式議決結果一覧に議案第43号として掲載されています。結果は「原案可決」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「天理市環境クリーンセンター解体工事請負契約について」は、令和8年第3回定例会の公式議決結果一覧に議案第43号として掲載されています。結果は「原案可決」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g43.pdf"
+      "summary": "「令和７年度橿原市後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式議決結果一覧に認第3号として掲載されています。結果は「認定」です。議決状態は「賛成多数」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和７年度橿原市後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式議決結果一覧に認第3号として掲載されています。結果は「認定」です。議決状態は「賛成多数」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf"
     },
     {
-      "bill_id": "tenri-r8-september-14",
+      "bill_id": "kashihara-r8-september-18",
       "level": "normal",
-      "summary": "「和解について」は、令和8年第3回定例会の公式議決結果一覧に議案第44号として掲載されています。結果は「原案可決」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「和解について」は、令和8年第3回定例会の公式議決結果一覧に議案第44号として掲載されています。結果は「原案可決」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g44.pdf"
+      "summary": "「令和７年度橿原市介護保険特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式議決結果一覧に認第4号として掲載されています。結果は「認定」です。議決状態は「賛成多数」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和７年度橿原市介護保険特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式議決結果一覧に認第4号として掲載されています。結果は「認定」です。議決状態は「賛成多数」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf"
     },
     {
-      "bill_id": "tenri-r8-september-15",
+      "bill_id": "kashihara-r8-september-19",
       "level": "normal",
-      "summary": "「令和7年度天理市一般会計決算認定について」は、令和8年第3回定例会の公式議決結果一覧に認定案1号として掲載されています。結果は「原案認定」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度天理市一般会計決算認定について」は、令和8年第3回定例会の公式議決結果一覧に認定案1号として掲載されています。結果は「原案認定」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8n1.pdf"
+      "summary": "「令和７年度橿原市共有財産処分特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式議決結果一覧に認第5号として掲載されています。結果は「認定」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和７年度橿原市共有財産処分特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式議決結果一覧に認第5号として掲載されています。結果は「認定」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf"
     },
     {
-      "bill_id": "tenri-r8-september-16",
+      "bill_id": "kashihara-r8-september-20",
       "level": "normal",
-      "summary": "「令和7年度天理市国民健康保険特別会計決算認定について」は、令和8年第3回定例会の公式議決結果一覧に認定案2号として掲載されています。結果は「原案認定」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度天理市国民健康保険特別会計決算認定について」は、令和8年第3回定例会の公式議決結果一覧に認定案2号として掲載されています。結果は「原案認定」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8n2.pdf"
+      "summary": "「令和７年度橿原市下水道事業会計決算認定について」は、令和8年9月定例会の公式議決結果一覧に認第6号として掲載されています。結果は「認定」です。議決状態は「賛成多数」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和７年度橿原市下水道事業会計決算認定について」は、令和8年9月定例会の公式議決結果一覧に認第6号として掲載されています。結果は「認定」です。議決状態は「賛成多数」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf"
     },
     {
-      "bill_id": "tenri-r8-september-17",
+      "bill_id": "kashihara-r8-september-21",
       "level": "normal",
-      "summary": "「令和7年度天理市介護保険特別会計決算認定について」は、令和8年第3回定例会の公式議決結果一覧に認定案3号として掲載されています。結果は「原案認定」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度天理市介護保険特別会計決算認定について」は、令和8年第3回定例会の公式議決結果一覧に認定案3号として掲載されています。結果は「原案認定」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8n3.pdf"
+      "summary": "「令和７年度橿原市健全化判断比率及び資金不足比率の報告について」は、令和8年9月定例会の公式議決結果一覧に報第4号として掲載されています。結果は「報告」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和７年度橿原市健全化判断比率及び資金不足比率の報告について」は、令和8年9月定例会の公式議決結果一覧に報第4号として掲載されています。結果は「報告」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf"
     },
     {
-      "bill_id": "tenri-r8-september-18",
+      "bill_id": "kashihara-r8-september-22",
       "level": "normal",
-      "summary": "「令和7年度天理市後期高齢者医療特別会計決算認定について」は、令和8年第3回定例会の公式議決結果一覧に認定案4号として掲載されています。結果は「原案認定」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度天理市後期高齢者医療特別会計決算認定について」は、令和8年第3回定例会の公式議決結果一覧に認定案4号として掲載されています。結果は「原案認定」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8n4.pdf"
+      "summary": "「令和７年度橿原市土地開発公社の経営状況の報告について」は、令和8年9月定例会の公式議決結果一覧に報第5号として掲載されています。結果は「報告」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和７年度橿原市土地開発公社の経営状況の報告について」は、令和8年9月定例会の公式議決結果一覧に報第5号として掲載されています。結果は「報告」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf"
     },
     {
-      "bill_id": "tenri-r8-september-19",
+      "bill_id": "kashihara-r8-september-23",
       "level": "normal",
-      "summary": "「令和7年度天理市土地区画整理事業特別会計決算認定について」は、令和8年第3回定例会の公式議決結果一覧に認定案5号として掲載されています。結果は「原案認定」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度天理市土地区画整理事業特別会計決算認定について」は、令和8年第3回定例会の公式議決結果一覧に認定案5号として掲載されています。結果は「原案認定」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8n5.pdf"
+      "summary": "「橿原市第４次総合計画の前期基本計画に係る令和７年度実施状況及び後期基本計画に係る令和８年度実施計画並びに第２期橿原市まち・ひと・しごと創生総合戦略に係る令和７年度実施状況の報告について」は、令和8年9月定例会の公式議決結果一覧に報第6号として掲載されています。結果は「報告」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「橿原市第４次総合計画の前期基本計画に係る令和７年度実施状況及び後期基本計画に係る令和８年度実施計画並びに第２期橿原市まち・ひと・しごと創生総合戦略に係る令和７年度実施状況の報告について」は、令和8年9月定例会の公式議決結果一覧に報第6号として掲載されています。結果は「報告」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf"
     },
     {
-      "bill_id": "tenri-r8-september-20",
+      "bill_id": "kashihara-r8-september-24",
       "level": "normal",
-      "summary": "「令和7年度天理市下水道事業会計決算認定について」は、令和8年第3回定例会の公式議決結果一覧に認定案6号として掲載されています。結果は「原案認定」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度天理市下水道事業会計決算認定について」は、令和8年第3回定例会の公式議決結果一覧に認定案6号として掲載されています。結果は「原案認定」（令和8年9月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8n6.pdf"
+      "summary": "「人権擁護委員の委員候補者の推薦について」は、令和8年9月定例会の公式議決結果一覧に同意第5号として掲載されています。結果は「同意」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「人権擁護委員の委員候補者の推薦について」は、令和8年9月定例会の公式議決結果一覧に同意第5号として掲載されています。結果は「同意」です。議決状態は「全会一致」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf"
     },
     {
-      "bill_id": "tenri-r8-december-01",
+      "bill_id": "kashihara-r8-september-25",
       "level": "normal",
-      "summary": "「損害賠償等の専決処分の報告について」は、令和8年第4回定例会の公式議決結果一覧に報告第8号として掲載されています。結果は「原案了承」（令和8年12月3日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「損害賠償等の専決処分の報告について」は、令和8年第4回定例会の公式議決結果一覧に報告第8号として掲載されています。結果は「原案了承」（令和8年12月3日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8h8.pdf"
+      "summary": "「「防災庁」発足を見据えた国主導による防災体制の抜本的強化および地方自治体との連携強化を求める意見書」は、令和8年9月定例会の公式議決結果一覧に決第7号として掲載されています。結果は「原案可決」です。議決状態は「総員起立」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「「防災庁」発足を見据えた国主導による防災体制の抜本的強化および地方自治体との連携強化を求める意見書」は、令和8年9月定例会の公式議決結果一覧に決第7号として掲載されています。結果は「原案可決」です。議決状態は「総員起立」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf"
     },
     {
-      "bill_id": "tenri-r8-december-02",
+      "bill_id": "kashihara-r8-september-26",
       "level": "normal",
-      "summary": "「奈良県広域水道企業団議会議員の選挙について」は、令和8年第4回定例会の公式議決結果一覧に選挙案第3号として掲載されています。結果は「選挙」（令和8年12月3日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「奈良県広域水道企業団議会議員の選挙について」は、令和8年第4回定例会の公式議決結果一覧に選挙案第3号として掲載されています。結果は「選挙」（令和8年12月3日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8senkyo3.pdf"
+      "summary": "「加齢性難聴者の補聴器購入に対する公的助成制度を創設することを求める意見書」は、令和8年9月定例会の公式議決結果一覧に決第8号として掲載されています。結果は「原案可決」です。議決状態は「賛成多数」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「加齢性難聴者の補聴器購入に対する公的助成制度を創設することを求める意見書」は、令和8年9月定例会の公式議決結果一覧に決第8号として掲載されています。結果は「原案可決」です。議決状態は「賛成多数」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf"
     },
     {
-      "bill_id": "tenri-r8-december-03",
+      "bill_id": "kashihara-r8-september-27",
       "level": "normal",
-      "summary": "「令和8年度天理市一般会計補正予算(第5号)」は、令和8年第4回定例会の公式議決結果一覧に議案第45号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度天理市一般会計補正予算(第5号)」は、令和8年第4回定例会の公式議決結果一覧に議案第45号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g45.pdf"
+      "summary": "「働く者の声を尊重した労働時間法制の実現とＩＬＯ三者構成原則の堅持を求める意見書」は、令和8年9月定例会の公式議決結果一覧に決第9号として掲載されています。結果は「原案可決」です。議決状態は「賛成多数」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「働く者の声を尊重した労働時間法制の実現とＩＬＯ三者構成原則の堅持を求める意見書」は、令和8年9月定例会の公式議決結果一覧に決第9号として掲載されています。結果は「原案可決」です。議決状態は「賛成多数」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf"
     },
     {
-      "bill_id": "tenri-r8-december-04",
+      "bill_id": "kashihara-r8-september-28",
       "level": "normal",
-      "summary": "「令和8年度天理市国民健康保険特別会計補正予算(第1号)」は、令和8年第4回定例会の公式議決結果一覧に議案第46号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度天理市国民健康保険特別会計補正予算(第1号)」は、令和8年第4回定例会の公式議決結果一覧に議案第46号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g46.pdf"
+      "summary": "「亀田市長に対する問責決議」は、令和8年9月定例会の公式議決結果一覧に決第10号として掲載されています。結果は「原案可決」です。議決状態は「賛成多数」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「亀田市長に対する問責決議」は、令和8年9月定例会の公式議決結果一覧に決第10号として掲載されています。結果は「原案可決」です。議決状態は「賛成多数」です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/9gatuteireikaikekka2026.pdf"
     },
     {
-      "bill_id": "tenri-r8-december-05",
+      "bill_id": "kashihara-r8-december-01",
       "level": "normal",
-      "summary": "「令和8年度天理市介護保険特別会計補正予算(第2号)」は、令和8年第4回定例会の公式議決結果一覧に議案第47号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度天理市介護保険特別会計補正予算(第2号)」は、令和8年第4回定例会の公式議決結果一覧に議案第47号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g47.pdf"
+      "summary": "「橿原市役所行政組織条例の一部改正について」は、令和8年12月定例会の公式議事日程に議第55号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「橿原市役所行政組織条例の一部改正について」は、令和8年12月定例会の公式議事日程に議第55号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf"
     },
     {
-      "bill_id": "tenri-r8-december-06",
+      "bill_id": "kashihara-r8-december-02",
       "level": "normal",
-      "summary": "「令和8年度天理市土地区画整理事業特別会計補正予算(第1号)」は、令和8年第4回定例会の公式議決結果一覧に議案第48号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度天理市土地区画整理事業特別会計補正予算(第1号)」は、令和8年第4回定例会の公式議決結果一覧に議案第48号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g48.pdf"
+      "summary": "「橿原市の常勤の特別職の職員の給与等に関する条例の一部改正について」は、令和8年12月定例会の公式議事日程に議第56号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「橿原市の常勤の特別職の職員の給与等に関する条例の一部改正について」は、令和8年12月定例会の公式議事日程に議第56号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf"
     },
     {
-      "bill_id": "tenri-r8-december-07",
+      "bill_id": "kashihara-r8-december-03",
       "level": "normal",
-      "summary": "「天理市個人番号の利用及び特定個人情報の提供に関する条例の一部改正について」は、令和8年第4回定例会の公式議決結果一覧に議案第49号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「天理市個人番号の利用及び特定個人情報の提供に関する条例の一部改正について」は、令和8年第4回定例会の公式議決結果一覧に議案第49号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g49.pdf"
+      "summary": "「橿原市の一般職の職員の給与に関する条例等の一部改正について」は、令和8年12月定例会の公式議事日程に議第57号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「橿原市の一般職の職員の給与に関する条例等の一部改正について」は、令和8年12月定例会の公式議事日程に議第57号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf"
     },
     {
-      "bill_id": "tenri-r8-december-08",
+      "bill_id": "kashihara-r8-december-04",
       "level": "normal",
-      "summary": "「天理市火葬場条例の一部改正について」は、令和8年第4回定例会の公式議決結果一覧に議案第50号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「天理市火葬場条例の一部改正について」は、令和8年第4回定例会の公式議決結果一覧に議案第50号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g50.pdf"
+      "summary": "「橿原市青少年問題協議会設置条例の廃止等について」は、令和8年12月定例会の公式議事日程に議第58号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「橿原市青少年問題協議会設置条例の廃止等について」は、令和8年12月定例会の公式議事日程に議第58号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf"
     },
     {
-      "bill_id": "tenri-r8-december-09",
+      "bill_id": "kashihara-r8-december-05",
       "level": "normal",
-      "summary": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回定例会の公式議決結果一覧に議案第51号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回定例会の公式議決結果一覧に議案第51号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g51.pdf"
+      "summary": "「橿原市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の全部改正について」は、令和8年12月定例会の公式議事日程に議第59号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「橿原市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の全部改正について」は、令和8年12月定例会の公式議事日程に議第59号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf"
     },
     {
-      "bill_id": "tenri-r8-december-10",
+      "bill_id": "kashihara-r8-december-06",
       "level": "normal",
-      "summary": "「山添村との定住自立圏形成協定の一部変更について」は、令和8年第4回定例会の公式議決結果一覧に議案第52号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「山添村との定住自立圏形成協定の一部変更について」は、令和8年第4回定例会の公式議決結果一覧に議案第52号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g52.pdf"
+      "summary": "「橿原市まちなみ交流センター条例の一部改正について」は、令和8年12月定例会の公式議事日程に議第60号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「橿原市まちなみ交流センター条例の一部改正について」は、令和8年12月定例会の公式議事日程に議第60号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf"
     },
     {
-      "bill_id": "tenri-r8-december-11",
+      "bill_id": "kashihara-r8-december-07",
       "level": "normal",
-      "summary": "「川西町との定住自立圏形成協定の一部変更について」は、令和8年第4回定例会の公式議決結果一覧に議案第53号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「川西町との定住自立圏形成協定の一部変更について」は、令和8年第4回定例会の公式議決結果一覧に議案第53号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g53.pdf"
+      "summary": "「橿原市国民健康保険条例の一部改正について」は、令和8年12月定例会の公式議事日程に議第61号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「橿原市国民健康保険条例の一部改正について」は、令和8年12月定例会の公式議事日程に議第61号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf"
     },
     {
-      "bill_id": "tenri-r8-december-12",
+      "bill_id": "kashihara-r8-december-08",
       "level": "normal",
-      "summary": "「三宅町との定住自立圏形成協定の一部変更について」は、令和8年第4回定例会の公式議決結果一覧に議案第54号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「三宅町との定住自立圏形成協定の一部変更について」は、令和8年第4回定例会の公式議決結果一覧に議案第54号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g54.pdf"
+      "summary": "「橿原市廃棄物の処理及び再利用の促進に関する条例の一部改正について」は、令和8年12月定例会の公式議事日程に議第62号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「橿原市廃棄物の処理及び再利用の促進に関する条例の一部改正について」は、令和8年12月定例会の公式議事日程に議第62号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf"
     },
     {
-      "bill_id": "tenri-r8-december-13",
+      "bill_id": "kashihara-r8-december-09",
       "level": "normal",
-      "summary": "「田原本町との定住自立圏形成協定の一部変更について」は、令和8年第4回定例会の公式議決結果一覧に議案第55号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「田原本町との定住自立圏形成協定の一部変更について」は、令和8年第4回定例会の公式議決結果一覧に議案第55号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g55.pdf"
+      "summary": "「橿原市が設置する一般廃棄物処理施設に係る生活環境影響調査結果の縦覧等の手続に関する条例の一部改正について」は、令和8年12月定例会の公式議事日程に議第63号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「橿原市が設置する一般廃棄物処理施設に係る生活環境影響調査結果の縦覧等の手続に関する条例の一部改正について」は、令和8年12月定例会の公式議事日程に議第63号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf"
     },
     {
-      "bill_id": "tenri-r8-december-14",
+      "bill_id": "kashihara-r8-december-10",
       "level": "normal",
-      "summary": "「天理市体育施設の指定管理者の指定について」は、令和8年第4回定例会の公式議決結果一覧に議案第56号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「天理市体育施設の指定管理者の指定について」は、令和8年第4回定例会の公式議決結果一覧に議案第56号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g56.pdf"
+      "summary": "「橿原市下水道事業の設置等に関する条例の一部改正について」は、令和8年12月定例会の公式議事日程に議第64号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「橿原市下水道事業の設置等に関する条例の一部改正について」は、令和8年12月定例会の公式議事日程に議第64号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf"
     },
     {
-      "bill_id": "tenri-r8-december-15",
+      "bill_id": "kashihara-r8-december-11",
       "level": "normal",
-      "summary": "「天理市柳本駅舎の指定管理者の指定について」は、令和8年第4回定例会の公式議決結果一覧に議案第57号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「天理市柳本駅舎の指定管理者の指定について」は、令和8年第4回定例会の公式議決結果一覧に議案第57号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g57.pdf"
+      "summary": "「工事請負契約の変更について」は、令和8年12月定例会の公式議事日程に議第65号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「工事請負契約の変更について」は、令和8年12月定例会の公式議事日程に議第65号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf"
     },
     {
-      "bill_id": "tenri-r8-december-16",
+      "bill_id": "kashihara-r8-december-12",
       "level": "normal",
-      "summary": "「天理市トレイルセンターの指定管理者の指定について」は、令和8年第4回定例会の公式議決結果一覧に議案第58号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「天理市トレイルセンターの指定管理者の指定について」は、令和8年第4回定例会の公式議決結果一覧に議案第58号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g58.pdf"
+      "summary": "「特定事業契約の変更について（八木駅南市有地活用事業）」は、令和8年12月定例会の公式議事日程に議第66号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「特定事業契約の変更について（八木駅南市有地活用事業）」は、令和8年12月定例会の公式議事日程に議第66号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf"
     },
     {
-      "bill_id": "tenri-r8-december-17",
+      "bill_id": "kashihara-r8-december-13",
       "level": "normal",
-      "summary": "「財産の無償貸付けについて」は、令和8年第4回定例会の公式議決結果一覧に議案第59号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「財産の無償貸付けについて」は、令和8年第4回定例会の公式議決結果一覧に議案第59号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g59.pdf"
+      "summary": "「特定事業契約の変更について（橿原市営斎場改修・運営事業）」は、令和8年12月定例会の公式議事日程に議第67号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「特定事業契約の変更について（橿原市営斎場改修・運営事業）」は、令和8年12月定例会の公式議事日程に議第67号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf"
     },
     {
-      "bill_id": "tenri-r8-december-18",
+      "bill_id": "kashihara-r8-december-14",
       "level": "normal",
-      "summary": "「天理市ひとり親家庭等医療費助成条例等の一部改正について」は、令和8年第4回定例会の公式議決結果一覧に議案第60号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「天理市ひとり親家庭等医療費助成条例等の一部改正について」は、令和8年第4回定例会の公式議決結果一覧に議案第60号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g60.pdf"
+      "summary": "「訴えの提起について（休日夜間応急診療所診療料及び診断書発行手数料支払請求）」は、令和8年12月定例会の公式議事日程に議第68号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「訴えの提起について（休日夜間応急診療所診療料及び診断書発行手数料支払請求）」は、令和8年12月定例会の公式議事日程に議第68号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf"
     },
     {
-      "bill_id": "tenri-r8-december-19",
+      "bill_id": "kashihara-r8-december-15",
       "level": "normal",
-      "summary": "「令和8年度天理市一般会計補正予算（第6号）」は、令和8年第4回定例会の公式議決結果一覧に議案第61号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度天理市一般会計補正予算（第6号）」は、令和8年第4回定例会の公式議決結果一覧に議案第61号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g61.pdf"
+      "summary": "「訴訟上の和解について（損害賠償請求事件）」は、令和8年12月定例会の公式議事日程に議第69号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「訴訟上の和解について（損害賠償請求事件）」は、令和8年12月定例会の公式議事日程に議第69号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf"
     },
     {
-      "bill_id": "tenri-r8-december-20",
+      "bill_id": "kashihara-r8-december-16",
       "level": "normal",
-      "summary": "「令和8年度 天理市国民健康保険特別会計補正予算（第2号）」は、令和8年第4回定例会の公式議決結果一覧に議案第62号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度 天理市国民健康保険特別会計補正予算（第2号）」は、令和8年第4回定例会の公式議決結果一覧に議案第62号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g62.pdf"
+      "summary": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年12月定例会の公式議事日程に議第70号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年12月定例会の公式議事日程に議第70号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf"
     },
     {
-      "bill_id": "tenri-r8-december-21",
+      "bill_id": "kashihara-r8-december-17",
       "level": "normal",
-      "summary": "「令和8年度天理市土地区画整理事業特別会計補正予算（第2号）」は、令和8年第4回定例会の公式議決結果一覧に議案第63号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度天理市土地区画整理事業特別会計補正予算（第2号）」は、令和8年第4回定例会の公式議決結果一覧に議案第63号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g63.pdf"
+      "summary": "「市道路線の認定について」は、令和8年12月定例会の公式議事日程に議第71号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「市道路線の認定について」は、令和8年12月定例会の公式議事日程に議第71号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf"
     },
     {
-      "bill_id": "tenri-r8-december-22",
+      "bill_id": "kashihara-r8-december-18",
       "level": "normal",
-      "summary": "「天理市一般職の任期付職員の採用等に関する条例及び天理市一般職の職員の給与に関する条例の一部改正について」は、令和8年第4回定例会の公式議決結果一覧に議案第64号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「天理市一般職の任期付職員の採用等に関する条例及び天理市一般職の職員の給与に関する条例の一部改正について」は、令和8年第4回定例会の公式議決結果一覧に議案第64号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g64.pdf"
+      "summary": "「令和８年度橿原市一般会計補正予算（第３号）について」は、令和8年12月定例会の公式議事日程に議第72号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和８年度橿原市一般会計補正予算（第３号）について」は、令和8年12月定例会の公式議事日程に議第72号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf"
     },
     {
-      "bill_id": "tenri-r8-december-23",
+      "bill_id": "kashihara-r8-december-19",
       "level": "normal",
-      "summary": "「天理市議会議員の議員報酬、費用弁償及び期末手当に関する条例等の一部改正について」は、令和8年第4回定例会の公式議決結果一覧に議案第65号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「天理市議会議員の議員報酬、費用弁償及び期末手当に関する条例等の一部改正について」は、令和8年第4回定例会の公式議決結果一覧に議案第65号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g65.pdf"
+      "summary": "「令和８年度橿原市国民健康保険特別会計補正予算（第１号）について」は、令和8年12月定例会の公式議事日程に議第73号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和８年度橿原市国民健康保険特別会計補正予算（第１号）について」は、令和8年12月定例会の公式議事日程に議第73号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf"
     },
     {
-      "bill_id": "tenri-r8-december-24",
+      "bill_id": "kashihara-r8-december-20",
       "level": "normal",
-      "summary": "「天理市議会の個人情報の保護に関する条例の一部改正について」は、令和8年第4回定例会の公式議決結果一覧に発議案第2号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「天理市議会の個人情報の保護に関する条例の一部改正について」は、令和8年第4回定例会の公式議決結果一覧に発議案第2号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8hatsugi2.pdf"
+      "summary": "「令和８年度橿原市後期高齢者医療特別会計補正予算（第１号）について」は、令和8年12月定例会の公式議事日程に議第74号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和８年度橿原市後期高齢者医療特別会計補正予算（第１号）について」は、令和8年12月定例会の公式議事日程に議第74号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf"
+    },
+    {
+      "bill_id": "kashihara-r8-december-21",
+      "level": "normal",
+      "summary": "「令和８年度橿原市介護保険特別会計補正予算（第２号）について」は、令和8年12月定例会の公式議事日程に議第75号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和８年度橿原市介護保険特別会計補正予算（第２号）について」は、令和8年12月定例会の公式議事日程に議第75号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf"
+    },
+    {
+      "bill_id": "kashihara-r8-december-22",
+      "level": "normal",
+      "summary": "「工事請負契約の締結について（各小学校屋内運動場空調設備改修工事（２期１工区））」は、令和8年12月定例会の公式議事日程に議第76号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「工事請負契約の締結について（各小学校屋内運動場空調設備改修工事（２期１工区））」は、令和8年12月定例会の公式議事日程に議第76号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf"
+    },
+    {
+      "bill_id": "kashihara-r8-december-23",
+      "level": "normal",
+      "summary": "「工事請負契約の締結について（各小学校屋内運動場空調設備改修工事（２期２工区））」は、令和8年12月定例会の公式議事日程に議第77号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「工事請負契約の締結について（各小学校屋内運動場空調設備改修工事（２期２工区））」は、令和8年12月定例会の公式議事日程に議第77号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf"
+    },
+    {
+      "bill_id": "kashihara-r8-december-24",
+      "level": "normal",
+      "summary": "「「ならならお得キャンペーン２０２６」における周知方法及び申込制度の改善に関する意見書」は、令和8年12月定例会の公式議事日程に決第11号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「「ならならお得キャンペーン２０２６」における周知方法及び申込制度の改善に関する意見書」は、令和8年12月定例会の公式議事日程に決第11号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf"
+    },
+    {
+      "bill_id": "kashihara-r8-december-25",
+      "level": "normal",
+      "summary": "「固定資産評価審査委員会の委員選任につき同意を求めることについて」は、令和8年12月定例会の公式議事日程に同意第6号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「固定資産評価審査委員会の委員選任につき同意を求めることについて」は、令和8年12月定例会の公式議事日程に同意第6号として掲載されています。議決結果は公式サイトで未公表です。公式資料（橿原市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/gijinittei20261223.pdf"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-june",
-      "member_name": "今西康世",
-      "faction": "令和の会",
+      "member_name": "矢追 もと",
+      "faction": null,
       "topics": [
-        "防災重点ため池平尾池について",
-        "天理市立公民館分館について",
-        "地域に残る歴史、文化資産の保存と継承について"
+        "市有財産の目的外使用の現状とさらなる改善について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8dai2.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/ippannsitumonnhyou202606.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-june",
-      "member_name": "寺井正則",
-      "faction": null,
+      "member_name": "吉田 かずき",
+      "faction": "好きやねん橿原・日本維新の会",
       "topics": [
-        "高齢者肺炎球菌結合型ワクチンの独自助成実施について",
-        "新型コロナウイルス感染症への対策について",
-        "献血教育の推進について"
+        "自転車の安全利用と道路交通法改正への対応について",
+        "ＳＮＳ型詐欺・闇バイト等から市民を守る取組について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8dai2.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/ippannsitumonnhyou202606.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-june",
-      "member_name": "藤本さゆり",
-      "faction": "令和の会",
+      "member_name": "西川 正克",
+      "faction": "日本共産党",
       "topics": [
-        "天理市公設フリースクール～ほっとスクール～について",
-        "夏休みの子育て支援",
-        "こどもの安心・安全な体を動かす場所の提供について",
-        "てんりの自然保護対策について",
-        "重点支援地方交付金の使い方について",
-        "若い女性に選ばれる地域づくりについて"
+        "タクシーチケットの補助について",
+        "生活保護・低所得者世帯への猛暑対策について",
+        "橿原市の特殊詐欺対策について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8dai2.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/ippannsitumonnhyou202606.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-june",
-      "member_name": "鈴木洋",
-      "faction": "清風会",
+      "member_name": "橋口 和徳",
+      "faction": "好きやねん橿原・日本維新の会",
       "topics": [
-        "働き方改革と人材育成について",
-        "行政運営の質的転換に向けて",
-        "ＡＩ活用・導入について"
+        "母子健康手帳の電子化について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8dai2.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/ippannsitumonnhyou202606.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-june",
-      "member_name": "井上伸吾",
-      "faction": "清風会",
+      "member_name": "奥田 寛",
+      "faction": null,
       "topics": [
-        "本市の森林環境について"
+        "公有財産等の管理について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8dai2.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/ippannsitumonnhyou202606.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-june",
-      "member_name": "神田和彦",
-      "faction": null,
+      "member_name": "竹森 衛",
+      "faction": "日本共産党",
       "topics": [
-        "天理ブランド認定事業について",
-        "部活動外部指導員への諸謝金の支払い状況及び指導者研修について",
-        "小・中学校の屋外グランド照明器具設置について"
+        "災害時における携帯トイレの確保について",
+        "生活保護世帯の車の保有利用について",
+        "橿原市健康経営宣言の目的と実施計画"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8dai2.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/ippannsitumonnhyou202606.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-june",
-      "member_name": "石津雅恵",
-      "faction": "清風会",
+      "member_name": "森本 えみ",
+      "faction": "好きやねん橿原・日本維新の会",
       "topics": [
-        "ゴミの減量・リサイクルの取組について"
+        "就学指定校変更制度の柔軟な運用について",
+        "人口減少時代における公共空間マネジメントについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8dai2.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/ippannsitumonnhyou202606.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-june",
-      "member_name": "村木敬",
-      "faction": null,
+      "member_name": "西岡 次郎",
+      "faction": "公明党",
       "topics": [
-        "中小企業・個人事業主に対する金融支援策等について。",
-        "生活保護世帯や低所得者世帯に対するエアコンの設置について。",
-        "自衛隊に対する名簿提供及び予備自衛官等兼業特例法案等について。",
-        "成年後見制度について。",
-        "ごみの収集について。",
-        "学校図書館について。"
+        "命の安全教育について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8dai2.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/ippannsitumonnhyou202606.pdf",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "坂本 正樹",
+      "faction": "公明党",
+      "topics": [
+        "統一的な交通安全教育とヘルメット購入助成について",
+        "自治会に対する防犯カメラ購入助成について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/ippannsitumonnhyou202606.pdf",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "石井 ひとあき",
+      "faction": "橿原市政研究会",
+      "topics": [
+        "橿原市総合プールでのイベントについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/ippannsitumonnhyou202606.pdf",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "奥田 寛",
+      "faction": null,
+      "topics": [
+        "医大周辺について",
+        "幼保について",
+        "まち・ひと・しごと（住宅政策）について",
+        "災害対応について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/ippannsitumonnhyou202609.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "坂本 正樹",
+      "faction": "公明党",
+      "topics": [
+        "誰もが安心して歳を重ねられる地域共生社会の実現について ―制度と制度の間にいる高齢者を「つなぐ」仕組み―"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/ippannsitumonnhyou202609.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "西岡 次郎",
+      "faction": "公明党",
+      "topics": [
+        "災害時における聴覚障害児・者への支援について",
+        "藤原宮跡の世界遺産登録を市民生活の向上につなげるための取組について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/ippannsitumonnhyou202609.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "森本 えみ",
+      "faction": "好きやねん橿原・日本維新の会",
+      "topics": [
+        "小学校就学前から就学後にわたる切れ目のない発達支援体制の強化と教員の負担軽減について",
+        "世界遺産・藤原宮跡の受入環境整備について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/ippannsitumonnhyou202609.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "橋口 和徳",
+      "faction": "好きやねん橿原・日本維新の会",
+      "topics": [
+        "市民・民間の力を最大限に活用した「先手の防災」について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/ippannsitumonnhyou202609.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "吉田 かずき",
+      "faction": "好きやねん橿原・日本維新の会",
+      "topics": [
+        "ふるさと住民登録制度を活用した関係人口の創出について",
+        "橿原市の災害対応力の強化について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/ippannsitumonnhyou202609.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "竹森 衛",
+      "faction": "日本共産党",
+      "topics": [
+        "介護保険制度について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/ippannsitumonnhyou202609.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "矢追 もと",
+      "faction": null,
+      "topics": [
+        "認知症を支える取り組み",
+        "子育て世帯の人口流出と、住宅・保育を一体化した定住政策"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/ippannsitumonnhyou202609.pdf",
       "sort_order": 8
     },
     {
       "session_id": "r8-september",
-      "member_name": "山田哲生",
-      "faction": "令和の会",
+      "member_name": "石井ひとあき",
+      "faction": "橿原市政研究会",
       "topics": [
-        "大規模災害について"
+        "ふるさと納税を活用した「稼ぐ行政」への転換について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8dai3.pdf",
-      "sort_order": 1
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/ippannsitumonnhyou202609.pdf",
+      "sort_order": 9
     },
     {
       "session_id": "r8-september",
-      "member_name": "寺井正則",
-      "faction": null,
+      "member_name": "森前 美和",
+      "faction": "公明党",
       "topics": [
-        "チョイソコてんりとイチカの課題について",
-        "満３歳児の柔軟な年度途中入園制度の創設について"
+        "健康寿命を守る・身近なセルフチェックについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8dai3.pdf",
-      "sort_order": 2
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/ippannsitumonnhyou202609.pdf",
+      "sort_order": 10
     },
     {
       "session_id": "r8-september",
-      "member_name": "神田和彦",
-      "faction": null,
+      "member_name": "芳村 ひろみ",
+      "faction": "公明党",
       "topics": [
-        "母子手帳の電子化・共同化について",
-        "部活動地域展開について",
-        "長柄運動公園の利用について"
+        "学校健診の未受診者への対応について",
+        "５歳児健診の実施に向けた体制整備について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8dai3.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "村木敬",
-      "faction": null,
-      "topics": [
-        "生活保護について。",
-        "国民健康保険について。",
-        "介護保険について。",
-        "避難所について。"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8dai3.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "藤本さゆり",
-      "faction": "令和の会",
-      "topics": [
-        "天理市美しいまちづくり条例",
-        "天理市民の健康促進対策",
-        "「秋のこどもまんなか月間」への準備期間として",
-        "めぐみめぐるてんり",
-        "新しい地元「てんり」のつくり方～天理出身者が地元であるふるさと「てんり」に帰ってきたくなるような政策について～",
-        "こどもへの物価高騰対策"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8dai3.pdf",
-      "sort_order": 5
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/ippannsitumonnhyou202609.pdf",
+      "sort_order": 11
     },
     {
       "session_id": "r8-december",
-      "member_name": "山田哲生",
-      "faction": "令和の会",
+      "member_name": "石井ひとあき",
+      "faction": "橿原市政研究会",
       "topics": [
-        "防災庁の発足に伴う、国・県との連帯について",
-        "第３次教育大綱について"
+        "橿原市の観光政策の現状と今後の展望について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8dai4.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/ippansitumonnhyou202612.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-december",
-      "member_name": "鈴木洋",
-      "faction": "清風会",
+      "member_name": "矢追 もと",
+      "faction": null,
       "topics": [
-        "生成ＡＩ導入の課題について",
-        "不登校児童・生徒の課題について",
-        "高等教育の奨学金に関する返還支援について"
+        "障がい者支援について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8dai4.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/ippansitumonnhyou202612.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-december",
-      "member_name": "井上伸吾",
-      "faction": "清風会",
+      "member_name": "杉井ゆうすけ",
+      "faction": "橿原市政研究会",
       "topics": [
-        "鳥獣被害について",
-        "本市の水道水源保護について",
-        "本市のファシリティマネジメントについて",
-        "「チョイソコてんり」について"
+        "災害対策本部の設置・運営体制について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8dai4.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/ippansitumonnhyou202612.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-december",
-      "member_name": "寺井正則",
+      "member_name": "佐藤 太郎",
       "faction": null,
       "topics": [
-        "災害関連死を防ぐ災害リハビリテーションの支援の充実について",
-        "聴覚に困難のある子どもたちへの支援の充実について"
+        "奈良県立医科大学附属病院について",
+        "橿原市所有で運営を外部に委託しているスポーツ施設の営業時間について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8dai4.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/ippansitumonnhyou202612.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-december",
-      "member_name": "今西康世",
-      "faction": "令和の会",
+      "member_name": "森本 えみ",
+      "faction": "好きやねん橿原・日本維新の会",
       "topics": [
-        "市立図書館の蔵書充実について",
-        "天理市のＰＲ大使について",
-        "外国人来庁者に対する窓口対応と多言語支援体制について"
+        "世界遺産登録後の藤原宮跡の受入環境整備について",
+        "街を守る公的カメラの効果的な整備と市内安全の向上について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8dai4.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/ippansitumonnhyou202612.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-december",
-      "member_name": "石津雅恵",
-      "faction": "清風会",
+      "member_name": "西川 正克",
+      "faction": "日本共産党",
       "topics": [
-        "持続可能な鳥獣被害対策と新たな担い手確保について"
+        "橿原市のクビアカツヤカミキリムシ対策について",
+        "橿原市の空家対策について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8dai4.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/ippansitumonnhyou202612.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-december",
-      "member_name": "藤本さゆり",
-      "faction": "令和の会",
+      "member_name": "竹森 衛",
+      "faction": "日本共産党",
       "topics": [
-        "天理市ゼロカーボンシティ宣言",
-        "幸福度を上げる取り組み",
-        "やまびこコンサートについて",
-        "文化で地域を活性化"
+        "法に基づく納税緩和制度について",
+        "生活困窮者対策について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8dai4.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/ippansitumonnhyou202612.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-december",
-      "member_name": "神田和彦",
-      "faction": null,
+      "member_name": "森前 美和",
+      "faction": "公明党",
       "topics": [
-        "児童虐待の早期発見と子どもの命を守り切る体制について",
-        "幼児期からの英語教育と地域資源を活用した学びについて"
+        "感震ブレーカーの設置促進について",
+        "全国健康福祉祭「ねんりんピック」について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8dai4.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/ippansitumonnhyou202612.pdf",
       "sort_order": 8
     },
     {
       "session_id": "r8-december",
-      "member_name": "村木敬",
-      "faction": null,
+      "member_name": "橋口 和徳",
+      "faction": "好きやねん橿原・日本維新の会",
       "topics": [
-        "水道事業についての市長の考えなどについて。",
-        "中小企業・個人事業主に対する金融支援策等について。",
-        "道路・橋梁・公園の整備について。",
-        "ＧＩＧＡスクール構想・ＩＣＴ教育について。",
-        "会計年度任用職員の処遇改善について。",
-        "天理市総合体育館の空調設備について。",
-        "チョイソコの停留所について。",
-        "加齢性難聴への対策について。"
+        "空家対策について",
+        "単身高齢者について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8dai4.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/ippansitumonnhyou202612.pdf",
       "sort_order": 9
     },
     {
       "session_id": "r8-december",
-      "member_name": "西崎圭介",
-      "faction": "清風会",
+      "member_name": "坂本 正樹",
+      "faction": "公明党",
       "topics": [
-        "現役世代への支援について",
-        "病気の早期発見・治療について"
+        "ＤＶ被害者等の緊急避難先の確保について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8dai4.pdf",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/ippansitumonnhyou202612.pdf",
       "sort_order": 10
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "西岡 次郎",
+      "faction": "公明党",
+      "topics": [
+        "障がいのある方の就労支援について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/ippansitumonnhyou202612.pdf",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "吉田 かずき",
+      "faction": "好きやねん橿原・日本維新の会",
+      "topics": [
+        "保育行政について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/ippansitumonnhyou202612.pdf",
+      "sort_order": 12
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "今西康世",
+      "name": "西岡次郎",
       "role": null,
-      "faction": "令和の会",
-      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/giinmeibo/index.html"
+      "faction": "公明党",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/giinnmeibo20250819.pdf"
     },
     {
       "seat_number": 2,
-      "name": "東田匡弘",
+      "name": "坂本正樹",
       "role": null,
-      "faction": "清風会",
-      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/giinmeibo/index.html"
+      "faction": "公明党",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/giinnmeibo20250819.pdf"
     },
     {
       "seat_number": 3,
-      "name": "榎堀秀樹",
-      "role": "議長",
-      "faction": "清風会",
-      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/giinmeibo/index.html"
+      "name": "森前美和",
+      "role": null,
+      "faction": "公明党",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/giinnmeibo20250819.pdf"
     },
     {
       "seat_number": 4,
-      "name": "大橋基之",
+      "name": "芳村ひろみ",
       "role": null,
-      "faction": "清風会",
-      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/giinmeibo/index.html"
+      "faction": "公明党",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/giinnmeibo20250819.pdf"
     },
     {
       "seat_number": 5,
-      "name": "鈴木洋",
+      "name": "竹森衛",
       "role": null,
-      "faction": "清風会",
-      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/giinmeibo/index.html"
+      "faction": "日本共産党",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/giinnmeibo20250819.pdf"
     },
     {
       "seat_number": 6,
-      "name": "藤本さゆり",
+      "name": "西川正克",
       "role": null,
-      "faction": "令和の会",
-      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/giinmeibo/index.html"
+      "faction": "日本共産党",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/giinnmeibo20250819.pdf"
     },
     {
       "seat_number": 7,
-      "name": "西崎圭介",
+      "name": "奥田寛",
       "role": null,
-      "faction": "清風会",
-      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/giinmeibo/index.html"
+      "faction": null,
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/giinnmeibo20250819.pdf"
     },
     {
       "seat_number": 8,
-      "name": "鳥山淳一",
-      "role": "副議長",
-      "faction": "清風会",
-      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/giinmeibo/index.html"
+      "name": "谷井宰",
+      "role": null,
+      "faction": "自由民主党 藤原",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/giinnmeibo20250819.pdf"
     },
     {
       "seat_number": 9,
-      "name": "内田智之",
+      "name": "矢追もと",
       "role": null,
-      "faction": "清風会",
-      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/giinmeibo/index.html"
+      "faction": null,
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/giinnmeibo20250819.pdf"
     },
     {
       "seat_number": 10,
-      "name": "寺井正則",
+      "name": "佐藤太郎",
       "role": null,
       "faction": null,
-      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/giinmeibo/index.html"
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/giinnmeibo20250819.pdf"
     },
     {
       "seat_number": 11,
-      "name": "神田和彦",
-      "role": null,
+      "name": "うすい卓也",
+      "role": "議長",
       "faction": null,
-      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/giinmeibo/index.html"
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/giinnmeibo20250819.pdf"
     },
     {
       "seat_number": 12,
-      "name": "村木敬",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/giinmeibo/index.html"
+      "name": "神田眞美",
+      "role": "副議長",
+      "faction": "自由民主党・橿原",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/giinnmeibo20250819.pdf"
     },
     {
       "seat_number": 13,
-      "name": "石津雅恵",
+      "name": "石井ひとあき",
       "role": null,
-      "faction": "清風会",
-      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/giinmeibo/index.html"
+      "faction": "橿原市政研究会",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/giinnmeibo20250819.pdf"
     },
     {
       "seat_number": 14,
-      "name": "井上伸吾",
+      "name": "井上まさき",
       "role": null,
-      "faction": "清風会",
-      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/giinmeibo/index.html"
+      "faction": "橿原市政研究会",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/giinnmeibo20250819.pdf"
     },
     {
       "seat_number": 15,
-      "name": "山田哲生",
+      "name": "杉井ゆうすけ",
       "role": null,
-      "faction": "令和の会",
-      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/giinmeibo/index.html"
+      "faction": "橿原市政研究会",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/giinnmeibo20250819.pdf"
     },
     {
       "seat_number": 16,
-      "name": "市本貴志",
+      "name": "上田くによし",
       "role": null,
-      "faction": "清風会",
-      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/giinmeibo/index.html"
+      "faction": null,
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/giinnmeibo20250819.pdf"
+    },
+    {
+      "seat_number": 17,
+      "name": "橋口和徳",
+      "role": null,
+      "faction": "好きやねん橿原・日本維新の会",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/giinnmeibo20250819.pdf"
+    },
+    {
+      "seat_number": 18,
+      "name": "吉田かずき",
+      "role": null,
+      "faction": "好きやねん橿原・日本維新の会",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/giinnmeibo20250819.pdf"
+    },
+    {
+      "seat_number": 19,
+      "name": "森本えみ",
+      "role": null,
+      "faction": "好きやねん橿原・日本維新の会",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/giinnmeibo20250819.pdf"
+    },
+    {
+      "seat_number": 20,
+      "name": "井ノ上剛",
+      "role": null,
+      "faction": "自由民主党 藤原",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/giinnmeibo20250819.pdf"
+    },
+    {
+      "seat_number": 21,
+      "name": "今井りか",
+      "role": null,
+      "faction": "一心",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/giinnmeibo20250819.pdf"
+    },
+    {
+      "seat_number": 22,
+      "name": "大保由香子",
+      "role": null,
+      "faction": "一心",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/giinnmeibo20250819.pdf"
+    },
+    {
+      "seat_number": 23,
+      "name": "細川佳秀",
+      "role": null,
+      "faction": "自由民主党・橿原",
+      "source_url": "https://www.city.kashihara.nara.jp/material/files/group/5/giinnmeibo20250819.pdf"
     }
   ]
 }
