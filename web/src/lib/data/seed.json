@@ -2,2359 +2,1937 @@
   "sessions": [
     {
       "id": "r8-may-extra",
-      "name": "令和8年第2回宇陀市議会臨時会",
+      "name": "令和8年第3回平群町議会臨時会（5月）",
       "kind": "臨時会",
-      "starts_on": "2026-05-12",
-      "ends_on": "2026-05-12",
+      "starts_on": "2026-05-08",
+      "ends_on": "2026-05-08",
       "status": "held",
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/23761.html",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13111.pdf",
       "sort_order": 1,
-      "summary": "承認2件と議長・副議長選挙、委員会選任など計15件を収録。議長・副議長が交代しました。"
+      "summary": "議案等4件を収録。"
     },
     {
       "id": "r8-june",
-      "name": "令和8年第2回宇陀市議会定例会",
+      "name": "令和8年第4回平群町議会定例会（6月）",
       "kind": "定例会",
-      "starts_on": "2026-06-04",
-      "ends_on": "2026-06-25",
+      "starts_on": "2026-06-09",
+      "ends_on": "2026-06-23",
       "status": "held",
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/24491.html",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
       "sort_order": 2,
-      "summary": "承認・報告・条例改正・補正予算・発議と閉会中の継続審査など計12件を収録。一般質問は11名です。"
+      "summary": "議案等20件を収録。一般質問は9名です。"
     },
     {
       "id": "r8-september",
-      "name": "令和8年第3回宇陀市議会定例会",
+      "name": "令和8年第5回平群町議会定例会（9月）",
       "kind": "定例会",
       "starts_on": "2026-09-02",
-      "ends_on": "2026-09-25",
+      "ends_on": "2026-09-18",
       "status": "held",
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/25817.html",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "sort_order": 3,
-      "summary": "報告・条例改正・補正予算・決算認定9件・請願・意見書・決議など計46件を収録。一般会計と市立病院事業の決算は不認定、金剛市長に対する辞職勧告決議案が可決されました。一般質問は10名です。"
+      "summary": "議案等24件を収録。一般質問は10名です。"
+    },
+    {
+      "id": "r8-october-extra",
+      "name": "令和8年第6回平群町議会臨時会（10月）",
+      "kind": "臨時会",
+      "starts_on": "2026-10-29",
+      "ends_on": "2026-10-29",
+      "status": "held",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13810.pdf",
+      "sort_order": 4,
+      "summary": "議案等1件を収録。"
     },
     {
       "id": "r8-december",
-      "name": "令和8年第4回宇陀市議会定例会",
+      "name": "令和8年第7回平群町議会定例会（12月）",
       "kind": "定例会",
-      "starts_on": "2026-12-02",
+      "starts_on": "2026-12-11",
       "ends_on": "2026-12-23",
       "status": "held",
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/26555.html",
-      "sort_order": 4,
-      "summary": "提出案件一覧に掲載された議案・同意計27件を収録。審議結果は公式サイトで未公表のため、各件「結果は公式サイトで未公表」としています。一般質問は11名です。"
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
+      "sort_order": 5,
+      "summary": "議案等27件を収録。一般質問は10名です。"
     },
     {
       "id": "r9-march",
-      "name": "令和9年第1回宇陀市議会定例会（予定）",
+      "name": "令和9年3月定例会（予定）",
       "kind": "定例会",
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/26555.html",
-      "sort_order": 5,
-      "summary": "令和9年3月3日開会の日程案が公式サイトに掲載されています。議案等の資料は未公表のため掲載していません。"
+      "source_url": "https://www.town.heguri.nara.jp/site/gikai/1893.html",
+      "sort_order": 6,
+      "summary": "令和9年3月定例会は開催予定です。資料は未公表のため掲載していません。"
     }
   ],
   "bills": [
     {
-      "id": "uda-r8-may-extra-01",
+      "id": "heguri-r8-may-extra-01",
       "session_id": "r8-may-extra",
       "number_label": "承認第2号",
       "kind": "承認",
-      "title": "専決処分の承認を求めることについて（宇陀市税条例の一部改正について）",
-      "result": "承認",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf",
+      "title": "専決処分の承認を求めることについて（平群町税条例の一部を改正する条例について)",
+      "result": "原案承認",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13111.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "uda-r8-may-extra-02",
+      "id": "heguri-r8-may-extra-02",
       "session_id": "r8-may-extra",
       "number_label": "承認第3号",
       "kind": "承認",
-      "title": "専決処分の承認を求めることについて（宇陀市国民健康保険税条例の一部改正について）",
-      "result": "承認",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf",
+      "title": "専決処分の承認を求めることについて（令和7年度平群町一般会計補正予算（第8号）について）",
+      "result": "原案承認",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13111.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "uda-r8-may-extra-03",
+      "id": "heguri-r8-may-extra-03",
       "session_id": "r8-may-extra",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "議長の辞職について",
-      "result": "辞職許可",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf",
+      "number_label": "議案第26号",
+      "kind": "議案",
+      "title": "平群町国民健康保険税条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13111.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "uda-r8-may-extra-04",
+      "id": "heguri-r8-may-extra-04",
       "session_id": "r8-may-extra",
-      "number_label": "選挙",
-      "kind": "選挙",
-      "title": "議長の選挙について",
-      "result": "選挙",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf",
+      "number_label": "同意第2号",
+      "kind": "同意",
+      "title": "監査委員の選任に同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13111.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "uda-r8-may-extra-05",
-      "session_id": "r8-may-extra",
-      "number_label": "選挙",
-      "kind": "選挙",
-      "title": "副議長の選挙について",
-      "result": "選挙",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf",
+      "id": "heguri-r8-june-01",
+      "session_id": "r8-june",
+      "number_label": "議案第27号",
+      "kind": "議案",
+      "title": "平群町消防団員等公務災害補償条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "heguri-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "議案第28号",
+      "kind": "議案",
+      "title": "令和8年度平群町一般会計補正予算（第1号）について",
+      "result": "原案可決",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "heguri-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "議案第29号",
+      "kind": "議案",
+      "title": "令和8年度平群町介護保険特別会計補正予算（第1号）について",
+      "result": "原案可決",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "heguri-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "同意第3号",
+      "kind": "同意",
+      "title": "公平委員会委員の選任に同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "heguri-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "同意第4号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命に同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "uda-r8-may-extra-06",
-      "session_id": "r8-may-extra",
-      "number_label": "選任",
-      "kind": "選任",
-      "title": "常任委員会委員の選任について",
-      "result": "選任",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf",
+      "id": "heguri-r8-june-06",
+      "session_id": "r8-june",
+      "number_label": "同意第5号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命に同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "uda-r8-may-extra-07",
-      "session_id": "r8-may-extra",
-      "number_label": "選任",
-      "kind": "選任",
-      "title": "議会運営委員会委員の選任について",
-      "result": "選任",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf",
+      "id": "heguri-r8-june-07",
+      "session_id": "r8-june",
+      "number_label": "同意第6号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命に同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "uda-r8-may-extra-08",
-      "session_id": "r8-may-extra",
-      "number_label": "選任",
-      "kind": "選任",
-      "title": "特別委員会委員の選任について",
-      "result": "選任",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf",
+      "id": "heguri-r8-june-08",
+      "session_id": "r8-june",
+      "number_label": "同意第7号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命に同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "uda-r8-may-extra-09",
-      "session_id": "r8-may-extra",
-      "number_label": "選任",
-      "kind": "選任",
-      "title": "奈良県広域消防組合議会議員の選出について",
-      "result": "選出",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf",
+      "id": "heguri-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "同意第8号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命に同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "uda-r8-may-extra-10",
-      "session_id": "r8-may-extra",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "閉会中の継続審査について（議会運営委員会）",
-      "result": "可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf",
+      "id": "heguri-r8-june-10",
+      "session_id": "r8-june",
+      "number_label": "同意第9号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命に同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "uda-r8-may-extra-11",
-      "session_id": "r8-may-extra",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "閉会中の継続審査について（総務産業常任委員会）",
-      "result": "可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf",
+      "id": "heguri-r8-june-11",
+      "session_id": "r8-june",
+      "number_label": "同意第10号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命に同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "uda-r8-may-extra-12",
-      "session_id": "r8-may-extra",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "閉会中の継続審査について（福祉文教常任委員会）",
-      "result": "可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf",
+      "id": "heguri-r8-june-12",
+      "session_id": "r8-june",
+      "number_label": "同意第11号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命に同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "uda-r8-may-extra-13",
-      "session_id": "r8-may-extra",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "閉会中の継続審査について（農業委員会中立委員の任命及び説明経過に係る事務調査特別委員会）",
-      "result": "可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf",
+      "id": "heguri-r8-june-13",
+      "session_id": "r8-june",
+      "number_label": "同意第12号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命に同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "uda-r8-may-extra-14",
-      "session_id": "r8-may-extra",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "閉会中の継続審査について（予算審査特別委員会）",
-      "result": "可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf",
+      "id": "heguri-r8-june-14",
+      "session_id": "r8-june",
+      "number_label": "同意第13号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命に同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "uda-r8-may-extra-15",
-      "session_id": "r8-may-extra",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "閉会中の継続審査について（議会改革特別委員会）",
-      "result": "可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf",
+      "id": "heguri-r8-june-15",
+      "session_id": "r8-june",
+      "number_label": "同意第14号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命に同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "uda-r8-june-01",
+      "id": "heguri-r8-june-16",
       "session_id": "r8-june",
+      "number_label": "同意第15号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命に同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "heguri-r8-june-17",
+      "session_id": "r8-june",
+      "number_label": "同意第16号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命に同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "heguri-r8-june-18",
+      "session_id": "r8-june",
+      "number_label": "同意第17号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命に同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "heguri-r8-june-19",
+      "session_id": "r8-june",
+      "number_label": "請願第1号",
+      "kind": "請願",
+      "title": "加齢性難聴者への補聴器購入に町独自の助成を求める請願書",
+      "result": "不採択",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "heguri-r8-june-20",
+      "session_id": "r8-june",
+      "number_label": "発議第1号",
+      "kind": "発議",
+      "title": "日本政府に非核三原則の堅持を求める意見書（案）",
+      "result": "原案可決",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "heguri-r8-september-01",
+      "session_id": "r8-september",
       "number_label": "承認第4号",
       "kind": "承認",
-      "title": "専決処分の承認を求めることについて（令和8年度宇陀市住宅新築資金等貸付事業特別会計補正予算（第1号）について）",
-      "result": "承認",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf",
+      "title": "専決処分の承認を求めることについて（令和8年度平群町一般会計補正予算（第2号）について）",
+      "result": "原案承認",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "uda-r8-june-02",
-      "session_id": "r8-june",
-      "number_label": "報告第2号",
-      "kind": "報告",
-      "title": "専決処分の報告について（令和8年1月9日に発生した事故に係る損害賠償の額を定め和解することについて：文化財課）",
-      "result": "報告",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf",
+      "id": "heguri-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "議案第30号",
+      "kind": "議案",
+      "title": "平群町税条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "uda-r8-june-03",
-      "session_id": "r8-june",
+      "id": "heguri-r8-september-03",
+      "session_id": "r8-september",
       "number_label": "議案第31号",
       "kind": "議案",
-      "title": "宇陀市監査委員に関する条例等の一部改正について",
+      "title": "平群町子ども医療費助成条例の一部を改正する条例について",
       "result": "原案可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "uda-r8-june-04",
-      "session_id": "r8-june",
+      "id": "heguri-r8-september-04",
+      "session_id": "r8-september",
       "number_label": "議案第32号",
       "kind": "議案",
-      "title": "宇陀市消防団員等公務災害補償条例の一部改正について",
+      "title": "平群町ひとり親家庭等医療費助成条例の一部を改正する条例について",
       "result": "原案可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "uda-r8-june-05",
-      "session_id": "r8-june",
+      "id": "heguri-r8-september-05",
+      "session_id": "r8-september",
       "number_label": "議案第33号",
       "kind": "議案",
-      "title": "令和8年度宇陀市一般会計補正予算（第1号）について",
+      "title": "平群町心身障害者医療費助成条例の一部を改正する条例について",
       "result": "原案可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "uda-r8-june-06",
-      "session_id": "r8-june",
-      "number_label": "発議第2号",
-      "kind": "発議",
-      "title": "農業委員会中立委員の任命及び説明経過に係る事務調査特別委員会の調査経費の追加に関する決議案について",
-      "result": "原案可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "uda-r8-june-07",
-      "session_id": "r8-june",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "閉会中の継続審査について（議会運営委員会）",
-      "result": "可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "uda-r8-june-08",
-      "session_id": "r8-june",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "閉会中の継続審査について（総務産業常任委員会）",
-      "result": "可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "uda-r8-june-09",
-      "session_id": "r8-june",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "閉会中の継続審査について（福祉文教常任委員会）",
-      "result": "可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "uda-r8-june-10",
-      "session_id": "r8-june",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "閉会中の継続審査について（予査審査特別委員会）",
-      "result": "可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "uda-r8-june-11",
-      "session_id": "r8-june",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "閉会中の継続審査について（議会改革特別委員会）",
-      "result": "可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "uda-r8-june-12",
-      "session_id": "r8-june",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "閉会中の継続調査について（農業委員会中立委員の任命及び説明経過に係る事務調査特別委員会）",
-      "result": "可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "uda-r8-september-01",
-      "session_id": "r8-september",
-      "number_label": "報告第3号",
-      "kind": "報告",
-      "title": "専決処分の報告について（令和8年6月3日に発生した事故に係る損害賠償の額を定め和解することについて:建設課）",
-      "result": "報告",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "uda-r8-september-02",
-      "session_id": "r8-september",
-      "number_label": "報告第4号",
-      "kind": "報告",
-      "title": "令和7年度財政健全化判断比率の報告について",
-      "result": "報告",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "uda-r8-september-03",
-      "session_id": "r8-september",
-      "number_label": "報告第5号",
-      "kind": "報告",
-      "title": "令和7年度資金不足比率の報告について",
-      "result": "報告",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "uda-r8-september-04",
+      "id": "heguri-r8-september-06",
       "session_id": "r8-september",
       "number_label": "議案第34号",
       "kind": "議案",
-      "title": "宇陀市印鑑条例の一部改正について",
+      "title": "令和8年度平群町一般会計補正予算（第3号）について",
       "result": "原案可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "uda-r8-september-05",
-      "session_id": "r8-september",
-      "number_label": "議案第35号",
-      "kind": "議案",
-      "title": "宇陀市認可地縁団体印鑑登録及び証明に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "uda-r8-september-06",
-      "session_id": "r8-september",
-      "number_label": "議案第36号",
-      "kind": "議案",
-      "title": "宇陀市介護老人保健施設さんとぴあ榛原あり方検討委員会設置条例の制定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "uda-r8-september-07",
+      "id": "heguri-r8-september-07",
       "session_id": "r8-september",
-      "number_label": "議案第37号",
+      "number_label": "議案第35号",
       "kind": "議案",
-      "title": "宇陀市税条例の一部改正について",
+      "title": "令和8年度平群町下水道事業会計補正予算（第1号）について",
       "result": "原案可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "uda-r8-september-08",
+      "id": "heguri-r8-september-08",
       "session_id": "r8-september",
-      "number_label": "議案第38号",
+      "number_label": "議案第36号",
       "kind": "議案",
-      "title": "宇陀市心の森「多世代交流プラザ」条例の一部改正について",
+      "title": "令和8年度平群町介護保険特別会計補正予算（第2号）について",
       "result": "原案可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "uda-r8-september-09",
+      "id": "heguri-r8-september-09",
       "session_id": "r8-september",
-      "number_label": "議案第39号",
+      "number_label": "議案第37号",
       "kind": "議案",
-      "title": "宇陀市保養センター美榛苑管理条例の一部改正について",
+      "title": "財産の取得について",
       "result": "原案可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "uda-r8-september-10",
+      "id": "heguri-r8-september-10",
       "session_id": "r8-september",
-      "number_label": "議案第40号",
+      "number_label": "議案第38号",
       "kind": "議案",
-      "title": "宇陀市ひとり親家庭等医療費助成条例等の一部改正について",
+      "title": "平群町道路線の廃止について",
       "result": "原案可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "uda-r8-september-11",
+      "id": "heguri-r8-september-11",
       "session_id": "r8-september",
-      "number_label": "議案第41号",
-      "kind": "議案",
-      "title": "宇陀市介護老人保健施設事業の設置等に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "number_label": "同意第18号",
+      "kind": "同意",
+      "title": "公平委員会委員の選任に同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "uda-r8-september-12",
+      "id": "heguri-r8-september-12",
       "session_id": "r8-september",
-      "number_label": "議案第42号",
-      "kind": "議案",
-      "title": "宇陀市消防団条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "number_label": "同意第19号",
+      "kind": "同意",
+      "title": "固定資産評価審査委員会委員の選任に同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "uda-r8-september-13",
+      "id": "heguri-r8-september-13",
       "session_id": "r8-september",
-      "number_label": "議案第43号",
-      "kind": "議案",
-      "title": "令和8年度宇陀市一般会計補正予算（第2号）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "number_label": "諮問第2号",
+      "kind": "諮問",
+      "title": "人権擁護委員候補者の推せんにつき意見を求めることについて",
+      "result": "原案承認",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "uda-r8-september-14",
+      "id": "heguri-r8-september-14",
       "session_id": "r8-september",
-      "number_label": "議案第44号",
-      "kind": "議案",
-      "title": "令和8年度宇陀市介護保険事業特別会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "number_label": "認定第1号",
+      "kind": "認定",
+      "title": "令和7年度平群町一般会計歳入歳出決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "uda-r8-september-15",
+      "id": "heguri-r8-september-15",
       "session_id": "r8-september",
-      "number_label": "議案第45号",
-      "kind": "議案",
-      "title": "令和8年度宇陀市後期高齢者医療事業特別会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "number_label": "認定第2号",
+      "kind": "認定",
+      "title": "令和7年度平群町住宅新築資金等貸付事業特別会計歳入歳出決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "uda-r8-september-16",
+      "id": "heguri-r8-september-16",
       "session_id": "r8-september",
-      "number_label": "議案第46号",
-      "kind": "議案",
-      "title": "令和8年度宇陀市介護老人保健施設事業特別会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "number_label": "認定第3号",
+      "kind": "認定",
+      "title": "令和7年度平群町国民健康保険特別会計歳入歳出決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "uda-r8-september-17",
+      "id": "heguri-r8-september-17",
       "session_id": "r8-september",
-      "number_label": "認定第1号",
+      "number_label": "認定第4号",
       "kind": "認定",
-      "title": "令和7年度宇陀市一般会計歳入歳出決算認定について",
-      "result": "不認定",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "title": "令和7年度平群町農業集落排水事業特別会計歳入歳出決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "uda-r8-september-18",
+      "id": "heguri-r8-september-18",
       "session_id": "r8-september",
-      "number_label": "認定第2号",
+      "number_label": "認定第5号",
       "kind": "認定",
-      "title": "令和7年度宇陀市住宅新築資金等貸付事業特別会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "title": "令和7年度平群町学校給食費特別会計歳入歳出決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "uda-r8-september-19",
+      "id": "heguri-r8-september-19",
       "session_id": "r8-september",
-      "number_label": "認定第3号",
+      "number_label": "認定第6号",
       "kind": "認定",
-      "title": "令和7年度宇陀市営霊苑事業特別会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "title": "令和7年度平群町介護保険特別会計歳入歳出決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "uda-r8-september-20",
+      "id": "heguri-r8-september-20",
       "session_id": "r8-september",
-      "number_label": "認定第4号",
+      "number_label": "認定第7号",
       "kind": "認定",
-      "title": "令和7年度宇陀市国民健康保険事業特別会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "title": "令和7年度平群町奨学資金貸付事業特別会計歳入歳出決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "uda-r8-september-21",
+      "id": "heguri-r8-september-21",
       "session_id": "r8-september",
-      "number_label": "認定第5号",
+      "number_label": "認定第8号",
       "kind": "認定",
-      "title": "令和7年度宇陀市介護保険事業特別会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "title": "令和7年度平群町後期高齢者医療特別会計歳入歳出決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "uda-r8-september-22",
+      "id": "heguri-r8-september-22",
       "session_id": "r8-september",
-      "number_label": "認定第6号",
+      "number_label": "認定第9号",
       "kind": "認定",
-      "title": "令和7年度宇陀市後期高齢者医療事業特別会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "title": "令和7年度平群町用地先行取得事業特別会計歳入歳出決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
       "sort_order": 22
     },
     {
-      "id": "uda-r8-september-23",
+      "id": "heguri-r8-september-23",
       "session_id": "r8-september",
-      "number_label": "認定第7号",
+      "number_label": "認定第10号",
       "kind": "認定",
-      "title": "令和7年度宇陀市下水道事業特別会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "title": "令和7年度平群町下水道事業会計決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
       "sort_order": 23
     },
     {
-      "id": "uda-r8-september-24",
+      "id": "heguri-r8-september-24",
       "session_id": "r8-september",
-      "number_label": "認定第8号",
-      "kind": "認定",
-      "title": "令和7年度宇陀市立病院事業特別会計歳入歳出決算認定について",
-      "result": "不認定",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "number_label": "発議第2号",
+      "kind": "発議",
+      "title": "米国政府による国際刑事裁判所（ＩＣＣ）赤根智子所長らに対する制裁措置の撤回を求める意見書（案）",
+      "result": "原案可決",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
       "source_is_pdf": true,
       "sort_order": 24
     },
     {
-      "id": "uda-r8-september-25",
-      "session_id": "r8-september",
-      "number_label": "認定第9号",
-      "kind": "認定",
-      "title": "令和7年度宇陀市介護老人保健施設事業特別会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
-      "source_is_pdf": true,
-      "sort_order": 25
-    },
-    {
-      "id": "uda-r8-september-26",
-      "session_id": "r8-september",
-      "number_label": "議案第47号",
+      "id": "heguri-r8-october-extra-01",
+      "session_id": "r8-october-extra",
+      "number_label": "議案第39号",
       "kind": "議案",
-      "title": "財産を取得することについて（消防ポンプ自動車の買入れに係るもの：危機管理課）",
+      "title": "令和8年度平群町一般会計補正予算（第4号）について",
       "result": "原案可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
-      "source_is_pdf": true,
-      "sort_order": 26
-    },
-    {
-      "id": "uda-r8-september-27",
-      "session_id": "r8-september",
-      "number_label": "議案第48号",
-      "kind": "議案",
-      "title": "訴えを提起することについて（市有地上に所在する民間所有建物の建物収去土地明渡等を求めるもの：農林課）",
-      "result": "原案可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
-      "source_is_pdf": true,
-      "sort_order": 27
-    },
-    {
-      "id": "uda-r8-september-28",
-      "session_id": "r8-september",
-      "number_label": "議案第49号",
-      "kind": "議案",
-      "title": "令和8年度辺地総合整備計画の策定及び変更について",
-      "result": "原案可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
-      "source_is_pdf": true,
-      "sort_order": 28
-    },
-    {
-      "id": "uda-r8-september-29",
-      "session_id": "r8-september",
-      "number_label": "議案第50号",
-      "kind": "議案",
-      "title": "東宇陀環境衛生組合規約の変更について",
-      "result": "原案可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
-      "source_is_pdf": true,
-      "sort_order": 29
-    },
-    {
-      "id": "uda-r8-september-30",
-      "session_id": "r8-september",
-      "number_label": "同意第4号",
-      "kind": "同意",
-      "title": "宇陀市財産区管理委員の選任同意について（令和8年9月28日任期満了に伴うもの）",
-      "result": "同意",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
-      "source_is_pdf": true,
-      "sort_order": 30
-    },
-    {
-      "id": "uda-r8-september-31",
-      "session_id": "r8-september",
-      "number_label": "諮問第4号",
-      "kind": "諮問",
-      "title": "人権擁護委員の推薦につき意見を求めることについて（令和8年12月31日任期満了に伴うもの）",
-      "result": "適任",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
-      "source_is_pdf": true,
-      "sort_order": 31
-    },
-    {
-      "id": "uda-r8-september-32",
-      "session_id": "r8-september",
-      "number_label": "諮問第5号",
-      "kind": "諮問",
-      "title": "人権擁護委員の推薦につき意見を求めることについて（令和8年12月31日任期満了に伴うもの）",
-      "result": "適任",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
-      "source_is_pdf": true,
-      "sort_order": 32
-    },
-    {
-      "id": "uda-r8-september-33",
-      "session_id": "r8-september",
-      "number_label": "請願第1号",
-      "kind": "請願",
-      "title": "榛原東小学校の存続と東榛原地域の活性化を求める請願",
-      "result": "採択",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
-      "source_is_pdf": true,
-      "sort_order": 33
-    },
-    {
-      "id": "uda-r8-september-34",
-      "session_id": "r8-september",
-      "number_label": "発議第2号",
-      "kind": "発議",
-      "title": "働く者の声を尊重した労働時間法制の実現とILO（国際労働機関）三者構成原則の堅持を求める意見書案",
-      "result": "原案可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
-      "source_is_pdf": true,
-      "sort_order": 34
-    },
-    {
-      "id": "uda-r8-september-35",
-      "session_id": "r8-september",
-      "number_label": "発議第3号",
-      "kind": "発議",
-      "title": "宇陀市立病院の経営継続における強力な制度的・財政的支援を求める意見書案",
-      "result": "原案可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
-      "source_is_pdf": true,
-      "sort_order": 35
-    },
-    {
-      "id": "uda-r8-september-36",
-      "session_id": "r8-september",
-      "number_label": "発議第4号",
-      "kind": "発議",
-      "title": "奈良県東部山間地域の医療崩壊を防ぐため、宇陀市立病院への奈良県の積極的な関与と強力な指導・財政支援を求める意見書案",
-      "result": "原案可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
-      "source_is_pdf": true,
-      "sort_order": 36
-    },
-    {
-      "id": "uda-r8-september-37",
-      "session_id": "r8-september",
-      "number_label": "発議第5号",
-      "kind": "発議",
-      "title": "県立橿原文化会館の閉館方針の見直しを求める意見書案",
-      "result": "原案可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
-      "source_is_pdf": true,
-      "sort_order": 37
-    },
-    {
-      "id": "uda-r8-september-38",
-      "session_id": "r8-september",
-      "number_label": "発議第6号",
-      "kind": "発議",
-      "title": "監査請求に関する決議案",
-      "result": "原案可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
-      "source_is_pdf": true,
-      "sort_order": 38
-    },
-    {
-      "id": "uda-r8-september-39",
-      "session_id": "r8-september",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "農業委員会中立委員の任命及び説明経過に係る事務調査に関する件",
-      "result": "原案可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
-      "source_is_pdf": true,
-      "sort_order": 39
-    },
-    {
-      "id": "uda-r8-september-40",
-      "session_id": "r8-september",
-      "number_label": "発議第7号",
-      "kind": "発議",
-      "title": "金剛市長に対する辞職勧告決議案",
-      "result": "原案可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
-      "source_is_pdf": true,
-      "sort_order": 40
-    },
-    {
-      "id": "uda-r8-september-41",
-      "session_id": "r8-september",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "閉会中の継続審査について（議会運営委員会）",
-      "result": "可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
-      "source_is_pdf": true,
-      "sort_order": 41
-    },
-    {
-      "id": "uda-r8-september-42",
-      "session_id": "r8-september",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "閉会中の継続審査について（総務産業常任委員会）",
-      "result": "可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
-      "source_is_pdf": true,
-      "sort_order": 42
-    },
-    {
-      "id": "uda-r8-september-43",
-      "session_id": "r8-september",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "閉会中の継続審査について（福祉文教常任委員会）",
-      "result": "可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
-      "source_is_pdf": true,
-      "sort_order": 43
-    },
-    {
-      "id": "uda-r8-september-44",
-      "session_id": "r8-september",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "閉会中の継続審査について（予算審査特別委員会）",
-      "result": "可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
-      "source_is_pdf": true,
-      "sort_order": 44
-    },
-    {
-      "id": "uda-r8-september-45",
-      "session_id": "r8-september",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "閉会中の継続審査について（議会改革特別委員会）",
-      "result": "可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
-      "source_is_pdf": true,
-      "sort_order": 45
-    },
-    {
-      "id": "uda-r8-september-46",
-      "session_id": "r8-september",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "議員の派遣について",
-      "result": "可決",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
-      "source_is_pdf": true,
-      "sort_order": 46
-    },
-    {
-      "id": "uda-r8-december-01",
-      "session_id": "r8-december",
-      "number_label": "議案第51号",
-      "kind": "議案",
-      "title": "宇陀市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13810.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "uda-r8-december-02",
+      "id": "heguri-r8-december-01",
       "session_id": "r8-december",
-      "number_label": "議案第52号",
+      "number_label": "議案第40号",
       "kind": "議案",
-      "title": "宇陀市の特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "title": "平群町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "heguri-r8-december-02",
+      "session_id": "r8-december",
+      "number_label": "議案第41号",
+      "kind": "議案",
+      "title": "一般職の職員の給与に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "uda-r8-december-03",
+      "id": "heguri-r8-december-03",
       "session_id": "r8-december",
-      "number_label": "議案第53号",
+      "number_label": "議案第42号",
       "kind": "議案",
-      "title": "宇陀市の一般職の職員の給与に関する条例等の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "title": "特別職の職員で常勤のものの給与および旅費に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "uda-r8-december-04",
+      "id": "heguri-r8-december-04",
       "session_id": "r8-december",
-      "number_label": "議案第54号",
+      "number_label": "議案第43号",
       "kind": "議案",
-      "title": "宇陀市一般職の職員の旅費に関する条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "title": "教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "uda-r8-december-05",
+      "id": "heguri-r8-december-05",
       "session_id": "r8-december",
-      "number_label": "議案第55号",
+      "number_label": "議案第44号",
       "kind": "議案",
-      "title": "宇陀市実費弁償条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "title": "平群町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "uda-r8-december-06",
+      "id": "heguri-r8-december-06",
       "session_id": "r8-december",
-      "number_label": "議案第56号",
+      "number_label": "議案第45号",
       "kind": "議案",
-      "title": "宇陀市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "title": "平群町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "uda-r8-december-07",
+      "id": "heguri-r8-december-07",
       "session_id": "r8-december",
-      "number_label": "議案第57号",
+      "number_label": "議案第46号",
       "kind": "議案",
-      "title": "宇陀市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例及び宇陀市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "title": "行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "uda-r8-december-08",
+      "id": "heguri-r8-december-08",
       "session_id": "r8-december",
-      "number_label": "議案第58号",
+      "number_label": "議案第47号",
       "kind": "議案",
-      "title": "宇陀市家庭的保育事業等の設備及び運営に関する基準を定める条例及び宇陀市乳児等通園支援事業の運営に関する基準を定める条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "title": "平群町ふれあい交流センターの設置及び管理に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "uda-r8-december-09",
+      "id": "heguri-r8-december-09",
       "session_id": "r8-december",
-      "number_label": "議案第59号",
+      "number_label": "議案第48号",
       "kind": "議案",
-      "title": "宇陀市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "title": "平群町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "uda-r8-december-10",
+      "id": "heguri-r8-december-10",
       "session_id": "r8-december",
-      "number_label": "議案第60号",
+      "number_label": "議案第49号",
       "kind": "議案",
-      "title": "宇陀市室生山上公園芸術の森条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "title": "平群町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "uda-r8-december-11",
+      "id": "heguri-r8-december-11",
       "session_id": "r8-december",
-      "number_label": "議案第61号",
+      "number_label": "議案第50号",
       "kind": "議案",
-      "title": "宇陀市公共下水道条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "title": "平群町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "uda-r8-december-12",
+      "id": "heguri-r8-december-12",
       "session_id": "r8-december",
-      "number_label": "議案第62号",
+      "number_label": "議案第51号",
       "kind": "議案",
-      "title": "宇陀市病院事業の設置等に関する条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "title": "平群町消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "uda-r8-december-13",
+      "id": "heguri-r8-december-13",
       "session_id": "r8-december",
-      "number_label": "議案第63号",
+      "number_label": "議案第52号",
       "kind": "議案",
-      "title": "令和8年度宇陀市一般会計補正予算（第3号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "title": "令和8年度平群町一般会計補正予算（第5号）について",
+      "result": "原案可決",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "uda-r8-december-14",
+      "id": "heguri-r8-december-14",
       "session_id": "r8-december",
-      "number_label": "議案第64号",
+      "number_label": "議案第53号",
       "kind": "議案",
-      "title": "令和8年度宇陀市国民健康保険事業特別会計補正予算（第1号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "title": "令和8年度平群町国民健康保険特別会計補正予算（第1号）について",
+      "result": "原案可決",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "uda-r8-december-15",
+      "id": "heguri-r8-december-15",
       "session_id": "r8-december",
-      "number_label": "議案第65号",
+      "number_label": "議案第54号",
       "kind": "議案",
-      "title": "令和8年度宇陀市後期高齢者医療事業特別会計補正予算（第2号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "title": "令和8年度平群町介護保険特別会計補正予算（第3号）について",
+      "result": "原案可決",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "uda-r8-december-16",
+      "id": "heguri-r8-december-16",
       "session_id": "r8-december",
-      "number_label": "議案第66号",
+      "number_label": "議案第55号",
       "kind": "議案",
-      "title": "令和8年度宇陀市下水道事業特別会計補正予算（第1号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "title": "令和8年度平群町後期高齢者医療特別会計補正予算（第1号）について",
+      "result": "原案可決",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "uda-r8-december-17",
+      "id": "heguri-r8-december-17",
       "session_id": "r8-december",
-      "number_label": "議案第67号",
+      "number_label": "議案第56号",
       "kind": "議案",
-      "title": "宇陀市の公の施設の指定管理者の指定について（宇陀市室生地域文化伝習展示施設に係るもの）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "title": "財産の取得について",
+      "result": "原案可決",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "uda-r8-december-18",
+      "id": "heguri-r8-december-18",
       "session_id": "r8-december",
-      "number_label": "議案第68号",
+      "number_label": "議案第57号",
       "kind": "議案",
-      "title": "宇陀市の公の施設の指定管理者の指定について（宇陀市心の森「多世代交流プラザ」に係るもの）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "title": "平群町ふれあい交流センターの指定管理者の指定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "uda-r8-december-19",
+      "id": "heguri-r8-december-19",
       "session_id": "r8-december",
-      "number_label": "議案第69号",
+      "number_label": "議案第58号",
       "kind": "議案",
-      "title": "宇陀市の公の施設の指定管理者の指定について（宇陀市農産物直売所「菟田野アグリマート」に係るもの）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "title": "平群野菊の里斎場の指定管理者の指定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "uda-r8-december-20",
+      "id": "heguri-r8-december-20",
       "session_id": "r8-december",
-      "number_label": "議案第70号",
+      "number_label": "議案第59号",
       "kind": "議案",
-      "title": "宇陀市の公の施設の指定管理者の指定について（宇陀市獣肉利活用施設に係るもの）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "title": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について",
+      "result": "原案可決",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
       "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "uda-r8-december-21",
+      "id": "heguri-r8-december-21",
       "session_id": "r8-december",
-      "number_label": "議案第71号",
-      "kind": "議案",
-      "title": "宇陀市の公の施設の指定管理者の指定について（宇陀松山会館に係るもの）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "number_label": "同意第20号",
+      "kind": "同意",
+      "title": "教育委員会委員の任命に同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
       "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "uda-r8-december-22",
+      "id": "heguri-r8-december-22",
       "session_id": "r8-december",
-      "number_label": "議案第72号",
-      "kind": "議案",
-      "title": "宇陀市の公の施設の指定管理者の指定について（道の駅「宇陀路大宇陀阿騎野宿」に係るもの）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "number_label": "発議第3号",
+      "kind": "発議",
+      "title": "平群町税条例の一部を改正する条例について",
+      "result": "否決",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
       "source_is_pdf": true,
       "sort_order": 22
     },
     {
-      "id": "uda-r8-december-23",
+      "id": "heguri-r8-december-23",
       "session_id": "r8-december",
-      "number_label": "議案第73号",
-      "kind": "議案",
-      "title": "宇陀市の公の施設の指定管理者の指定について（道の駅「宇陀路室生」に係るもの）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "number_label": "発議第4号",
+      "kind": "発議",
+      "title": "平群町議会の個人情報の保護に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
       "source_is_pdf": true,
       "sort_order": 23
     },
     {
-      "id": "uda-r8-december-24",
+      "id": "heguri-r8-december-24",
       "session_id": "r8-december",
-      "number_label": "議案第74号",
-      "kind": "議案",
-      "title": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "number_label": "発議第5号",
+      "kind": "発議",
+      "title": "平群町議会会議規則の一部を改正する規則について",
+      "result": "原案可決",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
       "source_is_pdf": true,
       "sort_order": 24
     },
     {
-      "id": "uda-r8-december-25",
+      "id": "heguri-r8-december-25",
       "session_id": "r8-december",
-      "number_label": "同意第5号",
-      "kind": "同意",
-      "title": "宇陀市財産区管理委員の選任同意について（令和9年3月4日任期満了に伴うもの）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "number_label": "発議第6号",
+      "kind": "発議",
+      "title": "社会福祉施設職員等退職手当共済制度における保育所等に対する公費助成制度の継続を求める意見書（案）",
+      "result": "原案可決",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
       "source_is_pdf": true,
       "sort_order": 25
     },
     {
-      "id": "uda-r8-december-26",
+      "id": "heguri-r8-december-26",
       "session_id": "r8-december",
-      "number_label": "同意第6号",
-      "kind": "同意",
-      "title": "宇陀市財産区管理委員の選任同意について（令和9年3月4日任期満了に伴うもの）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "number_label": "発議第7号",
+      "kind": "発議",
+      "title": "保育士配置基準引き上げを早期に完全実施し、さらなる改善を求める意見書（案）",
+      "result": "原案可決",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
       "source_is_pdf": true,
       "sort_order": 26
     },
     {
-      "id": "uda-r8-december-27",
+      "id": "heguri-r8-december-27",
       "session_id": "r8-december",
-      "number_label": "同意第7号",
-      "kind": "同意",
-      "title": "宇陀市財産区管理委員の選任同意について（令和9年3月4日任期満了に伴うもの）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "number_label": "選挙",
+      "kind": "その他",
+      "title": "奈良県広域水道企業団議会議員の選挙",
+      "result": "指名推薦",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
       "source_is_pdf": true,
       "sort_order": 27
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "uda-r8-may-extra-01",
+      "bill_id": "heguri-r8-may-extra-01",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（宇陀市税条例の一部改正について）」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧に承認第2号として掲載されています。結果は「承認」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認を求めることについて（宇陀市税条例の一部改正について）」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧に承認第2号として掲載されています。結果は「承認」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf"
+      "summary": "「専決処分の承認を求めることについて（平群町税条例の一部を改正する条例について)」は、令和8年第3回平群町議会臨時会（5月）の公式審議結果に承認第2号として掲載されています。結果は「原案承認」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の承認を求めることについて（平群町税条例の一部を改正する条例について)」は、令和8年第3回平群町議会臨時会（5月）の公式審議結果に承認第2号として掲載されています。結果は「原案承認」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13111.pdf"
     },
     {
-      "bill_id": "uda-r8-may-extra-02",
+      "bill_id": "heguri-r8-may-extra-02",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（宇陀市国民健康保険税条例の一部改正について）」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧に承認第3号として掲載されています。結果は「承認」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認を求めることについて（宇陀市国民健康保険税条例の一部改正について）」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧に承認第3号として掲載されています。結果は「承認」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf"
+      "summary": "「専決処分の承認を求めることについて（令和7年度平群町一般会計補正予算（第8号）について）」は、令和8年第3回平群町議会臨時会（5月）の公式審議結果に承認第3号として掲載されています。結果は「原案承認」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の承認を求めることについて（令和7年度平群町一般会計補正予算（第8号）について）」は、令和8年第3回平群町議会臨時会（5月）の公式審議結果に承認第3号として掲載されています。結果は「原案承認」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13111.pdf"
     },
     {
-      "bill_id": "uda-r8-may-extra-03",
+      "bill_id": "heguri-r8-may-extra-03",
       "level": "normal",
-      "summary": "「議長の辞職について」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧にその他として掲載されています。結果は「辞職許可」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議長の辞職について」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧にその他として掲載されています。結果は「辞職許可」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf"
+      "summary": "「平群町国民健康保険税条例の一部を改正する条例について」は、令和8年第3回平群町議会臨時会（5月）の公式審議結果に議案第26号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「平群町国民健康保険税条例の一部を改正する条例について」は、令和8年第3回平群町議会臨時会（5月）の公式審議結果に議案第26号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13111.pdf"
     },
     {
-      "bill_id": "uda-r8-may-extra-04",
+      "bill_id": "heguri-r8-may-extra-04",
       "level": "normal",
-      "summary": "「議長の選挙について」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧に選挙として掲載されています。結果は「選挙」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議長の選挙について」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧に選挙として掲載されています。結果は「選挙」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf"
+      "summary": "「監査委員の選任に同意を求めることについて」は、令和8年第3回平群町議会臨時会（5月）の公式審議結果に同意第2号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「監査委員の選任に同意を求めることについて」は、令和8年第3回平群町議会臨時会（5月）の公式審議結果に同意第2号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13111.pdf"
     },
     {
-      "bill_id": "uda-r8-may-extra-05",
+      "bill_id": "heguri-r8-june-01",
       "level": "normal",
-      "summary": "「副議長の選挙について」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧に選挙として掲載されています。結果は「選挙」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「副議長の選挙について」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧に選挙として掲載されています。結果は「選挙」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf"
+      "summary": "「平群町消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に議案第27号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「平群町消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に議案第27号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
     },
     {
-      "bill_id": "uda-r8-may-extra-06",
+      "bill_id": "heguri-r8-june-02",
       "level": "normal",
-      "summary": "「常任委員会委員の選任について」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧に選任として掲載されています。結果は「選任」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「常任委員会委員の選任について」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧に選任として掲載されています。結果は「選任」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf"
+      "summary": "「令和8年度平群町一般会計補正予算（第1号）について」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に議案第28号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度平群町一般会計補正予算（第1号）について」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に議案第28号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
     },
     {
-      "bill_id": "uda-r8-may-extra-07",
+      "bill_id": "heguri-r8-june-03",
       "level": "normal",
-      "summary": "「議会運営委員会委員の選任について」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧に選任として掲載されています。結果は「選任」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議会運営委員会委員の選任について」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧に選任として掲載されています。結果は「選任」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf"
+      "summary": "「令和8年度平群町介護保険特別会計補正予算（第1号）について」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に議案第29号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度平群町介護保険特別会計補正予算（第1号）について」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に議案第29号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
     },
     {
-      "bill_id": "uda-r8-may-extra-08",
+      "bill_id": "heguri-r8-june-04",
       "level": "normal",
-      "summary": "「特別委員会委員の選任について」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧に選任として掲載されています。結果は「選任」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「特別委員会委員の選任について」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧に選任として掲載されています。結果は「選任」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf"
+      "summary": "「公平委員会委員の選任に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第3号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「公平委員会委員の選任に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第3号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
     },
     {
-      "bill_id": "uda-r8-may-extra-09",
+      "bill_id": "heguri-r8-june-05",
       "level": "normal",
-      "summary": "「奈良県広域消防組合議会議員の選出について」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧に選任として掲載されています。結果は「選出」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「奈良県広域消防組合議会議員の選出について」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧に選任として掲載されています。結果は「選出」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf"
+      "summary": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第4号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第4号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
     },
     {
-      "bill_id": "uda-r8-may-extra-10",
+      "bill_id": "heguri-r8-june-06",
       "level": "normal",
-      "summary": "「閉会中の継続審査について（議会運営委員会）」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「閉会中の継続審査について（議会運営委員会）」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf"
+      "summary": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第5号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第5号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
     },
     {
-      "bill_id": "uda-r8-may-extra-11",
+      "bill_id": "heguri-r8-june-07",
       "level": "normal",
-      "summary": "「閉会中の継続審査について（総務産業常任委員会）」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「閉会中の継続審査について（総務産業常任委員会）」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf"
+      "summary": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第6号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第6号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
     },
     {
-      "bill_id": "uda-r8-may-extra-12",
+      "bill_id": "heguri-r8-june-08",
       "level": "normal",
-      "summary": "「閉会中の継続審査について（福祉文教常任委員会）」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「閉会中の継続審査について（福祉文教常任委員会）」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf"
+      "summary": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第7号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第7号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
     },
     {
-      "bill_id": "uda-r8-may-extra-13",
+      "bill_id": "heguri-r8-june-09",
       "level": "normal",
-      "summary": "「閉会中の継続審査について（農業委員会中立委員の任命及び説明経過に係る事務調査特別委員会）」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「閉会中の継続審査について（農業委員会中立委員の任命及び説明経過に係る事務調査特別委員会）」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf"
+      "summary": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第8号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第8号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
     },
     {
-      "bill_id": "uda-r8-may-extra-14",
+      "bill_id": "heguri-r8-june-10",
       "level": "normal",
-      "summary": "「閉会中の継続審査について（予算審査特別委員会）」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「閉会中の継続審査について（予算審査特別委員会）」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf"
+      "summary": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第9号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第9号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
     },
     {
-      "bill_id": "uda-r8-may-extra-15",
+      "bill_id": "heguri-r8-june-11",
       "level": "normal",
-      "summary": "「閉会中の継続審査について（議会改革特別委員会）」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「閉会中の継続審査について（議会改革特別委員会）」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf"
+      "summary": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第10号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第10号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
     },
     {
-      "bill_id": "uda-r8-june-01",
+      "bill_id": "heguri-r8-june-12",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（令和8年度宇陀市住宅新築資金等貸付事業特別会計補正予算（第1号）について）」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧に承認第4号として掲載されています。結果は「承認」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認を求めることについて（令和8年度宇陀市住宅新築資金等貸付事業特別会計補正予算（第1号）について）」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧に承認第4号として掲載されています。結果は「承認」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf"
+      "summary": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第11号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第11号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
     },
     {
-      "bill_id": "uda-r8-june-02",
+      "bill_id": "heguri-r8-june-13",
       "level": "normal",
-      "summary": "「専決処分の報告について（令和8年1月9日に発生した事故に係る損害賠償の額を定め和解することについて：文化財課）」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧に報告第2号として掲載されています。結果は「報告」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告について（令和8年1月9日に発生した事故に係る損害賠償の額を定め和解することについて：文化財課）」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧に報告第2号として掲載されています。結果は「報告」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf"
+      "summary": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第12号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第12号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
     },
     {
-      "bill_id": "uda-r8-june-03",
+      "bill_id": "heguri-r8-june-14",
       "level": "normal",
-      "summary": "「宇陀市監査委員に関する条例等の一部改正について」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧に議案第31号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市監査委員に関する条例等の一部改正について」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧に議案第31号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf"
+      "summary": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第13号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第13号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
     },
     {
-      "bill_id": "uda-r8-june-04",
+      "bill_id": "heguri-r8-june-15",
       "level": "normal",
-      "summary": "「宇陀市消防団員等公務災害補償条例の一部改正について」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧に議案第32号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市消防団員等公務災害補償条例の一部改正について」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧に議案第32号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf"
+      "summary": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第14号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第14号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
     },
     {
-      "bill_id": "uda-r8-june-05",
+      "bill_id": "heguri-r8-june-16",
       "level": "normal",
-      "summary": "「令和8年度宇陀市一般会計補正予算（第1号）について」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧に議案第33号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度宇陀市一般会計補正予算（第1号）について」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧に議案第33号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf"
+      "summary": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第15号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第15号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
     },
     {
-      "bill_id": "uda-r8-june-06",
+      "bill_id": "heguri-r8-june-17",
       "level": "normal",
-      "summary": "「農業委員会中立委員の任命及び説明経過に係る事務調査特別委員会の調査経費の追加に関する決議案について」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧に発議第2号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会中立委員の任命及び説明経過に係る事務調査特別委員会の調査経費の追加に関する決議案について」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧に発議第2号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf"
+      "summary": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第16号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第16号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
     },
     {
-      "bill_id": "uda-r8-june-07",
+      "bill_id": "heguri-r8-june-18",
       "level": "normal",
-      "summary": "「閉会中の継続審査について（議会運営委員会）」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「閉会中の継続審査について（議会運営委員会）」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf"
+      "summary": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第17号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第17号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
     },
     {
-      "bill_id": "uda-r8-june-08",
+      "bill_id": "heguri-r8-june-19",
       "level": "normal",
-      "summary": "「閉会中の継続審査について（総務産業常任委員会）」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「閉会中の継続審査について（総務産業常任委員会）」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf"
+      "summary": "「加齢性難聴者への補聴器購入に町独自の助成を求める請願書」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に請願第1号として掲載されています。結果は「不採択」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「加齢性難聴者への補聴器購入に町独自の助成を求める請願書」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に請願第1号として掲載されています。結果は「不採択」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
     },
     {
-      "bill_id": "uda-r8-june-09",
+      "bill_id": "heguri-r8-june-20",
       "level": "normal",
-      "summary": "「閉会中の継続審査について（福祉文教常任委員会）」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「閉会中の継続審査について（福祉文教常任委員会）」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf"
+      "summary": "「日本政府に非核三原則の堅持を求める意見書（案）」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に発議第1号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「日本政府に非核三原則の堅持を求める意見書（案）」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に発議第1号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
     },
     {
-      "bill_id": "uda-r8-june-10",
+      "bill_id": "heguri-r8-september-01",
       "level": "normal",
-      "summary": "「閉会中の継続審査について（予査審査特別委員会）」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「閉会中の継続審査について（予査審査特別委員会）」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf"
+      "summary": "「専決処分の承認を求めることについて（令和8年度平群町一般会計補正予算（第2号）について）」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に承認第4号として掲載されています。結果は「原案承認」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の承認を求めることについて（令和8年度平群町一般会計補正予算（第2号）について）」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に承認第4号として掲載されています。結果は「原案承認」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
     },
     {
-      "bill_id": "uda-r8-june-11",
+      "bill_id": "heguri-r8-september-02",
       "level": "normal",
-      "summary": "「閉会中の継続審査について（議会改革特別委員会）」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「閉会中の継続審査について（議会改革特別委員会）」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf"
+      "summary": "「平群町税条例の一部を改正する条例について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第30号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「平群町税条例の一部を改正する条例について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第30号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
     },
     {
-      "bill_id": "uda-r8-june-12",
+      "bill_id": "heguri-r8-september-03",
       "level": "normal",
-      "summary": "「閉会中の継続調査について（農業委員会中立委員の任命及び説明経過に係る事務調査特別委員会）」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「閉会中の継続調査について（農業委員会中立委員の任命及び説明経過に係る事務調査特別委員会）」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf"
+      "summary": "「平群町子ども医療費助成条例の一部を改正する条例について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第31号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「平群町子ども医療費助成条例の一部を改正する条例について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第31号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
     },
     {
-      "bill_id": "uda-r8-september-01",
+      "bill_id": "heguri-r8-september-04",
       "level": "normal",
-      "summary": "「専決処分の報告について（令和8年6月3日に発生した事故に係る損害賠償の額を定め和解することについて:建設課）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に報告第3号として掲載されています。結果は「報告」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告について（令和8年6月3日に発生した事故に係る損害賠償の額を定め和解することについて:建設課）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に報告第3号として掲載されています。結果は「報告」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「平群町ひとり親家庭等医療費助成条例の一部を改正する条例について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第32号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「平群町ひとり親家庭等医療費助成条例の一部を改正する条例について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第32号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
     },
     {
-      "bill_id": "uda-r8-september-02",
+      "bill_id": "heguri-r8-september-05",
       "level": "normal",
-      "summary": "「令和7年度財政健全化判断比率の報告について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に報告第4号として掲載されています。結果は「報告」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度財政健全化判断比率の報告について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に報告第4号として掲載されています。結果は「報告」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「平群町心身障害者医療費助成条例の一部を改正する条例について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第33号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「平群町心身障害者医療費助成条例の一部を改正する条例について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第33号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
     },
     {
-      "bill_id": "uda-r8-september-03",
+      "bill_id": "heguri-r8-september-06",
       "level": "normal",
-      "summary": "「令和7年度資金不足比率の報告について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に報告第5号として掲載されています。結果は「報告」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度資金不足比率の報告について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に報告第5号として掲載されています。結果は「報告」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「令和8年度平群町一般会計補正予算（第3号）について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第34号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度平群町一般会計補正予算（第3号）について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第34号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
     },
     {
-      "bill_id": "uda-r8-september-04",
+      "bill_id": "heguri-r8-september-07",
       "level": "normal",
-      "summary": "「宇陀市印鑑条例の一部改正について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第34号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市印鑑条例の一部改正について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第34号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「令和8年度平群町下水道事業会計補正予算（第1号）について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第35号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度平群町下水道事業会計補正予算（第1号）について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第35号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
     },
     {
-      "bill_id": "uda-r8-september-05",
+      "bill_id": "heguri-r8-september-08",
       "level": "normal",
-      "summary": "「宇陀市認可地縁団体印鑑登録及び証明に関する条例の一部改正について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第35号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市認可地縁団体印鑑登録及び証明に関する条例の一部改正について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第35号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「令和8年度平群町介護保険特別会計補正予算（第2号）について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第36号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度平群町介護保険特別会計補正予算（第2号）について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第36号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
     },
     {
-      "bill_id": "uda-r8-september-06",
+      "bill_id": "heguri-r8-september-09",
       "level": "normal",
-      "summary": "「宇陀市介護老人保健施設さんとぴあ榛原あり方検討委員会設置条例の制定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第36号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市介護老人保健施設さんとぴあ榛原あり方検討委員会設置条例の制定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第36号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「財産の取得について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第37号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「財産の取得について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第37号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
     },
     {
-      "bill_id": "uda-r8-september-07",
+      "bill_id": "heguri-r8-september-10",
       "level": "normal",
-      "summary": "「宇陀市税条例の一部改正について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第37号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市税条例の一部改正について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第37号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「平群町道路線の廃止について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第38号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「平群町道路線の廃止について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第38号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
     },
     {
-      "bill_id": "uda-r8-september-08",
+      "bill_id": "heguri-r8-september-11",
       "level": "normal",
-      "summary": "「宇陀市心の森「多世代交流プラザ」条例の一部改正について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第38号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市心の森「多世代交流プラザ」条例の一部改正について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第38号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「公平委員会委員の選任に同意を求めることについて」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に同意第18号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「公平委員会委員の選任に同意を求めることについて」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に同意第18号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
     },
     {
-      "bill_id": "uda-r8-september-09",
+      "bill_id": "heguri-r8-september-12",
       "level": "normal",
-      "summary": "「宇陀市保養センター美榛苑管理条例の一部改正について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第39号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市保養センター美榛苑管理条例の一部改正について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第39号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「固定資産評価審査委員会委員の選任に同意を求めることについて」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に同意第19号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「固定資産評価審査委員会委員の選任に同意を求めることについて」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に同意第19号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
     },
     {
-      "bill_id": "uda-r8-september-10",
+      "bill_id": "heguri-r8-september-13",
       "level": "normal",
-      "summary": "「宇陀市ひとり親家庭等医療費助成条例等の一部改正について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第40号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市ひとり親家庭等医療費助成条例等の一部改正について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第40号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「人権擁護委員候補者の推せんにつき意見を求めることについて」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に諮問第2号として掲載されています。結果は「原案承認」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「人権擁護委員候補者の推せんにつき意見を求めることについて」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に諮問第2号として掲載されています。結果は「原案承認」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
     },
     {
-      "bill_id": "uda-r8-september-11",
+      "bill_id": "heguri-r8-september-14",
       "level": "normal",
-      "summary": "「宇陀市介護老人保健施設事業の設置等に関する条例の一部改正について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第41号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市介護老人保健施設事業の設置等に関する条例の一部改正について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第41号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「令和7年度平群町一般会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第1号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度平群町一般会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第1号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
     },
     {
-      "bill_id": "uda-r8-september-12",
+      "bill_id": "heguri-r8-september-15",
       "level": "normal",
-      "summary": "「宇陀市消防団条例の一部改正について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第42号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市消防団条例の一部改正について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第42号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「令和7年度平群町住宅新築資金等貸付事業特別会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第2号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度平群町住宅新築資金等貸付事業特別会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第2号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
     },
     {
-      "bill_id": "uda-r8-september-13",
+      "bill_id": "heguri-r8-september-16",
       "level": "normal",
-      "summary": "「令和8年度宇陀市一般会計補正予算（第2号）について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第43号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度宇陀市一般会計補正予算（第2号）について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第43号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「令和7年度平群町国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第3号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度平群町国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第3号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
     },
     {
-      "bill_id": "uda-r8-september-14",
+      "bill_id": "heguri-r8-september-17",
       "level": "normal",
-      "summary": "「令和8年度宇陀市介護保険事業特別会計補正予算（第1号）について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第44号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度宇陀市介護保険事業特別会計補正予算（第1号）について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第44号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「令和7年度平群町農業集落排水事業特別会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第4号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度平群町農業集落排水事業特別会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第4号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
     },
     {
-      "bill_id": "uda-r8-september-15",
+      "bill_id": "heguri-r8-september-18",
       "level": "normal",
-      "summary": "「令和8年度宇陀市後期高齢者医療事業特別会計補正予算（第1号）について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第45号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度宇陀市後期高齢者医療事業特別会計補正予算（第1号）について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第45号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「令和7年度平群町学校給食費特別会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第5号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度平群町学校給食費特別会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第5号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
     },
     {
-      "bill_id": "uda-r8-september-16",
+      "bill_id": "heguri-r8-september-19",
       "level": "normal",
-      "summary": "「令和8年度宇陀市介護老人保健施設事業特別会計補正予算（第1号）について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第46号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度宇陀市介護老人保健施設事業特別会計補正予算（第1号）について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第46号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「令和7年度平群町介護保険特別会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第6号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度平群町介護保険特別会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第6号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
     },
     {
-      "bill_id": "uda-r8-september-17",
+      "bill_id": "heguri-r8-september-20",
       "level": "normal",
-      "summary": "「令和7年度宇陀市一般会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第1号として掲載されています。結果は「不認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度宇陀市一般会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第1号として掲載されています。結果は「不認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「令和7年度平群町奨学資金貸付事業特別会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第7号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度平群町奨学資金貸付事業特別会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第7号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
     },
     {
-      "bill_id": "uda-r8-september-18",
+      "bill_id": "heguri-r8-september-21",
       "level": "normal",
-      "summary": "「令和7年度宇陀市住宅新築資金等貸付事業特別会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第2号として掲載されています。結果は「認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度宇陀市住宅新築資金等貸付事業特別会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第2号として掲載されています。結果は「認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「令和7年度平群町後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第8号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度平群町後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第8号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
     },
     {
-      "bill_id": "uda-r8-september-19",
+      "bill_id": "heguri-r8-september-22",
       "level": "normal",
-      "summary": "「令和7年度宇陀市営霊苑事業特別会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第3号として掲載されています。結果は「認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度宇陀市営霊苑事業特別会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第3号として掲載されています。結果は「認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「令和7年度平群町用地先行取得事業特別会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第9号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度平群町用地先行取得事業特別会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第9号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
     },
     {
-      "bill_id": "uda-r8-september-20",
+      "bill_id": "heguri-r8-september-23",
       "level": "normal",
-      "summary": "「令和7年度宇陀市国民健康保険事業特別会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第4号として掲載されています。結果は「認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度宇陀市国民健康保険事業特別会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第4号として掲載されています。結果は「認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「令和7年度平群町下水道事業会計決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第10号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度平群町下水道事業会計決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第10号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
     },
     {
-      "bill_id": "uda-r8-september-21",
+      "bill_id": "heguri-r8-september-24",
       "level": "normal",
-      "summary": "「令和7年度宇陀市介護保険事業特別会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第5号として掲載されています。結果は「認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度宇陀市介護保険事業特別会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第5号として掲載されています。結果は「認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「米国政府による国際刑事裁判所（ＩＣＣ）赤根智子所長らに対する制裁措置の撤回を求める意見書（案）」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に発議第2号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「米国政府による国際刑事裁判所（ＩＣＣ）赤根智子所長らに対する制裁措置の撤回を求める意見書（案）」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に発議第2号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
     },
     {
-      "bill_id": "uda-r8-september-22",
+      "bill_id": "heguri-r8-october-extra-01",
       "level": "normal",
-      "summary": "「令和7年度宇陀市後期高齢者医療事業特別会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第6号として掲載されています。結果は「認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度宇陀市後期高齢者医療事業特別会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第6号として掲載されています。結果は「認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「令和8年度平群町一般会計補正予算（第4号）について」は、令和8年第6回平群町議会臨時会（10月）の公式審議結果に議案第39号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度平群町一般会計補正予算（第4号）について」は、令和8年第6回平群町議会臨時会（10月）の公式審議結果に議案第39号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13810.pdf"
     },
     {
-      "bill_id": "uda-r8-september-23",
+      "bill_id": "heguri-r8-december-01",
       "level": "normal",
-      "summary": "「令和7年度宇陀市下水道事業特別会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第7号として掲載されています。結果は「認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度宇陀市下水道事業特別会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第7号として掲載されています。結果は「認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「平群町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第40号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「平群町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第40号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
     },
     {
-      "bill_id": "uda-r8-september-24",
+      "bill_id": "heguri-r8-december-02",
       "level": "normal",
-      "summary": "「令和7年度宇陀市立病院事業特別会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第8号として掲載されています。結果は「不認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度宇陀市立病院事業特別会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第8号として掲載されています。結果は「不認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「一般職の職員の給与に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第41号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「一般職の職員の給与に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第41号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
     },
     {
-      "bill_id": "uda-r8-september-25",
+      "bill_id": "heguri-r8-december-03",
       "level": "normal",
-      "summary": "「令和7年度宇陀市介護老人保健施設事業特別会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第9号として掲載されています。結果は「認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度宇陀市介護老人保健施設事業特別会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第9号として掲載されています。結果は「認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「特別職の職員で常勤のものの給与および旅費に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第42号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「特別職の職員で常勤のものの給与および旅費に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第42号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
     },
     {
-      "bill_id": "uda-r8-september-26",
+      "bill_id": "heguri-r8-december-04",
       "level": "normal",
-      "summary": "「財産を取得することについて（消防ポンプ自動車の買入れに係るもの：危機管理課）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第47号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「財産を取得することについて（消防ポンプ自動車の買入れに係るもの：危機管理課）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第47号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第43号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第43号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
     },
     {
-      "bill_id": "uda-r8-september-27",
+      "bill_id": "heguri-r8-december-05",
       "level": "normal",
-      "summary": "「訴えを提起することについて（市有地上に所在する民間所有建物の建物収去土地明渡等を求めるもの：農林課）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第48号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「訴えを提起することについて（市有地上に所在する民間所有建物の建物収去土地明渡等を求めるもの：農林課）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第48号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「平群町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第44号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「平群町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第44号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
     },
     {
-      "bill_id": "uda-r8-september-28",
+      "bill_id": "heguri-r8-december-06",
       "level": "normal",
-      "summary": "「令和8年度辺地総合整備計画の策定及び変更について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第49号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度辺地総合整備計画の策定及び変更について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第49号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「平群町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第45号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「平群町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第45号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
     },
     {
-      "bill_id": "uda-r8-september-29",
+      "bill_id": "heguri-r8-december-07",
       "level": "normal",
-      "summary": "「東宇陀環境衛生組合規約の変更について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第50号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「東宇陀環境衛生組合規約の変更について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第50号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第46号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第46号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
     },
     {
-      "bill_id": "uda-r8-september-30",
+      "bill_id": "heguri-r8-december-08",
       "level": "normal",
-      "summary": "「宇陀市財産区管理委員の選任同意について（令和8年9月28日任期満了に伴うもの）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に同意第4号として掲載されています。結果は「同意」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市財産区管理委員の選任同意について（令和8年9月28日任期満了に伴うもの）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に同意第4号として掲載されています。結果は「同意」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「平群町ふれあい交流センターの設置及び管理に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第47号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「平群町ふれあい交流センターの設置及び管理に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第47号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
     },
     {
-      "bill_id": "uda-r8-september-31",
+      "bill_id": "heguri-r8-december-09",
       "level": "normal",
-      "summary": "「人権擁護委員の推薦につき意見を求めることについて（令和8年12月31日任期満了に伴うもの）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に諮問第4号として掲載されています。結果は「適任」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「人権擁護委員の推薦につき意見を求めることについて（令和8年12月31日任期満了に伴うもの）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に諮問第4号として掲載されています。結果は「適任」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「平群町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第48号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「平群町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第48号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
     },
     {
-      "bill_id": "uda-r8-september-32",
+      "bill_id": "heguri-r8-december-10",
       "level": "normal",
-      "summary": "「人権擁護委員の推薦につき意見を求めることについて（令和8年12月31日任期満了に伴うもの）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に諮問第5号として掲載されています。結果は「適任」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「人権擁護委員の推薦につき意見を求めることについて（令和8年12月31日任期満了に伴うもの）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に諮問第5号として掲載されています。結果は「適任」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「平群町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第49号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「平群町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第49号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
     },
     {
-      "bill_id": "uda-r8-september-33",
+      "bill_id": "heguri-r8-december-11",
       "level": "normal",
-      "summary": "「榛原東小学校の存続と東榛原地域の活性化を求める請願」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に請願第1号として掲載されています。結果は「採択」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「榛原東小学校の存続と東榛原地域の活性化を求める請願」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に請願第1号として掲載されています。結果は「採択」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「平群町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第50号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「平群町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第50号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
     },
     {
-      "bill_id": "uda-r8-september-34",
+      "bill_id": "heguri-r8-december-12",
       "level": "normal",
-      "summary": "「働く者の声を尊重した労働時間法制の実現とILO（国際労働機関）三者構成原則の堅持を求める意見書案」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に発議第2号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「働く者の声を尊重した労働時間法制の実現とILO（国際労働機関）三者構成原則の堅持を求める意見書案」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に発議第2号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「平群町消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第51号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「平群町消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第51号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
     },
     {
-      "bill_id": "uda-r8-september-35",
+      "bill_id": "heguri-r8-december-13",
       "level": "normal",
-      "summary": "「宇陀市立病院の経営継続における強力な制度的・財政的支援を求める意見書案」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に発議第3号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市立病院の経営継続における強力な制度的・財政的支援を求める意見書案」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に発議第3号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「令和8年度平群町一般会計補正予算（第5号）について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第52号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度平群町一般会計補正予算（第5号）について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第52号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
     },
     {
-      "bill_id": "uda-r8-september-36",
+      "bill_id": "heguri-r8-december-14",
       "level": "normal",
-      "summary": "「奈良県東部山間地域の医療崩壊を防ぐため、宇陀市立病院への奈良県の積極的な関与と強力な指導・財政支援を求める意見書案」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に発議第4号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「奈良県東部山間地域の医療崩壊を防ぐため、宇陀市立病院への奈良県の積極的な関与と強力な指導・財政支援を求める意見書案」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に発議第4号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「令和8年度平群町国民健康保険特別会計補正予算（第1号）について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第53号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度平群町国民健康保険特別会計補正予算（第1号）について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第53号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
     },
     {
-      "bill_id": "uda-r8-september-37",
+      "bill_id": "heguri-r8-december-15",
       "level": "normal",
-      "summary": "「県立橿原文化会館の閉館方針の見直しを求める意見書案」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に発議第5号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「県立橿原文化会館の閉館方針の見直しを求める意見書案」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に発議第5号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「令和8年度平群町介護保険特別会計補正予算（第3号）について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第54号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度平群町介護保険特別会計補正予算（第3号）について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第54号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
     },
     {
-      "bill_id": "uda-r8-september-38",
+      "bill_id": "heguri-r8-december-16",
       "level": "normal",
-      "summary": "「監査請求に関する決議案」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に発議第6号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「監査請求に関する決議案」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に発議第6号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「令和8年度平群町後期高齢者医療特別会計補正予算（第1号）について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第55号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度平群町後期高齢者医療特別会計補正予算（第1号）について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第55号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
     },
     {
-      "bill_id": "uda-r8-september-39",
+      "bill_id": "heguri-r8-december-17",
       "level": "normal",
-      "summary": "「農業委員会中立委員の任命及び説明経過に係る事務調査に関する件」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会中立委員の任命及び説明経過に係る事務調査に関する件」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「財産の取得について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第56号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「財産の取得について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第56号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
     },
     {
-      "bill_id": "uda-r8-september-40",
+      "bill_id": "heguri-r8-december-18",
       "level": "normal",
-      "summary": "「金剛市長に対する辞職勧告決議案」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に発議第7号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「金剛市長に対する辞職勧告決議案」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に発議第7号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「平群町ふれあい交流センターの指定管理者の指定について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第57号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「平群町ふれあい交流センターの指定管理者の指定について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第57号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
     },
     {
-      "bill_id": "uda-r8-september-41",
+      "bill_id": "heguri-r8-december-19",
       "level": "normal",
-      "summary": "「閉会中の継続審査について（議会運営委員会）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「閉会中の継続審査について（議会運営委員会）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「平群野菊の里斎場の指定管理者の指定について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第58号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「平群野菊の里斎場の指定管理者の指定について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第58号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
     },
     {
-      "bill_id": "uda-r8-september-42",
+      "bill_id": "heguri-r8-december-20",
       "level": "normal",
-      "summary": "「閉会中の継続審査について（総務産業常任委員会）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「閉会中の継続審査について（総務産業常任委員会）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第59号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第59号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
     },
     {
-      "bill_id": "uda-r8-september-43",
+      "bill_id": "heguri-r8-december-21",
       "level": "normal",
-      "summary": "「閉会中の継続審査について（福祉文教常任委員会）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「閉会中の継続審査について（福祉文教常任委員会）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「教育委員会委員の任命に同意を求めることについて」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に同意第20号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「教育委員会委員の任命に同意を求めることについて」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に同意第20号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
     },
     {
-      "bill_id": "uda-r8-september-44",
+      "bill_id": "heguri-r8-december-22",
       "level": "normal",
-      "summary": "「閉会中の継続審査について（予算審査特別委員会）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「閉会中の継続審査について（予算審査特別委員会）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「平群町税条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に発議第3号として掲載されています。結果は「否決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「平群町税条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に発議第3号として掲載されています。結果は「否決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
     },
     {
-      "bill_id": "uda-r8-september-45",
+      "bill_id": "heguri-r8-december-23",
       "level": "normal",
-      "summary": "「閉会中の継続審査について（議会改革特別委員会）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「閉会中の継続審査について（議会改革特別委員会）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「平群町議会の個人情報の保護に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に発議第4号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「平群町議会の個人情報の保護に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に発議第4号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
     },
     {
-      "bill_id": "uda-r8-september-46",
+      "bill_id": "heguri-r8-december-24",
       "level": "normal",
-      "summary": "「議員の派遣について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議員の派遣について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
+      "summary": "「平群町議会会議規則の一部を改正する規則について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に発議第5号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「平群町議会会議規則の一部を改正する規則について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に発議第5号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
     },
     {
-      "bill_id": "uda-r8-december-01",
+      "bill_id": "heguri-r8-december-25",
       "level": "normal",
-      "summary": "「宇陀市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第51号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第51号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
+      "summary": "「社会福祉施設職員等退職手当共済制度における保育所等に対する公費助成制度の継続を求める意見書（案）」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に発議第6号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「社会福祉施設職員等退職手当共済制度における保育所等に対する公費助成制度の継続を求める意見書（案）」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に発議第6号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
     },
     {
-      "bill_id": "uda-r8-december-02",
+      "bill_id": "heguri-r8-december-26",
       "level": "normal",
-      "summary": "「宇陀市の特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第52号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市の特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第52号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
+      "summary": "「保育士配置基準引き上げを早期に完全実施し、さらなる改善を求める意見書（案）」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に発議第7号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「保育士配置基準引き上げを早期に完全実施し、さらなる改善を求める意見書（案）」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に発議第7号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
     },
     {
-      "bill_id": "uda-r8-december-03",
+      "bill_id": "heguri-r8-december-27",
       "level": "normal",
-      "summary": "「宇陀市の一般職の職員の給与に関する条例等の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第53号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市の一般職の職員の給与に関する条例等の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第53号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
-    },
-    {
-      "bill_id": "uda-r8-december-04",
-      "level": "normal",
-      "summary": "「宇陀市一般職の職員の旅費に関する条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第54号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市一般職の職員の旅費に関する条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第54号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
-    },
-    {
-      "bill_id": "uda-r8-december-05",
-      "level": "normal",
-      "summary": "「宇陀市実費弁償条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第55号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市実費弁償条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第55号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
-    },
-    {
-      "bill_id": "uda-r8-december-06",
-      "level": "normal",
-      "summary": "「宇陀市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第56号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第56号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
-    },
-    {
-      "bill_id": "uda-r8-december-07",
-      "level": "normal",
-      "summary": "「宇陀市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例及び宇陀市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第57号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例及び宇陀市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第57号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
-    },
-    {
-      "bill_id": "uda-r8-december-08",
-      "level": "normal",
-      "summary": "「宇陀市家庭的保育事業等の設備及び運営に関する基準を定める条例及び宇陀市乳児等通園支援事業の運営に関する基準を定める条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第58号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市家庭的保育事業等の設備及び運営に関する基準を定める条例及び宇陀市乳児等通園支援事業の運営に関する基準を定める条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第58号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
-    },
-    {
-      "bill_id": "uda-r8-december-09",
-      "level": "normal",
-      "summary": "「宇陀市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第59号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第59号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
-    },
-    {
-      "bill_id": "uda-r8-december-10",
-      "level": "normal",
-      "summary": "「宇陀市室生山上公園芸術の森条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第60号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市室生山上公園芸術の森条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第60号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
-    },
-    {
-      "bill_id": "uda-r8-december-11",
-      "level": "normal",
-      "summary": "「宇陀市公共下水道条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第61号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市公共下水道条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第61号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
-    },
-    {
-      "bill_id": "uda-r8-december-12",
-      "level": "normal",
-      "summary": "「宇陀市病院事業の設置等に関する条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第62号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市病院事業の設置等に関する条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第62号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
-    },
-    {
-      "bill_id": "uda-r8-december-13",
-      "level": "normal",
-      "summary": "「令和8年度宇陀市一般会計補正予算（第3号）について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第63号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度宇陀市一般会計補正予算（第3号）について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第63号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
-    },
-    {
-      "bill_id": "uda-r8-december-14",
-      "level": "normal",
-      "summary": "「令和8年度宇陀市国民健康保険事業特別会計補正予算（第1号）について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第64号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度宇陀市国民健康保険事業特別会計補正予算（第1号）について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第64号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
-    },
-    {
-      "bill_id": "uda-r8-december-15",
-      "level": "normal",
-      "summary": "「令和8年度宇陀市後期高齢者医療事業特別会計補正予算（第2号）について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第65号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度宇陀市後期高齢者医療事業特別会計補正予算（第2号）について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第65号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
-    },
-    {
-      "bill_id": "uda-r8-december-16",
-      "level": "normal",
-      "summary": "「令和8年度宇陀市下水道事業特別会計補正予算（第1号）について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第66号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度宇陀市下水道事業特別会計補正予算（第1号）について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第66号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
-    },
-    {
-      "bill_id": "uda-r8-december-17",
-      "level": "normal",
-      "summary": "「宇陀市の公の施設の指定管理者の指定について（宇陀市室生地域文化伝習展示施設に係るもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第67号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市の公の施設の指定管理者の指定について（宇陀市室生地域文化伝習展示施設に係るもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第67号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
-    },
-    {
-      "bill_id": "uda-r8-december-18",
-      "level": "normal",
-      "summary": "「宇陀市の公の施設の指定管理者の指定について（宇陀市心の森「多世代交流プラザ」に係るもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第68号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市の公の施設の指定管理者の指定について（宇陀市心の森「多世代交流プラザ」に係るもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第68号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
-    },
-    {
-      "bill_id": "uda-r8-december-19",
-      "level": "normal",
-      "summary": "「宇陀市の公の施設の指定管理者の指定について（宇陀市農産物直売所「菟田野アグリマート」に係るもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第69号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市の公の施設の指定管理者の指定について（宇陀市農産物直売所「菟田野アグリマート」に係るもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第69号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
-    },
-    {
-      "bill_id": "uda-r8-december-20",
-      "level": "normal",
-      "summary": "「宇陀市の公の施設の指定管理者の指定について（宇陀市獣肉利活用施設に係るもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第70号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市の公の施設の指定管理者の指定について（宇陀市獣肉利活用施設に係るもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第70号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
-    },
-    {
-      "bill_id": "uda-r8-december-21",
-      "level": "normal",
-      "summary": "「宇陀市の公の施設の指定管理者の指定について（宇陀松山会館に係るもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第71号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市の公の施設の指定管理者の指定について（宇陀松山会館に係るもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第71号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
-    },
-    {
-      "bill_id": "uda-r8-december-22",
-      "level": "normal",
-      "summary": "「宇陀市の公の施設の指定管理者の指定について（道の駅「宇陀路大宇陀阿騎野宿」に係るもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第72号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市の公の施設の指定管理者の指定について（道の駅「宇陀路大宇陀阿騎野宿」に係るもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第72号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
-    },
-    {
-      "bill_id": "uda-r8-december-23",
-      "level": "normal",
-      "summary": "「宇陀市の公の施設の指定管理者の指定について（道の駅「宇陀路室生」に係るもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第73号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市の公の施設の指定管理者の指定について（道の駅「宇陀路室生」に係るもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第73号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
-    },
-    {
-      "bill_id": "uda-r8-december-24",
-      "level": "normal",
-      "summary": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第74号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第74号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
-    },
-    {
-      "bill_id": "uda-r8-december-25",
-      "level": "normal",
-      "summary": "「宇陀市財産区管理委員の選任同意について（令和9年3月4日任期満了に伴うもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に同意第5号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市財産区管理委員の選任同意について（令和9年3月4日任期満了に伴うもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に同意第5号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
-    },
-    {
-      "bill_id": "uda-r8-december-26",
-      "level": "normal",
-      "summary": "「宇陀市財産区管理委員の選任同意について（令和9年3月4日任期満了に伴うもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に同意第6号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市財産区管理委員の選任同意について（令和9年3月4日任期満了に伴うもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に同意第6号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
-    },
-    {
-      "bill_id": "uda-r8-december-27",
-      "level": "normal",
-      "summary": "「宇陀市財産区管理委員の選任同意について（令和9年3月4日任期満了に伴うもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に同意第7号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宇陀市財産区管理委員の選任同意について（令和9年3月4日任期満了に伴うもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に同意第7号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
+      "summary": "「奈良県広域水道企業団議会議員の選挙」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に選挙として掲載されています。結果は「指名推薦」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「奈良県広域水道企業団議会議員の選挙」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に選挙として掲載されています。結果は「指名推薦」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-june",
-      "member_name": "松浦利久子",
+      "member_name": "馬本隆夫",
       "faction": null,
       "topics": [
-        "宇陀市が進めるソーシャルアントレプレナーシップ人材育成とアントレプレナー教育について",
-        "安心・安全なまちづくりについて",
-        "今後の公共施設等のあり方について"
+        "住民が求めるコミバスを",
+        "公営住宅行政について",
+        "管理不全空き家対策について",
+        "西脇町長、再出馬の可否は"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/24124.html",
+      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
       "sort_order": 1
     },
     {
       "session_id": "r8-june",
-      "member_name": "森田明子",
+      "member_name": "森田勝",
       "faction": null,
       "topics": [
-        "防災・減災対策と業務継続体制の強化について",
-        "献血推進体制と啓発について"
+        "自治会館・集会所は誰のもの",
+        "町内の防災重点ため池の周知を",
+        "総合スポーツセンタープールの跡地利活用計画は",
+        "中東情勢の緊迫化による町の影響と対策について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/24124.html",
+      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
       "sort_order": 2
     },
     {
       "session_id": "r8-june",
-      "member_name": "亀井雅之",
+      "member_name": "山本隆史",
       "faction": null,
       "topics": [
-        "稼ぐ宇陀市の取組について",
-        "災害発生時や観光地等で活躍する移動式水洗卜イレの必要性について"
+        "烏土塚古墳整備事業について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/24124.html",
+      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
       "sort_order": 3
     },
     {
       "session_id": "r8-june",
-      "member_name": "勝井太郎",
+      "member_name": "関順子",
       "faction": null,
       "topics": [
-        "生成AI及びAIエージェントを活用した行政DXについて"
+        "国道168号線の交通安全対策について",
+        "教育現場における献血教育の推進について",
+        "プリズムへぐりの外観及び植栽管理について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/24124.html",
+      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
       "sort_order": 4
     },
     {
       "session_id": "r8-june",
-      "member_name": "八木勝光",
+      "member_name": "植田いずみ",
       "faction": null,
       "topics": [
-        "公営住宅制度の拡充について",
-        "OTC類似薬の保険適用一部除外で影響を受ける市民への支援について"
+        "防災対策の充実について",
+        "リユース拠点の設置を",
+        "生活保護世帯のエアコン設置について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/24124.html",
+      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
       "sort_order": 5
     },
     {
       "session_id": "r8-june",
-      "member_name": "南浦寿雄",
+      "member_name": "須藤啓二",
       "faction": null,
       "topics": [
-        "自治会が維持する防犯灯の行政移管と負担軽減について",
-        "中東情勢の緊迫による原材料供給リスクと市民生活への影響について"
+        "メガソーラー危険性の放置是正を"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/24124.html",
+      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
       "sort_order": 6
     },
     {
       "session_id": "r8-june",
-      "member_name": "西岡宏泰",
+      "member_name": "長良俊一",
       "faction": null,
       "topics": [
-        "企業版ふるさと納税とＤＸ研修について"
+        "新年度のスタートから2ヶ月",
+        "小・中学校の学校運営協議会について",
+        "財政について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/24124.html",
+      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
       "sort_order": 7
     },
     {
       "session_id": "r8-june",
-      "member_name": "奥隆",
+      "member_name": "稲月敏子",
       "faction": null,
       "topics": [
-        "議会から金剛市長へ辞職勧告が出されたことについて",
-        "「榛原地域小学校の統合について協議する会」について"
+        "商業施設の障害者優先駐車場について",
+        "選挙の投票率向上・参政権の保証のために",
+        "末永く美しい桜の花が鑑賞できるように"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/24124.html",
+      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
       "sort_order": 8
     },
     {
       "session_id": "r8-june",
-      "member_name": "中川ゆり子",
+      "member_name": "岩﨑真滋",
       "faction": null,
       "topics": [
-        "学校統合とまちづくり",
-        "市民説明と情報共有のあり方（健康増進エリア、自動運転、電話録音）"
+        "広域行政について",
+        "窓口対応時間の短縮について",
+        "補聴器の購入費補助について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/24124.html",
+      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
       "sort_order": 9
     },
     {
-      "session_id": "r8-june",
-      "member_name": "井戸家理夫",
-      "faction": null,
-      "topics": [
-        "学校部活動地域移行の現状と課題について",
-        "学校体育館における空調設備の設置について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/24124.html",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "多田與四朗",
-      "faction": null,
-      "topics": [
-        "市長公約の遂行と行財政運営について",
-        "鴻池副市長の役割・使命について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/24124.html",
-      "sort_order": 11
-    },
-    {
       "session_id": "r8-september",
-      "member_name": "森田明子",
+      "member_name": "井戸太郎",
       "faction": null,
       "topics": [
-        "高齢社会に対応した行政サービスについて",
-        "ひとりでも安心して暮らせるまちへ",
-        "持続可能な鳥獣被害対策について"
+        "アメリカとイランとの対立によるナフサ不足、急激な価格高騰が起きているが、中学校大規模改修や役場新庁舎建設への影響は",
+        "中国におけるイチゴの品種コピーの損害の現状について",
+        "庁舎を暑くしないための省エネルギー対策を"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/25431.html",
+      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
       "sort_order": 1
     },
     {
       "session_id": "r8-september",
-      "member_name": "松浦利久子",
+      "member_name": "岩﨑真滋",
       "faction": null,
       "topics": [
-        "平和学習と戦争の記憶の継承について",
-        "地域公共交通の現状と今後の在り方について"
+        "奈良県産木材を使ったイベントを",
+        "近鉄生駒線とコラボ企画について",
+        "避難所での生活環境の維持について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/25431.html",
+      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
       "sort_order": 2
     },
     {
       "session_id": "r8-september",
-      "member_name": "亀井雅之",
+      "member_name": "植田いずみ",
       "faction": null,
       "topics": [
-        "宇陀市の人口減少対策と課題について",
-        "宇陀市消防団の安全対策と装備品について"
+        "生活保護世帯へのエアコン修理費助成制度を",
+        "学校給食の安全確保について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/25431.html",
+      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
       "sort_order": 3
     },
     {
       "session_id": "r8-september",
-      "member_name": "八木勝光",
+      "member_name": "関順子",
       "faction": null,
       "topics": [
-        "介護保険料の引下げ提案について ―第10期介護保険事業計画策定に向けて―",
-        "小中学校体育館へのエアコンの設置について"
+        "公共施設へのマイボトル対応型給水器の設置について",
+        "防災庁設置を契機とした本町の防災力の強化について",
+        "中学校部活動の地域展開の現状について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/25431.html",
+      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
       "sort_order": 4
     },
     {
       "session_id": "r8-september",
-      "member_name": "南浦寿雄",
+      "member_name": "森田勝",
       "faction": null,
       "topics": [
-        "文字を学ぶ権利の保障と人権施策について",
-        "市文化財遺物保管状況と課題について",
-        "クラブ活動地域移行の現状と課題について"
+        "空き家バンク・定住促進策の検証を",
+        "中央公園の利用促進について",
+        "ＡＩを活用して住民サービス・業務効率の向上を",
+        "総合文化センターどんぐり広場の使用料を徴収すべきでは"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/25431.html",
+      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
       "sort_order": 5
     },
     {
       "session_id": "r8-september",
-      "member_name": "勝井太郎",
+      "member_name": "山本隆史",
       "faction": null,
       "topics": [
-        "過疎地域から、新しい教育モデルを ―これからの宇陀市の学校のあり方について―"
+        "消火器具格納箱等状況調査について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/25431.html",
+      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
       "sort_order": 6
     },
     {
       "session_id": "r8-september",
-      "member_name": "中川ゆり子",
+      "member_name": "長良俊一",
       "faction": null,
       "topics": [
-        "災害時の危機管理体制 ～学校＝避難所は誰のもの？～",
-        "統廃合の意思決定過程 ～十分な情報提供と意見集約～"
+        "学校施設の環境整備について",
+        "平群町の各小学校の学校づくりの現状について",
+        "廃油の利活用について",
+        "基幹産業である農業について",
+        "全国土地改良大会について",
+        "地域公共交通について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/25431.html",
+      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
       "sort_order": 7
     },
     {
       "session_id": "r8-september",
-      "member_name": "西岡宏泰",
+      "member_name": "稲月敏子",
       "faction": null,
       "topics": [
-        "事業の進め方と情報共有について",
-        "カスタマーハラスメント対策と職務環境について"
+        "クビアカツヤカミキリ対策について",
+        "夏休暇中の学童保育室での健全な生活保障",
+        "学校給食センター調理場の高温対策について",
+        "白杖での安全な通行を保障するために"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/25431.html",
+      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
       "sort_order": 8
     },
     {
       "session_id": "r8-september",
-      "member_name": "多田與四朗",
+      "member_name": "馬本隆夫",
       "faction": null,
       "topics": [
-        "「山本政策監の突然の退職について」金剛市長に問う"
+        "かしのき荘に健康器具の配置を",
+        "動物墓地整備計画について",
+        "消防団員報酬等について",
+        "住民が求めるコミバスについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/25431.html",
+      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
       "sort_order": 9
     },
     {
       "session_id": "r8-september",
-      "member_name": "井戸家理夫",
+      "member_name": "須藤啓二",
       "faction": null,
       "topics": [
-        "攻めの空き家対策について"
+        "メガソーラー判決に基づく安全対策を"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/25431.html",
+      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
       "sort_order": 10
     },
     {
       "session_id": "r8-december",
-      "member_name": "松浦利久子",
+      "member_name": "森田勝",
       "faction": null,
       "topics": [
-        "行政視察を終えて（教育特区・ICTを活用した高齢者の見守り支援及び介護予防について）",
-        "市政運営の安定と職員のモチベーションについて"
+        "ふるさと納税の強化、拡大策は",
+        "町の支払いの一部をカード払い、決済に",
+        "元気な90歳の長寿を祝い、表彰すべきでは",
+        "檪原メガソーラー発電所工事について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/27130.html",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13916.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-december",
-      "member_name": "井戸家理夫",
+      "member_name": "岩﨑真滋",
       "faction": null,
       "topics": [
-        "相次ぐツキノワグマの出没と「緊急銃猟」の実施を踏まえた、実効性ある鳥獣害対策および児童生徒の通学安全確保について",
-        "切れ目ない子育て支援と次世代の学びを支える体制・施設整備について"
+        "生活道路対策について",
+        "「燃やすしかないごみ」袋表示について",
+        "中央公園と北公園のスロープに手すりを"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/27130.html",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13916.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-december",
-      "member_name": "森田明子",
+      "member_name": "長良俊一",
       "faction": null,
       "topics": [
-        "「あたまの健康づくりプロジェクト」について"
+        "令和9年度に向けた指針について",
+        "中学校施設の整備について",
+        "感染症予防について",
+        "調整授業時数制度について",
+        "道路整備について",
+        "基幹産業である農業について",
+        "活力あるまちづくりのために"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/27130.html",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13916.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-december",
-      "member_name": "亀井雅之",
+      "member_name": "山本隆史",
       "faction": null,
       "topics": [
-        "宇陀市の教育施設の維持管理と保全計画について"
+        "3キリ運動の導入について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/27130.html",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13916.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-december",
-      "member_name": "勝井太郎",
+      "member_name": "植田いずみ",
       "faction": null,
       "topics": [
-        "自動配送ロボットの実証の具体化について"
+        "誰もが無理なく確定申告ができる支援体制を",
+        "小中学校の教材備品化について",
+        "就学援助金制度の入学準備金について",
+        "小学校給食の無償化継続と中学校への拡大を"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/27130.html",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13916.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-december",
-      "member_name": "八木勝光",
+      "member_name": "稲月敏子",
       "faction": null,
       "topics": [
-        "自衛隊への若者名簿の提供について"
+        "小規模住宅開発地の防犯灯設置について",
+        "クビアカツヤカミキリ対策について",
+        "第10期介護保険料について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/27130.html",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13916.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-december",
-      "member_name": "中川ゆり子",
+      "member_name": "井戸太郎",
       "faction": null,
       "topics": [
-        "半年で6000万円を投じたデジタル活用研修の成果 入札せずに1社特命随意契約で実施！？",
-        "榛原小学校での土石流、がけ崩れ対策と避難方法",
-        "若者が増えるまちへ ―移住対策と再生のまちづくり計画―"
+        "公共交通の現状と、交通に困っている住民への支援について",
+        "小中学校の標準服、制服の価格設定の改善と、購入補助を"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/27130.html",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13916.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-december",
-      "member_name": "西岡宏泰",
+      "member_name": "馬本隆夫",
       "faction": null,
       "topics": [
-        "「この土地を核にして大宇陀をどういう地域にするのか」について"
+        "愛するペット霊園建設へ",
+        "住民が求めるコミバスを",
+        "空き家対策に解体費補助金を",
+        "現地に新庁舎建設を"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/27130.html",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13916.pdf",
       "sort_order": 8
     },
     {
       "session_id": "r8-december",
-      "member_name": "奥隆",
+      "member_name": "関順子",
       "faction": null,
       "topics": [
-        "宇陀市における運動施設について"
+        "町道竜田川駅前線における交通安全対策について",
+        "自治会未加入世帯への広報紙の配布と行政情報の提供について",
+        "子どもたちの遊び場の確保と公園の利用環境の充実について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/27130.html",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13916.pdf",
       "sort_order": 9
     },
     {
       "session_id": "r8-december",
-      "member_name": "南浦寿雄",
+      "member_name": "須藤啓二",
       "faction": null,
       "topics": [
-        "物価高騰対策における国の交付金活用と市独自の追加・上乗せ支援の取り組みについて",
-        "「女性に対する暴力をなくす運動」を契機としたDV・性暴力対策および相談・支援体制について",
-        "学校跡地利活用施設における修繕支援のあり方と施設間の均衡について"
+        "メガソーラーの有害物質対策",
+        "学校における香害問題について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/27130.html",
+      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13916.pdf",
       "sort_order": 10
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "多田與四朗",
-      "faction": null,
-      "topics": [
-        "宇陀市政チェック 一年間の総括でスッキリしない市民の気になるところを質す"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/27130.html",
-      "sort_order": 11
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "中川ゆり子",
+      "name": "関順子",
       "role": null,
       "faction": null,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/1300.html"
+      "source_url": "https://www.town.heguri.nara.jp/site/gikai/1857.html"
     },
     {
       "seat_number": 2,
-      "name": "森田明子",
+      "name": "須藤啓二",
       "role": null,
       "faction": null,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/1300.html"
+      "source_url": "https://www.town.heguri.nara.jp/site/gikai/1857.html"
     },
     {
       "seat_number": 3,
-      "name": "南浦寿雄",
+      "name": "岩崎真滋",
       "role": null,
       "faction": null,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/1300.html"
+      "source_url": "https://www.town.heguri.nara.jp/site/gikai/1857.html"
     },
     {
       "seat_number": 4,
-      "name": "奥隆",
+      "name": "長良俊一",
       "role": null,
       "faction": null,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/1300.html"
+      "source_url": "https://www.town.heguri.nara.jp/site/gikai/1857.html"
     },
     {
       "seat_number": 5,
-      "name": "井戸家理夫",
+      "name": "山本隆史",
       "role": null,
       "faction": null,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/1300.html"
+      "source_url": "https://www.town.heguri.nara.jp/site/gikai/1857.html"
     },
     {
       "seat_number": 6,
-      "name": "亀井雅之",
+      "name": "稲月敏子",
       "role": null,
       "faction": null,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/1300.html"
+      "source_url": "https://www.town.heguri.nara.jp/site/gikai/1857.html"
     },
     {
       "seat_number": 7,
-      "name": "廣澤孝英",
-      "role": "議長",
+      "name": "植田いずみ",
+      "role": null,
       "faction": null,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/1300.html"
+      "source_url": "https://www.town.heguri.nara.jp/site/gikai/1857.html"
     },
     {
       "seat_number": 8,
-      "name": "松浦利久子",
-      "role": null,
+      "name": "山口昌亮",
+      "role": "議長",
       "faction": null,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/1300.html"
+      "source_url": "https://www.town.heguri.nara.jp/site/gikai/1857.html"
     },
     {
       "seat_number": 9,
-      "name": "西岡宏泰",
-      "role": null,
+      "name": "井戸太郎",
+      "role": "副議長",
       "faction": null,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/1300.html"
+      "source_url": "https://www.town.heguri.nara.jp/site/gikai/1857.html"
     },
     {
       "seat_number": 10,
-      "name": "八木勝光",
-      "role": "副議長",
+      "name": "山田仁樹",
+      "role": null,
       "faction": null,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/1300.html"
+      "source_url": "https://www.town.heguri.nara.jp/site/gikai/1857.html"
     },
     {
       "seat_number": 11,
-      "name": "勝井太郎",
+      "name": "森田勝",
       "role": null,
       "faction": null,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/1300.html"
+      "source_url": "https://www.town.heguri.nara.jp/site/gikai/1857.html"
     },
     {
       "seat_number": 12,
-      "name": "多田與四朗",
+      "name": "馬本隆夫",
       "role": null,
       "faction": null,
-      "source_url": "https://www.city.uda.lg.jp/site/gikai/1300.html"
+      "source_url": "https://www.town.heguri.nara.jp/site/gikai/1857.html"
     }
   ]
 }
