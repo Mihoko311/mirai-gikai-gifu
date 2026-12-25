@@ -1,675 +1,736 @@
 {
-  "sessions": [
-    {
-      "id": "r8-june",
-      "name": "令和8年第2回村議会定例会（6月）",
-      "kind": "定例会",
-      "starts_on": "2026-06-10",
-      "ends_on": null,
-      "status": "held",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202606web.pdf",
-      "sort_order": 1,
-      "summary": "6月10日に開会し、選挙1件、報告6件、議案5件が審議・審査され、上程された報告及び議案はすべて原案のとおり承認・可決されました（広報かみきたやま2026年6月号）。一般質問は1名の議員により行われました（広報2026年7月号）。閉会日は公式資料で未確認です。"
-    },
-    {
-      "id": "r8-september",
-      "name": "令和8年第3回村議会定例会（9月）",
-      "kind": "定例会",
-      "starts_on": "2026-09-08",
-      "ends_on": null,
-      "status": "held",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf",
-      "sort_order": 2,
-      "summary": "9月8日に開会し、報告4件、議案14件が審議・審査され、上程された報告及び議案はすべて原案のとおり承認・認定・可決されました（広報かみきたやま2026年9月号）。一般質問は2名の議員により行われました（広報2026年10月号）。閉会日は公式資料で未確認です。"
-    },
-    {
-      "id": "r8-december",
-      "name": "令和8年12月村議会定例会",
-      "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
-      "status": "held",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/gyouseijouhou/kouhou_hiroshiki/kouhoukamikitayama/1066.html",
-      "sort_order": 3,
-      "summary": "議案一覧・審議結果・一般質問は公式サイトで未公表です（広報かみきたやま最新号は2026年11月号で、12月定例会の掲載はありません）。"
-    },
-    {
-      "id": "r9-march",
-      "name": "令和9年3月村議会定例会",
-      "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
-      "status": "scheduled",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/soshiki/gikaijimukyoku/index.html",
-      "sort_order": 4,
-      "summary": "開催予定です。日程・議案は公式サイトで未公表です。"
-    }
-  ],
-  "bills": [
-    {
-      "id": "kamikitayama-r8-june-01",
-      "session_id": "r8-june",
-      "number_label": "選挙",
-      "kind": "選挙",
-      "title": "奈良県広域消防組合議会議員の選出について",
-      "result": "選出",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202606web.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "kamikitayama-r8-june-02",
-      "session_id": "r8-june",
-      "number_label": "報告",
-      "kind": "報告",
-      "title": "例月出納検査の結果報告",
-      "result": "承認",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202606web.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "kamikitayama-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "報告",
-      "kind": "報告",
-      "title": "専決処分事項の報告について（上北山村税条例の一部を改正する条例）",
-      "result": "承認",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202606web.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "kamikitayama-r8-june-04",
-      "session_id": "r8-june",
-      "number_label": "報告",
-      "kind": "報告",
-      "title": "専決処分事項の報告について（上北山村国民健康保険税条例の一部を改正する条例）",
-      "result": "承認",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202606web.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "kamikitayama-r8-june-05",
-      "session_id": "r8-june",
-      "number_label": "報告",
-      "kind": "報告",
-      "title": "専決処分事項の報告について（工事請負変更契約の締結について）",
-      "result": "承認",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202606web.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "kamikitayama-r8-june-06",
-      "session_id": "r8-june",
-      "number_label": "報告",
-      "kind": "報告",
-      "title": "令和7年度上北山村一般会計繰越明許費繰越計算書について",
-      "result": "承認",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202606web.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "kamikitayama-r8-june-07",
-      "session_id": "r8-june",
-      "number_label": "報告",
-      "kind": "報告",
-      "title": "令和7年度上北山村一般会計継続費繰越計算書について",
-      "result": "承認",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202606web.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "kamikitayama-r8-june-08",
-      "session_id": "r8-june",
-      "number_label": "議案",
-      "kind": "議案",
-      "title": "固定資産評価審査委員会委員の選任について",
-      "result": "同意",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202606web.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "kamikitayama-r8-june-09",
-      "session_id": "r8-june",
-      "number_label": "議案",
-      "kind": "議案",
-      "title": "上北山村手数料徴収条例の一部改正について",
-      "result": "可決",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202606web.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "kamikitayama-r8-june-10",
-      "session_id": "r8-june",
-      "number_label": "議案",
-      "kind": "議案",
-      "title": "上北山村消防団員等公務災害補償条例の一部改正について",
-      "result": "可決",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202606web.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "kamikitayama-r8-june-11",
-      "session_id": "r8-june",
-      "number_label": "議案",
-      "kind": "議案",
-      "title": "令和8年度上北山村国民健康保険診療所特別会計補正予算（第1号）",
-      "result": "可決",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202606web.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "kamikitayama-r8-june-12",
-      "session_id": "r8-june",
-      "number_label": "議案",
-      "kind": "議案",
-      "title": "令和8年度上北山村一般会計補正予算（第1号）",
-      "result": "可決",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202606web.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "kamikitayama-r8-september-01",
-      "session_id": "r8-september",
-      "number_label": "報告",
-      "kind": "報告",
-      "title": "例月出納検査の結果報告",
-      "result": "承認",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "kamikitayama-r8-september-02",
-      "session_id": "r8-september",
-      "number_label": "報告",
-      "kind": "報告",
-      "title": "健全化判断比率及び資金不足比率の報告について",
-      "result": "承認",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "kamikitayama-r8-september-03",
-      "session_id": "r8-september",
-      "number_label": "報告",
-      "kind": "報告",
-      "title": "専決処分事項の報告について（令和8年度上北山村簡易水道事業会計補正予算（第1号））",
-      "result": "承認",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "kamikitayama-r8-september-04",
-      "session_id": "r8-september",
-      "number_label": "報告",
-      "kind": "報告",
-      "title": "専決処分事項の報告について（令和8年度上北山村一般会計補正予算（第2号））",
-      "result": "承認",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "kamikitayama-r8-september-05",
-      "session_id": "r8-september",
-      "number_label": "議案",
-      "kind": "議案",
-      "title": "辺地に係る公共的施設の総合整備計画の変更について",
-      "result": "可決",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "kamikitayama-r8-september-06",
-      "session_id": "r8-september",
-      "number_label": "議案",
-      "kind": "議案",
-      "title": "職員等の旅費に関する条例等の一部改正について",
-      "result": "可決",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "kamikitayama-r8-september-07",
-      "session_id": "r8-september",
-      "number_label": "議案",
-      "kind": "議案",
-      "title": "上北山村簡易水道事業の設置等に関する条例の一部改正について",
-      "result": "可決",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "kamikitayama-r8-september-08",
-      "session_id": "r8-september",
-      "number_label": "議案",
-      "kind": "議案",
-      "title": "上北山村移住者用賃貸住宅の設置及び管理に関する条例の一部改正について",
-      "result": "可決",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "kamikitayama-r8-september-09",
-      "session_id": "r8-september",
-      "number_label": "議案",
-      "kind": "議案",
-      "title": "上北山村子ども医療費等助成条例等の一部改正について",
-      "result": "可決",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "kamikitayama-r8-september-10",
-      "session_id": "r8-september",
-      "number_label": "議案",
-      "kind": "議案",
-      "title": "令和7年度上北山村国民健康保険特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "kamikitayama-r8-september-11",
-      "session_id": "r8-september",
-      "number_label": "議案",
-      "kind": "議案",
-      "title": "令和7年度上北山村国民健康保険診療所特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "kamikitayama-r8-september-12",
-      "session_id": "r8-september",
-      "number_label": "議案",
-      "kind": "議案",
-      "title": "令和7年度上北山村介護保険特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "kamikitayama-r8-september-13",
-      "session_id": "r8-september",
-      "number_label": "議案",
-      "kind": "議案",
-      "title": "令和7年度上北山村後期高齢者医療特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "kamikitayama-r8-september-14",
-      "session_id": "r8-september",
-      "number_label": "議案",
-      "kind": "議案",
-      "title": "令和7年度上北山村簡易水道事業会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "kamikitayama-r8-september-15",
-      "session_id": "r8-september",
-      "number_label": "議案",
-      "kind": "議案",
-      "title": "令和7年度上北山村一般会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "kamikitayama-r8-september-16",
-      "session_id": "r8-september",
-      "number_label": "議案",
-      "kind": "議案",
-      "title": "令和8年度上北山村介護保険特別会計補正予算（第1号）",
-      "result": "可決",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "kamikitayama-r8-september-17",
-      "session_id": "r8-september",
-      "number_label": "議案",
-      "kind": "議案",
-      "title": "令和8年度上北山村一般会計補正予算（第3号）",
-      "result": "可決",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "kamikitayama-r8-september-18",
-      "session_id": "r8-september",
-      "number_label": "議案",
-      "kind": "議案",
-      "title": "令和8年度上北山村一般会計補正予算（第4号）",
-      "result": "可決",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    }
-  ],
-  "bill_contents": [
-    {
-      "bill_id": "kamikitayama-r8-june-01",
-      "level": "normal",
-      "summary": "「奈良県広域消防組合議会議員の選出について」は、令和8年第2回村議会定例会（6月）の公式資料（広報かみきたやま）に選挙として掲載されています。結果は「選出」です。原口清隆氏が選出されました。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "body": "「奈良県広域消防組合議会議員の選出について」は、令和8年第2回村議会定例会（6月）の公式資料（広報かみきたやま）に選挙として掲載されています。結果は「選出」です。原口清隆氏が選出されました。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202606web.pdf"
-    },
-    {
-      "bill_id": "kamikitayama-r8-june-02",
-      "level": "normal",
-      "summary": "「例月出納検査の結果報告」は、令和8年第2回村議会定例会（6月）の公式資料（広報かみきたやま）に報告として掲載されています。結果は「承認」です。令和8年3月〜5月に行った例月出納検査の結果報告です。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "body": "「例月出納検査の結果報告」は、令和8年第2回村議会定例会（6月）の公式資料（広報かみきたやま）に報告として掲載されています。結果は「承認」です。令和8年3月〜5月に行った例月出納検査の結果報告です。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202606web.pdf"
-    },
-    {
-      "bill_id": "kamikitayama-r8-june-03",
-      "level": "normal",
-      "summary": "「専決処分事項の報告について（上北山村税条例の一部を改正する条例）」は、令和8年第2回村議会定例会（6月）の公式資料（広報かみきたやま）に報告として掲載されています。結果は「承認」です。地方税法等の一部を改正する法律が令和8年3月31日に交付されたことに伴い、軽自動車税の環境性能割の廃止や種別割の名称変更、個人村民税の住宅借入金等、特別税額控除に係る規定の整備、固定資産税のバリアフリー改修が行われた特別特定建築物に係る税額の減額措置の創設などの改正が行われました。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "body": "「専決処分事項の報告について（上北山村税条例の一部を改正する条例）」は、令和8年第2回村議会定例会（6月）の公式資料（広報かみきたやま）に報告として掲載されています。結果は「承認」です。地方税法等の一部を改正する法律が令和8年3月31日に交付されたことに伴い、軽自動車税の環境性能割の廃止や種別割の名称変更、個人村民税の住宅借入金等、特別税額控除に係る規定の整備、固定資産税のバリアフリー改修が行われた特別特定建築物に係る税額の減額措置の創設などの改正が行われました。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202606web.pdf"
-    },
-    {
-      "bill_id": "kamikitayama-r8-june-04",
-      "level": "normal",
-      "summary": "「専決処分事項の報告について（上北山村国民健康保険税条例の一部を改正する条例）」は、令和8年第2回村議会定例会（6月）の公式資料（広報かみきたやま）に報告として掲載されています。結果は「承認」です。地方税法等の一部を改正する法律が令和8年3月31日に交付されたことに伴い、賦課限度額・軽減判定所得の引き上げ、保険税率の改正が行われました。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "body": "「専決処分事項の報告について（上北山村国民健康保険税条例の一部を改正する条例）」は、令和8年第2回村議会定例会（6月）の公式資料（広報かみきたやま）に報告として掲載されています。結果は「承認」です。地方税法等の一部を改正する法律が令和8年3月31日に交付されたことに伴い、賦課限度額・軽減判定所得の引き上げ、保険税率の改正が行われました。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202606web.pdf"
-    },
-    {
-      "bill_id": "kamikitayama-r8-june-05",
-      "level": "normal",
-      "summary": "「専決処分事項の報告について（工事請負変更契約の締結について）」は、令和8年第2回村議会定例会（6月）の公式資料（広報かみきたやま）に報告として掲載されています。結果は「承認」です。上北山健民運動場改修工事の工事請負変更契約を締結するものです。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "body": "「専決処分事項の報告について（工事請負変更契約の締結について）」は、令和8年第2回村議会定例会（6月）の公式資料（広報かみきたやま）に報告として掲載されています。結果は「承認」です。上北山健民運動場改修工事の工事請負変更契約を締結するものです。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202606web.pdf"
-    },
-    {
-      "bill_id": "kamikitayama-r8-june-06",
-      "level": "normal",
-      "summary": "「令和7年度上北山村一般会計繰越明許費繰越計算書について」は、令和8年第2回村議会定例会（6月）の公式資料（広報かみきたやま）に報告として掲載されています。結果は「承認」です。令和8年度に繰り越して使用しようとする令和7年度の歳出予算の経費を計算し、報告するものです。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "body": "「令和7年度上北山村一般会計繰越明許費繰越計算書について」は、令和8年第2回村議会定例会（6月）の公式資料（広報かみきたやま）に報告として掲載されています。結果は「承認」です。令和8年度に繰り越して使用しようとする令和7年度の歳出予算の経費を計算し、報告するものです。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202606web.pdf"
-    },
-    {
-      "bill_id": "kamikitayama-r8-june-07",
-      "level": "normal",
-      "summary": "「令和7年度上北山村一般会計継続費繰越計算書について」は、令和8年第2回村議会定例会（6月）の公式資料（広報かみきたやま）に報告として掲載されています。結果は「承認」です。令和8年度に繰り越して使用しようとする継続費の令和7年度における歳出予算の経費を計算し、報告するものです。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "body": "「令和7年度上北山村一般会計継続費繰越計算書について」は、令和8年第2回村議会定例会（6月）の公式資料（広報かみきたやま）に報告として掲載されています。結果は「承認」です。令和8年度に繰り越して使用しようとする継続費の令和7年度における歳出予算の経費を計算し、報告するものです。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202606web.pdf"
-    },
-    {
-      "bill_id": "kamikitayama-r8-june-08",
-      "level": "normal",
-      "summary": "「固定資産評価審査委員会委員の選任について」は、令和8年第2回村議会定例会（6月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「同意」です。中崎和德氏の選任について、議会の同意を求めました。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "body": "「固定資産評価審査委員会委員の選任について」は、令和8年第2回村議会定例会（6月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「同意」です。中崎和德氏の選任について、議会の同意を求めました。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202606web.pdf"
-    },
-    {
-      "bill_id": "kamikitayama-r8-june-09",
-      "level": "normal",
-      "summary": "「上北山村手数料徴収条例の一部改正について」は、令和8年第2回村議会定例会（6月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「可決」です。令和7年12月31日をもって住民基本台帳カードの有効期限が終了したため、「住民基本台帳カード」を引用している条例について整備を行うものです。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "body": "「上北山村手数料徴収条例の一部改正について」は、令和8年第2回村議会定例会（6月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「可決」です。令和7年12月31日をもって住民基本台帳カードの有効期限が終了したため、「住民基本台帳カード」を引用している条例について整備を行うものです。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202606web.pdf"
-    },
-    {
-      "bill_id": "kamikitayama-r8-june-10",
-      "level": "normal",
-      "summary": "「上北山村消防団員等公務災害補償条例の一部改正について」は、令和8年第2回村議会定例会（6月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「可決」です。国家公務員災害補償法に基づく「人事院規則16-0（職員の災害補償）」（昭和48年人事院規則16-0）第31条第1項で規定する葬祭補償額の改定の予定を受け、本村条例において、非常勤消防団員等が公務等により死亡した場合における葬祭補償の額の改定を行うものです。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "body": "「上北山村消防団員等公務災害補償条例の一部改正について」は、令和8年第2回村議会定例会（6月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「可決」です。国家公務員災害補償法に基づく「人事院規則16-0（職員の災害補償）」（昭和48年人事院規則16-0）第31条第1項で規定する葬祭補償額の改定の予定を受け、本村条例において、非常勤消防団員等が公務等により死亡した場合における葬祭補償の額の改定を行うものです。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202606web.pdf"
-    },
-    {
-      "bill_id": "kamikitayama-r8-june-11",
-      "level": "normal",
-      "summary": "「令和8年度上北山村国民健康保険診療所特別会計補正予算（第1号）」は、令和8年第2回村議会定例会（6月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「可決」です。血液精密検査手数料の増額に伴う補正です。※50万円の増額公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "body": "「令和8年度上北山村国民健康保険診療所特別会計補正予算（第1号）」は、令和8年第2回村議会定例会（6月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「可決」です。血液精密検査手数料の増額に伴う補正です。※50万円の増額公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202606web.pdf"
-    },
-    {
-      "bill_id": "kamikitayama-r8-june-12",
-      "level": "normal",
-      "summary": "「令和8年度上北山村一般会計補正予算（第1号）」は、令和8年第2回村議会定例会（6月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「可決」です。職員の退職などによる人件費1,398万3千円の減額、林道佐又線改良事業の採択に伴う1,431万円の増額、無名橋200号橋梁補修工事304万9千円の増額などに伴う補正です。※242万4千円の増額公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "body": "「令和8年度上北山村一般会計補正予算（第1号）」は、令和8年第2回村議会定例会（6月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「可決」です。職員の退職などによる人件費1,398万3千円の減額、林道佐又線改良事業の採択に伴う1,431万円の増額、無名橋200号橋梁補修工事304万9千円の増額などに伴う補正です。※242万4千円の増額公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202606web.pdf"
-    },
-    {
-      "bill_id": "kamikitayama-r8-september-01",
-      "level": "normal",
-      "summary": "「例月出納検査の結果報告」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に報告として掲載されています。結果は「承認」です。令和8年6月〜8月に行った例月出納検査の結果報告です。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "body": "「例月出納検査の結果報告」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に報告として掲載されています。結果は「承認」です。令和8年6月〜8月に行った例月出納検査の結果報告です。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf"
-    },
-    {
-      "bill_id": "kamikitayama-r8-september-02",
-      "level": "normal",
-      "summary": "「健全化判断比率及び資金不足比率の報告について」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に報告として掲載されています。結果は「承認」です。村の財政健全化を判断する指標の報告です。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "body": "「健全化判断比率及び資金不足比率の報告について」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に報告として掲載されています。結果は「承認」です。村の財政健全化を判断する指標の報告です。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf"
-    },
-    {
-      "bill_id": "kamikitayama-r8-september-03",
-      "level": "normal",
-      "summary": "「専決処分事項の報告について（令和8年度上北山村簡易水道事業会計補正予算（第1号））」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に報告として掲載されています。結果は「承認」です。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "body": "「専決処分事項の報告について（令和8年度上北山村簡易水道事業会計補正予算（第1号））」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に報告として掲載されています。結果は「承認」です。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf"
-    },
-    {
-      "bill_id": "kamikitayama-r8-september-04",
-      "level": "normal",
-      "summary": "「専決処分事項の報告について（令和8年度上北山村一般会計補正予算（第2号））」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に報告として掲載されています。結果は「承認」です。物価高騰対応重点支援地方創生臨時交付金の追加配分に伴い、水道料金の基本料金を2ヶ月分減免するものです。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "body": "「専決処分事項の報告について（令和8年度上北山村一般会計補正予算（第2号））」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に報告として掲載されています。結果は「承認」です。物価高騰対応重点支援地方創生臨時交付金の追加配分に伴い、水道料金の基本料金を2ヶ月分減免するものです。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf"
-    },
-    {
-      "bill_id": "kamikitayama-r8-september-05",
-      "level": "normal",
-      "summary": "「辺地に係る公共的施設の総合整備計画の変更について」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「可決」です。林道事業費の追加、並びに飲用水供給施設の配水管の布設替えをするものです。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "body": "「辺地に係る公共的施設の総合整備計画の変更について」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「可決」です。林道事業費の追加、並びに飲用水供給施設の配水管の布設替えをするものです。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf"
-    },
-    {
-      "bill_id": "kamikitayama-r8-september-06",
-      "level": "normal",
-      "summary": "「職員等の旅費に関する条例等の一部改正について」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「可決」です。交通機関等の料金高騰に伴い、特別職並びに職員の宿泊料の金額を変更し、鉄道道利用時の特別車両料金の支給等について明確化するものです。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "body": "「職員等の旅費に関する条例等の一部改正について」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「可決」です。交通機関等の料金高騰に伴い、特別職並びに職員の宿泊料の金額を変更し、鉄道道利用時の特別車両料金の支給等について明確化するものです。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf"
-    },
-    {
-      "bill_id": "kamikitayama-r8-september-07",
-      "level": "normal",
-      "summary": "「上北山村簡易水道事業の設置等に関する条例の一部改正について」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「可決」です。指定金融機関における小切手の取扱いが終了することに伴い、現在開設している当座預金口座を廃止し、普通預金口座を使用し、条文を改正するものです。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "body": "「上北山村簡易水道事業の設置等に関する条例の一部改正について」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「可決」です。指定金融機関における小切手の取扱いが終了することに伴い、現在開設している当座預金口座を廃止し、普通預金口座を使用し、条文を改正するものです。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf"
-    },
-    {
-      "bill_id": "kamikitayama-r8-september-08",
-      "level": "normal",
-      "summary": "「上北山村移住者用賃貸住宅の設置及び管理に関する条例の一部改正について」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「可決」です。上北山村移住者用賃貸住宅の入居資格を緩和し、入居者が不在の期間は移住体験住宅としての活用を可能にするものです。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "body": "「上北山村移住者用賃貸住宅の設置及び管理に関する条例の一部改正について」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「可決」です。上北山村移住者用賃貸住宅の入居資格を緩和し、入居者が不在の期間は移住体験住宅としての活用を可能にするものです。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf"
-    },
-    {
-      "bill_id": "kamikitayama-r8-september-09",
-      "level": "normal",
-      "summary": "「上北山村子ども医療費等助成条例等の一部改正について」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「可決」です。医療法等の一部を改正する法律により令和8年10月1日付で「社会保険診療報酬支払基金」の名称が「医療情報基盤・診療報酬審査支払機構」に変更されることに伴う改正です。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "body": "「上北山村子ども医療費等助成条例等の一部改正について」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「可決」です。医療法等の一部を改正する法律により令和8年10月1日付で「社会保険診療報酬支払基金」の名称が「医療情報基盤・診療報酬審査支払機構」に変更されることに伴う改正です。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf"
-    },
-    {
-      "bill_id": "kamikitayama-r8-september-10",
-      "level": "normal",
-      "summary": "「令和7年度上北山村国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「認定」です。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "body": "「令和7年度上北山村国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「認定」です。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf"
-    },
-    {
-      "bill_id": "kamikitayama-r8-september-11",
-      "level": "normal",
-      "summary": "「令和7年度上北山村国民健康保険診療所特別会計歳入歳出決算の認定について」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「認定」です。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "body": "「令和7年度上北山村国民健康保険診療所特別会計歳入歳出決算の認定について」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「認定」です。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf"
-    },
-    {
-      "bill_id": "kamikitayama-r8-september-12",
-      "level": "normal",
-      "summary": "「令和7年度上北山村介護保険特別会計歳入歳出決算の認定について」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「認定」です。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "body": "「令和7年度上北山村介護保険特別会計歳入歳出決算の認定について」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「認定」です。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf"
-    },
-    {
-      "bill_id": "kamikitayama-r8-september-13",
-      "level": "normal",
-      "summary": "「令和7年度上北山村後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「認定」です。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "body": "「令和7年度上北山村後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「認定」です。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf"
-    },
-    {
-      "bill_id": "kamikitayama-r8-september-14",
-      "level": "normal",
-      "summary": "「令和7年度上北山村簡易水道事業会計歳入歳出決算の認定について」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「認定」です。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "body": "「令和7年度上北山村簡易水道事業会計歳入歳出決算の認定について」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「認定」です。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf"
-    },
-    {
-      "bill_id": "kamikitayama-r8-september-15",
-      "level": "normal",
-      "summary": "「令和7年度上北山村一般会計歳入歳出決算の認定について」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「認定」です。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "body": "「令和7年度上北山村一般会計歳入歳出決算の認定について」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「認定」です。公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf"
-    },
-    {
-      "bill_id": "kamikitayama-r8-september-16",
-      "level": "normal",
-      "summary": "「令和8年度上北山村介護保険特別会計補正予算（第1号）」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「可決」です。令和7年度介護給付費負担金精算返還金等の償還金493万8千円の増額、介護給付費準備基金積立金168万円の増額に伴う補正です。※661万8千円の増額公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "body": "「令和8年度上北山村介護保険特別会計補正予算（第1号）」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「可決」です。令和7年度介護給付費負担金精算返還金等の償還金493万8千円の増額、介護給付費準備基金積立金168万円の増額に伴う補正です。※661万8千円の増額公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf"
-    },
-    {
-      "bill_id": "kamikitayama-r8-september-17",
-      "level": "normal",
-      "summary": "「令和8年度上北山村一般会計補正予算（第3号）」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「可決」です。森林環境贈与税事業による160万3千円の増額、令和7年度子ども医療費助成事業補助金精算返還金等の償還金150万8千円の増額、熊本資金災害義援金50万円の増額などに伴う補正です。※464万3千円の増額公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "body": "「令和8年度上北山村一般会計補正予算（第3号）」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「可決」です。森林環境贈与税事業による160万3千円の増額、令和7年度子ども医療費助成事業補助金精算返還金等の償還金150万8千円の増額、熊本資金災害義援金50万円の増額などに伴う補正です。※464万3千円の増額公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf"
-    },
-    {
-      "bill_id": "kamikitayama-r8-september-18",
-      "level": "normal",
-      "summary": "「令和8年度上北山村一般会計補正予算（第4号）」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「可決」です。地域おこし協力隊員用の車両買上のため20万7千円を増額する補正です。※20万7千円の増額公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "body": "「令和8年度上北山村一般会計補正予算（第4号）」は、令和8年第3回村議会定例会（9月）の公式資料（広報かみきたやま）に議案として掲載されています。結果は「可決」です。地域おこし協力隊員用の車両買上のため20万7千円を増額する補正です。※20万7千円の増額公式資料（上北山村公式ウェブサイト）に基づきます。議案番号は公式資料に掲載がありません。",
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202609web.pdf"
-    }
-  ],
-  "general_questions": [
-    {
-      "session_id": "r8-june",
-      "member_name": "福西敏久",
-      "faction": null,
-      "topics": [
-        "職員が安心して働ける組織づくりと行政運営について",
-        "国道169号の重点整備に向けて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202607web.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "森脇郁雄",
-      "faction": null,
-      "topics": [
-        "村有林の施業区分けについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202610web.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "岩本泉治",
-      "faction": null,
-      "topics": [
-        "災害対応に関して"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/2/202610web.pdf",
-      "sort_order": 2
-    }
-  ],
-  "councilors": [
-    {
-      "seat_number": 1,
-      "name": "福西敏久",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/11/gikai20260701.pdf"
-    },
-    {
-      "seat_number": 2,
-      "name": "岩本泉治",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/11/gikai20260701.pdf"
-    },
-    {
-      "seat_number": 3,
-      "name": "原口清隆",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/11/gikai20260701.pdf"
-    },
-    {
-      "seat_number": 4,
-      "name": "金山進英",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/11/gikai20260701.pdf"
-    },
-    {
-      "seat_number": 5,
-      "name": "森脇郁雄",
-      "role": "副議長",
-      "faction": null,
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/11/gikai20260701.pdf"
-    },
-    {
-      "seat_number": 6,
-      "name": "小松広一",
-      "role": "議長",
-      "faction": null,
-      "source_url": "https://www.vill.kamikitayama.nara.jp/material/files/group/11/gikai20260701.pdf"
-    }
-  ]
+ "sessions": [
+  {
+   "id": "r8-may-extra",
+   "name": "令和8年第3回川上村議会臨時会",
+   "kind": "臨時会",
+   "starts_on": "2026-05-08",
+   "ends_on": "2026-05-08",
+   "status": "held",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/2026-6.pdf",
+   "sort_order": 1,
+   "summary": "議長・副議長の選出と委員会委員等の選出が行われました（広報かわかみ2026年6月号）。"
+  },
+  {
+   "id": "r8-june",
+   "name": "令和8年第3回川上村議会定例会（6月）",
+   "kind": "定例会",
+   "starts_on": "2026-06-09",
+   "ends_on": null,
+   "status": "held",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf",
+   "sort_order": 2,
+   "summary": "13議案が上程され、いずれも承認・可決されました（広報かわかみ2026年7月号）。見出し単位で8件を収録しており、農業委員会委員7名の選任の数え方等により公式の13議案とは件数が一致しません。一般質問2人。会期番号は広報の表示どおりで、5月臨時会も第3回と表示されています。"
+  },
+  {
+   "id": "r8-august-extra",
+   "name": "令和8年第5回川上村議会臨時会",
+   "kind": "臨時会",
+   "starts_on": "2026-08-28",
+   "ends_on": "2026-08-28",
+   "status": "held",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "sort_order": 3,
+   "summary": "2議案が上程され、条例の制定については否決、補正予算については可決されました（広報かわかみ2026年10月号）。"
+  },
+  {
+   "id": "r8-september",
+   "name": "令和8年第6回川上村議会定例会（9月）",
+   "kind": "定例会",
+   "starts_on": "2026-09-08",
+   "ends_on": "2026-09-14",
+   "status": "held",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "sort_order": 4,
+   "summary": "令和7年度決算の認定など15議案並びに追加議件3議案が上程され、いずれも承認・可決・認定・同意されました（広報かわかみ2026年10月号）。議員定数を8人から7人に改める発議が可決されました。一般質問3人。"
+  },
+  {
+   "id": "r8-december",
+   "name": "令和8年12月川上村議会定例会",
+   "kind": "定例会",
+   "starts_on": null,
+   "ends_on": null,
+   "status": "held",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/",
+   "sort_order": 5,
+   "summary": "議案一覧・審議結果・一般質問は公式サイトで未公表のため収録していません（広報かわかみ最新2026年12月号に議会記事なし）。"
+  },
+  {
+   "id": "r9-march",
+   "name": "令和9年3月川上村議会定例会",
+   "kind": "定例会",
+   "starts_on": null,
+   "ends_on": null,
+   "status": "scheduled",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800229/",
+   "sort_order": 6,
+   "summary": "開催予定です。日程・議案は公式サイトで未公表です。"
+  }
+ ],
+ "bills": [
+  {
+   "id": "kawakami-r8-may-extra-01",
+   "session_id": "r8-may-extra",
+   "number_label": "選挙",
+   "kind": "選挙",
+   "title": "川上村議会議長の選出について",
+   "result": "選出",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/2026-6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "kawakami-r8-may-extra-02",
+   "session_id": "r8-may-extra",
+   "number_label": "選挙",
+   "kind": "選挙",
+   "title": "川上村議会副議長の選出について",
+   "result": "選出",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/2026-6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "kawakami-r8-june-01",
+   "session_id": "r8-june",
+   "number_label": "承認",
+   "kind": "承認",
+   "title": "専決処分の承認を求めることについて（令和7年度川上村一般会計予算補正（第7号）について）",
+   "result": "承認",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "kawakami-r8-june-02",
+   "session_id": "r8-june",
+   "number_label": "承認",
+   "kind": "承認",
+   "title": "専決処分の承認を求めることについて（川上村税条例等の一部改正について）",
+   "result": "承認",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "kawakami-r8-june-03",
+   "session_id": "r8-june",
+   "number_label": "承認",
+   "kind": "承認",
+   "title": "専決処分の承認を求めることについて（川上村介護保険条例の一部改正について）",
+   "result": "承認",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "kawakami-r8-june-04",
+   "session_id": "r8-june",
+   "number_label": "議案",
+   "kind": "議案",
+   "title": "川上村消防団員等公務災害補償に関する一部改正について",
+   "result": "可決",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "kawakami-r8-june-05",
+   "session_id": "r8-june",
+   "number_label": "議案",
+   "kind": "議案",
+   "title": "令和8年度川上村一般会計予算補正（第1号）について",
+   "result": "可決",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "kawakami-r8-june-06",
+   "session_id": "r8-june",
+   "number_label": "議案",
+   "kind": "議案",
+   "title": "令和8年度川上村介護保険事業特別会計予算補正（第1号）について",
+   "result": "可決",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "kawakami-r8-june-07",
+   "session_id": "r8-june",
+   "number_label": "議案",
+   "kind": "議案",
+   "title": "令和8年度川上村国民健康保険事業特別会計予算補正（第1号）について",
+   "result": "可決",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "kawakami-r8-june-08",
+   "session_id": "r8-june",
+   "number_label": "同意",
+   "kind": "同意",
+   "title": "農業委員会委員の選任について",
+   "result": "同意",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "kawakami-r8-august-extra-01",
+   "session_id": "r8-august-extra",
+   "number_label": "議案",
+   "kind": "議案",
+   "title": "川上村特別職の職員で常勤のものの給料の特例に関する条例の制定",
+   "result": "否決",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "kawakami-r8-august-extra-02",
+   "session_id": "r8-august-extra",
+   "number_label": "議案",
+   "kind": "議案",
+   "title": "令和8年度川上村一般会計予算補正（第4号）について",
+   "result": "可決",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "kawakami-r8-september-01",
+   "session_id": "r8-september",
+   "number_label": "認定",
+   "kind": "認定",
+   "title": "令和7年度川上村一般会計決算",
+   "result": "認定",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "kawakami-r8-september-02",
+   "session_id": "r8-september",
+   "number_label": "認定",
+   "kind": "認定",
+   "title": "令和7年度川上村村営林野事業特別会計決算",
+   "result": "認定",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "kawakami-r8-september-03",
+   "session_id": "r8-september",
+   "number_label": "認定",
+   "kind": "認定",
+   "title": "令和7年度川上村国民健康保険事業（事業勘定）特別会計決算",
+   "result": "認定",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "kawakami-r8-september-04",
+   "session_id": "r8-september",
+   "number_label": "認定",
+   "kind": "認定",
+   "title": "令和7年度川上村国民健康保険事業（直診勘定）特別会計決算",
+   "result": "認定",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "kawakami-r8-september-05",
+   "session_id": "r8-september",
+   "number_label": "認定",
+   "kind": "認定",
+   "title": "令和7年度川上村水没者生活再建対策事業特別会計決算",
+   "result": "認定",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "kawakami-r8-september-06",
+   "session_id": "r8-september",
+   "number_label": "認定",
+   "kind": "認定",
+   "title": "令和7年度川上村歯科診療所特別会計決算",
+   "result": "認定",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "kawakami-r8-september-07",
+   "session_id": "r8-september",
+   "number_label": "認定",
+   "kind": "認定",
+   "title": "令和7年度川上村介護保険事業（保険事業勘定）特別会計決算",
+   "result": "認定",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "kawakami-r8-september-08",
+   "session_id": "r8-september",
+   "number_label": "認定",
+   "kind": "認定",
+   "title": "令和7年度川上村介護保険事業（サービス事業勘定）特別会計決算",
+   "result": "認定",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "kawakami-r8-september-09",
+   "session_id": "r8-september",
+   "number_label": "認定",
+   "kind": "認定",
+   "title": "令和7年度川上村後期高齢者医療特別会計決算",
+   "result": "認定",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "kawakami-r8-september-10",
+   "session_id": "r8-september",
+   "number_label": "認定",
+   "kind": "認定",
+   "title": "令和7年度川上村簡易水道事業企業会計決算",
+   "result": "認定",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "kawakami-r8-september-11",
+   "session_id": "r8-september",
+   "number_label": "議案",
+   "kind": "議案",
+   "title": "令和8年度川上村一般会計予算補正（第3号）について",
+   "result": "可決",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "kawakami-r8-september-12",
+   "session_id": "r8-september",
+   "number_label": "同意",
+   "kind": "同意",
+   "title": "川上村固定資産評価審査委員会委員の任命につき同意を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "kawakami-r8-september-13",
+   "session_id": "r8-september",
+   "number_label": "同意",
+   "kind": "同意",
+   "title": "教育委員会教育委員の任命につき同意を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "kawakami-r8-september-14",
+   "session_id": "r8-september",
+   "number_label": "議案",
+   "kind": "議案",
+   "title": "川上村介護保険事業特別会計予算補正（第1号）について",
+   "result": "可決",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "kawakami-r8-september-15",
+   "session_id": "r8-september",
+   "number_label": "議案",
+   "kind": "議案",
+   "title": "川上村特別職の職員で常勤のものの給料の特例に関する条例の制定",
+   "result": "可決",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "kawakami-r8-september-16",
+   "session_id": "r8-september",
+   "number_label": "議案",
+   "kind": "議案",
+   "title": "村道西河東川線鍛掛橋修繕について",
+   "result": "可決",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "kawakami-r8-september-17",
+   "session_id": "r8-september",
+   "number_label": "議案",
+   "kind": "議案",
+   "title": "消防団詰所・地域防災拠点施設整備工事について",
+   "result": "可決",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "kawakami-r8-september-18",
+   "session_id": "r8-september",
+   "number_label": "発議",
+   "kind": "発議",
+   "title": "川上村議会の議員定数条例の一部を改正する条例について",
+   "result": "可決",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 18
+  }
+ ],
+ "bill_contents": [
+  {
+   "bill_id": "kawakami-r8-may-extra-01",
+   "level": "normal",
+   "summary": "「川上村議会議長の選出について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「選出」です。議案番号は公式資料に掲載がありません。",
+   "body": "「川上村議会議長の選出について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「選出」です。議案番号は公式資料に掲載がありません。",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/2026-6.pdf"
+  },
+  {
+   "bill_id": "kawakami-r8-may-extra-02",
+   "level": "normal",
+   "summary": "「川上村議会副議長の選出について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「選出」です。議案番号は公式資料に掲載がありません。",
+   "body": "「川上村議会副議長の選出について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「選出」です。議案番号は公式資料に掲載がありません。",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/2026-6.pdf"
+  },
+  {
+   "bill_id": "kawakami-r8-june-01",
+   "level": "normal",
+   "summary": "「専決処分の承認を求めることについて（令和7年度川上村一般会計予算補正（第7号）について）」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「承認」です。議案番号は公式資料に掲載がありません。",
+   "body": "「専決処分の承認を求めることについて（令和7年度川上村一般会計予算補正（第7号）について）」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「承認」です。議案番号は公式資料に掲載がありません。",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf"
+  },
+  {
+   "bill_id": "kawakami-r8-june-02",
+   "level": "normal",
+   "summary": "「専決処分の承認を求めることについて（川上村税条例等の一部改正について）」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「承認」です。議案番号は公式資料に掲載がありません。",
+   "body": "「専決処分の承認を求めることについて（川上村税条例等の一部改正について）」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「承認」です。議案番号は公式資料に掲載がありません。",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf"
+  },
+  {
+   "bill_id": "kawakami-r8-june-03",
+   "level": "normal",
+   "summary": "「専決処分の承認を求めることについて（川上村介護保険条例の一部改正について）」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「承認」です。議案番号は公式資料に掲載がありません。",
+   "body": "「専決処分の承認を求めることについて（川上村介護保険条例の一部改正について）」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「承認」です。議案番号は公式資料に掲載がありません。",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf"
+  },
+  {
+   "bill_id": "kawakami-r8-june-04",
+   "level": "normal",
+   "summary": "「川上村消防団員等公務災害補償に関する一部改正について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
+   "body": "「川上村消防団員等公務災害補償に関する一部改正について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf"
+  },
+  {
+   "bill_id": "kawakami-r8-june-05",
+   "level": "normal",
+   "summary": "「令和8年度川上村一般会計予算補正（第1号）について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
+   "body": "「令和8年度川上村一般会計予算補正（第1号）について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf"
+  },
+  {
+   "bill_id": "kawakami-r8-june-06",
+   "level": "normal",
+   "summary": "「令和8年度川上村介護保険事業特別会計予算補正（第1号）について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
+   "body": "「令和8年度川上村介護保険事業特別会計予算補正（第1号）について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf"
+  },
+  {
+   "bill_id": "kawakami-r8-june-07",
+   "level": "normal",
+   "summary": "「令和8年度川上村国民健康保険事業特別会計予算補正（第1号）について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
+   "body": "「令和8年度川上村国民健康保険事業特別会計予算補正（第1号）について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf"
+  },
+  {
+   "bill_id": "kawakami-r8-june-08",
+   "level": "normal",
+   "summary": "「農業委員会委員の選任について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「同意」です。議案番号は公式資料に掲載がありません。",
+   "body": "「農業委員会委員の選任について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「同意」です。議案番号は公式資料に掲載がありません。",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf"
+  },
+  {
+   "bill_id": "kawakami-r8-august-extra-01",
+   "level": "normal",
+   "summary": "「川上村特別職の職員で常勤のものの給料の特例に関する条例の制定」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「否決」です。議案番号は公式資料に掲載がありません。",
+   "body": "「川上村特別職の職員で常勤のものの給料の特例に関する条例の制定」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「否決」です。議案番号は公式資料に掲載がありません。",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
+  },
+  {
+   "bill_id": "kawakami-r8-august-extra-02",
+   "level": "normal",
+   "summary": "「令和8年度川上村一般会計予算補正（第4号）について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
+   "body": "「令和8年度川上村一般会計予算補正（第4号）について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
+  },
+  {
+   "bill_id": "kawakami-r8-september-01",
+   "level": "normal",
+   "summary": "「令和7年度川上村一般会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
+   "body": "「令和7年度川上村一般会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
+  },
+  {
+   "bill_id": "kawakami-r8-september-02",
+   "level": "normal",
+   "summary": "「令和7年度川上村村営林野事業特別会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
+   "body": "「令和7年度川上村村営林野事業特別会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
+  },
+  {
+   "bill_id": "kawakami-r8-september-03",
+   "level": "normal",
+   "summary": "「令和7年度川上村国民健康保険事業（事業勘定）特別会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
+   "body": "「令和7年度川上村国民健康保険事業（事業勘定）特別会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
+  },
+  {
+   "bill_id": "kawakami-r8-september-04",
+   "level": "normal",
+   "summary": "「令和7年度川上村国民健康保険事業（直診勘定）特別会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
+   "body": "「令和7年度川上村国民健康保険事業（直診勘定）特別会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
+  },
+  {
+   "bill_id": "kawakami-r8-september-05",
+   "level": "normal",
+   "summary": "「令和7年度川上村水没者生活再建対策事業特別会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
+   "body": "「令和7年度川上村水没者生活再建対策事業特別会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
+  },
+  {
+   "bill_id": "kawakami-r8-september-06",
+   "level": "normal",
+   "summary": "「令和7年度川上村歯科診療所特別会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
+   "body": "「令和7年度川上村歯科診療所特別会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
+  },
+  {
+   "bill_id": "kawakami-r8-september-07",
+   "level": "normal",
+   "summary": "「令和7年度川上村介護保険事業（保険事業勘定）特別会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
+   "body": "「令和7年度川上村介護保険事業（保険事業勘定）特別会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
+  },
+  {
+   "bill_id": "kawakami-r8-september-08",
+   "level": "normal",
+   "summary": "「令和7年度川上村介護保険事業（サービス事業勘定）特別会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
+   "body": "「令和7年度川上村介護保険事業（サービス事業勘定）特別会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
+  },
+  {
+   "bill_id": "kawakami-r8-september-09",
+   "level": "normal",
+   "summary": "「令和7年度川上村後期高齢者医療特別会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
+   "body": "「令和7年度川上村後期高齢者医療特別会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
+  },
+  {
+   "bill_id": "kawakami-r8-september-10",
+   "level": "normal",
+   "summary": "「令和7年度川上村簡易水道事業企業会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
+   "body": "「令和7年度川上村簡易水道事業企業会計決算」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「認定」です。議案番号は公式資料に掲載がありません。",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
+  },
+  {
+   "bill_id": "kawakami-r8-september-11",
+   "level": "normal",
+   "summary": "「令和8年度川上村一般会計予算補正（第3号）について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
+   "body": "「令和8年度川上村一般会計予算補正（第3号）について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
+  },
+  {
+   "bill_id": "kawakami-r8-september-12",
+   "level": "normal",
+   "summary": "「川上村固定資産評価審査委員会委員の任命につき同意を求めることについて」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「同意」です。議案番号は公式資料に掲載がありません。",
+   "body": "「川上村固定資産評価審査委員会委員の任命につき同意を求めることについて」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「同意」です。議案番号は公式資料に掲載がありません。",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
+  },
+  {
+   "bill_id": "kawakami-r8-september-13",
+   "level": "normal",
+   "summary": "「教育委員会教育委員の任命につき同意を求めることについて」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「同意」です。議案番号は公式資料に掲載がありません。",
+   "body": "「教育委員会教育委員の任命につき同意を求めることについて」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「同意」です。議案番号は公式資料に掲載がありません。",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
+  },
+  {
+   "bill_id": "kawakami-r8-september-14",
+   "level": "normal",
+   "summary": "「川上村介護保険事業特別会計予算補正（第1号）について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
+   "body": "「川上村介護保険事業特別会計予算補正（第1号）について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
+  },
+  {
+   "bill_id": "kawakami-r8-september-15",
+   "level": "normal",
+   "summary": "「川上村特別職の職員で常勤のものの給料の特例に関する条例の制定」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
+   "body": "「川上村特別職の職員で常勤のものの給料の特例に関する条例の制定」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
+  },
+  {
+   "bill_id": "kawakami-r8-september-16",
+   "level": "normal",
+   "summary": "「村道西河東川線鍛掛橋修繕について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
+   "body": "「村道西河東川線鍛掛橋修繕について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
+  },
+  {
+   "bill_id": "kawakami-r8-september-17",
+   "level": "normal",
+   "summary": "「消防団詰所・地域防災拠点施設整備工事について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
+   "body": "「消防団詰所・地域防災拠点施設整備工事について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
+  },
+  {
+   "bill_id": "kawakami-r8-september-18",
+   "level": "normal",
+   "summary": "「川上村議会の議員定数条例の一部を改正する条例について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
+   "body": "「川上村議会の議員定数条例の一部を改正する条例について」は、公式資料（広報かわかみ議会記事）に掲載されています。結果は「可決」です。議案番号は公式資料に掲載がありません。",
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf"
+  }
+ ],
+ "general_questions": [
+  {
+   "session_id": "r8-june",
+   "member_name": "塩谷章次",
+   "faction": null,
+   "topics": [
+    "物価高に伴う本村の弱者、高齢者への対策について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "辻晋司",
+   "faction": null,
+   "topics": [
+    "村の食育と今後の展開について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202679414566_1.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "辻晋司",
+   "faction": null,
+   "topics": [
+    "今後の公共施設の維持管理について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "大谷祐子",
+   "faction": null,
+   "topics": [
+    "観光施設・景勝地へのアクセス向上と案内サイン整備の考え方について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "塩谷章次",
+   "faction": null,
+   "topics": [
+    "核兵器廃絶を求める国際署名について",
+    "自然再生可能エネルギーの本村の水力発電の必要性について",
+    "新規古代名勝探索地巡りについて"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800120/file_contents/file_202610165164339_1.pdf",
+   "sort_order": 5
+  }
+ ],
+ "councilors": [
+  {
+   "seat_number": 1,
+   "name": "塩谷章次",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800212/"
+  },
+  {
+   "seat_number": 2,
+   "name": "栗山秀夫",
+   "role": "副議長",
+   "faction": null,
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800212/"
+  },
+  {
+   "seat_number": 3,
+   "name": "山本強",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800212/"
+  },
+  {
+   "seat_number": 4,
+   "name": "大谷祐子",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800212/"
+  },
+  {
+   "seat_number": 5,
+   "name": "辻晋司",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800212/"
+  },
+  {
+   "seat_number": 6,
+   "name": "中平木由造",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800212/"
+  },
+  {
+   "seat_number": 7,
+   "name": "松本博行",
+   "role": "議長",
+   "faction": null,
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800212/"
+  },
+  {
+   "seat_number": 8,
+   "name": "春増薰",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.vill.kawakami.nara.jp/life/docs/2017012800212/"
+  }
+ ]
 }
