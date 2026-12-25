@@ -1,870 +1,1313 @@
 {
   "sessions": [
     {
-      "id": "r8-may-extra",
-      "name": "令和8年第2回川西町議会臨時会",
-      "kind": "臨時会",
-      "starts_on": "2026-05-08",
-      "ends_on": "2026-05-08",
-      "status": "held",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf",
-      "sort_order": 1,
-      "summary": "承認案2件・同意案1件の計3件を収録。いずれも原案どおり可決等されました。議長に寺澤秀和議員、副議長に齋藤麻由議員が決まりました。"
-    },
-    {
       "id": "r8-june",
-      "name": "令和8年第2回川西町議会定例会",
+      "name": "令和8年6月三宅町議会第2回定例会",
       "kind": "定例会",
       "starts_on": "2026-06-03",
       "ends_on": "2026-06-12",
       "status": "held",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf",
-      "sort_order": 2,
-      "summary": "承認案2件・議案5件・諮問1件・同意案2件の計10件を収録。すべて原案どおり可決等されました。一般質問の質問者・質問事項は公式資料で未公表です。"
+      "source_url": "https://www.town.miyake.lg.jp/site/gikai/9439.html",
+      "sort_order": 1,
+      "summary": "議案等13件を収録。一般質問は6名です。"
     },
     {
       "id": "r8-september",
-      "name": "令和8年第3回川西町議会定例会",
+      "name": "令和8年9月三宅町議会第3回定例会",
       "kind": "定例会",
-      "starts_on": "2026-09-04",
+      "starts_on": "2026-09-01",
       "ends_on": "2026-09-18",
       "status": "held",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
-      "sort_order": 3,
-      "summary": "認定案7件・議案15件・同意案2件・発議案3件の計27件を収録（議会だより本文は28案件としていますが、表に掲載された27件を収録しています）。すべて原案どおり可決等されました。一般会計決算認定への付帯決議と女性差別撤廃条約選択議定書の批准を求める意見書が可決・採択されました。一般質問の質問者・質問事項は公式資料で未公表です。"
+      "source_url": "https://www.town.miyake.lg.jp/site/gikai/9819.html",
+      "sort_order": 2,
+      "summary": "議案等21件を収録。令和7年度決算認定5件を含みます。一般質問は6名です。"
     },
     {
       "id": "r8-december",
-      "name": "令和8年第4回川西町議会定例会",
+      "name": "令和8年12月三宅町議会第4回定例会",
       "kind": "定例会",
-      "starts_on": "2026-12-04",
-      "ends_on": "2026-12-16",
+      "starts_on": "2026-12-02",
+      "ends_on": "2026-12-11",
       "status": "held",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9097/202612koho.pdf",
-      "sort_order": 4,
-      "summary": "12月4日開会、12月8日一般質問、12月16日再開の日程が広報「川西」12月号で公表されています。議案一覧・審議結果・一般質問の質問者は公式サイトで未公表のため収録していません。"
+      "source_url": "https://www.town.miyake.lg.jp/site/gikai/10165.html",
+      "sort_order": 3,
+      "summary": "議案等24件を収録。非核三原則の堅持を求める意見書（発議第2号）は否決されました。一般質問の質問者は会議録未公表のため未収録です。"
     },
     {
       "id": "r9-march",
-      "name": "令和9年第1回川西町議会定例会（予定）",
+      "name": "令和9年3月三宅町議会第1回定例会（予定）",
       "kind": "定例会",
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/",
-      "sort_order": 5,
+      "source_url": "https://www.town.miyake.lg.jp/site/gikai/",
+      "sort_order": 4,
       "summary": "令和9年3月定例会は開催予定です。資料は未公表のため掲載していません。"
     }
   ],
   "bills": [
     {
-      "id": "kawanishi-r8-may-extra-01",
-      "session_id": "r8-may-extra",
-      "number_label": "承認第2号",
-      "kind": "承認",
-      "title": "川西町税条例の一部を改正する条例の専決処分",
-      "result": "原案承認",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf",
+      "id": "miyake-r8-june-01",
+      "session_id": "r8-june",
+      "number_label": "議案第25号",
+      "kind": "議案",
+      "title": "令和8年度三宅町一般会計第1回補正予算について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_16134_misc.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "kawanishi-r8-may-extra-02",
-      "session_id": "r8-may-extra",
-      "number_label": "承認第3号",
-      "kind": "承認",
-      "title": "川西町国民健康保険税条例の一部を改正する条例の専決処分",
-      "result": "原案承認",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf",
+      "id": "miyake-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "議案第26号",
+      "kind": "議案",
+      "title": "令和8年度三宅町介護保険特別会計第1回補正予算について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_16134_misc.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "kawanishi-r8-may-extra-03",
-      "session_id": "r8-may-extra",
-      "number_label": "同意第1号",
-      "kind": "同意",
-      "title": "川西町監査委員の選任につき同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf",
+      "id": "miyake-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "議案第27号",
+      "kind": "議案",
+      "title": "令和8年度三宅町下水道事業会計第1回補正予算について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_16134_misc.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "kawanishi-r8-june-01",
+      "id": "miyake-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "議案第28号",
+      "kind": "議案",
+      "title": "三宅町消防団員等公務災害補償条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_16134_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "miyake-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "議案第29号",
+      "kind": "議案",
+      "title": "三宅町税条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_16134_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "miyake-r8-june-06",
+      "session_id": "r8-june",
+      "number_label": "議案第30号",
+      "kind": "議案",
+      "title": "三宅町児童館設置条例を廃止する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_16134_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "miyake-r8-june-07",
+      "session_id": "r8-june",
+      "number_label": "議案第31号",
+      "kind": "議案",
+      "title": "工事請負変更契約の締結について（工業ゾーン三宅1号線道路改良工事（6期））",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_16134_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "miyake-r8-june-08",
+      "session_id": "r8-june",
+      "number_label": "議案第32号",
+      "kind": "議案",
+      "title": "財産の取得について（職員用端末）",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_16134_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "miyake-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "承認第3号",
+      "kind": "承認",
+      "title": "三宅町国民健康保険税条例の一部を改正する条例の専決処分の承認について",
+      "result": "原案承認",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_16134_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "miyake-r8-june-10",
       "session_id": "r8-june",
       "number_label": "承認第4号",
       "kind": "承認",
-      "title": "令和7年度川西町一般会計補正予算の専決処分",
+      "title": "三宅町税条例の一部を改正する条例の専決処分の承認について",
       "result": "原案承認",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "kawanishi-r8-june-02",
-      "session_id": "r8-june",
-      "number_label": "承認第5号",
-      "kind": "承認",
-      "title": "令和7年度川西町介護保険事業勘定特別会計補正予算の専決処分",
-      "result": "原案承認",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "kawanishi-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "議案第35号",
-      "kind": "議案",
-      "title": "令和8年度川西町一般会計補正予算",
-      "result": "原案可決",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "kawanishi-r8-june-04",
-      "session_id": "r8-june",
-      "number_label": "議案第36号",
-      "kind": "議案",
-      "title": "令和8年度川西町国民健康保険特別会計補正予算",
-      "result": "原案可決",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "kawanishi-r8-june-05",
-      "session_id": "r8-june",
-      "number_label": "議案第37号",
-      "kind": "議案",
-      "title": "令和8年度川西町後期高齢者医療特別会計補正予算",
-      "result": "原案可決",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "kawanishi-r8-june-06",
-      "session_id": "r8-june",
-      "number_label": "議案第38号",
-      "kind": "議案",
-      "title": "令和8年度川西町介護保険事業勘定特別会計補正予算",
-      "result": "原案可決",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "kawanishi-r8-june-07",
-      "session_id": "r8-june",
-      "number_label": "議案第39号",
-      "kind": "議案",
-      "title": "川西町長等の損害賠償責任の一部免責に関する条例の制定",
-      "result": "原案可決",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "kawanishi-r8-june-08",
-      "session_id": "r8-june",
-      "number_label": "諮問第1号",
-      "kind": "諮問",
-      "title": "人権擁護委員候補者の推薦",
-      "result": "原案推薦",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "kawanishi-r8-june-09",
-      "session_id": "r8-june",
-      "number_label": "同意第3号",
-      "kind": "同意",
-      "title": "固定資産評価審査委員会委員の選任",
-      "result": "原案同意",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "kawanishi-r8-june-10",
-      "session_id": "r8-june",
-      "number_label": "同意第4号",
-      "kind": "同意",
-      "title": "川西町農業委員会委員の任命",
-      "result": "原案同意",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_16134_misc.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "kawanishi-r8-september-01",
-      "session_id": "r8-september",
-      "number_label": "認定第1号",
-      "kind": "認定",
-      "title": "令和7年度川西町一般会計決算",
-      "result": "原案認定",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "kawanishi-r8-september-02",
-      "session_id": "r8-september",
-      "number_label": "認定第2号",
-      "kind": "認定",
-      "title": "令和7年度川西町国民健康保険特別会計決算",
-      "result": "原案認定",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "kawanishi-r8-september-03",
-      "session_id": "r8-september",
-      "number_label": "認定第3号",
-      "kind": "認定",
-      "title": "令和7年度川西町後期高齢者医療特別会計決算",
-      "result": "原案認定",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "kawanishi-r8-september-04",
-      "session_id": "r8-september",
-      "number_label": "認定第4号",
-      "kind": "認定",
-      "title": "令和7年度川西町介護保険事業勘定特別会計決算",
-      "result": "原案認定",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "kawanishi-r8-september-05",
-      "session_id": "r8-september",
-      "number_label": "認定第5号",
-      "kind": "認定",
-      "title": "令和7年度川西町介護保険介護サービス事業勘定特別会計決算",
-      "result": "原案認定",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "kawanishi-r8-september-06",
-      "session_id": "r8-september",
-      "number_label": "認定第6号",
-      "kind": "認定",
-      "title": "令和7年度川西町住宅新築資金等貸付事業特別会計決算",
-      "result": "原案認定",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "kawanishi-r8-september-07",
-      "session_id": "r8-september",
-      "number_label": "認定第7号",
-      "kind": "認定",
-      "title": "令和7年度川西町下水道事業会計決算",
-      "result": "原案認定",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "kawanishi-r8-september-08",
-      "session_id": "r8-september",
-      "number_label": "議案第40号",
-      "kind": "議案",
-      "title": "令和8年度川西町一般会計補正予算",
-      "result": "原案可決",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "kawanishi-r8-september-09",
-      "session_id": "r8-september",
-      "number_label": "議案第41号",
-      "kind": "議案",
-      "title": "令和8年度川西町国民健康保険特別会計補正予算",
-      "result": "原案可決",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "kawanishi-r8-september-10",
-      "session_id": "r8-september",
-      "number_label": "議案第42号",
-      "kind": "議案",
-      "title": "令和8年度川西町後期高齢者医療特別会計補正予算",
-      "result": "原案可決",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "kawanishi-r8-september-11",
-      "session_id": "r8-september",
-      "number_label": "議案第43号",
-      "kind": "議案",
-      "title": "令和8年度川西町介護保険事業勘定特別会計補正予算",
-      "result": "原案可決",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
+      "id": "miyake-r8-june-11",
+      "session_id": "r8-june",
+      "number_label": "報告第3号",
+      "kind": "報告",
+      "title": "令和7年度三宅町一般会計第8回補正予算の専決処分の報告について",
+      "result": "報告",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_16134_misc.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "kawanishi-r8-september-12",
-      "session_id": "r8-september",
-      "number_label": "議案第44号",
-      "kind": "議案",
-      "title": "川西町印鑑条例の一部改正",
-      "result": "原案可決",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
+      "id": "miyake-r8-june-12",
+      "session_id": "r8-june",
+      "number_label": "報告第4号",
+      "kind": "報告",
+      "title": "令和7年度三宅町一般会計予算繰越明許費繰越計算書の報告について",
+      "result": "報告",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_16134_misc.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "kawanishi-r8-september-13",
-      "session_id": "r8-september",
-      "number_label": "議案第45号",
-      "kind": "議案",
-      "title": "川西町会計年度任用職員の給与及び費用弁償に関する条例の一部改正",
-      "result": "原案可決",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
+      "id": "miyake-r8-june-13",
+      "session_id": "r8-june",
+      "number_label": "同意第4号",
+      "kind": "同意",
+      "title": "三宅町固定資産評価審査委員会委員の選任について",
+      "result": "原案同意",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_16134_misc.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "kawanishi-r8-september-14",
+      "id": "miyake-r8-september-01",
       "session_id": "r8-september",
-      "number_label": "議案第46号",
-      "kind": "議案",
-      "title": "川西町税条例の一部改正",
+      "number_label": "選任第2号",
+      "kind": "選任",
+      "title": "三宅町決算審査特別委員会委員の選任について",
+      "result": "選任",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "miyake-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "認定第1号",
+      "kind": "認定",
+      "title": "令和7年度三宅町一般会計決算認定について",
       "result": "原案可決",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "miyake-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "認定第2号",
+      "kind": "認定",
+      "title": "令和7年度三宅町国民健康保険特別会計決算認定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "miyake-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "認定第3号",
+      "kind": "認定",
+      "title": "令和7年度三宅町介護保険特別会計決算認定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "miyake-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "認定第4号",
+      "kind": "認定",
+      "title": "令和7年度三宅町後期高齢者医療特別会計決算認定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "miyake-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "認定第5号",
+      "kind": "認定",
+      "title": "令和7年度三宅町下水道事業会計決算認定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "miyake-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "議案第33号",
+      "kind": "議案",
+      "title": "令和8年度三宅町一般会計第2回補正予算について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "miyake-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "議案第34号",
+      "kind": "議案",
+      "title": "令和8年度三宅町国民健康保険特別会計第1回補正予算について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "miyake-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "議案第35号",
+      "kind": "議案",
+      "title": "令和8年度三宅町介護保険特別会計第2回補正予算について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "miyake-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "議案第36号",
+      "kind": "議案",
+      "title": "三宅町印鑑条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "miyake-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "議案第37号",
+      "kind": "議案",
+      "title": "三宅町子ども医療費助成条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "miyake-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "議案第38号",
+      "kind": "議案",
+      "title": "三宅町心身障害者医療費助成条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "miyake-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "議案第39号",
+      "kind": "議案",
+      "title": "三宅町ひとり親家庭等医療費助成条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "miyake-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "議案第40号",
+      "kind": "議案",
+      "title": "三宅町債権管理条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "kawanishi-r8-september-15",
+      "id": "miyake-r8-september-15",
       "session_id": "r8-september",
-      "number_label": "議案第47号",
+      "number_label": "議案第41号",
       "kind": "議案",
-      "title": "川西町子ども医療費助成条例の一部改正",
+      "title": "債権の放棄について",
       "result": "原案可決",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "kawanishi-r8-september-16",
+      "id": "miyake-r8-september-16",
       "session_id": "r8-september",
-      "number_label": "議案第48号",
+      "number_label": "議案第42号",
       "kind": "議案",
-      "title": "川西町ひとり親家庭等医療費助成条例の一部改正",
+      "title": "債権の放棄について",
       "result": "原案可決",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "kawanishi-r8-september-17",
+      "id": "miyake-r8-september-17",
       "session_id": "r8-september",
-      "number_label": "議案第49号",
+      "number_label": "議案第43号",
       "kind": "議案",
-      "title": "川西町心身障害者医療費助成条例の一部改正",
+      "title": "三宅町道路線の認定及び変更について",
       "result": "原案可決",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "kawanishi-r8-september-18",
+      "id": "miyake-r8-september-18",
       "session_id": "r8-september",
-      "number_label": "議案第50号",
-      "kind": "議案",
-      "title": "企業職員の給与の種類及び基準に関する条例の一部改正",
-      "result": "原案可決",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
+      "number_label": "承認第5号",
+      "kind": "承認",
+      "title": "令和8年度三宅町後期高齢者医療特別会計第1回補正予算の専決処分の承認について",
+      "result": "原案承認",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "kawanishi-r8-september-19",
+      "id": "miyake-r8-september-19",
       "session_id": "r8-september",
-      "number_label": "議案第51号",
-      "kind": "議案",
-      "title": "川西町消防団員等公務災害補償条例の一部改正",
-      "result": "原案可決",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
+      "number_label": "報告第5号",
+      "kind": "報告",
+      "title": "令和7年度三宅町土地開発公社決算の報告について",
+      "result": "報告",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "kawanishi-r8-september-20",
+      "id": "miyake-r8-september-20",
       "session_id": "r8-september",
-      "number_label": "議案第52号",
-      "kind": "議案",
-      "title": "梅戸体育館屋根改修他工事請負契約の締結",
-      "result": "原案可決",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
+      "number_label": "同意第5号",
+      "kind": "同意",
+      "title": "三宅町教育委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf",
       "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "kawanishi-r8-september-21",
+      "id": "miyake-r8-september-21",
       "session_id": "r8-september",
-      "number_label": "議案第53号",
-      "kind": "議案",
-      "title": "財産の取得",
-      "result": "原案可決",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
+      "number_label": "諮問第1号",
+      "kind": "諮問",
+      "title": "人権擁護委員の推薦につき意見を求めることについて",
+      "result": "適任",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf",
       "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "kawanishi-r8-september-22",
-      "session_id": "r8-september",
+      "id": "miyake-r8-december-01",
+      "session_id": "r8-december",
+      "number_label": "議案第44号",
+      "kind": "議案",
+      "title": "令和8年度三宅町一般会計第3回補正予算について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "miyake-r8-december-02",
+      "session_id": "r8-december",
+      "number_label": "議案第45号",
+      "kind": "議案",
+      "title": "令和8年度三宅町国民健康保険特別会計第2回補正予算について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "miyake-r8-december-03",
+      "session_id": "r8-december",
+      "number_label": "議案第46号",
+      "kind": "議案",
+      "title": "令和8年度三宅町下水道事業会計第2回補正予算について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "miyake-r8-december-04",
+      "session_id": "r8-december",
+      "number_label": "議案第47号",
+      "kind": "議案",
+      "title": "特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "miyake-r8-december-05",
+      "session_id": "r8-december",
+      "number_label": "議案第48号",
+      "kind": "議案",
+      "title": "三宅町議会議員の議員報酬等に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "miyake-r8-december-06",
+      "session_id": "r8-december",
+      "number_label": "議案第49号",
+      "kind": "議案",
+      "title": "一般職の職員の給与に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "miyake-r8-december-07",
+      "session_id": "r8-december",
+      "number_label": "議案第50号",
+      "kind": "議案",
+      "title": "三宅町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "miyake-r8-december-08",
+      "session_id": "r8-december",
+      "number_label": "議案第51号",
+      "kind": "議案",
+      "title": "三宅町認可地縁団体印鑑条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "miyake-r8-december-09",
+      "session_id": "r8-december",
+      "number_label": "議案第52号",
+      "kind": "議案",
+      "title": "三宅町地域経済牽引事業の促進に係る固定資産税の課税免除に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "miyake-r8-december-10",
+      "session_id": "r8-december",
+      "number_label": "議案第53号",
+      "kind": "議案",
+      "title": "三宅町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "miyake-r8-december-11",
+      "session_id": "r8-december",
       "number_label": "議案第54号",
       "kind": "議案",
-      "title": "町道下永84号線道路新設工事（南工区・南側）請負契約の締結",
+      "title": "三宅町特定教育・保育施設及び特定地域型保育事業の運営の基準に関する条例の一部を改正する条例の制定について",
       "result": "原案可決",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "miyake-r8-december-12",
+      "session_id": "r8-december",
+      "number_label": "議案第55号",
+      "kind": "議案",
+      "title": "三宅町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "miyake-r8-december-13",
+      "session_id": "r8-december",
+      "number_label": "議案第56号",
+      "kind": "議案",
+      "title": "奈良県市町村総合事務組合規約の変更について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "miyake-r8-december-14",
+      "session_id": "r8-december",
+      "number_label": "議案第57号",
+      "kind": "議案",
+      "title": "財産の無償貸与について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "miyake-r8-december-15",
+      "session_id": "r8-december",
+      "number_label": "議案第58号",
+      "kind": "議案",
+      "title": "定住自立圏の形成に関する協定書の一部を変更する協定書の締結について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "miyake-r8-december-16",
+      "session_id": "r8-december",
+      "number_label": "議案第59号",
+      "kind": "議案",
+      "title": "財産の取得について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "miyake-r8-december-17",
+      "session_id": "r8-december",
+      "number_label": "議案第60号",
+      "kind": "議案",
+      "title": "三宅町保健福祉施設あざさ苑の指定管理者の指定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "miyake-r8-december-18",
+      "session_id": "r8-december",
+      "number_label": "承認第6号",
+      "kind": "承認",
+      "title": "財産の取得に関する専決処分の承認について",
+      "result": "原案承認",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "miyake-r8-december-19",
+      "session_id": "r8-december",
+      "number_label": "選挙第1号",
+      "kind": "選挙",
+      "title": "奈良県広域水道企業団議会議員の選挙",
+      "result": "選挙",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "miyake-r8-december-20",
+      "session_id": "r8-december",
+      "number_label": "発委第1号",
+      "kind": "発委",
+      "title": "三宅町議会の個人情報の保護に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "miyake-r8-december-21",
+      "session_id": "r8-december",
+      "number_label": "発議第2号",
+      "kind": "発議",
+      "title": "非核三原則の堅持を求める意見書",
+      "result": "原案否決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "miyake-r8-december-22",
+      "session_id": "r8-december",
+      "number_label": "発議第3号",
+      "kind": "発議",
+      "title": "女性差別撤廃条約選択議定書の批准を求める意見書",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf",
       "source_is_pdf": true,
       "sort_order": 22
     },
     {
-      "id": "kawanishi-r8-september-23",
-      "session_id": "r8-september",
-      "number_label": "同意第5号",
-      "kind": "同意",
-      "title": "川西町公平委員会委員の選任",
-      "result": "原案同意",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
+      "id": "miyake-r8-december-23",
+      "session_id": "r8-december",
+      "number_label": "議案第61号",
+      "kind": "議案",
+      "title": "令和8年度三宅町一般会計第4回補正予算について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf",
       "source_is_pdf": true,
       "sort_order": 23
     },
     {
-      "id": "kawanishi-r8-september-24",
-      "session_id": "r8-september",
-      "number_label": "同意第6号",
-      "kind": "同意",
-      "title": "川西町教育委員会委員の任命",
-      "result": "原案同意",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
+      "id": "miyake-r8-december-24",
+      "session_id": "r8-december",
+      "number_label": "議案第62号",
+      "kind": "議案",
+      "title": "町長及び副町長の給与の減額に関する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf",
       "source_is_pdf": true,
       "sort_order": 24
-    },
-    {
-      "id": "kawanishi-r8-september-25",
-      "session_id": "r8-september",
-      "number_label": "発議第3号",
-      "kind": "発議",
-      "title": "川西町議会会議規則の一部改正",
-      "result": "原案可決",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
-      "source_is_pdf": true,
-      "sort_order": 25
-    },
-    {
-      "id": "kawanishi-r8-september-26",
-      "session_id": "r8-september",
-      "number_label": "発議第4号",
-      "kind": "発議",
-      "title": "認定第1号令和7年度川西町一般会計決算認定に対する付帯決議",
-      "result": "原案可決",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
-      "source_is_pdf": true,
-      "sort_order": 26
-    },
-    {
-      "id": "kawanishi-r8-september-27",
-      "session_id": "r8-september",
-      "number_label": "発議第5号",
-      "kind": "発議",
-      "title": "女性差別撤廃条約選択議定書の批准を求める意見書",
-      "result": "原案採択",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf",
-      "source_is_pdf": true,
-      "sort_order": 27
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "kawanishi-r8-may-extra-01",
+      "bill_id": "miyake-r8-june-01",
       "level": "normal",
-      "summary": "「川西町税条例の一部を改正する条例の専決処分」は、令和8年第2回川西町議会臨時会の議会だより（広報「川西」掲載）に承認第2号として掲載されています。結果は「原案承認」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「川西町税条例の一部を改正する条例の専決処分」は、令和8年第2回川西町議会臨時会の議会だより（広報「川西」掲載）に承認第2号として掲載されています。結果は「原案承認」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf"
+      "summary": "「令和8年度三宅町一般会計第1回補正予算について」は、令和8年6月三宅町議会第2回定例会の公式審議結果に議案第25号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度三宅町一般会計第1回補正予算について」は、令和8年6月三宅町議会第2回定例会の公式審議結果に議案第25号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_16134_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-may-extra-02",
+      "bill_id": "miyake-r8-june-02",
       "level": "normal",
-      "summary": "「川西町国民健康保険税条例の一部を改正する条例の専決処分」は、令和8年第2回川西町議会臨時会の議会だより（広報「川西」掲載）に承認第3号として掲載されています。結果は「原案承認」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「川西町国民健康保険税条例の一部を改正する条例の専決処分」は、令和8年第2回川西町議会臨時会の議会だより（広報「川西」掲載）に承認第3号として掲載されています。結果は「原案承認」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf"
+      "summary": "「令和8年度三宅町介護保険特別会計第1回補正予算について」は、令和8年6月三宅町議会第2回定例会の公式審議結果に議案第26号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度三宅町介護保険特別会計第1回補正予算について」は、令和8年6月三宅町議会第2回定例会の公式審議結果に議案第26号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_16134_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-may-extra-03",
+      "bill_id": "miyake-r8-june-03",
       "level": "normal",
-      "summary": "「川西町監査委員の選任につき同意を求めることについて」は、令和8年第2回川西町議会臨時会の議会だより（広報「川西」掲載）に同意第1号として掲載されています。結果は「原案同意」です。賛成全員。阪本学氏の選任。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「川西町監査委員の選任につき同意を求めることについて」は、令和8年第2回川西町議会臨時会の議会だより（広報「川西」掲載）に同意第1号として掲載されています。結果は「原案同意」です。賛成全員。阪本学氏の選任。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf"
+      "summary": "「令和8年度三宅町下水道事業会計第1回補正予算について」は、令和8年6月三宅町議会第2回定例会の公式審議結果に議案第27号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度三宅町下水道事業会計第1回補正予算について」は、令和8年6月三宅町議会第2回定例会の公式審議結果に議案第27号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_16134_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-june-01",
+      "bill_id": "miyake-r8-june-04",
       "level": "normal",
-      "summary": "「令和7年度川西町一般会計補正予算の専決処分」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に承認第4号として掲載されています。結果は「原案承認」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「令和7年度川西町一般会計補正予算の専決処分」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に承認第4号として掲載されています。結果は「原案承認」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf"
+      "summary": "「三宅町消防団員等公務災害補償条例の一部を改正する条例の制定について」は、令和8年6月三宅町議会第2回定例会の公式審議結果に議案第28号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三宅町消防団員等公務災害補償条例の一部を改正する条例の制定について」は、令和8年6月三宅町議会第2回定例会の公式審議結果に議案第28号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_16134_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-june-02",
+      "bill_id": "miyake-r8-june-05",
       "level": "normal",
-      "summary": "「令和7年度川西町介護保険事業勘定特別会計補正予算の専決処分」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に承認第5号として掲載されています。結果は「原案承認」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「令和7年度川西町介護保険事業勘定特別会計補正予算の専決処分」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に承認第5号として掲載されています。結果は「原案承認」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf"
+      "summary": "「三宅町税条例の一部を改正する条例の制定について」は、令和8年6月三宅町議会第2回定例会の公式審議結果に議案第29号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三宅町税条例の一部を改正する条例の制定について」は、令和8年6月三宅町議会第2回定例会の公式審議結果に議案第29号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_16134_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-june-03",
+      "bill_id": "miyake-r8-june-06",
       "level": "normal",
-      "summary": "「令和8年度川西町一般会計補正予算」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に議案第35号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「令和8年度川西町一般会計補正予算」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に議案第35号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf"
+      "summary": "「三宅町児童館設置条例を廃止する条例の制定について」は、令和8年6月三宅町議会第2回定例会の公式審議結果に議案第30号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三宅町児童館設置条例を廃止する条例の制定について」は、令和8年6月三宅町議会第2回定例会の公式審議結果に議案第30号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_16134_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-june-04",
+      "bill_id": "miyake-r8-june-07",
       "level": "normal",
-      "summary": "「令和8年度川西町国民健康保険特別会計補正予算」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に議案第36号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「令和8年度川西町国民健康保険特別会計補正予算」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に議案第36号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf"
+      "summary": "「工事請負変更契約の締結について（工業ゾーン三宅1号線道路改良工事（6期））」は、令和8年6月三宅町議会第2回定例会の公式審議結果に議案第31号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「工事請負変更契約の締結について（工業ゾーン三宅1号線道路改良工事（6期））」は、令和8年6月三宅町議会第2回定例会の公式審議結果に議案第31号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_16134_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-june-05",
+      "bill_id": "miyake-r8-june-08",
       "level": "normal",
-      "summary": "「令和8年度川西町後期高齢者医療特別会計補正予算」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に議案第37号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「令和8年度川西町後期高齢者医療特別会計補正予算」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に議案第37号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf"
+      "summary": "「財産の取得について（職員用端末）」は、令和8年6月三宅町議会第2回定例会の公式審議結果に議案第32号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「財産の取得について（職員用端末）」は、令和8年6月三宅町議会第2回定例会の公式審議結果に議案第32号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_16134_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-june-06",
+      "bill_id": "miyake-r8-june-09",
       "level": "normal",
-      "summary": "「令和8年度川西町介護保険事業勘定特別会計補正予算」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に議案第38号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「令和8年度川西町介護保険事業勘定特別会計補正予算」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に議案第38号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf"
+      "summary": "「三宅町国民健康保険税条例の一部を改正する条例の専決処分の承認について」は、令和8年6月三宅町議会第2回定例会の公式審議結果に承認第3号として掲載されています。結果は「原案承認」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三宅町国民健康保険税条例の一部を改正する条例の専決処分の承認について」は、令和8年6月三宅町議会第2回定例会の公式審議結果に承認第3号として掲載されています。結果は「原案承認」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_16134_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-june-07",
+      "bill_id": "miyake-r8-june-10",
       "level": "normal",
-      "summary": "「川西町長等の損害賠償責任の一部免責に関する条例の制定」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に議案第39号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「川西町長等の損害賠償責任の一部免責に関する条例の制定」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に議案第39号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf"
+      "summary": "「三宅町税条例の一部を改正する条例の専決処分の承認について」は、令和8年6月三宅町議会第2回定例会の公式審議結果に承認第4号として掲載されています。結果は「原案承認」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三宅町税条例の一部を改正する条例の専決処分の承認について」は、令和8年6月三宅町議会第2回定例会の公式審議結果に承認第4号として掲載されています。結果は「原案承認」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_16134_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-june-08",
+      "bill_id": "miyake-r8-june-11",
       "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に諮問第1号として掲載されています。結果は「原案推薦」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「人権擁護委員候補者の推薦」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に諮問第1号として掲載されています。結果は「原案推薦」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf"
+      "summary": "「令和7年度三宅町一般会計第8回補正予算の専決処分の報告について」は、令和8年6月三宅町議会第2回定例会の公式審議結果に報告第3号として掲載されています。結果は「報告」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度三宅町一般会計第8回補正予算の専決処分の報告について」は、令和8年6月三宅町議会第2回定例会の公式審議結果に報告第3号として掲載されています。結果は「報告」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_16134_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-june-09",
+      "bill_id": "miyake-r8-june-12",
       "level": "normal",
-      "summary": "「固定資産評価審査委員会委員の選任」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に同意第3号として掲載されています。結果は「原案同意」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「固定資産評価審査委員会委員の選任」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に同意第3号として掲載されています。結果は「原案同意」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf"
+      "summary": "「令和7年度三宅町一般会計予算繰越明許費繰越計算書の報告について」は、令和8年6月三宅町議会第2回定例会の公式審議結果に報告第4号として掲載されています。結果は「報告」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度三宅町一般会計予算繰越明許費繰越計算書の報告について」は、令和8年6月三宅町議会第2回定例会の公式審議結果に報告第4号として掲載されています。結果は「報告」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_16134_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-june-10",
+      "bill_id": "miyake-r8-june-13",
       "level": "normal",
-      "summary": "「川西町農業委員会委員の任命」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に同意第4号として掲載されています。結果は「原案同意」です。賛成全員。候補者14名。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「川西町農業委員会委員の任命」は、令和8年第2回川西町議会定例会の議会だより（広報「川西」掲載）に同意第4号として掲載されています。結果は「原案同意」です。賛成全員。候補者14名。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8924/202608koho.pdf"
+      "summary": "「三宅町固定資産評価審査委員会委員の選任について」は、令和8年6月三宅町議会第2回定例会の公式審議結果に同意第4号として掲載されています。結果は「原案同意」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三宅町固定資産評価審査委員会委員の選任について」は、令和8年6月三宅町議会第2回定例会の公式審議結果に同意第4号として掲載されています。結果は「原案同意」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_16134_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-september-01",
+      "bill_id": "miyake-r8-september-01",
       "level": "normal",
-      "summary": "「令和7年度川西町一般会計決算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に認定第1号として掲載されています。結果は「原案認定」です。賛成9・反対1（議会だより賛否表より。副議長は表決に加わらず、議長欠席）。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「令和7年度川西町一般会計決算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に認定第1号として掲載されています。結果は「原案認定」です。賛成9・反対1（議会だより賛否表より。副議長は表決に加わらず、議長欠席）。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
+      "summary": "「三宅町決算審査特別委員会委員の選任について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に選任第2号として掲載されています。結果は「選任」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三宅町決算審査特別委員会委員の選任について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に選任第2号として掲載されています。結果は「選任」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-september-02",
+      "bill_id": "miyake-r8-september-02",
       "level": "normal",
-      "summary": "「令和7年度川西町国民健康保険特別会計決算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に認定第2号として掲載されています。結果は「原案認定」です。賛成9・反対1（議会だより賛否表より）。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「令和7年度川西町国民健康保険特別会計決算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に認定第2号として掲載されています。結果は「原案認定」です。賛成9・反対1（議会だより賛否表より）。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
+      "summary": "「令和7年度三宅町一般会計決算認定について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に認定第1号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度三宅町一般会計決算認定について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に認定第1号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-september-03",
+      "bill_id": "miyake-r8-september-03",
       "level": "normal",
-      "summary": "「令和7年度川西町後期高齢者医療特別会計決算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に認定第3号として掲載されています。結果は「原案認定」です。賛成9・反対1（議会だより賛否表より）。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「令和7年度川西町後期高齢者医療特別会計決算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に認定第3号として掲載されています。結果は「原案認定」です。賛成9・反対1（議会だより賛否表より）。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
+      "summary": "「令和7年度三宅町国民健康保険特別会計決算認定について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に認定第2号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度三宅町国民健康保険特別会計決算認定について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に認定第2号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-september-04",
+      "bill_id": "miyake-r8-september-04",
       "level": "normal",
-      "summary": "「令和7年度川西町介護保険事業勘定特別会計決算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に認定第4号として掲載されています。結果は「原案認定」です。賛成9・反対1（議会だより賛否表より）。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「令和7年度川西町介護保険事業勘定特別会計決算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に認定第4号として掲載されています。結果は「原案認定」です。賛成9・反対1（議会だより賛否表より）。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
+      "summary": "「令和7年度三宅町介護保険特別会計決算認定について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に認定第3号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度三宅町介護保険特別会計決算認定について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に認定第3号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-september-05",
+      "bill_id": "miyake-r8-september-05",
       "level": "normal",
-      "summary": "「令和7年度川西町介護保険介護サービス事業勘定特別会計決算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に認定第5号として掲載されています。結果は「原案認定」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「令和7年度川西町介護保険介護サービス事業勘定特別会計決算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に認定第5号として掲載されています。結果は「原案認定」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
+      "summary": "「令和7年度三宅町後期高齢者医療特別会計決算認定について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に認定第4号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度三宅町後期高齢者医療特別会計決算認定について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に認定第4号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-september-06",
+      "bill_id": "miyake-r8-september-06",
       "level": "normal",
-      "summary": "「令和7年度川西町住宅新築資金等貸付事業特別会計決算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に認定第6号として掲載されています。結果は「原案認定」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「令和7年度川西町住宅新築資金等貸付事業特別会計決算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に認定第6号として掲載されています。結果は「原案認定」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
+      "summary": "「令和7年度三宅町下水道事業会計決算認定について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に認定第5号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度三宅町下水道事業会計決算認定について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に認定第5号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-september-07",
+      "bill_id": "miyake-r8-september-07",
       "level": "normal",
-      "summary": "「令和7年度川西町下水道事業会計決算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に認定第7号として掲載されています。結果は「原案認定」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「令和7年度川西町下水道事業会計決算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に認定第7号として掲載されています。結果は「原案認定」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
+      "summary": "「令和8年度三宅町一般会計第2回補正予算について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に議案第33号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度三宅町一般会計第2回補正予算について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に議案第33号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-september-08",
+      "bill_id": "miyake-r8-september-08",
       "level": "normal",
-      "summary": "「令和8年度川西町一般会計補正予算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第40号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「令和8年度川西町一般会計補正予算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第40号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
+      "summary": "「令和8年度三宅町国民健康保険特別会計第1回補正予算について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に議案第34号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度三宅町国民健康保険特別会計第1回補正予算について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に議案第34号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-september-09",
+      "bill_id": "miyake-r8-september-09",
       "level": "normal",
-      "summary": "「令和8年度川西町国民健康保険特別会計補正予算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第41号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「令和8年度川西町国民健康保険特別会計補正予算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第41号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
+      "summary": "「令和8年度三宅町介護保険特別会計第2回補正予算について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に議案第35号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度三宅町介護保険特別会計第2回補正予算について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に議案第35号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-september-10",
+      "bill_id": "miyake-r8-september-10",
       "level": "normal",
-      "summary": "「令和8年度川西町後期高齢者医療特別会計補正予算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第42号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「令和8年度川西町後期高齢者医療特別会計補正予算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第42号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
+      "summary": "「三宅町印鑑条例の一部を改正する条例の制定について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に議案第36号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三宅町印鑑条例の一部を改正する条例の制定について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に議案第36号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-september-11",
+      "bill_id": "miyake-r8-september-11",
       "level": "normal",
-      "summary": "「令和8年度川西町介護保険事業勘定特別会計補正予算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第43号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「令和8年度川西町介護保険事業勘定特別会計補正予算」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第43号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
+      "summary": "「三宅町子ども医療費助成条例の一部を改正する条例の制定について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に議案第37号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三宅町子ども医療費助成条例の一部を改正する条例の制定について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に議案第37号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-september-12",
+      "bill_id": "miyake-r8-september-12",
       "level": "normal",
-      "summary": "「川西町印鑑条例の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第44号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「川西町印鑑条例の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第44号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
+      "summary": "「三宅町心身障害者医療費助成条例の一部を改正する条例の制定について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に議案第38号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三宅町心身障害者医療費助成条例の一部を改正する条例の制定について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に議案第38号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-september-13",
+      "bill_id": "miyake-r8-september-13",
       "level": "normal",
-      "summary": "「川西町会計年度任用職員の給与及び費用弁償に関する条例の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第45号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「川西町会計年度任用職員の給与及び費用弁償に関する条例の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第45号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
+      "summary": "「三宅町ひとり親家庭等医療費助成条例の一部を改正する条例の制定について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に議案第39号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三宅町ひとり親家庭等医療費助成条例の一部を改正する条例の制定について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に議案第39号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-september-14",
+      "bill_id": "miyake-r8-september-14",
       "level": "normal",
-      "summary": "「川西町税条例の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第46号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「川西町税条例の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第46号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
+      "summary": "「三宅町債権管理条例の一部を改正する条例の制定について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に議案第40号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三宅町債権管理条例の一部を改正する条例の制定について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に議案第40号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-september-15",
+      "bill_id": "miyake-r8-september-15",
       "level": "normal",
-      "summary": "「川西町子ども医療費助成条例の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第47号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「川西町子ども医療費助成条例の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第47号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
+      "summary": "「債権の放棄について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に議案第41号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「債権の放棄について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に議案第41号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-september-16",
+      "bill_id": "miyake-r8-september-16",
       "level": "normal",
-      "summary": "「川西町ひとり親家庭等医療費助成条例の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第48号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「川西町ひとり親家庭等医療費助成条例の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第48号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
+      "summary": "「債権の放棄について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に議案第42号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「債権の放棄について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に議案第42号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-september-17",
+      "bill_id": "miyake-r8-september-17",
       "level": "normal",
-      "summary": "「川西町心身障害者医療費助成条例の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第49号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「川西町心身障害者医療費助成条例の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第49号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
+      "summary": "「三宅町道路線の認定及び変更について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に議案第43号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三宅町道路線の認定及び変更について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に議案第43号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-september-18",
+      "bill_id": "miyake-r8-september-18",
       "level": "normal",
-      "summary": "「企業職員の給与の種類及び基準に関する条例の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第50号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「企業職員の給与の種類及び基準に関する条例の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第50号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
+      "summary": "「令和8年度三宅町後期高齢者医療特別会計第1回補正予算の専決処分の承認について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に承認第5号として掲載されています。結果は「原案承認」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度三宅町後期高齢者医療特別会計第1回補正予算の専決処分の承認について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に承認第5号として掲載されています。結果は「原案承認」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-september-19",
+      "bill_id": "miyake-r8-september-19",
       "level": "normal",
-      "summary": "「川西町消防団員等公務災害補償条例の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第51号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「川西町消防団員等公務災害補償条例の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第51号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
+      "summary": "「令和7年度三宅町土地開発公社決算の報告について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に報告第5号として掲載されています。結果は「報告」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度三宅町土地開発公社決算の報告について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に報告第5号として掲載されています。結果は「報告」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-september-20",
+      "bill_id": "miyake-r8-september-20",
       "level": "normal",
-      "summary": "「梅戸体育館屋根改修他工事請負契約の締結」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第52号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「梅戸体育館屋根改修他工事請負契約の締結」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第52号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
+      "summary": "「三宅町教育委員会委員の任命について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に同意第5号として掲載されています。結果は「原案同意」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三宅町教育委員会委員の任命について」は、令和8年9月三宅町議会第3回定例会の公式審議結果に同意第5号として掲載されています。結果は「原案同意」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-september-21",
+      "bill_id": "miyake-r8-september-21",
       "level": "normal",
-      "summary": "「財産の取得」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第53号として掲載されています。結果は「原案可決」です。賛成全員。コミュニティバス車両の更新。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「財産の取得」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第53号として掲載されています。結果は「原案可決」です。賛成全員。コミュニティバス車両の更新。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
+      "summary": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年9月三宅町議会第3回定例会の公式審議結果に諮問第1号として掲載されています。結果は「適任」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年9月三宅町議会第3回定例会の公式審議結果に諮問第1号として掲載されています。結果は「適任」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_17396_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-september-22",
+      "bill_id": "miyake-r8-december-01",
       "level": "normal",
-      "summary": "「町道下永84号線道路新設工事（南工区・南側）請負契約の締結」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第54号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「町道下永84号線道路新設工事（南工区・南側）請負契約の締結」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に議案第54号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
+      "summary": "「令和8年度三宅町一般会計第3回補正予算について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第44号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度三宅町一般会計第3回補正予算について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第44号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-september-23",
+      "bill_id": "miyake-r8-december-02",
       "level": "normal",
-      "summary": "「川西町公平委員会委員の選任」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に同意第5号として掲載されています。結果は「原案同意」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「川西町公平委員会委員の選任」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に同意第5号として掲載されています。結果は「原案同意」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
+      "summary": "「令和8年度三宅町国民健康保険特別会計第2回補正予算について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第45号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度三宅町国民健康保険特別会計第2回補正予算について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第45号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-september-24",
+      "bill_id": "miyake-r8-december-03",
       "level": "normal",
-      "summary": "「川西町教育委員会委員の任命」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に同意第6号として掲載されています。結果は「原案同意」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「川西町教育委員会委員の任命」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に同意第6号として掲載されています。結果は「原案同意」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
+      "summary": "「令和8年度三宅町下水道事業会計第2回補正予算について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第46号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度三宅町下水道事業会計第2回補正予算について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第46号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-september-25",
+      "bill_id": "miyake-r8-december-04",
       "level": "normal",
-      "summary": "「川西町議会会議規則の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に発議第3号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「川西町議会会議規則の一部改正」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に発議第3号として掲載されています。結果は「原案可決」です。賛成全員。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
+      "summary": "「特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例の制定について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第47号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例の制定について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第47号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-september-26",
+      "bill_id": "miyake-r8-december-05",
       "level": "normal",
-      "summary": "「認定第1号令和7年度川西町一般会計決算認定に対する付帯決議」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に発議第4号として掲載されています。結果は「原案可決」です。賛成9・反対1（議会だより賛否表より）。不適切な財務処理について原因の究明と管理監督責任の明確化などを求めるもの。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「認定第1号令和7年度川西町一般会計決算認定に対する付帯決議」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に発議第4号として掲載されています。結果は「原案可決」です。賛成9・反対1（議会だより賛否表より）。不適切な財務処理について原因の究明と管理監督責任の明確化などを求めるもの。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
+      "summary": "「三宅町議会議員の議員報酬等に関する条例の一部を改正する条例の制定について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第48号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三宅町議会議員の議員報酬等に関する条例の一部を改正する条例の制定について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第48号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf"
     },
     {
-      "bill_id": "kawanishi-r8-september-27",
+      "bill_id": "miyake-r8-december-06",
       "level": "normal",
-      "summary": "「女性差別撤廃条約選択議定書の批准を求める意見書」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に発議第5号として掲載されています。結果は「原案採択」です。賛成8・反対2（議会だより賛否表より）。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "body": "「女性差別撤廃条約選択議定書の批准を求める意見書」は、令和8年第3回川西町議会定例会の議会だより（広報「川西」掲載）に発議第5号として掲載されています。結果は「原案採択」です。賛成8・反対2（議会だより賛否表より）。公式資料（川西町公式ウェブサイト）に基づきます。",
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000009/9049/202611koho.pdf"
+      "summary": "「一般職の職員の給与に関する条例の一部を改正する条例の制定について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第49号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「一般職の職員の給与に関する条例の一部を改正する条例の制定について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第49号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf"
+    },
+    {
+      "bill_id": "miyake-r8-december-07",
+      "level": "normal",
+      "summary": "「三宅町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例の制定について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第50号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三宅町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例の制定について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第50号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf"
+    },
+    {
+      "bill_id": "miyake-r8-december-08",
+      "level": "normal",
+      "summary": "「三宅町認可地縁団体印鑑条例の一部を改正する条例の制定について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第51号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三宅町認可地縁団体印鑑条例の一部を改正する条例の制定について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第51号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf"
+    },
+    {
+      "bill_id": "miyake-r8-december-09",
+      "level": "normal",
+      "summary": "「三宅町地域経済牽引事業の促進に係る固定資産税の課税免除に関する条例の一部を改正する条例の制定について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第52号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三宅町地域経済牽引事業の促進に係る固定資産税の課税免除に関する条例の一部を改正する条例の制定について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第52号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf"
+    },
+    {
+      "bill_id": "miyake-r8-december-10",
+      "level": "normal",
+      "summary": "「三宅町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第53号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三宅町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第53号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf"
+    },
+    {
+      "bill_id": "miyake-r8-december-11",
+      "level": "normal",
+      "summary": "「三宅町特定教育・保育施設及び特定地域型保育事業の運営の基準に関する条例の一部を改正する条例の制定について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第54号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三宅町特定教育・保育施設及び特定地域型保育事業の運営の基準に関する条例の一部を改正する条例の制定について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第54号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf"
+    },
+    {
+      "bill_id": "miyake-r8-december-12",
+      "level": "normal",
+      "summary": "「三宅町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第55号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三宅町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第55号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf"
+    },
+    {
+      "bill_id": "miyake-r8-december-13",
+      "level": "normal",
+      "summary": "「奈良県市町村総合事務組合規約の変更について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第56号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「奈良県市町村総合事務組合規約の変更について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第56号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf"
+    },
+    {
+      "bill_id": "miyake-r8-december-14",
+      "level": "normal",
+      "summary": "「財産の無償貸与について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第57号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「財産の無償貸与について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第57号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf"
+    },
+    {
+      "bill_id": "miyake-r8-december-15",
+      "level": "normal",
+      "summary": "「定住自立圏の形成に関する協定書の一部を変更する協定書の締結について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第58号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「定住自立圏の形成に関する協定書の一部を変更する協定書の締結について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第58号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf"
+    },
+    {
+      "bill_id": "miyake-r8-december-16",
+      "level": "normal",
+      "summary": "「財産の取得について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第59号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「財産の取得について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第59号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf"
+    },
+    {
+      "bill_id": "miyake-r8-december-17",
+      "level": "normal",
+      "summary": "「三宅町保健福祉施設あざさ苑の指定管理者の指定について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第60号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三宅町保健福祉施設あざさ苑の指定管理者の指定について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第60号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf"
+    },
+    {
+      "bill_id": "miyake-r8-december-18",
+      "level": "normal",
+      "summary": "「財産の取得に関する専決処分の承認について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に承認第6号として掲載されています。結果は「原案承認」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「財産の取得に関する専決処分の承認について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に承認第6号として掲載されています。結果は「原案承認」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf"
+    },
+    {
+      "bill_id": "miyake-r8-december-19",
+      "level": "normal",
+      "summary": "「奈良県広域水道企業団議会議員の選挙」は、令和8年12月三宅町議会第4回定例会の公式審議結果に選挙第1号として掲載されています。結果は「選挙」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「奈良県広域水道企業団議会議員の選挙」は、令和8年12月三宅町議会第4回定例会の公式審議結果に選挙第1号として掲載されています。結果は「選挙」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf"
+    },
+    {
+      "bill_id": "miyake-r8-december-20",
+      "level": "normal",
+      "summary": "「三宅町議会の個人情報の保護に関する条例の一部を改正する条例の制定について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に発委第1号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三宅町議会の個人情報の保護に関する条例の一部を改正する条例の制定について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に発委第1号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf"
+    },
+    {
+      "bill_id": "miyake-r8-december-21",
+      "level": "normal",
+      "summary": "「非核三原則の堅持を求める意見書」は、令和8年12月三宅町議会第4回定例会の公式審議結果に発議第2号として掲載されています。結果は「原案否決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「非核三原則の堅持を求める意見書」は、令和8年12月三宅町議会第4回定例会の公式審議結果に発議第2号として掲載されています。結果は「原案否決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf"
+    },
+    {
+      "bill_id": "miyake-r8-december-22",
+      "level": "normal",
+      "summary": "「女性差別撤廃条約選択議定書の批准を求める意見書」は、令和8年12月三宅町議会第4回定例会の公式審議結果に発議第3号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「女性差別撤廃条約選択議定書の批准を求める意見書」は、令和8年12月三宅町議会第4回定例会の公式審議結果に発議第3号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf"
+    },
+    {
+      "bill_id": "miyake-r8-december-23",
+      "level": "normal",
+      "summary": "「令和8年度三宅町一般会計第4回補正予算について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第61号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度三宅町一般会計第4回補正予算について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第61号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf"
+    },
+    {
+      "bill_id": "miyake-r8-december-24",
+      "level": "normal",
+      "summary": "「町長及び副町長の給与の減額に関する条例の制定について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第62号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「町長及び副町長の給与の減額に関する条例の制定について」は、令和8年12月三宅町議会第4回定例会の公式審議結果に議案第62号として掲載されています。結果は「原案可決」です。公式資料（三宅町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/life/8554_18451_misc.pdf"
     }
   ],
-  "general_questions": [],
+  "general_questions": [
+    {
+      "session_id": "r8-june",
+      "member_name": "森内哲也",
+      "faction": null,
+      "topics": [
+        "行政組織の改編とその検証"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/attachment/5720.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "辰巳光則",
+      "faction": null,
+      "topics": [
+        "三宅町石見駅前のヤング・イノベーション・レジデンス予定地がインターナショナルスクール誘致の候補地に上っている件について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/attachment/5720.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "松本健",
+      "faction": null,
+      "topics": [
+        "道路補修事業における業務管理について",
+        "役場内の全体の業務管理について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/attachment/5720.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "池田年夫",
+      "faction": null,
+      "topics": [
+        "子供向け防衛白書の児童・生徒への配布について",
+        "いえいろは株式会社について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/attachment/5720.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "久保憲史",
+      "faction": null,
+      "topics": [
+        "幼児園の待機児童について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/attachment/5720.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "渡辺哲久",
+      "faction": null,
+      "topics": [
+        "下水道管路の全国特別重点調査の結果について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/attachment/5720.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "森内哲也",
+      "faction": null,
+      "topics": [
+        "町内に点在する公共施設の管理について",
+        "地域の避難所における防災備品などの配備体制について",
+        "石見駅前の県有地の活用について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/attachment/5976.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "川鰭実希子",
+      "faction": null,
+      "topics": [
+        "災害時プラットフォームの構築について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/attachment/5976.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "辰巳光則",
+      "faction": null,
+      "topics": [
+        "三宅小学校、式下中学校の避難器具の状況について",
+        "近年の酷暑による熱中症対策の取組について",
+        "三宅小学校、式下中学校の水泳の授業について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/attachment/5976.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "松本健",
+      "faction": null,
+      "topics": [
+        "三宅町の施設・インフラの維持費用について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/attachment/5976.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "池田年夫",
+      "faction": null,
+      "topics": [
+        "体育館等に空調設備設置について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/attachment/5976.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "渡辺哲久",
+      "faction": null,
+      "topics": [
+        "個人情報保護法の改悪に対する対応について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.miyake.lg.jp/uploaded/attachment/5976.pdf",
+      "sort_order": 6
+    }
+  ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "松波芳子",
+      "name": "梅本睦男",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf"
+      "source_url": "https://www.town.miyake.lg.jp/site/gikai/1128.html"
     },
     {
       "seat_number": 2,
-      "name": "齋藤麻由",
-      "role": "副議長",
+      "name": "久保憲史",
+      "role": null,
       "faction": null,
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf"
+      "source_url": "https://www.town.miyake.lg.jp/site/gikai/1128.html"
     },
     {
       "seat_number": 3,
-      "name": "安達憲太郎",
+      "name": "川鰭実希子",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf"
+      "source_url": "https://www.town.miyake.lg.jp/site/gikai/1128.html"
     },
     {
       "seat_number": 4,
-      "name": "阪本学",
-      "role": null,
+      "name": "瀬角清司",
+      "role": "議長",
       "faction": null,
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf"
+      "source_url": "https://www.town.miyake.lg.jp/site/gikai/1128.html"
     },
     {
       "seat_number": 5,
-      "name": "弓仲利博",
+      "name": "松本健",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf"
+      "source_url": "https://www.town.miyake.lg.jp/site/gikai/1128.html"
     },
     {
       "seat_number": 6,
-      "name": "福山臣尾",
+      "name": "渡辺哲久",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf"
+      "source_url": "https://www.town.miyake.lg.jp/site/gikai/1128.html"
     },
     {
       "seat_number": 7,
-      "name": "堀格",
-      "role": null,
+      "name": "森内哲也",
+      "role": "副議長",
       "faction": null,
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf"
+      "source_url": "https://www.town.miyake.lg.jp/site/gikai/1128.html"
     },
     {
       "seat_number": 8,
-      "name": "安井知子",
+      "name": "辰巳光則",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf"
+      "source_url": "https://www.town.miyake.lg.jp/site/gikai/1128.html"
     },
     {
       "seat_number": 9,
-      "name": "伊藤彰夫",
+      "name": "池田年夫",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf"
-    },
-    {
-      "seat_number": 10,
-      "name": "石田三郎",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf"
-    },
-    {
-      "seat_number": 11,
-      "name": "寺澤秀和",
-      "role": "議長",
-      "faction": null,
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf"
-    },
-    {
-      "seat_number": 12,
-      "name": "芝和也",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000008/8889/202607koho.pdf"
+      "source_url": "https://www.town.miyake.lg.jp/site/gikai/1128.html"
     }
   ]
 }
