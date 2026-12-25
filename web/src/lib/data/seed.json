@@ -4,1523 +4,2308 @@
       "id": "r8-april-extra",
       "name": "令和8年第2回臨時会",
       "kind": "臨時会",
-      "starts_on": "2026-04-09",
-      "ends_on": "2026-04-09",
+      "starts_on": "2026-04-15",
+      "ends_on": "2026-04-15",
       "status": "held",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html",
+      "source_url": "https://www.town.koryo.nara.jp/0000007875.html",
       "sort_order": 1,
-      "summary": "議長・副議長選挙など12件を収録。議長に中川義弘議員、副議長に坂下早苗議員が選ばれました（令和8年4月9日改選）。"
+      "summary": "同意2件と議員提出の意見書1件の計3件を収録。いずれも全員一致でした（議会だより第134号別冊）。"
     },
     {
       "id": "r8-june",
-      "name": "令和8年第2回定例会（6月）",
+      "name": "令和8年第2回定例会",
       "kind": "定例会",
-      "starts_on": "2026-06-08",
-      "ends_on": "2026-06-17",
+      "starts_on": "2026-06-15",
+      "ends_on": "2026-06-26",
       "status": "held",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
       "sort_order": 2,
-      "summary": "16件、一般質問7名を収録。否決・不認定・不採択はありませんでした。"
+      "summary": "報告5件、農業委員会委員の同意14件を含む議案20件、議員提出議案3件の計28件と、一般質問13人を収録。報告は全員一致で承認され、その他も全員一致でした（議会だより第134号別冊）。"
+    },
+    {
+      "id": "r8-august-extra",
+      "name": "令和8年第3回臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-08-24",
+      "ends_on": "2026-08-24",
+      "status": "held",
+      "source_url": "https://www.town.koryo.nara.jp/0000008082.html",
+      "sort_order": 3,
+      "summary": "契約案件1件を収録。全員一致で可決されました（議会だより第135号別冊）。"
     },
     {
       "id": "r8-september",
-      "name": "令和8年第3回定例会（9月）",
+      "name": "令和8年第3回定例会",
       "kind": "定例会",
       "starts_on": "2026-09-04",
-      "ends_on": "2026-09-17",
+      "ends_on": "2026-09-25",
       "status": "held",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html",
-      "sort_order": 3,
-      "summary": "22件、一般質問9名を収録。令和7年度各会計決算5件は原案認定されました。否決・不認定・不採択はありませんでした。"
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
+      "sort_order": 4,
+      "summary": "報告6件、議案18件、請願1件、議員提出議案2件の計27件と、一般質問13人を収録。令和7年度決算の認定5件（議案第68号〜第71号・第74号）は賛成多数で認定され、請願第1号は採択されました（議会だより第135号別冊）。"
+    },
+    {
+      "id": "r8-october-extra",
+      "name": "令和8年第4回臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-10-09",
+      "ends_on": "2026-10-09",
+      "status": "held",
+      "source_url": "https://www.town.koryo.nara.jp/0000008156.html",
+      "sort_order": 5,
+      "summary": "契約案件2件を収録。いずれも全員一致で可決されました（議会だより第135号別冊）。"
     },
     {
       "id": "r8-december",
-      "name": "令和8年第4回定例会（12月）",
+      "name": "令和8年第4回定例会",
       "kind": "定例会",
-      "starts_on": "2026-12-09",
-      "ends_on": "2026-12-18",
+      "starts_on": "2026-12-08",
+      "ends_on": "2026-12-21",
       "status": "held",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12845.html",
-      "sort_order": 4,
-      "summary": "11件、一般質問7名を収録。審議結果は公式公表済みです。否決・不認定・不採択はありませんでした。"
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
+      "sort_order": 6,
+      "summary": "報告3件、議案23件、議員提出議案2件の計28件と、一般質問13人を収録。審議結果は公式公表済みです。答弁要旨は議会だより未発行のため未公表です。"
     },
     {
       "id": "r9-march",
-      "name": "令和9年3月定例会",
+      "name": "令和9年第1回定例会",
       "kind": "定例会",
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/kaiginittei/index.html",
-      "sort_order": 5,
-      "summary": "開催予定です。日程・議案は公式サイトで未公表です。"
+      "source_url": "https://www.town.koryo.nara.jp/0000003243.html",
+      "sort_order": 7,
+      "summary": "3月定例会として開催予定です。日程・議案・一般質問は公式未公表です。"
     }
   ],
   "bills": [
     {
-      "id": "oji-r8-april-extra-01",
+      "id": "koryo-r8-april-extra-01",
       "session_id": "r8-april-extra",
-      "number_label": "議第26号",
-      "kind": "議",
-      "title": "王寺町監査委員の選任について",
-      "result": "原案可決",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html",
+      "number_label": "議案第36号",
+      "kind": "同意",
+      "title": "広陵町固定資産評価審査委員会委員の選任につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.town.koryo.nara.jp/0000007875.html",
       "source_is_pdf": false,
       "sort_order": 1
     },
     {
-      "id": "oji-r8-april-extra-02",
+      "id": "koryo-r8-april-extra-02",
       "session_id": "r8-april-extra",
-      "number_label": "選挙第1号",
-      "kind": "選挙",
-      "title": "王寺町議会議長の選挙について",
-      "result": "投票選挙",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html",
+      "number_label": "議案第37号",
+      "kind": "同意",
+      "title": "広陵町監査委員の選任につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.town.koryo.nara.jp/0000007875.html",
       "source_is_pdf": false,
       "sort_order": 2
     },
     {
-      "id": "oji-r8-april-extra-03",
+      "id": "koryo-r8-april-extra-03",
       "session_id": "r8-april-extra",
-      "number_label": "選挙第2号",
-      "kind": "選挙",
-      "title": "王寺町議会副議長の選挙について",
-      "result": "投票選挙",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html",
+      "number_label": "議員提出議案第3号",
+      "kind": "意見書",
+      "title": "米国・イスラエルによるイランへの先制攻撃を非難し、武力行使の即時中止を求め、イランを含む関係各国に対し、対話のテーブルへの復帰を働きかける外交努力に、全力を尽くすことを求める意見書について",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000007875.html",
       "source_is_pdf": false,
       "sort_order": 3
     },
     {
-      "id": "oji-r8-april-extra-04",
-      "session_id": "r8-april-extra",
-      "number_label": "発議第3号",
-      "kind": "発議",
-      "title": "王寺町議会常任委員会の委員の選任について",
-      "result": "原案選任",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "oji-r8-april-extra-05",
-      "session_id": "r8-april-extra",
-      "number_label": "発議第4号",
-      "kind": "発議",
-      "title": "王寺町議会運営委員会の委員の選任について",
-      "result": "原案選任",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "oji-r8-april-extra-06",
-      "session_id": "r8-april-extra",
-      "number_label": "発議第5号",
-      "kind": "発議",
-      "title": "議会改革特別委員会の委員の選任について",
-      "result": "原案選任",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "oji-r8-april-extra-07",
-      "session_id": "r8-april-extra",
-      "number_label": "発議第6号",
-      "kind": "発議",
-      "title": "義務教育学校特別委員会の委員の選任について",
-      "result": "原案選任",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "oji-r8-april-extra-08",
-      "session_id": "r8-april-extra",
-      "number_label": "発議第7号",
-      "kind": "発議",
-      "title": "静香苑環境施設組合議会の議員の選挙について",
-      "result": "指名推薦",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "oji-r8-april-extra-09",
-      "session_id": "r8-april-extra",
-      "number_label": "発議第8号",
-      "kind": "発議",
-      "title": "香芝・王寺環境施設組合議会の議員の選出について",
-      "result": "原案選出",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "oji-r8-april-extra-10",
-      "session_id": "r8-april-extra",
-      "number_label": "発議第9号",
-      "kind": "発議",
-      "title": "奈良県葛城地区清掃事務組合議会の議員の選出について",
-      "result": "原案選出",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "oji-r8-april-extra-11",
-      "session_id": "r8-april-extra",
-      "number_label": "発議第10号",
-      "kind": "発議",
-      "title": "奈良県広域水道企業団議会議員の選挙について",
-      "result": "指名推薦",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "oji-r8-april-extra-12",
-      "session_id": "r8-april-extra",
-      "number_label": "議第27号",
-      "kind": "議",
-      "title": "王寺町消防委員会の委員の選出について",
-      "result": "原案選出",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html",
-      "source_is_pdf": false,
-      "sort_order": 12
-    },
-    {
-      "id": "oji-r8-june-01",
+      "id": "koryo-r8-june-01",
       "session_id": "r8-june",
-      "number_label": "報第3号",
+      "number_label": "報告第3号",
       "kind": "報告",
-      "title": "専決処分事項の報告について （王寺町税条例の一部を改正する条例について）",
+      "title": "広陵町税条例等の一部を改正する条例の専決処分の報告について",
       "result": "承認",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
       "source_is_pdf": false,
       "sort_order": 1
     },
     {
-      "id": "oji-r8-june-02",
+      "id": "koryo-r8-june-02",
       "session_id": "r8-june",
-      "number_label": "報第4号",
+      "number_label": "報告第4号",
       "kind": "報告",
-      "title": "専決処分事項の報告について （王寺町都市計画税条例の一部を改正する条例について）",
+      "title": "広陵町国民健康保険税条例の一部を改正する条例の専決処分の報告について",
       "result": "承認",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
       "source_is_pdf": false,
       "sort_order": 2
     },
     {
-      "id": "oji-r8-june-03",
+      "id": "koryo-r8-june-03",
       "session_id": "r8-june",
-      "number_label": "報第5号",
+      "number_label": "報告第5号",
       "kind": "報告",
-      "title": "専決処分事項の報告について （王寺町国民健康保険税条例等の一部を改正する条例について）",
-      "result": "承認",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html",
+      "title": "令和7年度広陵町一般会計予算繰越明許費繰越計算書の報告について",
+      "result": "報告",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
       "source_is_pdf": false,
       "sort_order": 3
     },
     {
-      "id": "oji-r8-june-04",
+      "id": "koryo-r8-june-04",
       "session_id": "r8-june",
-      "number_label": "報第6号",
+      "number_label": "報告第6号",
       "kind": "報告",
-      "title": "令和7年度王寺町一般会計予算繰越明許費繰越計算書について",
-      "result": "報告受理",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html",
+      "title": "令和7年度広陵町介護保険特別会計予算繰越明許費繰越計算書の報告について",
+      "result": "報告",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
       "source_is_pdf": false,
       "sort_order": 4
     },
     {
-      "id": "oji-r8-june-05",
+      "id": "koryo-r8-june-05",
       "session_id": "r8-june",
-      "number_label": "報第7号",
+      "number_label": "報告第7号",
       "kind": "報告",
-      "title": "令和7年度王寺町下水道事業会計予算繰越明許費繰越計算書について",
-      "result": "報告受理",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html",
+      "title": "令和7年度広陵町下水道事業会計予算繰越計算書の報告について",
+      "result": "報告",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
       "source_is_pdf": false,
       "sort_order": 5
     },
     {
-      "id": "oji-r8-june-06",
+      "id": "koryo-r8-june-06",
       "session_id": "r8-june",
-      "number_label": "議第28号",
-      "kind": "議",
-      "title": "王寺町功労者表彰の同意について",
-      "result": "原案同意",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html",
+      "number_label": "議案第38号",
+      "kind": "同意",
+      "title": "広陵町農業委員会委員の選任につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
       "source_is_pdf": false,
       "sort_order": 6
     },
     {
-      "id": "oji-r8-june-07",
+      "id": "koryo-r8-june-07",
       "session_id": "r8-june",
-      "number_label": "議第29号",
-      "kind": "議",
-      "title": "王寺町農業委員会委員の任命同意について",
-      "result": "原案同意",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html",
+      "number_label": "議案第39号",
+      "kind": "同意",
+      "title": "広陵町農業委員会委員の選任につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
       "source_is_pdf": false,
       "sort_order": 7
     },
     {
-      "id": "oji-r8-june-08",
+      "id": "koryo-r8-june-08",
       "session_id": "r8-june",
-      "number_label": "議第36号",
-      "kind": "議",
-      "title": "マイクロバスの購入契約について",
-      "result": "原案可決",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html",
+      "number_label": "議案第40号",
+      "kind": "同意",
+      "title": "広陵町農業委員会委員の選任につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
       "source_is_pdf": false,
       "sort_order": 8
     },
     {
-      "id": "oji-r8-june-09",
+      "id": "koryo-r8-june-09",
       "session_id": "r8-june",
-      "number_label": "議第30号",
-      "kind": "議",
-      "title": "令和8年度王寺町一般会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11726.html",
+      "number_label": "議案第41号",
+      "kind": "同意",
+      "title": "広陵町農業委員会委員の選任につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
       "source_is_pdf": false,
       "sort_order": 9
     },
     {
-      "id": "oji-r8-june-10",
+      "id": "koryo-r8-june-10",
       "session_id": "r8-june",
-      "number_label": "議第31号",
-      "kind": "議",
-      "title": "令和8年度王寺町下水道事業会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11726.html",
+      "number_label": "議案第42号",
+      "kind": "同意",
+      "title": "広陵町農業委員会委員の選任につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
       "source_is_pdf": false,
       "sort_order": 10
     },
     {
-      "id": "oji-r8-june-11",
+      "id": "koryo-r8-june-11",
       "session_id": "r8-june",
-      "number_label": "議第32号",
-      "kind": "議",
-      "title": "職員の特殊勤務手当に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11726.html",
+      "number_label": "議案第43号",
+      "kind": "同意",
+      "title": "広陵町農業委員会委員の選任につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
       "source_is_pdf": false,
       "sort_order": 11
     },
     {
-      "id": "oji-r8-june-12",
+      "id": "koryo-r8-june-12",
       "session_id": "r8-june",
-      "number_label": "議第33号",
-      "kind": "議",
-      "title": "王寺町職員の旅費に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11726.html",
+      "number_label": "議案第44号",
+      "kind": "同意",
+      "title": "広陵町農業委員会委員の選任につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
       "source_is_pdf": false,
       "sort_order": 12
     },
     {
-      "id": "oji-r8-june-13",
+      "id": "koryo-r8-june-13",
       "session_id": "r8-june",
-      "number_label": "議第34号",
-      "kind": "議",
-      "title": "王寺町税条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11726.html",
+      "number_label": "議案第45号",
+      "kind": "同意",
+      "title": "広陵町農業委員会委員の選任につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
       "source_is_pdf": false,
       "sort_order": 13
     },
     {
-      "id": "oji-r8-june-14",
+      "id": "koryo-r8-june-14",
       "session_id": "r8-june",
-      "number_label": "議第35号",
-      "kind": "議",
-      "title": "王寺町学童保育所条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11726.html",
+      "number_label": "議案第46号",
+      "kind": "同意",
+      "title": "広陵町農業委員会委員の選任につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
       "source_is_pdf": false,
       "sort_order": 14
     },
     {
-      "id": "oji-r8-june-15",
+      "id": "koryo-r8-june-15",
       "session_id": "r8-june",
-      "number_label": "議第37号",
-      "kind": "議",
-      "title": "久度中央広場整備工事（R8-3期工事）の請負契約について",
-      "result": "原案可決",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11726.html",
+      "number_label": "議案第47号",
+      "kind": "同意",
+      "title": "広陵町農業委員会委員の選任につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
       "source_is_pdf": false,
       "sort_order": 15
     },
     {
-      "id": "oji-r8-june-16",
+      "id": "koryo-r8-june-16",
       "session_id": "r8-june",
-      "number_label": "発議第11号",
-      "kind": "発議",
-      "title": "特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11726.html",
+      "number_label": "議案第48号",
+      "kind": "同意",
+      "title": "広陵町農業委員会委員の選任につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
       "source_is_pdf": false,
       "sort_order": 16
     },
     {
-      "id": "oji-r8-september-01",
-      "session_id": "r8-september",
-      "number_label": "報第8号",
-      "kind": "報告",
-      "title": "議会の委任による専決処分事項の報告 （王寺町認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について）",
-      "result": "報告受理",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "oji-r8-september-02",
-      "session_id": "r8-september",
-      "number_label": "報第9号",
-      "kind": "報告",
-      "title": "議会の委任による専決処分事項の報告 （王寺町子ども医療費助成条例等の一部を改正する条例について）",
-      "result": "報告受理",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "oji-r8-september-03",
-      "session_id": "r8-september",
-      "number_label": "議第38号",
-      "kind": "議",
-      "title": "人権擁護委員の推薦について",
-      "result": "原案同意",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "oji-r8-september-04",
-      "session_id": "r8-september",
-      "number_label": "議第39号",
-      "kind": "議",
-      "title": "王寺町固定資産評価審査委員会の委員の専任同意について",
-      "result": "原案同意",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "oji-r8-september-05",
-      "session_id": "r8-september",
-      "number_label": "発議第12号",
-      "kind": "発議",
-      "title": "令和7年度王寺町決算特別委員会の設置について",
-      "result": "原案可決",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "oji-r8-september-06",
-      "session_id": "r8-september",
-      "number_label": "発議第13号",
-      "kind": "発議",
-      "title": "令和7年度王寺町決算特別委員会の委員の選任について",
-      "result": "原案可決",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "oji-r8-september-07",
-      "session_id": "r8-september",
-      "number_label": "議第53号",
-      "kind": "議",
-      "title": "王寺町道路線の変更について",
-      "result": "原案可決",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "oji-r8-september-08",
-      "session_id": "r8-september",
-      "number_label": "議第54号",
-      "kind": "議",
-      "title": "王寺町やわらぎ会館改修工事の請負契約について",
-      "result": "原案可決",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "oji-r8-september-09",
-      "session_id": "r8-september",
-      "number_label": "議第55号",
-      "kind": "議",
-      "title": "業務用パソコンの購入契約について",
-      "result": "原案可決",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "oji-r8-september-10",
-      "session_id": "r8-september",
-      "number_label": "議第40号",
-      "kind": "議",
-      "title": "令和7年度王寺町一般会計歳入歳出決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "oji-r8-september-11",
-      "session_id": "r8-september",
-      "number_label": "議第41号",
-      "kind": "議",
-      "title": "令和7年度王寺町国民健康保険特別会計歳入歳出決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "oji-r8-september-12",
-      "session_id": "r8-september",
-      "number_label": "議第42号",
-      "kind": "議",
-      "title": "令和7年度王寺町後期高齢者医療特別会計歳入歳出決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html",
-      "source_is_pdf": false,
-      "sort_order": 12
-    },
-    {
-      "id": "oji-r8-september-13",
-      "session_id": "r8-september",
-      "number_label": "議第43号",
-      "kind": "議",
-      "title": "令和7年度王寺町介護保険特別会計歳入歳出決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html",
-      "source_is_pdf": false,
-      "sort_order": 13
-    },
-    {
-      "id": "oji-r8-september-14",
-      "session_id": "r8-september",
-      "number_label": "議第44号",
-      "kind": "議",
-      "title": "令和7年度王寺町下水道事業会計利益の処分及び決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html",
-      "source_is_pdf": false,
-      "sort_order": 14
-    },
-    {
-      "id": "oji-r8-september-15",
-      "session_id": "r8-september",
-      "number_label": "議第45号",
-      "kind": "議",
-      "title": "令和8年度王寺町一般会計補正予算(第2号)について",
-      "result": "原案可決",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html",
-      "source_is_pdf": false,
-      "sort_order": 15
-    },
-    {
-      "id": "oji-r8-september-16",
-      "session_id": "r8-september",
-      "number_label": "議第46号",
-      "kind": "議",
-      "title": "令和8年度王寺町国民健康保険特別会計補正予算(第1号)について",
-      "result": "原案可決",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html",
-      "source_is_pdf": false,
-      "sort_order": 16
-    },
-    {
-      "id": "oji-r8-september-17",
-      "session_id": "r8-september",
-      "number_label": "議第47号",
-      "kind": "議",
-      "title": "令和8年度王寺町後期高齢者医療特別会計補正予算(第1号)について",
-      "result": "原案可決",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html",
+      "id": "koryo-r8-june-17",
+      "session_id": "r8-june",
+      "number_label": "議案第49号",
+      "kind": "同意",
+      "title": "広陵町農業委員会委員の選任につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
       "source_is_pdf": false,
       "sort_order": 17
     },
     {
-      "id": "oji-r8-september-18",
-      "session_id": "r8-september",
-      "number_label": "議第48号",
-      "kind": "議",
-      "title": "令和8年度王寺町介護保険特別会計補正予算(第1号)について",
-      "result": "原案可決",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html",
+      "id": "koryo-r8-june-18",
+      "session_id": "r8-june",
+      "number_label": "議案第50号",
+      "kind": "同意",
+      "title": "広陵町農業委員会委員の選任につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
       "source_is_pdf": false,
       "sort_order": 18
     },
     {
-      "id": "oji-r8-september-19",
-      "session_id": "r8-september",
-      "number_label": "議第49号",
-      "kind": "議",
-      "title": "令和8年度王寺町下水道事業会計補正予算(第2号)について",
-      "result": "原案可決",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html",
+      "id": "koryo-r8-june-19",
+      "session_id": "r8-june",
+      "number_label": "議案第51号",
+      "kind": "同意",
+      "title": "広陵町農業委員会委員の選任につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
       "source_is_pdf": false,
       "sort_order": 19
     },
     {
-      "id": "oji-r8-september-20",
-      "session_id": "r8-september",
-      "number_label": "議第50号",
-      "kind": "議",
-      "title": "王寺町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例について",
+      "id": "koryo-r8-june-20",
+      "session_id": "r8-june",
+      "number_label": "議案第52号",
+      "kind": "議案",
+      "title": "職員の旅費に関する条例の一部を改正することについて",
       "result": "原案可決",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
       "source_is_pdf": false,
       "sort_order": 20
     },
     {
-      "id": "oji-r8-september-21",
-      "session_id": "r8-september",
-      "number_label": "議第51号",
-      "kind": "議",
-      "title": "王寺町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "id": "koryo-r8-june-21",
+      "session_id": "r8-june",
+      "number_label": "議案第53号",
+      "kind": "議案",
+      "title": "広陵町財政調整基金の設置、管理及び処分に関する条例の一部を改正することについて",
       "result": "原案可決",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
       "source_is_pdf": false,
       "sort_order": 21
     },
     {
-      "id": "oji-r8-september-22",
-      "session_id": "r8-september",
-      "number_label": "議第52号",
-      "kind": "議",
-      "title": "王寺町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
+      "id": "koryo-r8-june-22",
+      "session_id": "r8-june",
+      "number_label": "議案第54号",
+      "kind": "議案",
+      "title": "令和8年度広陵町一般会計補正予算（第1号）",
       "result": "原案可決",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
       "source_is_pdf": false,
       "sort_order": 22
     },
     {
-      "id": "oji-r8-december-01",
-      "session_id": "r8-december",
-      "number_label": "議第56号",
-      "kind": "議",
-      "title": "王寺町固定資産評価審査委員会の委員の選任同意について",
-      "result": "原案同意",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12845.html",
+      "id": "koryo-r8-june-23",
+      "session_id": "r8-june",
+      "number_label": "議案第55号",
+      "kind": "議案",
+      "title": "公共交通用運行車両の買入れについて",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
+      "source_is_pdf": false,
+      "sort_order": 23
+    },
+    {
+      "id": "koryo-r8-june-24",
+      "session_id": "r8-june",
+      "number_label": "議案第56号",
+      "kind": "議案",
+      "title": "中南線整備に伴う函渠設置工事に係る請負契約の締結について",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
+      "source_is_pdf": false,
+      "sort_order": 24
+    },
+    {
+      "id": "koryo-r8-june-25",
+      "session_id": "r8-june",
+      "number_label": "議案第57号",
+      "kind": "議案",
+      "title": "中南線整備に伴う逆流防止樋門設置工事（3工区）に係る請負契約の締結について",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
+      "source_is_pdf": false,
+      "sort_order": 25
+    },
+    {
+      "id": "koryo-r8-june-26",
+      "session_id": "r8-june",
+      "number_label": "議員提出議案第4号",
+      "kind": "意見書",
+      "title": "就労継続支援A型事業所の経営安定と制度の抜本的見直しを求める意見書について",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
+      "source_is_pdf": false,
+      "sort_order": 26
+    },
+    {
+      "id": "koryo-r8-june-27",
+      "session_id": "r8-june",
+      "number_label": "議員提出議案第5号",
+      "kind": "意見書",
+      "title": "加齢性難聴者の補聴器購入に対する公的補助制度の創設を求める意見書について",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
+      "source_is_pdf": false,
+      "sort_order": 27
+    },
+    {
+      "id": "koryo-r8-june-28",
+      "session_id": "r8-june",
+      "number_label": "議員提出議案第6号",
+      "kind": "意見書",
+      "title": "学校給食用パンへの異物混入事案に係る衛生管理の徹底、迅速な対応及び責任関係の明確化を求める意見書について",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
+      "source_is_pdf": false,
+      "sort_order": 28
+    },
+    {
+      "id": "koryo-r8-august-extra-01",
+      "session_id": "r8-august-extra",
+      "number_label": "議案第58号",
+      "kind": "議案",
+      "title": "真美北保育園改修工事に係る請負契約の締結について",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008082.html",
       "source_is_pdf": false,
       "sort_order": 1
     },
     {
-      "id": "oji-r8-december-02",
-      "session_id": "r8-december",
-      "number_label": "議第64号",
-      "kind": "議",
-      "title": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について",
-      "result": "原案可決",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12845.html",
+      "id": "koryo-r8-september-01",
+      "session_id": "r8-september",
+      "number_label": "報告第8号",
+      "kind": "報告",
+      "title": "公園の管理の瑕疵に基づく損害賠償額の決定に係る専決処分の報告について",
+      "result": "報告",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "koryo-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "報告第9号",
+      "kind": "報告",
+      "title": "公用車物損事故による損害賠償額の決定に係る専決処分の報告について",
+      "result": "報告",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
       "source_is_pdf": false,
       "sort_order": 2
     },
     {
-      "id": "oji-r8-december-03",
-      "session_id": "r8-december",
-      "number_label": "発議第14号",
-      "kind": "発議",
-      "title": "王寺町議会の個人情報の保護に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12845.html",
+      "id": "koryo-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "報告第10号",
+      "kind": "報告",
+      "title": "令和7年度決算に基づく健全化判断比率及び資金不足比率の報告について",
+      "result": "報告",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
       "source_is_pdf": false,
       "sort_order": 3
     },
     {
-      "id": "oji-r8-december-04",
-      "session_id": "r8-december",
-      "number_label": "議第57号",
-      "kind": "議",
-      "title": "令和8年度王寺町一般会計補正予算（第3号）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12846.html",
+      "id": "koryo-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "報告第11号",
+      "kind": "報告",
+      "title": "令和7年度広陵町土地開発公社の経営状況の報告について",
+      "result": "報告",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
       "source_is_pdf": false,
       "sort_order": 4
     },
     {
-      "id": "oji-r8-december-05",
-      "session_id": "r8-december",
-      "number_label": "議第58号",
-      "kind": "議",
-      "title": "令和8年度王寺町下水道事業会計補正予算（第3号）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12846.html",
+      "id": "koryo-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "報告第12号",
+      "kind": "報告",
+      "title": "令和8年度広陵町一般会計補正予算（第2号）の専決処分の報告について",
+      "result": "承認",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
       "source_is_pdf": false,
       "sort_order": 5
     },
     {
-      "id": "oji-r8-december-06",
-      "session_id": "r8-december",
-      "number_label": "議第59号",
-      "kind": "議",
-      "title": "王寺町教育職員の給与等に関する特別措置に関する条例の制定について",
-      "result": "原案可決",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12846.html",
+      "id": "koryo-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "報告第13号",
+      "kind": "報告",
+      "title": "令和8年度広陵町学校給食特別会計補正予算（第1号）の専決処分の報告について",
+      "result": "承認",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
       "source_is_pdf": false,
       "sort_order": 6
     },
     {
-      "id": "oji-r8-december-07",
-      "session_id": "r8-december",
-      "number_label": "議第60号",
-      "kind": "議",
-      "title": "王寺町議会議員の議員報酬等に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12846.html",
+      "id": "koryo-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "議案第59号",
+      "kind": "議案",
+      "title": "人権擁護委員の推薦につき意見を求めることについて",
+      "result": "適任",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
       "source_is_pdf": false,
       "sort_order": 7
     },
     {
-      "id": "oji-r8-december-08",
-      "session_id": "r8-december",
-      "number_label": "議第61号",
-      "kind": "議",
-      "title": "特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12846.html",
+      "id": "koryo-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "議案第60号",
+      "kind": "議案",
+      "title": "人権擁護委員の推薦につき意見を求めることについて",
+      "result": "適任",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
       "source_is_pdf": false,
       "sort_order": 8
     },
     {
-      "id": "oji-r8-december-09",
-      "session_id": "r8-december",
-      "number_label": "議第62号",
-      "kind": "議",
-      "title": "一般職の職員の給与に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12846.html",
+      "id": "koryo-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "議案第61号",
+      "kind": "同意",
+      "title": "教育委員会の委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
       "source_is_pdf": false,
       "sort_order": 9
     },
     {
-      "id": "oji-r8-december-10",
-      "session_id": "r8-december",
-      "number_label": "議第63号",
-      "kind": "議",
-      "title": "王寺町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について",
+      "id": "koryo-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "議案第62号",
+      "kind": "議案",
+      "title": "広陵町行政手続条例の一部を改正することについて",
       "result": "原案可決",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12846.html",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
       "source_is_pdf": false,
       "sort_order": 10
     },
     {
-      "id": "oji-r8-december-11",
-      "session_id": "r8-december",
-      "number_label": "発議第15号",
-      "kind": "発議",
-      "title": "王寺町議会基本条例の一部を改正する条例について",
+      "id": "koryo-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "議案第63号",
+      "kind": "議案",
+      "title": "広陵町印鑑条例の一部を改正することについて",
       "result": "原案可決",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12846.html",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
       "source_is_pdf": false,
       "sort_order": 11
+    },
+    {
+      "id": "koryo-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "議案第64号",
+      "kind": "議案",
+      "title": "広陵町消防団員等公務災害補償条例の一部を改正することについて",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "koryo-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "議案第65号",
+      "kind": "議案",
+      "title": "令和8年度広陵町一般会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
+      "source_is_pdf": false,
+      "sort_order": 13
+    },
+    {
+      "id": "koryo-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "議案第66号",
+      "kind": "議案",
+      "title": "令和8年度広陵町介護保険特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
+      "source_is_pdf": false,
+      "sort_order": 14
+    },
+    {
+      "id": "koryo-r8-september-15",
+      "session_id": "r8-september",
+      "number_label": "議案第67号",
+      "kind": "議案",
+      "title": "令和8年度広陵町下水道事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
+      "source_is_pdf": false,
+      "sort_order": 15
+    },
+    {
+      "id": "koryo-r8-september-16",
+      "session_id": "r8-september",
+      "number_label": "議案第68号",
+      "kind": "認定",
+      "title": "令和7年度広陵町一般会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
+      "source_is_pdf": false,
+      "sort_order": 16
+    },
+    {
+      "id": "koryo-r8-september-17",
+      "session_id": "r8-september",
+      "number_label": "議案第69号",
+      "kind": "認定",
+      "title": "令和7年度広陵町国民健康保険特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
+      "source_is_pdf": false,
+      "sort_order": 17
+    },
+    {
+      "id": "koryo-r8-september-18",
+      "session_id": "r8-september",
+      "number_label": "議案第70号",
+      "kind": "認定",
+      "title": "令和7年度広陵町後期高齢者医療特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
+      "source_is_pdf": false,
+      "sort_order": 18
+    },
+    {
+      "id": "koryo-r8-september-19",
+      "session_id": "r8-september",
+      "number_label": "議案第71号",
+      "kind": "認定",
+      "title": "令和7年度広陵町介護保険特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
+      "source_is_pdf": false,
+      "sort_order": 19
+    },
+    {
+      "id": "koryo-r8-september-20",
+      "session_id": "r8-september",
+      "number_label": "議案第72号",
+      "kind": "認定",
+      "title": "令和7年度広陵町墓地事業特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
+      "source_is_pdf": false,
+      "sort_order": 20
+    },
+    {
+      "id": "koryo-r8-september-21",
+      "session_id": "r8-september",
+      "number_label": "議案第73号",
+      "kind": "認定",
+      "title": "令和7年度広陵町学校給食特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
+      "source_is_pdf": false,
+      "sort_order": 21
+    },
+    {
+      "id": "koryo-r8-september-22",
+      "session_id": "r8-september",
+      "number_label": "議案第74号",
+      "kind": "認定",
+      "title": "令和7年度広陵町下水道事業会計剰余金の処分及び決算の認定について",
+      "result": "原案可決及び認定",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
+      "source_is_pdf": false,
+      "sort_order": 22
+    },
+    {
+      "id": "koryo-r8-september-23",
+      "session_id": "r8-september",
+      "number_label": "議案第75号",
+      "kind": "議案",
+      "title": "公用車両（電気自動車）の買入れについて",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
+      "source_is_pdf": false,
+      "sort_order": 23
+    },
+    {
+      "id": "koryo-r8-september-24",
+      "session_id": "r8-september",
+      "number_label": "議案第76号",
+      "kind": "議案",
+      "title": "電話交換機等の買入れについて",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
+      "source_is_pdf": false,
+      "sort_order": 24
+    },
+    {
+      "id": "koryo-r8-september-25",
+      "session_id": "r8-september",
+      "number_label": "請願第1号",
+      "kind": "請願",
+      "title": "知的障害者の療育手帳A．A1．A2・B．B1．B2所持者に関する医療費助成の統一化を求める請願について",
+      "result": "採択",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
+      "source_is_pdf": false,
+      "sort_order": 25
+    },
+    {
+      "id": "koryo-r8-september-26",
+      "session_id": "r8-september",
+      "number_label": "議員提出議案第7号",
+      "kind": "決議",
+      "title": "決算審査特別委員会設置に関する決議について",
+      "result": "決議",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
+      "source_is_pdf": false,
+      "sort_order": 26
+    },
+    {
+      "id": "koryo-r8-september-27",
+      "session_id": "r8-september",
+      "number_label": "議員提出議案第8号",
+      "kind": "意見書",
+      "title": "特定外来生物「クビアカツヤカミキリ」の抜本的対策強化を求める意見書について",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
+      "source_is_pdf": false,
+      "sort_order": 27
+    },
+    {
+      "id": "koryo-r8-october-extra-01",
+      "session_id": "r8-october-extra",
+      "number_label": "議案第77号",
+      "kind": "議案",
+      "title": "広陵町立小中学校屋内運動場空調設備新設工事（1期工事）に係る請負契約の締結について",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008156.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "koryo-r8-october-extra-02",
+      "session_id": "r8-october-extra",
+      "number_label": "議案第78号",
+      "kind": "議案",
+      "title": "中公民館新築工事に係る請負契約の締結について",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008156.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "koryo-r8-december-01",
+      "session_id": "r8-december",
+      "number_label": "報告第14号",
+      "kind": "報告",
+      "title": "広陵町監査委員条例等の一部を改正する条例の専決処分の報告について",
+      "result": "報告",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "koryo-r8-december-02",
+      "session_id": "r8-december",
+      "number_label": "報告第15号",
+      "kind": "報告",
+      "title": "広陵町認可地縁団体印鑑条例の一部を改正する条例の専決処分の報告について",
+      "result": "報告",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "koryo-r8-december-03",
+      "session_id": "r8-december",
+      "number_label": "報告第16号",
+      "kind": "報告",
+      "title": "広陵町子ども医療費助成条例等の一部を改正する条例の専決処分の報告について",
+      "result": "報告",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "koryo-r8-december-04",
+      "session_id": "r8-december",
+      "number_label": "議案第79号",
+      "kind": "同意",
+      "title": "広陵町固定資産評価審査委員会委員の選任につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "koryo-r8-december-05",
+      "session_id": "r8-december",
+      "number_label": "議案第80号",
+      "kind": "議案",
+      "title": "広陵町情報公開条例の一部を改正することについて",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "koryo-r8-december-06",
+      "session_id": "r8-december",
+      "number_label": "議案第81号",
+      "kind": "議案",
+      "title": "広陵町議会議員の議員報酬等に関する条例の一部を改正することについて",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "koryo-r8-december-07",
+      "session_id": "r8-december",
+      "number_label": "議案第82号",
+      "kind": "議案",
+      "title": "特別職の職員で常勤のものの給与に関する条例の一部を改正することについて",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "koryo-r8-december-08",
+      "session_id": "r8-december",
+      "number_label": "議案第83号",
+      "kind": "議案",
+      "title": "教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正することについて",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "koryo-r8-december-09",
+      "session_id": "r8-december",
+      "number_label": "議案第84号",
+      "kind": "議案",
+      "title": "一般職の職員の給与に関する条例の一部を改正することについて",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "koryo-r8-december-10",
+      "session_id": "r8-december",
+      "number_label": "議案第85号",
+      "kind": "議案",
+      "title": "一般職の任期付職員の採用に関する条例の一部を改正することについて",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "koryo-r8-december-11",
+      "session_id": "r8-december",
+      "number_label": "議案第86号",
+      "kind": "議案",
+      "title": "広陵町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正することについて",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "koryo-r8-december-12",
+      "session_id": "r8-december",
+      "number_label": "議案第87号",
+      "kind": "議案",
+      "title": "広陵町税条例の一部を改正することについて",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "koryo-r8-december-13",
+      "session_id": "r8-december",
+      "number_label": "議案第88号",
+      "kind": "議案",
+      "title": "広陵町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正することについて",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
+      "source_is_pdf": false,
+      "sort_order": 13
+    },
+    {
+      "id": "koryo-r8-december-14",
+      "session_id": "r8-december",
+      "number_label": "議案第89号",
+      "kind": "議案",
+      "title": "広陵町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正することについて",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
+      "source_is_pdf": false,
+      "sort_order": 14
+    },
+    {
+      "id": "koryo-r8-december-15",
+      "session_id": "r8-december",
+      "number_label": "議案第90号",
+      "kind": "議案",
+      "title": "広陵町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正することについて",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
+      "source_is_pdf": false,
+      "sort_order": 15
+    },
+    {
+      "id": "koryo-r8-december-16",
+      "session_id": "r8-december",
+      "number_label": "議案第91号",
+      "kind": "議案",
+      "title": "広陵町立保育所条例等の一部を改正することについて",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
+      "source_is_pdf": false,
+      "sort_order": 16
+    },
+    {
+      "id": "koryo-r8-december-17",
+      "session_id": "r8-december",
+      "number_label": "議案第92号",
+      "kind": "議案",
+      "title": "広陵町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正することについて",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
+      "source_is_pdf": false,
+      "sort_order": 17
+    },
+    {
+      "id": "koryo-r8-december-18",
+      "session_id": "r8-december",
+      "number_label": "議案第93号",
+      "kind": "議案",
+      "title": "広陵町放課後子ども育成教室条例の一部を改正することについて",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
+      "source_is_pdf": false,
+      "sort_order": 18
+    },
+    {
+      "id": "koryo-r8-december-19",
+      "session_id": "r8-december",
+      "number_label": "議案第94号",
+      "kind": "議案",
+      "title": "広陵グリーンドーム設置条例の廃止について",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
+      "source_is_pdf": false,
+      "sort_order": 19
+    },
+    {
+      "id": "koryo-r8-december-20",
+      "session_id": "r8-december",
+      "number_label": "議案第95号",
+      "kind": "議案",
+      "title": "令和8年度広陵町一般会計補正予算（第4号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
+      "source_is_pdf": false,
+      "sort_order": 20
+    },
+    {
+      "id": "koryo-r8-december-21",
+      "session_id": "r8-december",
+      "number_label": "議案第96号",
+      "kind": "議案",
+      "title": "令和8年度広陵町国民健康保険特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
+      "source_is_pdf": false,
+      "sort_order": 21
+    },
+    {
+      "id": "koryo-r8-december-22",
+      "session_id": "r8-december",
+      "number_label": "議案第97号",
+      "kind": "議案",
+      "title": "広陵中央公民館整備事業に係る請負契約の締結について",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
+      "source_is_pdf": false,
+      "sort_order": 22
+    },
+    {
+      "id": "koryo-r8-december-23",
+      "session_id": "r8-december",
+      "number_label": "議案第98号",
+      "kind": "議案",
+      "title": "町道の路線認定及び廃止について",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
+      "source_is_pdf": false,
+      "sort_order": 23
+    },
+    {
+      "id": "koryo-r8-december-24",
+      "session_id": "r8-december",
+      "number_label": "議案第99号",
+      "kind": "議案",
+      "title": "公の施設の区域外設置及び行政区域を異にする施設利用に関する協議について",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
+      "source_is_pdf": false,
+      "sort_order": 24
+    },
+    {
+      "id": "koryo-r8-december-25",
+      "session_id": "r8-december",
+      "number_label": "議案第100号",
+      "kind": "議案",
+      "title": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
+      "source_is_pdf": false,
+      "sort_order": 25
+    },
+    {
+      "id": "koryo-r8-december-26",
+      "session_id": "r8-december",
+      "number_label": "議案第101号",
+      "kind": "議案",
+      "title": "（仮称）広陵町東部地区防災コミュニティセンター新築工事（広陵町東部地区農業研修センター建替工事）に係る請負契約の締結について",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
+      "source_is_pdf": false,
+      "sort_order": 26
+    },
+    {
+      "id": "koryo-r8-december-27",
+      "session_id": "r8-december",
+      "number_label": "議員提出議案第9号",
+      "kind": "議案",
+      "title": "広陵町議会の個人情報の保護に関する条例の一部を改正することについて",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
+      "source_is_pdf": false,
+      "sort_order": 27
+    },
+    {
+      "id": "koryo-r8-december-28",
+      "session_id": "r8-december",
+      "number_label": "議員提出議案第10号",
+      "kind": "意見書",
+      "title": "非核三原則の堅持を求める意見書について",
+      "result": "原案可決",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
+      "source_is_pdf": false,
+      "sort_order": 28
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "oji-r8-april-extra-01",
+      "bill_id": "koryo-r8-april-extra-01",
       "level": "normal",
-      "summary": "「王寺町監査委員の選任について」は、令和8年第2回臨時会の公式議決結果一覧に議第26号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「王寺町監査委員の選任について」は、令和8年第2回臨時会の公式議決結果一覧に議第26号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html"
+      "summary": "「広陵町固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年第2回臨時会の公式議決結果一覧に議案第36号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年第2回臨時会の公式議決結果一覧に議案第36号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000007875.html"
     },
     {
-      "bill_id": "oji-r8-april-extra-02",
+      "bill_id": "koryo-r8-april-extra-02",
       "level": "normal",
-      "summary": "「王寺町議会議長の選挙について」は、令和8年第2回臨時会の公式議決結果一覧に選挙第1号として掲載されています。結果は「投票選挙」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「王寺町議会議長の選挙について」は、令和8年第2回臨時会の公式議決結果一覧に選挙第1号として掲載されています。結果は「投票選挙」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html"
+      "summary": "「広陵町監査委員の選任につき同意を求めることについて」は、令和8年第2回臨時会の公式議決結果一覧に議案第37号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町監査委員の選任につき同意を求めることについて」は、令和8年第2回臨時会の公式議決結果一覧に議案第37号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000007875.html"
     },
     {
-      "bill_id": "oji-r8-april-extra-03",
+      "bill_id": "koryo-r8-april-extra-03",
       "level": "normal",
-      "summary": "「王寺町議会副議長の選挙について」は、令和8年第2回臨時会の公式議決結果一覧に選挙第2号として掲載されています。結果は「投票選挙」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「王寺町議会副議長の選挙について」は、令和8年第2回臨時会の公式議決結果一覧に選挙第2号として掲載されています。結果は「投票選挙」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html"
+      "summary": "「米国・イスラエルによるイランへの先制攻撃を非難し、武力行使の即時中止を求め、イランを含む関係各国に対し、対話のテーブルへの復帰を働きかける外交努力に、全力を尽くすことを求める意見書について」は、令和8年第2回臨時会の公式議決結果一覧に議員提出議案第3号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「米国・イスラエルによるイランへの先制攻撃を非難し、武力行使の即時中止を求め、イランを含む関係各国に対し、対話のテーブルへの復帰を働きかける外交努力に、全力を尽くすことを求める意見書について」は、令和8年第2回臨時会の公式議決結果一覧に議員提出議案第3号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000007875.html"
     },
     {
-      "bill_id": "oji-r8-april-extra-04",
+      "bill_id": "koryo-r8-june-01",
       "level": "normal",
-      "summary": "「王寺町議会常任委員会の委員の選任について」は、令和8年第2回臨時会の公式議決結果一覧に発議第3号として掲載されています。結果は「原案選任」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「王寺町議会常任委員会の委員の選任について」は、令和8年第2回臨時会の公式議決結果一覧に発議第3号として掲載されています。結果は「原案選任」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html"
+      "summary": "「広陵町税条例等の一部を改正する条例の専決処分の報告について」は、令和8年第2回定例会の公式議決結果一覧に報告第3号として掲載されています。結果は「承認」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町税条例等の一部を改正する条例の専決処分の報告について」は、令和8年第2回定例会の公式議決結果一覧に報告第3号として掲載されています。結果は「承認」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
     },
     {
-      "bill_id": "oji-r8-april-extra-05",
+      "bill_id": "koryo-r8-june-02",
       "level": "normal",
-      "summary": "「王寺町議会運営委員会の委員の選任について」は、令和8年第2回臨時会の公式議決結果一覧に発議第4号として掲載されています。結果は「原案選任」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「王寺町議会運営委員会の委員の選任について」は、令和8年第2回臨時会の公式議決結果一覧に発議第4号として掲載されています。結果は「原案選任」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html"
+      "summary": "「広陵町国民健康保険税条例の一部を改正する条例の専決処分の報告について」は、令和8年第2回定例会の公式議決結果一覧に報告第4号として掲載されています。結果は「承認」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町国民健康保険税条例の一部を改正する条例の専決処分の報告について」は、令和8年第2回定例会の公式議決結果一覧に報告第4号として掲載されています。結果は「承認」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
     },
     {
-      "bill_id": "oji-r8-april-extra-06",
+      "bill_id": "koryo-r8-june-03",
       "level": "normal",
-      "summary": "「議会改革特別委員会の委員の選任について」は、令和8年第2回臨時会の公式議決結果一覧に発議第5号として掲載されています。結果は「原案選任」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議会改革特別委員会の委員の選任について」は、令和8年第2回臨時会の公式議決結果一覧に発議第5号として掲載されています。結果は「原案選任」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html"
+      "summary": "「令和7年度広陵町一般会計予算繰越明許費繰越計算書の報告について」は、令和8年第2回定例会の公式議決結果一覧に報告第5号として掲載されています。結果は「報告」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度広陵町一般会計予算繰越明許費繰越計算書の報告について」は、令和8年第2回定例会の公式議決結果一覧に報告第5号として掲載されています。結果は「報告」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
     },
     {
-      "bill_id": "oji-r8-april-extra-07",
+      "bill_id": "koryo-r8-june-04",
       "level": "normal",
-      "summary": "「義務教育学校特別委員会の委員の選任について」は、令和8年第2回臨時会の公式議決結果一覧に発議第6号として掲載されています。結果は「原案選任」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「義務教育学校特別委員会の委員の選任について」は、令和8年第2回臨時会の公式議決結果一覧に発議第6号として掲載されています。結果は「原案選任」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html"
+      "summary": "「令和7年度広陵町介護保険特別会計予算繰越明許費繰越計算書の報告について」は、令和8年第2回定例会の公式議決結果一覧に報告第6号として掲載されています。結果は「報告」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度広陵町介護保険特別会計予算繰越明許費繰越計算書の報告について」は、令和8年第2回定例会の公式議決結果一覧に報告第6号として掲載されています。結果は「報告」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
     },
     {
-      "bill_id": "oji-r8-april-extra-08",
+      "bill_id": "koryo-r8-june-05",
       "level": "normal",
-      "summary": "「静香苑環境施設組合議会の議員の選挙について」は、令和8年第2回臨時会の公式議決結果一覧に発議第7号として掲載されています。結果は「指名推薦」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「静香苑環境施設組合議会の議員の選挙について」は、令和8年第2回臨時会の公式議決結果一覧に発議第7号として掲載されています。結果は「指名推薦」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html"
+      "summary": "「令和7年度広陵町下水道事業会計予算繰越計算書の報告について」は、令和8年第2回定例会の公式議決結果一覧に報告第7号として掲載されています。結果は「報告」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度広陵町下水道事業会計予算繰越計算書の報告について」は、令和8年第2回定例会の公式議決結果一覧に報告第7号として掲載されています。結果は「報告」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
     },
     {
-      "bill_id": "oji-r8-april-extra-09",
+      "bill_id": "koryo-r8-june-06",
       "level": "normal",
-      "summary": "「香芝・王寺環境施設組合議会の議員の選出について」は、令和8年第2回臨時会の公式議決結果一覧に発議第8号として掲載されています。結果は「原案選出」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「香芝・王寺環境施設組合議会の議員の選出について」は、令和8年第2回臨時会の公式議決結果一覧に発議第8号として掲載されています。結果は「原案選出」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html"
+      "summary": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第38号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第38号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
     },
     {
-      "bill_id": "oji-r8-april-extra-10",
+      "bill_id": "koryo-r8-june-07",
       "level": "normal",
-      "summary": "「奈良県葛城地区清掃事務組合議会の議員の選出について」は、令和8年第2回臨時会の公式議決結果一覧に発議第9号として掲載されています。結果は「原案選出」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「奈良県葛城地区清掃事務組合議会の議員の選出について」は、令和8年第2回臨時会の公式議決結果一覧に発議第9号として掲載されています。結果は「原案選出」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html"
+      "summary": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第39号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第39号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
     },
     {
-      "bill_id": "oji-r8-april-extra-11",
+      "bill_id": "koryo-r8-june-08",
       "level": "normal",
-      "summary": "「奈良県広域水道企業団議会議員の選挙について」は、令和8年第2回臨時会の公式議決結果一覧に発議第10号として掲載されています。結果は「指名推薦」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「奈良県広域水道企業団議会議員の選挙について」は、令和8年第2回臨時会の公式議決結果一覧に発議第10号として掲載されています。結果は「指名推薦」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html"
+      "summary": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第40号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第40号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
     },
     {
-      "bill_id": "oji-r8-april-extra-12",
+      "bill_id": "koryo-r8-june-09",
       "level": "normal",
-      "summary": "「王寺町消防委員会の委員の選出について」は、令和8年第2回臨時会の公式議決結果一覧に議第27号として掲載されています。結果は「原案選出」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「王寺町消防委員会の委員の選出について」は、令和8年第2回臨時会の公式議決結果一覧に議第27号として掲載されています。結果は「原案選出」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html"
+      "summary": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第41号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第41号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
     },
     {
-      "bill_id": "oji-r8-june-01",
+      "bill_id": "koryo-r8-june-10",
       "level": "normal",
-      "summary": "「専決処分事項の報告について （王寺町税条例の一部を改正する条例について）」は、令和8年第2回定例会（6月）の公式議決結果一覧に報第3号として掲載されています。結果は「承認」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分事項の報告について （王寺町税条例の一部を改正する条例について）」は、令和8年第2回定例会（6月）の公式議決結果一覧に報第3号として掲載されています。結果は「承認」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html"
+      "summary": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第42号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第42号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
     },
     {
-      "bill_id": "oji-r8-june-02",
+      "bill_id": "koryo-r8-june-11",
       "level": "normal",
-      "summary": "「専決処分事項の報告について （王寺町都市計画税条例の一部を改正する条例について）」は、令和8年第2回定例会（6月）の公式議決結果一覧に報第4号として掲載されています。結果は「承認」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分事項の報告について （王寺町都市計画税条例の一部を改正する条例について）」は、令和8年第2回定例会（6月）の公式議決結果一覧に報第4号として掲載されています。結果は「承認」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html"
+      "summary": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第43号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第43号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
     },
     {
-      "bill_id": "oji-r8-june-03",
+      "bill_id": "koryo-r8-june-12",
       "level": "normal",
-      "summary": "「専決処分事項の報告について （王寺町国民健康保険税条例等の一部を改正する条例について）」は、令和8年第2回定例会（6月）の公式議決結果一覧に報第5号として掲載されています。結果は「承認」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分事項の報告について （王寺町国民健康保険税条例等の一部を改正する条例について）」は、令和8年第2回定例会（6月）の公式議決結果一覧に報第5号として掲載されています。結果は「承認」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html"
+      "summary": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第44号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第44号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
     },
     {
-      "bill_id": "oji-r8-june-04",
+      "bill_id": "koryo-r8-june-13",
       "level": "normal",
-      "summary": "「令和7年度王寺町一般会計予算繰越明許費繰越計算書について」は、令和8年第2回定例会（6月）の公式議決結果一覧に報第6号として掲載されています。結果は「報告受理」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度王寺町一般会計予算繰越明許費繰越計算書について」は、令和8年第2回定例会（6月）の公式議決結果一覧に報第6号として掲載されています。結果は「報告受理」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html"
+      "summary": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第45号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第45号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
     },
     {
-      "bill_id": "oji-r8-june-05",
+      "bill_id": "koryo-r8-june-14",
       "level": "normal",
-      "summary": "「令和7年度王寺町下水道事業会計予算繰越明許費繰越計算書について」は、令和8年第2回定例会（6月）の公式議決結果一覧に報第7号として掲載されています。結果は「報告受理」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度王寺町下水道事業会計予算繰越明許費繰越計算書について」は、令和8年第2回定例会（6月）の公式議決結果一覧に報第7号として掲載されています。結果は「報告受理」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html"
+      "summary": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第46号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第46号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
     },
     {
-      "bill_id": "oji-r8-june-06",
+      "bill_id": "koryo-r8-june-15",
       "level": "normal",
-      "summary": "「王寺町功労者表彰の同意について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第28号として掲載されています。結果は「原案同意」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「王寺町功労者表彰の同意について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第28号として掲載されています。結果は「原案同意」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html"
+      "summary": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第47号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第47号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
     },
     {
-      "bill_id": "oji-r8-june-07",
+      "bill_id": "koryo-r8-june-16",
       "level": "normal",
-      "summary": "「王寺町農業委員会委員の任命同意について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第29号として掲載されています。結果は「原案同意」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「王寺町農業委員会委員の任命同意について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第29号として掲載されています。結果は「原案同意」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html"
+      "summary": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第48号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第48号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
     },
     {
-      "bill_id": "oji-r8-june-08",
+      "bill_id": "koryo-r8-june-17",
       "level": "normal",
-      "summary": "「マイクロバスの購入契約について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第36号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「マイクロバスの購入契約について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第36号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html"
+      "summary": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第49号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第49号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
     },
     {
-      "bill_id": "oji-r8-june-09",
+      "bill_id": "koryo-r8-june-18",
       "level": "normal",
-      "summary": "「令和8年度王寺町一般会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第30号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度王寺町一般会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第30号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11726.html"
+      "summary": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第50号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第50号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
     },
     {
-      "bill_id": "oji-r8-june-10",
+      "bill_id": "koryo-r8-june-19",
       "level": "normal",
-      "summary": "「令和8年度王寺町下水道事業会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第31号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度王寺町下水道事業会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第31号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11726.html"
+      "summary": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第51号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第51号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
     },
     {
-      "bill_id": "oji-r8-june-11",
+      "bill_id": "koryo-r8-june-20",
       "level": "normal",
-      "summary": "「職員の特殊勤務手当に関する条例の一部を改正する条例について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第32号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「職員の特殊勤務手当に関する条例の一部を改正する条例について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第32号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11726.html"
+      "summary": "「職員の旅費に関する条例の一部を改正することについて」は、令和8年第2回定例会の公式議決結果一覧に議案第52号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「職員の旅費に関する条例の一部を改正することについて」は、令和8年第2回定例会の公式議決結果一覧に議案第52号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
     },
     {
-      "bill_id": "oji-r8-june-12",
+      "bill_id": "koryo-r8-june-21",
       "level": "normal",
-      "summary": "「王寺町職員の旅費に関する条例の一部を改正する条例について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第33号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「王寺町職員の旅費に関する条例の一部を改正する条例について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第33号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11726.html"
+      "summary": "「広陵町財政調整基金の設置、管理及び処分に関する条例の一部を改正することについて」は、令和8年第2回定例会の公式議決結果一覧に議案第53号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町財政調整基金の設置、管理及び処分に関する条例の一部を改正することについて」は、令和8年第2回定例会の公式議決結果一覧に議案第53号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
     },
     {
-      "bill_id": "oji-r8-june-13",
+      "bill_id": "koryo-r8-june-22",
       "level": "normal",
-      "summary": "「王寺町税条例の一部を改正する条例について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第34号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「王寺町税条例の一部を改正する条例について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第34号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11726.html"
+      "summary": "「令和8年度広陵町一般会計補正予算（第1号）」は、令和8年第2回定例会の公式議決結果一覧に議案第54号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度広陵町一般会計補正予算（第1号）」は、令和8年第2回定例会の公式議決結果一覧に議案第54号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
     },
     {
-      "bill_id": "oji-r8-june-14",
+      "bill_id": "koryo-r8-june-23",
       "level": "normal",
-      "summary": "「王寺町学童保育所条例の一部を改正する条例について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第35号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「王寺町学童保育所条例の一部を改正する条例について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第35号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11726.html"
+      "summary": "「公共交通用運行車両の買入れについて」は、令和8年第2回定例会の公式議決結果一覧に議案第55号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「公共交通用運行車両の買入れについて」は、令和8年第2回定例会の公式議決結果一覧に議案第55号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
     },
     {
-      "bill_id": "oji-r8-june-15",
+      "bill_id": "koryo-r8-june-24",
       "level": "normal",
-      "summary": "「久度中央広場整備工事（R8-3期工事）の請負契約について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第37号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「久度中央広場整備工事（R8-3期工事）の請負契約について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第37号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11726.html"
+      "summary": "「中南線整備に伴う函渠設置工事に係る請負契約の締結について」は、令和8年第2回定例会の公式議決結果一覧に議案第56号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「中南線整備に伴う函渠設置工事に係る請負契約の締結について」は、令和8年第2回定例会の公式議決結果一覧に議案第56号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
     },
     {
-      "bill_id": "oji-r8-june-16",
+      "bill_id": "koryo-r8-june-25",
       "level": "normal",
-      "summary": "「特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例について」は、令和8年第2回定例会（6月）の公式議決結果一覧に発議第11号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例について」は、令和8年第2回定例会（6月）の公式議決結果一覧に発議第11号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11726.html"
+      "summary": "「中南線整備に伴う逆流防止樋門設置工事（3工区）に係る請負契約の締結について」は、令和8年第2回定例会の公式議決結果一覧に議案第57号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「中南線整備に伴う逆流防止樋門設置工事（3工区）に係る請負契約の締結について」は、令和8年第2回定例会の公式議決結果一覧に議案第57号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
     },
     {
-      "bill_id": "oji-r8-september-01",
+      "bill_id": "koryo-r8-june-26",
       "level": "normal",
-      "summary": "「議会の委任による専決処分事項の報告 （王寺町認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について）」は、令和8年第3回定例会（9月）の公式議決結果一覧に報第8号として掲載されています。結果は「報告受理」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議会の委任による専決処分事項の報告 （王寺町認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について）」は、令和8年第3回定例会（9月）の公式議決結果一覧に報第8号として掲載されています。結果は「報告受理」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html"
+      "summary": "「就労継続支援A型事業所の経営安定と制度の抜本的見直しを求める意見書について」は、令和8年第2回定例会の公式議決結果一覧に議員提出議案第4号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「就労継続支援A型事業所の経営安定と制度の抜本的見直しを求める意見書について」は、令和8年第2回定例会の公式議決結果一覧に議員提出議案第4号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
     },
     {
-      "bill_id": "oji-r8-september-02",
+      "bill_id": "koryo-r8-june-27",
       "level": "normal",
-      "summary": "「議会の委任による専決処分事項の報告 （王寺町子ども医療費助成条例等の一部を改正する条例について）」は、令和8年第3回定例会（9月）の公式議決結果一覧に報第9号として掲載されています。結果は「報告受理」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議会の委任による専決処分事項の報告 （王寺町子ども医療費助成条例等の一部を改正する条例について）」は、令和8年第3回定例会（9月）の公式議決結果一覧に報第9号として掲載されています。結果は「報告受理」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html"
+      "summary": "「加齢性難聴者の補聴器購入に対する公的補助制度の創設を求める意見書について」は、令和8年第2回定例会の公式議決結果一覧に議員提出議案第5号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「加齢性難聴者の補聴器購入に対する公的補助制度の創設を求める意見書について」は、令和8年第2回定例会の公式議決結果一覧に議員提出議案第5号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
     },
     {
-      "bill_id": "oji-r8-september-03",
+      "bill_id": "koryo-r8-june-28",
       "level": "normal",
-      "summary": "「人権擁護委員の推薦について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第38号として掲載されています。結果は「原案同意」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「人権擁護委員の推薦について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第38号として掲載されています。結果は「原案同意」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html"
+      "summary": "「学校給食用パンへの異物混入事案に係る衛生管理の徹底、迅速な対応及び責任関係の明確化を求める意見書について」は、令和8年第2回定例会の公式議決結果一覧に議員提出議案第6号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「学校給食用パンへの異物混入事案に係る衛生管理の徹底、迅速な対応及び責任関係の明確化を求める意見書について」は、令和8年第2回定例会の公式議決結果一覧に議員提出議案第6号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
     },
     {
-      "bill_id": "oji-r8-september-04",
+      "bill_id": "koryo-r8-august-extra-01",
       "level": "normal",
-      "summary": "「王寺町固定資産評価審査委員会の委員の専任同意について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第39号として掲載されています。結果は「原案同意」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「王寺町固定資産評価審査委員会の委員の専任同意について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第39号として掲載されています。結果は「原案同意」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html"
+      "summary": "「真美北保育園改修工事に係る請負契約の締結について」は、令和8年第3回臨時会の公式議決結果一覧に議案第58号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「真美北保育園改修工事に係る請負契約の締結について」は、令和8年第3回臨時会の公式議決結果一覧に議案第58号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008082.html"
     },
     {
-      "bill_id": "oji-r8-september-05",
+      "bill_id": "koryo-r8-september-01",
       "level": "normal",
-      "summary": "「令和7年度王寺町決算特別委員会の設置について」は、令和8年第3回定例会（9月）の公式議決結果一覧に発議第12号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度王寺町決算特別委員会の設置について」は、令和8年第3回定例会（9月）の公式議決結果一覧に発議第12号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html"
+      "summary": "「公園の管理の瑕疵に基づく損害賠償額の決定に係る専決処分の報告について」は、令和8年第3回定例会の公式議決結果一覧に報告第8号として掲載されています。結果は「報告」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「公園の管理の瑕疵に基づく損害賠償額の決定に係る専決処分の報告について」は、令和8年第3回定例会の公式議決結果一覧に報告第8号として掲載されています。結果は「報告」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
     },
     {
-      "bill_id": "oji-r8-september-06",
+      "bill_id": "koryo-r8-september-02",
       "level": "normal",
-      "summary": "「令和7年度王寺町決算特別委員会の委員の選任について」は、令和8年第3回定例会（9月）の公式議決結果一覧に発議第13号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度王寺町決算特別委員会の委員の選任について」は、令和8年第3回定例会（9月）の公式議決結果一覧に発議第13号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html"
+      "summary": "「公用車物損事故による損害賠償額の決定に係る専決処分の報告について」は、令和8年第3回定例会の公式議決結果一覧に報告第9号として掲載されています。結果は「報告」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「公用車物損事故による損害賠償額の決定に係る専決処分の報告について」は、令和8年第3回定例会の公式議決結果一覧に報告第9号として掲載されています。結果は「報告」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
     },
     {
-      "bill_id": "oji-r8-september-07",
+      "bill_id": "koryo-r8-september-03",
       "level": "normal",
-      "summary": "「王寺町道路線の変更について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第53号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「王寺町道路線の変更について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第53号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html"
+      "summary": "「令和7年度決算に基づく健全化判断比率及び資金不足比率の報告について」は、令和8年第3回定例会の公式議決結果一覧に報告第10号として掲載されています。結果は「報告」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度決算に基づく健全化判断比率及び資金不足比率の報告について」は、令和8年第3回定例会の公式議決結果一覧に報告第10号として掲載されています。結果は「報告」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
     },
     {
-      "bill_id": "oji-r8-september-08",
+      "bill_id": "koryo-r8-september-04",
       "level": "normal",
-      "summary": "「王寺町やわらぎ会館改修工事の請負契約について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第54号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「王寺町やわらぎ会館改修工事の請負契約について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第54号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html"
+      "summary": "「令和7年度広陵町土地開発公社の経営状況の報告について」は、令和8年第3回定例会の公式議決結果一覧に報告第11号として掲載されています。結果は「報告」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度広陵町土地開発公社の経営状況の報告について」は、令和8年第3回定例会の公式議決結果一覧に報告第11号として掲載されています。結果は「報告」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
     },
     {
-      "bill_id": "oji-r8-september-09",
+      "bill_id": "koryo-r8-september-05",
       "level": "normal",
-      "summary": "「業務用パソコンの購入契約について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第55号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「業務用パソコンの購入契約について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第55号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html"
+      "summary": "「令和8年度広陵町一般会計補正予算（第2号）の専決処分の報告について」は、令和8年第3回定例会の公式議決結果一覧に報告第12号として掲載されています。結果は「承認」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度広陵町一般会計補正予算（第2号）の専決処分の報告について」は、令和8年第3回定例会の公式議決結果一覧に報告第12号として掲載されています。結果は「承認」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
     },
     {
-      "bill_id": "oji-r8-september-10",
+      "bill_id": "koryo-r8-september-06",
       "level": "normal",
-      "summary": "「令和7年度王寺町一般会計歳入歳出決算の認定について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第40号として掲載されています。結果は「原案認定」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度王寺町一般会計歳入歳出決算の認定について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第40号として掲載されています。結果は「原案認定」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html"
+      "summary": "「令和8年度広陵町学校給食特別会計補正予算（第1号）の専決処分の報告について」は、令和8年第3回定例会の公式議決結果一覧に報告第13号として掲載されています。結果は「承認」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度広陵町学校給食特別会計補正予算（第1号）の専決処分の報告について」は、令和8年第3回定例会の公式議決結果一覧に報告第13号として掲載されています。結果は「承認」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
     },
     {
-      "bill_id": "oji-r8-september-11",
+      "bill_id": "koryo-r8-september-07",
       "level": "normal",
-      "summary": "「令和7年度王寺町国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第41号として掲載されています。結果は「原案認定」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度王寺町国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第41号として掲載されています。結果は「原案認定」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html"
+      "summary": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第3回定例会の公式議決結果一覧に議案第59号として掲載されています。結果は「適任」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第3回定例会の公式議決結果一覧に議案第59号として掲載されています。結果は「適任」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
     },
     {
-      "bill_id": "oji-r8-september-12",
+      "bill_id": "koryo-r8-september-08",
       "level": "normal",
-      "summary": "「令和7年度王寺町後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第42号として掲載されています。結果は「原案認定」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度王寺町後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第42号として掲載されています。結果は「原案認定」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html"
+      "summary": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第3回定例会の公式議決結果一覧に議案第60号として掲載されています。結果は「適任」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第3回定例会の公式議決結果一覧に議案第60号として掲載されています。結果は「適任」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
     },
     {
-      "bill_id": "oji-r8-september-13",
+      "bill_id": "koryo-r8-september-09",
       "level": "normal",
-      "summary": "「令和7年度王寺町介護保険特別会計歳入歳出決算の認定について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第43号として掲載されています。結果は「原案認定」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度王寺町介護保険特別会計歳入歳出決算の認定について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第43号として掲載されています。結果は「原案認定」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html"
+      "summary": "「教育委員会の委員の任命につき同意を求めることについて」は、令和8年第3回定例会の公式議決結果一覧に議案第61号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「教育委員会の委員の任命につき同意を求めることについて」は、令和8年第3回定例会の公式議決結果一覧に議案第61号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
     },
     {
-      "bill_id": "oji-r8-september-14",
+      "bill_id": "koryo-r8-september-10",
       "level": "normal",
-      "summary": "「令和7年度王寺町下水道事業会計利益の処分及び決算の認定について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第44号として掲載されています。結果は「原案認定」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度王寺町下水道事業会計利益の処分及び決算の認定について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第44号として掲載されています。結果は「原案認定」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html"
+      "summary": "「広陵町行政手続条例の一部を改正することについて」は、令和8年第3回定例会の公式議決結果一覧に議案第62号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町行政手続条例の一部を改正することについて」は、令和8年第3回定例会の公式議決結果一覧に議案第62号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
     },
     {
-      "bill_id": "oji-r8-september-15",
+      "bill_id": "koryo-r8-september-11",
       "level": "normal",
-      "summary": "「令和8年度王寺町一般会計補正予算(第2号)について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第45号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度王寺町一般会計補正予算(第2号)について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第45号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html"
+      "summary": "「広陵町印鑑条例の一部を改正することについて」は、令和8年第3回定例会の公式議決結果一覧に議案第63号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町印鑑条例の一部を改正することについて」は、令和8年第3回定例会の公式議決結果一覧に議案第63号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
     },
     {
-      "bill_id": "oji-r8-september-16",
+      "bill_id": "koryo-r8-september-12",
       "level": "normal",
-      "summary": "「令和8年度王寺町国民健康保険特別会計補正予算(第1号)について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第46号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度王寺町国民健康保険特別会計補正予算(第1号)について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第46号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html"
+      "summary": "「広陵町消防団員等公務災害補償条例の一部を改正することについて」は、令和8年第3回定例会の公式議決結果一覧に議案第64号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町消防団員等公務災害補償条例の一部を改正することについて」は、令和8年第3回定例会の公式議決結果一覧に議案第64号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
     },
     {
-      "bill_id": "oji-r8-september-17",
+      "bill_id": "koryo-r8-september-13",
       "level": "normal",
-      "summary": "「令和8年度王寺町後期高齢者医療特別会計補正予算(第1号)について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第47号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度王寺町後期高齢者医療特別会計補正予算(第1号)について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第47号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html"
+      "summary": "「令和8年度広陵町一般会計補正予算（第3号）」は、令和8年第3回定例会の公式議決結果一覧に議案第65号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度広陵町一般会計補正予算（第3号）」は、令和8年第3回定例会の公式議決結果一覧に議案第65号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
     },
     {
-      "bill_id": "oji-r8-september-18",
+      "bill_id": "koryo-r8-september-14",
       "level": "normal",
-      "summary": "「令和8年度王寺町介護保険特別会計補正予算(第1号)について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第48号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度王寺町介護保険特別会計補正予算(第1号)について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第48号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html"
+      "summary": "「令和8年度広陵町介護保険特別会計補正予算（第1号）」は、令和8年第3回定例会の公式議決結果一覧に議案第66号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度広陵町介護保険特別会計補正予算（第1号）」は、令和8年第3回定例会の公式議決結果一覧に議案第66号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
     },
     {
-      "bill_id": "oji-r8-september-19",
+      "bill_id": "koryo-r8-september-15",
       "level": "normal",
-      "summary": "「令和8年度王寺町下水道事業会計補正予算(第2号)について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第49号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度王寺町下水道事業会計補正予算(第2号)について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第49号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html"
+      "summary": "「令和8年度広陵町下水道事業会計補正予算（第1号）」は、令和8年第3回定例会の公式議決結果一覧に議案第67号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度広陵町下水道事業会計補正予算（第1号）」は、令和8年第3回定例会の公式議決結果一覧に議案第67号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
     },
     {
-      "bill_id": "oji-r8-september-20",
+      "bill_id": "koryo-r8-september-16",
       "level": "normal",
-      "summary": "「王寺町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第50号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「王寺町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第50号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html"
+      "summary": "「令和7年度広陵町一般会計歳入歳出決算の認定について」は、令和8年第3回定例会の公式議決結果一覧に議案第68号として掲載されています。結果は「認定」です。賛成多数でした（議会だより第135号別冊の議員別賛否表）。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度広陵町一般会計歳入歳出決算の認定について」は、令和8年第3回定例会の公式議決結果一覧に議案第68号として掲載されています。結果は「認定」です。賛成多数でした（議会だより第135号別冊の議員別賛否表）。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
     },
     {
-      "bill_id": "oji-r8-september-21",
+      "bill_id": "koryo-r8-september-17",
       "level": "normal",
-      "summary": "「王寺町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第51号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「王寺町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第51号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html"
+      "summary": "「令和7年度広陵町国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第3回定例会の公式議決結果一覧に議案第69号として掲載されています。結果は「認定」です。賛成多数でした（議会だより第135号別冊の議員別賛否表）。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度広陵町国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第3回定例会の公式議決結果一覧に議案第69号として掲載されています。結果は「認定」です。賛成多数でした（議会だより第135号別冊の議員別賛否表）。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
     },
     {
-      "bill_id": "oji-r8-september-22",
+      "bill_id": "koryo-r8-september-18",
       "level": "normal",
-      "summary": "「王寺町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第52号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「王寺町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第52号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html"
+      "summary": "「令和7年度広陵町後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第3回定例会の公式議決結果一覧に議案第70号として掲載されています。結果は「認定」です。賛成多数でした（議会だより第135号別冊の議員別賛否表）。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度広陵町後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第3回定例会の公式議決結果一覧に議案第70号として掲載されています。結果は「認定」です。賛成多数でした（議会だより第135号別冊の議員別賛否表）。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
     },
     {
-      "bill_id": "oji-r8-december-01",
+      "bill_id": "koryo-r8-september-19",
       "level": "normal",
-      "summary": "「王寺町固定資産評価審査委員会の委員の選任同意について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第56号として掲載されています。結果は「原案同意」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「王寺町固定資産評価審査委員会の委員の選任同意について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第56号として掲載されています。結果は「原案同意」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12845.html"
+      "summary": "「令和7年度広陵町介護保険特別会計歳入歳出決算の認定について」は、令和8年第3回定例会の公式議決結果一覧に議案第71号として掲載されています。結果は「認定」です。賛成多数でした（議会だより第135号別冊の議員別賛否表）。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度広陵町介護保険特別会計歳入歳出決算の認定について」は、令和8年第3回定例会の公式議決結果一覧に議案第71号として掲載されています。結果は「認定」です。賛成多数でした（議会だより第135号別冊の議員別賛否表）。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
     },
     {
-      "bill_id": "oji-r8-december-02",
+      "bill_id": "koryo-r8-september-20",
       "level": "normal",
-      "summary": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第64号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第64号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12845.html"
+      "summary": "「令和7年度広陵町墓地事業特別会計歳入歳出決算の認定について」は、令和8年第3回定例会の公式議決結果一覧に議案第72号として掲載されています。結果は「認定」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度広陵町墓地事業特別会計歳入歳出決算の認定について」は、令和8年第3回定例会の公式議決結果一覧に議案第72号として掲載されています。結果は「認定」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
     },
     {
-      "bill_id": "oji-r8-december-03",
+      "bill_id": "koryo-r8-september-21",
       "level": "normal",
-      "summary": "「王寺町議会の個人情報の保護に関する条例の一部を改正する条例について」は、令和8年第4回定例会（12月）の公式議決結果一覧に発議第14号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「王寺町議会の個人情報の保護に関する条例の一部を改正する条例について」は、令和8年第4回定例会（12月）の公式議決結果一覧に発議第14号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12845.html"
+      "summary": "「令和7年度広陵町学校給食特別会計歳入歳出決算の認定について」は、令和8年第3回定例会の公式議決結果一覧に議案第73号として掲載されています。結果は「認定」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度広陵町学校給食特別会計歳入歳出決算の認定について」は、令和8年第3回定例会の公式議決結果一覧に議案第73号として掲載されています。結果は「認定」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
     },
     {
-      "bill_id": "oji-r8-december-04",
+      "bill_id": "koryo-r8-september-22",
       "level": "normal",
-      "summary": "「令和8年度王寺町一般会計補正予算（第3号）について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第57号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度王寺町一般会計補正予算（第3号）について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第57号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12846.html"
+      "summary": "「令和7年度広陵町下水道事業会計剰余金の処分及び決算の認定について」は、令和8年第3回定例会の公式議決結果一覧に議案第74号として掲載されています。結果は「原案可決及び認定」です。賛成多数でした（議会だより第135号別冊の議員別賛否表）。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度広陵町下水道事業会計剰余金の処分及び決算の認定について」は、令和8年第3回定例会の公式議決結果一覧に議案第74号として掲載されています。結果は「原案可決及び認定」です。賛成多数でした（議会だより第135号別冊の議員別賛否表）。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
     },
     {
-      "bill_id": "oji-r8-december-05",
+      "bill_id": "koryo-r8-september-23",
       "level": "normal",
-      "summary": "「令和8年度王寺町下水道事業会計補正予算（第3号）について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第58号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度王寺町下水道事業会計補正予算（第3号）について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第58号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12846.html"
+      "summary": "「公用車両（電気自動車）の買入れについて」は、令和8年第3回定例会の公式議決結果一覧に議案第75号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「公用車両（電気自動車）の買入れについて」は、令和8年第3回定例会の公式議決結果一覧に議案第75号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
     },
     {
-      "bill_id": "oji-r8-december-06",
+      "bill_id": "koryo-r8-september-24",
       "level": "normal",
-      "summary": "「王寺町教育職員の給与等に関する特別措置に関する条例の制定について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第59号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「王寺町教育職員の給与等に関する特別措置に関する条例の制定について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第59号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12846.html"
+      "summary": "「電話交換機等の買入れについて」は、令和8年第3回定例会の公式議決結果一覧に議案第76号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「電話交換機等の買入れについて」は、令和8年第3回定例会の公式議決結果一覧に議案第76号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
     },
     {
-      "bill_id": "oji-r8-december-07",
+      "bill_id": "koryo-r8-september-25",
       "level": "normal",
-      "summary": "「王寺町議会議員の議員報酬等に関する条例の一部を改正する条例について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第60号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「王寺町議会議員の議員報酬等に関する条例の一部を改正する条例について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第60号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12846.html"
+      "summary": "「知的障害者の療育手帳A．A1．A2・B．B1．B2所持者に関する医療費助成の統一化を求める請願について」は、令和8年第3回定例会の公式議決結果一覧に請願第1号として掲載されています。結果は「採択」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「知的障害者の療育手帳A．A1．A2・B．B1．B2所持者に関する医療費助成の統一化を求める請願について」は、令和8年第3回定例会の公式議決結果一覧に請願第1号として掲載されています。結果は「採択」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
     },
     {
-      "bill_id": "oji-r8-december-08",
+      "bill_id": "koryo-r8-september-26",
       "level": "normal",
-      "summary": "「特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第61号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第61号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12846.html"
+      "summary": "「決算審査特別委員会設置に関する決議について」は、令和8年第3回定例会の公式議決結果一覧に議員提出議案第7号として掲載されています。結果は「決議」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「決算審査特別委員会設置に関する決議について」は、令和8年第3回定例会の公式議決結果一覧に議員提出議案第7号として掲載されています。結果は「決議」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
     },
     {
-      "bill_id": "oji-r8-december-09",
+      "bill_id": "koryo-r8-september-27",
       "level": "normal",
-      "summary": "「一般職の職員の給与に関する条例の一部を改正する条例について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第62号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「一般職の職員の給与に関する条例の一部を改正する条例について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第62号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12846.html"
+      "summary": "「特定外来生物「クビアカツヤカミキリ」の抜本的対策強化を求める意見書について」は、令和8年第3回定例会の公式議決結果一覧に議員提出議案第8号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「特定外来生物「クビアカツヤカミキリ」の抜本的対策強化を求める意見書について」は、令和8年第3回定例会の公式議決結果一覧に議員提出議案第8号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
     },
     {
-      "bill_id": "oji-r8-december-10",
+      "bill_id": "koryo-r8-october-extra-01",
       "level": "normal",
-      "summary": "「王寺町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第63号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「王寺町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第63号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12846.html"
+      "summary": "「広陵町立小中学校屋内運動場空調設備新設工事（1期工事）に係る請負契約の締結について」は、令和8年第4回臨時会の公式議決結果一覧に議案第77号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町立小中学校屋内運動場空調設備新設工事（1期工事）に係る請負契約の締結について」は、令和8年第4回臨時会の公式議決結果一覧に議案第77号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008156.html"
     },
     {
-      "bill_id": "oji-r8-december-11",
+      "bill_id": "koryo-r8-october-extra-02",
       "level": "normal",
-      "summary": "「王寺町議会基本条例の一部を改正する条例について」は、令和8年第4回定例会（12月）の公式議決結果一覧に発議第15号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「王寺町議会基本条例の一部を改正する条例について」は、令和8年第4回定例会（12月）の公式議決結果一覧に発議第15号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12846.html"
+      "summary": "「中公民館新築工事に係る請負契約の締結について」は、令和8年第4回臨時会の公式議決結果一覧に議案第78号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「中公民館新築工事に係る請負契約の締結について」は、令和8年第4回臨時会の公式議決結果一覧に議案第78号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008156.html"
+    },
+    {
+      "bill_id": "koryo-r8-december-01",
+      "level": "normal",
+      "summary": "「広陵町監査委員条例等の一部を改正する条例の専決処分の報告について」は、令和8年第4回定例会の公式議決結果一覧に報告第14号として掲載されています。結果は「報告」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町監査委員条例等の一部を改正する条例の専決処分の報告について」は、令和8年第4回定例会の公式議決結果一覧に報告第14号として掲載されています。結果は「報告」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+    },
+    {
+      "bill_id": "koryo-r8-december-02",
+      "level": "normal",
+      "summary": "「広陵町認可地縁団体印鑑条例の一部を改正する条例の専決処分の報告について」は、令和8年第4回定例会の公式議決結果一覧に報告第15号として掲載されています。結果は「報告」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町認可地縁団体印鑑条例の一部を改正する条例の専決処分の報告について」は、令和8年第4回定例会の公式議決結果一覧に報告第15号として掲載されています。結果は「報告」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+    },
+    {
+      "bill_id": "koryo-r8-december-03",
+      "level": "normal",
+      "summary": "「広陵町子ども医療費助成条例等の一部を改正する条例の専決処分の報告について」は、令和8年第4回定例会の公式議決結果一覧に報告第16号として掲載されています。結果は「報告」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町子ども医療費助成条例等の一部を改正する条例の専決処分の報告について」は、令和8年第4回定例会の公式議決結果一覧に報告第16号として掲載されています。結果は「報告」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+    },
+    {
+      "bill_id": "koryo-r8-december-04",
+      "level": "normal",
+      "summary": "「広陵町固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年第4回定例会の公式議決結果一覧に議案第79号として掲載されています。結果は「同意」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年第4回定例会の公式議決結果一覧に議案第79号として掲載されています。結果は「同意」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+    },
+    {
+      "bill_id": "koryo-r8-december-05",
+      "level": "normal",
+      "summary": "「広陵町情報公開条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第80号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町情報公開条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第80号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+    },
+    {
+      "bill_id": "koryo-r8-december-06",
+      "level": "normal",
+      "summary": "「広陵町議会議員の議員報酬等に関する条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第81号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町議会議員の議員報酬等に関する条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第81号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+    },
+    {
+      "bill_id": "koryo-r8-december-07",
+      "level": "normal",
+      "summary": "「特別職の職員で常勤のものの給与に関する条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第82号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「特別職の職員で常勤のものの給与に関する条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第82号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+    },
+    {
+      "bill_id": "koryo-r8-december-08",
+      "level": "normal",
+      "summary": "「教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第83号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第83号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+    },
+    {
+      "bill_id": "koryo-r8-december-09",
+      "level": "normal",
+      "summary": "「一般職の職員の給与に関する条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第84号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「一般職の職員の給与に関する条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第84号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+    },
+    {
+      "bill_id": "koryo-r8-december-10",
+      "level": "normal",
+      "summary": "「一般職の任期付職員の採用に関する条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第85号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「一般職の任期付職員の採用に関する条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第85号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+    },
+    {
+      "bill_id": "koryo-r8-december-11",
+      "level": "normal",
+      "summary": "「広陵町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第86号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第86号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+    },
+    {
+      "bill_id": "koryo-r8-december-12",
+      "level": "normal",
+      "summary": "「広陵町税条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第87号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町税条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第87号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+    },
+    {
+      "bill_id": "koryo-r8-december-13",
+      "level": "normal",
+      "summary": "「広陵町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第88号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第88号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+    },
+    {
+      "bill_id": "koryo-r8-december-14",
+      "level": "normal",
+      "summary": "「広陵町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第89号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第89号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+    },
+    {
+      "bill_id": "koryo-r8-december-15",
+      "level": "normal",
+      "summary": "「広陵町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第90号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第90号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+    },
+    {
+      "bill_id": "koryo-r8-december-16",
+      "level": "normal",
+      "summary": "「広陵町立保育所条例等の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第91号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町立保育所条例等の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第91号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+    },
+    {
+      "bill_id": "koryo-r8-december-17",
+      "level": "normal",
+      "summary": "「広陵町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第92号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第92号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+    },
+    {
+      "bill_id": "koryo-r8-december-18",
+      "level": "normal",
+      "summary": "「広陵町放課後子ども育成教室条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第93号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町放課後子ども育成教室条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第93号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+    },
+    {
+      "bill_id": "koryo-r8-december-19",
+      "level": "normal",
+      "summary": "「広陵グリーンドーム設置条例の廃止について」は、令和8年第4回定例会の公式議決結果一覧に議案第94号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵グリーンドーム設置条例の廃止について」は、令和8年第4回定例会の公式議決結果一覧に議案第94号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+    },
+    {
+      "bill_id": "koryo-r8-december-20",
+      "level": "normal",
+      "summary": "「令和8年度広陵町一般会計補正予算（第4号）」は、令和8年第4回定例会の公式議決結果一覧に議案第95号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度広陵町一般会計補正予算（第4号）」は、令和8年第4回定例会の公式議決結果一覧に議案第95号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+    },
+    {
+      "bill_id": "koryo-r8-december-21",
+      "level": "normal",
+      "summary": "「令和8年度広陵町国民健康保険特別会計補正予算（第1号）」は、令和8年第4回定例会の公式議決結果一覧に議案第96号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度広陵町国民健康保険特別会計補正予算（第1号）」は、令和8年第4回定例会の公式議決結果一覧に議案第96号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+    },
+    {
+      "bill_id": "koryo-r8-december-22",
+      "level": "normal",
+      "summary": "「広陵中央公民館整備事業に係る請負契約の締結について」は、令和8年第4回定例会の公式議決結果一覧に議案第97号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵中央公民館整備事業に係る請負契約の締結について」は、令和8年第4回定例会の公式議決結果一覧に議案第97号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+    },
+    {
+      "bill_id": "koryo-r8-december-23",
+      "level": "normal",
+      "summary": "「町道の路線認定及び廃止について」は、令和8年第4回定例会の公式議決結果一覧に議案第98号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「町道の路線認定及び廃止について」は、令和8年第4回定例会の公式議決結果一覧に議案第98号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+    },
+    {
+      "bill_id": "koryo-r8-december-24",
+      "level": "normal",
+      "summary": "「公の施設の区域外設置及び行政区域を異にする施設利用に関する協議について」は、令和8年第4回定例会の公式議決結果一覧に議案第99号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「公の施設の区域外設置及び行政区域を異にする施設利用に関する協議について」は、令和8年第4回定例会の公式議決結果一覧に議案第99号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+    },
+    {
+      "bill_id": "koryo-r8-december-25",
+      "level": "normal",
+      "summary": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回定例会の公式議決結果一覧に議案第100号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回定例会の公式議決結果一覧に議案第100号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+    },
+    {
+      "bill_id": "koryo-r8-december-26",
+      "level": "normal",
+      "summary": "「（仮称）広陵町東部地区防災コミュニティセンター新築工事（広陵町東部地区農業研修センター建替工事）に係る請負契約の締結について」は、令和8年第4回定例会の公式議決結果一覧に議案第101号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「（仮称）広陵町東部地区防災コミュニティセンター新築工事（広陵町東部地区農業研修センター建替工事）に係る請負契約の締結について」は、令和8年第4回定例会の公式議決結果一覧に議案第101号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+    },
+    {
+      "bill_id": "koryo-r8-december-27",
+      "level": "normal",
+      "summary": "「広陵町議会の個人情報の保護に関する条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議員提出議案第9号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「広陵町議会の個人情報の保護に関する条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議員提出議案第9号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+    },
+    {
+      "bill_id": "koryo-r8-december-28",
+      "level": "normal",
+      "summary": "「非核三原則の堅持を求める意見書について」は、令和8年第4回定例会の公式議決結果一覧に議員提出議案第10号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「非核三原則の堅持を求める意見書について」は、令和8年第4回定例会の公式議決結果一覧に議員提出議案第10号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-june",
-      "member_name": "中井一喜",
+      "member_name": "坂口友良",
       "faction": null,
       "topics": [
-        "男性のヒトパピローマウイルス(HPV)ワクチンの予防接種費用の助成について"
+        "高齢者の生活困窮者の実態と対策は出来ているか？",
+        "不登校親の会が運営するフリースクール2校が広陵町認定フリースクールとなり、定期的な運営協議など計画が必要だが？",
+        "不登校生徒の次の進路先も決まらずこの3月に卒業した生徒のこれからのフォロー体制は？"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/202606gikaiippansitumon02.pdf",
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000007/7947/8-2.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-june",
-      "member_name": "山本恵美",
+      "member_name": "小原薫",
       "faction": null,
       "topics": [
-        "思春期の子どもたちにプレコンセプションケアの周知と若い世代へAMH検査の助成を！"
+        "中央公民館の機能移転とグリーンパレスの今後について",
+        "職員の人事異動について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/202606gikaiippansitumon02.pdf",
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000007/7947/8-2.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-june",
-      "member_name": "丹下豪",
+      "member_name": "八尾春雄",
       "faction": null,
       "topics": [
-        "SFTS感染症予防対策の啓発について"
+        "「部活動の地域移行」について",
+        "「公務員の兼業」について",
+        "自転車走行の法改定について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/202606gikaiippansitumon02.pdf",
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000007/7947/8-2.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-june",
-      "member_name": "坂下早苗",
+      "member_name": "谷内和昭",
       "faction": null,
       "topics": [
-        "子どもを性被害から守るための「生命の安全教育」について"
+        "福祉事業所におけるゴミ処理手数料の減免措置について",
+        "福祉事業所の活動に関わる公共施設（体育館等）利用料の無料化（減免）について",
+        "「かぐや姫まつり」等の地域イベントにおける福祉啓発・販売ブースの出店料無料化について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/202606gikaiippansitumon02.pdf",
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000007/7947/8-2.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-june",
-      "member_name": "桝田佳宏",
+      "member_name": "笹井由明",
       "faction": null,
       "topics": [
-        "災害時における通信・情報伝達体制の整備について"
+        "空家対策について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/202606gikaiippansitumon02.pdf",
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000007/7947/8-2.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-june",
-      "member_name": "小山郁子",
+      "member_name": "河野伊津美",
       "faction": null,
       "topics": [
-        "男女共同参画社会の実現に向けた王寺町の取り組みと継続について"
+        "平時の暮らしを支え、災害時にも機能する防災インフラ整備について",
+        "災害時・平時における、誰にでも届く情報伝達体制の整備について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/202606gikaiippansitumon02.pdf",
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000007/7947/8-2.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-june",
-      "member_name": "幡野美智子",
+      "member_name": "吉村眞弓美",
       "faction": null,
       "topics": [
-        "(1)王寺町における「生命（いのち）の安全教育」の実施状況と社会環境の変化に対応した「包括的性教育」の取り組みについて",
-        "(2)下水道ウォーターPPPの問題点と町の検討状況について"
+        "広陵町における「生命の安全教育」と「プレコンセプションケア」の融合による『いのちの教育』の推進、および専門職連携体制の構築について",
+        "要配慮者・妊産婦の命を守る避難体制の実効性向上について",
+        "広陵中学校区の再編スケジュールと西小学校の老朽化対策"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/202606gikaiippansitumon02.pdf",
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000007/7947/8-2.pdf",
       "sort_order": 7
     },
     {
-      "session_id": "r8-september",
-      "member_name": "中井一喜",
+      "session_id": "r8-june",
+      "member_name": "岡本晃隆",
       "faction": null,
       "topics": [
-        "子どもインフルエンザ予防接種費用助成の拡充について"
+        "クビアカツヤカミキリ対策について",
+        "避難情報に関するガイドラインについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/2609ippansitsumon.pdf",
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000007/7947/8-2.pdf",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "小西栄枝",
+      "faction": null,
+      "topics": [
+        "不登校支援の更なる充実",
+        "中高生の多様な居場所づくり"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000007/7947/8-2.pdf",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "谷禎一",
+      "faction": null,
+      "topics": [
+        "吉村町政と「役場の体質」について",
+        "中和幹線沿いの製造工場誘致について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000007/7947/8-2.pdf",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "坂野佳宏",
+      "faction": null,
+      "topics": [
+        "自転車の歩道通行について",
+        "築山大塚線の交差点の安全対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000007/7947/8-2.pdf",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "山田美津代",
+      "faction": null,
+      "topics": [
+        "夏休みの子ども達への昼食支援や給食無償化実施でも支援されていない不登校の子ども達への昼食支援も検討を。",
+        "外国人と相互理解を深める意味で町内で働いている外国人と町民との懇談会を各大字や自治会ごとに開催することを町として進めていかれては？",
+        "のるーとをもっといろいろな方が利用しやすいように改善してください。",
+        "救急キッドを広報で周知してください。"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000007/7947/8-2.pdf",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "吉川司",
+      "faction": null,
+      "topics": [
+        "交通事故防止に向けた啓発活動の検証と継続について",
+        "クビアカツヤカミキリ対策の進捗と桜景観保全について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000007/7947/8-2.pdf",
+      "sort_order": 13
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "八尾春雄",
+      "faction": null,
+      "topics": [
+        "県広域水道一体化について 安心・安全の「水」を供給できるのか"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8093/8-3.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-september",
-      "member_name": "沖優子",
+      "member_name": "小原薫",
       "faction": null,
       "topics": [
-        "町内の公園の樹木管理と今後の緑のあり方について"
+        "過去の質問に対する答弁後の進捗状況について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/2609ippansitsumon.pdf",
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8093/8-3.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-september",
-      "member_name": "丹下豪",
+      "member_name": "坂口友良",
       "faction": null,
       "topics": [
-        "日本版DBS制度への対応"
+        "高齢・障害福祉で市民後見人制度の準備を",
+        "親の会フリースクールと学校不登校担当部門との協力体制の構築",
+        "全国学力・学習状況調査の生徒質問と先生への質問から見えた本町中学の現状は？"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/2609ippansitsumon.pdf",
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8093/8-3.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-september",
-      "member_name": "坂下早苗",
+      "member_name": "谷禎一",
       "faction": null,
       "topics": [
-        "(1)町が管理する道路の大木・高木等の安全管理について",
-        "(2)家庭から出る廃食油の回収とSAFへの再資源化について"
+        "児童に「安心安全な給食」の提供を求める",
+        "自転車走行と町の自歩道の現状改善について",
+        "異常気象による災害対応について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/2609ippansitsumon.pdf",
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8093/8-3.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-september",
-      "member_name": "小山郁子",
+      "member_name": "谷内和昭",
       "faction": null,
       "topics": [
-        "自衛隊への紙媒体での名簿提供について"
+        "通学路の安全確保と防犯カメラ設置の拡充について",
+        "災害時におけるマイナンバーカードの活用による被災者支援手続きの迅速化について",
+        "6月議会に引き続き、障がい児・者福祉施設の負担軽減について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/2609ippansitsumon.pdf",
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8093/8-3.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-september",
-      "member_name": "幡野美智子",
+      "member_name": "吉村眞弓美",
       "faction": null,
       "topics": [
-        "(1)財政調整基金の活用について",
-        "(2)再生可能エネルギー、省エネの加速を"
+        "聴覚障がい者等への情報保障の充実について（「手話リンク」の導入提案）",
+        "誰も取り残さない重層的支援体制の構築に向けた「入り口」と「受け皿」の拡充について",
+        "いじめ防止対策のアップデートと被害児童生徒を徹底して守り抜く体制づくりについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/2609ippansitsumon.pdf",
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8093/8-3.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-september",
-      "member_name": "桝田佳宏",
+      "member_name": "河野伊津美",
       "faction": null,
       "topics": [
-        "義務教育学校の不登校児童生徒の状況および支援体制について"
+        "靴下を作り続けられる産地へ",
+        "地域とのつながりを生み出す情報共有のあり方について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/2609ippansitsumon.pdf",
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8093/8-3.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-september",
-      "member_name": "山本恵美",
+      "member_name": "岡本晃隆",
       "faction": null,
       "topics": [
-        "(1)葛下内水対策貯留地事業における事業計画・危機管理体制と、葛下テニスパーク整備事業における意思決定プロセス・事業計画・仕様選定の妥当性について",
-        "(2)「和の鐘」リニューアル事業に係る専決処分の是非、仕様選定・災害リスク管理及び町民ニーズとの整合性について",
-        "(3)想定を超える気象災害に備える治水施設の機能維持と外水・内水複合リスクへの危機管理・減災検証体制について"
+        "桜の木を守る取組について",
+        "団体補助金の見直しについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/2609ippansitsumon.pdf",
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8093/8-3.pdf",
       "sort_order": 8
     },
     {
       "session_id": "r8-september",
-      "member_name": "松岡成行",
+      "member_name": "笹井由明",
       "faction": null,
       "topics": [
-        "千葉県豪雨を教訓とした対策について"
+        "認知症になっても自分らしく暮らせる地域づくりについて",
+        "重層的支援の構築から見る、社会福祉協議会のあり方について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/2609ippansitsumon.pdf",
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8093/8-3.pdf",
       "sort_order": 9
     },
     {
-      "session_id": "r8-december",
-      "member_name": "中井一喜",
+      "session_id": "r8-september",
+      "member_name": "坂野佳宏",
       "faction": null,
       "topics": [
-        "(1)公共施設の包括管理業務委託の導入について",
-        "(2)トイレカーの購入について"
+        "ドッグラン施設の広域連携について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/20261209150318.pdf",
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8093/8-3.pdf",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "小西栄枝",
+      "faction": null,
+      "topics": [
+        "「まちのこと」を自分ごとに。住民がともに考えるまちづくりについて",
+        "SRHR、性と生殖に関する健康と権利の視点から、子どもたちが性や身体について学び、必要なときに安心して相談できる環境づくりについて質問いたします。"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8093/8-3.pdf",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "山田美津代",
+      "faction": null,
+      "topics": [
+        "町長公約の「住民対話で良いまちづくり」について",
+        "広陵中央公民館再整備について",
+        "高齢者へ補聴器の支援を",
+        "町内避難所の見直し"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8093/8-3.pdf",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "吉川司",
+      "faction": null,
+      "topics": [
+        "病児・病後児保育を「必要なときに使える制度」とするための体制整備について",
+        "高齢者の生きがい就労と地域を支えるシルバー人材センターの持続可能な運営について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8093/8-3.pdf",
+      "sort_order": 13
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "谷内和昭",
+      "faction": null,
+      "topics": [
+        "改正医療的ケア児支援法の施行と次期障害福祉計画を見据えた支援体制の強化について",
+        "「災害時における障害者・要配慮者への避難所等での合理的配慮と情報・コミュニケーション支援の強化について」"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8218/8-4.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-december",
-      "member_name": "山本恵美",
+      "member_name": "坂口友良",
       "faction": null,
       "topics": [
-        "(1)家庭系生ごみの減量化に向けた生ごみ処理機購入補助制度の導入について",
-        "(2)公共空間における受動喫煙防止と、双方に配慮した分煙環境の推進について"
+        "市民後見人活動の具体化に向け、長期の養成体制が必要であるがどうですか？",
+        "家庭的保育条例の実現化に向けて準備を願う",
+        "子育て支援策で、地域子育て支援拠点事業があるが、全町的にもいるのでは？"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/20261209150318.pdf",
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8218/8-4.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-december",
-      "member_name": "小山郁子",
+      "member_name": "小原薫",
       "faction": null,
       "topics": [
-        "災害時のハード面の対策・整備の状況"
+        "多子世帯の保育料無償化について",
+        "のるーと広陵元気号の予約状況の確認方法について",
+        "かぐや姫ホール解体後における新たな文化ホールの設置について",
+        "中央体育館等の空調設備の設置について",
+        "かぐや姫まつりの今後のあり方について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/20261209150318.pdf",
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8218/8-4.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-december",
-      "member_name": "幡野美智子",
+      "member_name": "河野伊津美",
       "faction": null,
       "topics": [
-        "(1)デジタル教育のあり方について",
-        "(2)王寺町地球温暖化対策ビジョンについて"
+        "水害リスクの見える化とリアルタイム情報の活用について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/20261209150318.pdf",
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8218/8-4.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-december",
-      "member_name": "坂下早苗",
+      "member_name": "吉村眞弓美",
       "faction": null,
       "topics": [
-        "119番通報時における映像通報システム「Live119」の周知について"
+        "子どもたちの健やかな育ちを支える教育環境と、地域に開かれた学校施設の充実について",
+        "物価高騰対策としての地域振興券の利用方法の改善と商品券方式への見直しについて",
+        "自治体DX推進に伴う「業務委託先を含めた情報セキュリティ監査体制の強化」について",
+        "広陵町における狭隘道路整備および防災100年計画の取り組みについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/20261209150318.pdf",
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8218/8-4.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-december",
-      "member_name": "桝田佳宏",
+      "member_name": "笹井由明",
       "faction": null,
       "topics": [
-        "町営駐輪場の月極料金体系および管理運営の効率化について"
+        "公民館分館・集会所の再編計画について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/20261209150318.pdf",
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8218/8-4.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-december",
-      "member_name": "丹下豪",
+      "member_name": "岡本晃隆",
       "faction": null,
       "topics": [
-        "太子1丁目バスロータリー前幹線道路の側溝蓋の安全対策"
+        "本町の里道及び水路の管理について",
+        "TNR活動の現状と課題について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/20261209150318.pdf",
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8218/8-4.pdf",
       "sort_order": 7
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "坂野佳宏",
+      "faction": null,
+      "topics": [
+        "町有地の有効利用について",
+        "町職員の採用計画について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8218/8-4.pdf",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "八尾春雄",
+      "faction": null,
+      "topics": [
+        "10月20日の議員懇談会で「公共施設再配置（再編）について」が町から説明されたが、私は「決定機関に住民の位置づけがなく了解できない」と指摘している。",
+        "奈良県知事に下記の3点を要望してほしい",
+        "自治基本条例推進会議にオブザーバー参加して"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8218/8-4.pdf",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "山田美津代",
+      "faction": null,
+      "topics": [
+        "安全安心な給食を提供できる体制づくりを。",
+        "就学援助費などの拡充で保護者の教育への負担軽減を",
+        "虐待防止月間に行われたセミナーを受けて防止対策を"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8218/8-4.pdf",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "小西栄枝",
+      "faction": null,
+      "topics": [
+        "子育てをひとりで抱え込まないための子育て世帯訪問支援事業について",
+        "保育料の多子軽減におけるきょうだいの数え方について",
+        "町の広報戦略について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8218/8-4.pdf",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "谷禎一",
+      "faction": null,
+      "topics": [
+        "「町の体質」もそのまま継承しているが改善しないのか、できないのか",
+        "水道料金早くも値上げか？",
+        "庁舎、中央公民館、かぐや姫ホールはどうなるの"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8218/8-4.pdf",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "吉川司",
+      "faction": null,
+      "topics": [
+        "広陵町の賑わいづくりについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8218/8-4.pdf",
+      "sort_order": 13
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "楠本勝",
-      "role": null,
+      "name": "河野伊津美",
+      "role": "副議長",
       "faction": null,
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/gikai_syoukai/8267.html"
+      "source_url": "https://www.town.koryo.nara.jp/0000003242.html"
     },
     {
       "seat_number": 2,
-      "name": "丹下豪",
+      "name": "八尾春雄",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/gikai_syoukai/8267.html"
+      "source_url": "https://www.town.koryo.nara.jp/0000003242.html"
     },
     {
       "seat_number": 3,
-      "name": "山本恵美",
+      "name": "谷内和昭",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/gikai_syoukai/8267.html"
+      "source_url": "https://www.town.koryo.nara.jp/0000003242.html"
     },
     {
       "seat_number": 4,
-      "name": "中井一喜",
+      "name": "小原薫",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/gikai_syoukai/8267.html"
+      "source_url": "https://www.town.koryo.nara.jp/0000003242.html"
     },
     {
       "seat_number": 5,
-      "name": "坂下早苗",
-      "role": "副議長",
+      "name": "坂口友良",
+      "role": null,
       "faction": null,
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/gikai_syoukai/8267.html"
+      "source_url": "https://www.town.koryo.nara.jp/0000003242.html"
     },
     {
       "seat_number": 6,
-      "name": "小山郁子",
+      "name": "吉川司",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/gikai_syoukai/8267.html"
+      "source_url": "https://www.town.koryo.nara.jp/0000003242.html"
+    },
+    {
+      "seat_number": 7,
+      "name": "岡本晃隆",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.koryo.nara.jp/0000003242.html"
     },
     {
       "seat_number": 8,
-      "name": "沖優子",
+      "name": "小西栄枝",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/gikai_syoukai/8267.html"
+      "source_url": "https://www.town.koryo.nara.jp/0000003242.html"
     },
     {
       "seat_number": 9,
-      "name": "松岡成行",
+      "name": "笹井由明",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/gikai_syoukai/8267.html"
+      "source_url": "https://www.town.koryo.nara.jp/0000003242.html"
     },
     {
       "seat_number": 10,
-      "name": "中川義弘",
-      "role": "議長",
+      "name": "谷禎一",
+      "role": null,
       "faction": null,
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/gikai_syoukai/8267.html"
+      "source_url": "https://www.town.koryo.nara.jp/0000003242.html"
     },
     {
       "seat_number": 11,
-      "name": "桝田佳宏",
+      "name": "坂野佳宏",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/gikai_syoukai/8267.html"
+      "source_url": "https://www.town.koryo.nara.jp/0000003242.html"
     },
     {
       "seat_number": 12,
-      "name": "幡野美智子",
+      "name": "青木義勝",
+      "role": "議長",
+      "faction": null,
+      "source_url": "https://www.town.koryo.nara.jp/0000003242.html"
+    },
+    {
+      "seat_number": 13,
+      "name": "山田美津代",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/gikai_syoukai/8267.html"
+      "source_url": "https://www.town.koryo.nara.jp/0000003242.html"
+    },
+    {
+      "seat_number": 14,
+      "name": "吉村眞弓美",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.koryo.nara.jp/0000003242.html"
     }
   ]
 }
