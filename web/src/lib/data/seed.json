@@ -2,2023 +2,2359 @@
   "sessions": [
     {
       "id": "r8-may-extra",
-      "name": "令和8年第2回葛城市議会臨時会",
+      "name": "令和8年第2回宇陀市議会臨時会",
       "kind": "臨時会",
-      "starts_on": "2026-05-29",
-      "ends_on": "2026-05-29",
+      "starts_on": "2026-05-12",
+      "ends_on": "2026-05-12",
       "status": "held",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260529rinzikai1.pdf",
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/23761.html",
       "sort_order": 1,
-      "summary": "承認2件・議案2件の計4件を収録。専決処分の承認、学童保育所施設整備工事の工事請負契約、補正予算を審議しました。"
+      "summary": "承認2件と議長・副議長選挙、委員会選任など計15件を収録。議長・副議長が交代しました。"
     },
     {
       "id": "r8-june",
-      "name": "令和8年第2回葛城市議会定例会",
+      "name": "令和8年第2回宇陀市議会定例会",
       "kind": "定例会",
-      "starts_on": "2026-06-12",
-      "ends_on": "2026-06-26",
+      "starts_on": "2026-06-04",
+      "ends_on": "2026-06-25",
       "status": "held",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/24491.html",
       "sort_order": 2,
-      "summary": "農業委員会委員の任命同意14件、報告4件、条例の制定・改正7件、補正予算、追加の財産取得など計27件を収録。一般質問は10名です。"
+      "summary": "承認・報告・条例改正・補正予算・発議と閉会中の継続審査など計12件を収録。一般質問は11名です。"
     },
     {
       "id": "r8-september",
-      "name": "令和8年第3回葛城市議会定例会",
+      "name": "令和8年第3回宇陀市議会定例会",
       "kind": "定例会",
-      "starts_on": "2026-09-01",
-      "ends_on": "2026-09-18",
+      "starts_on": "2026-09-02",
+      "ends_on": "2026-09-25",
       "status": "held",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/25817.html",
       "sort_order": 3,
-      "summary": "人事3件・報告2件・決算認定9件・議決案件13件の27件に、追加補正予算と発議3件を加えた計31件を収録。一般質問は10名です。物資集積拠点に関する調査特別委員会への100条調査権付与が賛成多数で可決されました。"
+      "summary": "報告・条例改正・補正予算・決算認定9件・請願・意見書・決議など計46件を収録。一般会計と市立病院事業の決算は不認定、金剛市長に対する辞職勧告決議案が可決されました。一般質問は10名です。"
     },
     {
       "id": "r8-december",
-      "name": "令和8年第4回葛城市議会定例会",
+      "name": "令和8年第4回宇陀市議会定例会",
       "kind": "定例会",
-      "starts_on": "2026-12-08",
-      "ends_on": "2026-12-22",
+      "starts_on": "2026-12-02",
+      "ends_on": "2026-12-23",
       "status": "held",
-      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/26555.html",
       "sort_order": 4,
-      "summary": "議案等31件を収録（議第72号〜第100号、発議第5号、総合計画等に関する特別委員会の設置）。一般質問の通告一覧は公式サイトで確認できず未収録です。"
+      "summary": "提出案件一覧に掲載された議案・同意計27件を収録。審議結果は公式サイトで未公表のため、各件「結果は公式サイトで未公表」としています。一般質問は11名です。"
     },
     {
       "id": "r9-march",
-      "name": "令和9年第1回葛城市議会定例会（予定）",
+      "name": "令和9年第1回宇陀市議会定例会（予定）",
       "kind": "定例会",
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.city.katsuragi.nara.jp/shisei/shigikai/index.html",
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/26555.html",
       "sort_order": 5,
-      "summary": "令和9年3月定例会は開催予定です。資料は未公表のため掲載していません。"
+      "summary": "令和9年3月3日開会の日程案が公式サイトに掲載されています。議案等の資料は未公表のため掲載していません。"
     }
   ],
   "bills": [
     {
-      "id": "katsuragi-r8-may-extra-01",
+      "id": "uda-r8-may-extra-01",
       "session_id": "r8-may-extra",
+      "number_label": "承認第2号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（宇陀市税条例の一部改正について）",
+      "result": "承認",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "uda-r8-may-extra-02",
+      "session_id": "r8-may-extra",
+      "number_label": "承認第3号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（宇陀市国民健康保険税条例の一部改正について）",
+      "result": "承認",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "uda-r8-may-extra-03",
+      "session_id": "r8-may-extra",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "議長の辞職について",
+      "result": "辞職許可",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "uda-r8-may-extra-04",
+      "session_id": "r8-may-extra",
+      "number_label": "選挙",
+      "kind": "選挙",
+      "title": "議長の選挙について",
+      "result": "選挙",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "uda-r8-may-extra-05",
+      "session_id": "r8-may-extra",
+      "number_label": "選挙",
+      "kind": "選挙",
+      "title": "副議長の選挙について",
+      "result": "選挙",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "uda-r8-may-extra-06",
+      "session_id": "r8-may-extra",
+      "number_label": "選任",
+      "kind": "選任",
+      "title": "常任委員会委員の選任について",
+      "result": "選任",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "uda-r8-may-extra-07",
+      "session_id": "r8-may-extra",
+      "number_label": "選任",
+      "kind": "選任",
+      "title": "議会運営委員会委員の選任について",
+      "result": "選任",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "uda-r8-may-extra-08",
+      "session_id": "r8-may-extra",
+      "number_label": "選任",
+      "kind": "選任",
+      "title": "特別委員会委員の選任について",
+      "result": "選任",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "uda-r8-may-extra-09",
+      "session_id": "r8-may-extra",
+      "number_label": "選任",
+      "kind": "選任",
+      "title": "奈良県広域消防組合議会議員の選出について",
+      "result": "選出",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "uda-r8-may-extra-10",
+      "session_id": "r8-may-extra",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "閉会中の継続審査について（議会運営委員会）",
+      "result": "可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "uda-r8-may-extra-11",
+      "session_id": "r8-may-extra",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "閉会中の継続審査について（総務産業常任委員会）",
+      "result": "可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "uda-r8-may-extra-12",
+      "session_id": "r8-may-extra",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "閉会中の継続審査について（福祉文教常任委員会）",
+      "result": "可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "uda-r8-may-extra-13",
+      "session_id": "r8-may-extra",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "閉会中の継続審査について（農業委員会中立委員の任命及び説明経過に係る事務調査特別委員会）",
+      "result": "可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "uda-r8-may-extra-14",
+      "session_id": "r8-may-extra",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "閉会中の継続審査について（予算審査特別委員会）",
+      "result": "可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "uda-r8-may-extra-15",
+      "session_id": "r8-may-extra",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "閉会中の継続審査について（議会改革特別委員会）",
+      "result": "可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "uda-r8-june-01",
+      "session_id": "r8-june",
       "number_label": "承認第4号",
       "kind": "承認",
-      "title": "専決処分の承認を求めることについて",
+      "title": "専決処分の承認を求めることについて（令和8年度宇陀市住宅新築資金等貸付事業特別会計補正予算（第1号）について）",
       "result": "承認",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260529rinzikai1.pdf",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "katsuragi-r8-may-extra-02",
-      "session_id": "r8-may-extra",
-      "number_label": "承認第5号",
-      "kind": "承認",
-      "title": "専決処分の承認を求めることについて",
-      "result": "承認",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260529rinzikai1.pdf",
+      "id": "uda-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "報告第2号",
+      "kind": "報告",
+      "title": "専決処分の報告について（令和8年1月9日に発生した事故に係る損害賠償の額を定め和解することについて：文化財課）",
+      "result": "報告",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "katsuragi-r8-may-extra-03",
-      "session_id": "r8-may-extra",
-      "number_label": "議第28号",
+      "id": "uda-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "議案第31号",
       "kind": "議案",
-      "title": "工事請負契約の締結について（忍海小学校区学童保育所施設整備工事）",
-      "result": "可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260529rinzikai1.pdf",
+      "title": "宇陀市監査委員に関する条例等の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "katsuragi-r8-may-extra-04",
-      "session_id": "r8-may-extra",
-      "number_label": "議第29号",
+      "id": "uda-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "議案第32号",
       "kind": "議案",
-      "title": "補正予算について",
-      "result": "可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260529rinzikai1.pdf",
+      "title": "宇陀市消防団員等公務災害補償条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "katsuragi-r8-june-01",
+      "id": "uda-r8-june-05",
       "session_id": "r8-june",
-      "number_label": "議第30号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "katsuragi-r8-june-02",
-      "session_id": "r8-june",
-      "number_label": "議第31号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "katsuragi-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "議第32号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "katsuragi-r8-june-04",
-      "session_id": "r8-june",
-      "number_label": "議第33号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "katsuragi-r8-june-05",
-      "session_id": "r8-june",
-      "number_label": "議第34号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
+      "number_label": "議案第33号",
+      "kind": "議案",
+      "title": "令和8年度宇陀市一般会計補正予算（第1号）について",
+      "result": "原案可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "katsuragi-r8-june-06",
+      "id": "uda-r8-june-06",
       "session_id": "r8-june",
-      "number_label": "議第35号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
+      "number_label": "発議第2号",
+      "kind": "発議",
+      "title": "農業委員会中立委員の任命及び説明経過に係る事務調査特別委員会の調査経費の追加に関する決議案について",
+      "result": "原案可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "katsuragi-r8-june-07",
+      "id": "uda-r8-june-07",
       "session_id": "r8-june",
-      "number_label": "議第36号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "閉会中の継続審査について（議会運営委員会）",
+      "result": "可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "katsuragi-r8-june-08",
+      "id": "uda-r8-june-08",
       "session_id": "r8-june",
-      "number_label": "議第37号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "閉会中の継続審査について（総務産業常任委員会）",
+      "result": "可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "katsuragi-r8-june-09",
+      "id": "uda-r8-june-09",
       "session_id": "r8-june",
-      "number_label": "議第38号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "閉会中の継続審査について（福祉文教常任委員会）",
+      "result": "可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "katsuragi-r8-june-10",
+      "id": "uda-r8-june-10",
       "session_id": "r8-june",
-      "number_label": "議第39号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "閉会中の継続審査について（予査審査特別委員会）",
+      "result": "可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "katsuragi-r8-june-11",
+      "id": "uda-r8-june-11",
       "session_id": "r8-june",
-      "number_label": "議第40号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "閉会中の継続審査について（議会改革特別委員会）",
+      "result": "可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "katsuragi-r8-june-12",
+      "id": "uda-r8-june-12",
       "session_id": "r8-june",
-      "number_label": "議第41号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "閉会中の継続調査について（農業委員会中立委員の任命及び説明経過に係る事務調査特別委員会）",
+      "result": "可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "katsuragi-r8-june-13",
-      "session_id": "r8-june",
-      "number_label": "議第42号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "katsuragi-r8-june-14",
-      "session_id": "r8-june",
-      "number_label": "議第43号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "katsuragi-r8-june-15",
-      "session_id": "r8-june",
-      "number_label": "報第2号",
-      "kind": "報告",
-      "title": "葛城市土地開発公社の経営状況に関する報告について",
-      "result": "報告のみ",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "katsuragi-r8-june-16",
-      "session_id": "r8-june",
-      "number_label": "報第3号",
-      "kind": "報告",
-      "title": "令和7年度葛城市一般会計繰越明許費繰越計算書について",
-      "result": "報告のみ",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "katsuragi-r8-june-17",
-      "session_id": "r8-june",
-      "number_label": "報第4号",
-      "kind": "報告",
-      "title": "令和7年度葛城市水道事業会計繰越計算書について",
-      "result": "報告のみ",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "katsuragi-r8-june-18",
-      "session_id": "r8-june",
-      "number_label": "報第5号",
-      "kind": "報告",
-      "title": "令和7年度葛城市下水道事業会計繰越計算書について",
-      "result": "報告のみ",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "katsuragi-r8-june-19",
-      "session_id": "r8-june",
-      "number_label": "議第44号",
-      "kind": "議案",
-      "title": "条例の制定又は一部改正について",
-      "result": "可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "katsuragi-r8-june-20",
-      "session_id": "r8-june",
-      "number_label": "議第45号",
-      "kind": "議案",
-      "title": "条例の制定又は一部改正について",
-      "result": "可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "katsuragi-r8-june-21",
-      "session_id": "r8-june",
-      "number_label": "議第46号",
-      "kind": "議案",
-      "title": "条例の制定又は一部改正について",
-      "result": "可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "katsuragi-r8-june-22",
-      "session_id": "r8-june",
-      "number_label": "議第47号",
-      "kind": "議案",
-      "title": "条例の制定又は一部改正について",
-      "result": "可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
-      "source_is_pdf": true,
-      "sort_order": 22
-    },
-    {
-      "id": "katsuragi-r8-june-23",
-      "session_id": "r8-june",
-      "number_label": "議第48号",
-      "kind": "議案",
-      "title": "条例の制定又は一部改正について",
-      "result": "可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
-      "source_is_pdf": true,
-      "sort_order": 23
-    },
-    {
-      "id": "katsuragi-r8-june-24",
-      "session_id": "r8-june",
-      "number_label": "議第49号",
-      "kind": "議案",
-      "title": "条例の制定又は一部改正について",
-      "result": "可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
-      "source_is_pdf": true,
-      "sort_order": 24
-    },
-    {
-      "id": "katsuragi-r8-june-25",
-      "session_id": "r8-june",
-      "number_label": "議第50号",
-      "kind": "議案",
-      "title": "条例の制定又は一部改正について",
-      "result": "可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
-      "source_is_pdf": true,
-      "sort_order": 25
-    },
-    {
-      "id": "katsuragi-r8-june-26",
-      "session_id": "r8-june",
-      "number_label": "議第51号",
-      "kind": "議案",
-      "title": "令和8年度葛城市一般会計補正予算について",
-      "result": "可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
-      "source_is_pdf": true,
-      "sort_order": 26
-    },
-    {
-      "id": "katsuragi-r8-june-27",
-      "session_id": "r8-june",
-      "number_label": "議第52号",
-      "kind": "議案",
-      "title": "財産の取得について",
-      "result": "可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260626honkaigi1.pdf",
-      "source_is_pdf": true,
-      "sort_order": 27
-    },
-    {
-      "id": "katsuragi-r8-september-01",
+      "id": "uda-r8-september-01",
       "session_id": "r8-september",
-      "number_label": "議第53号",
-      "kind": "議案",
-      "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
-      "result": "適任と認める",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
+      "number_label": "報告第3号",
+      "kind": "報告",
+      "title": "専決処分の報告について（令和8年6月3日に発生した事故に係る損害賠償の額を定め和解することについて:建設課）",
+      "result": "報告",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "katsuragi-r8-september-02",
+      "id": "uda-r8-september-02",
       "session_id": "r8-september",
-      "number_label": "議第54号",
-      "kind": "議案",
-      "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
-      "result": "適任と認める",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
+      "number_label": "報告第4号",
+      "kind": "報告",
+      "title": "令和7年度財政健全化判断比率の報告について",
+      "result": "報告",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "katsuragi-r8-september-03",
+      "id": "uda-r8-september-03",
       "session_id": "r8-september",
-      "number_label": "議第55号",
-      "kind": "議案",
-      "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
-      "result": "適任と認める",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
+      "number_label": "報告第5号",
+      "kind": "報告",
+      "title": "令和7年度資金不足比率の報告について",
+      "result": "報告",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "katsuragi-r8-september-04",
+      "id": "uda-r8-september-04",
       "session_id": "r8-september",
-      "number_label": "報第6号",
-      "kind": "報告",
-      "title": "令和7年度決算に基づく健全化判断比率について",
-      "result": "報告のみ",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
+      "number_label": "議案第34号",
+      "kind": "議案",
+      "title": "宇陀市印鑑条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "katsuragi-r8-september-05",
+      "id": "uda-r8-september-05",
       "session_id": "r8-september",
-      "number_label": "報第7号",
-      "kind": "報告",
-      "title": "令和7年度決算に基づく資金不足比率について",
-      "result": "報告のみ",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
+      "number_label": "議案第35号",
+      "kind": "議案",
+      "title": "宇陀市認可地縁団体印鑑登録及び証明に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "katsuragi-r8-september-06",
+      "id": "uda-r8-september-06",
       "session_id": "r8-september",
-      "number_label": "認第1号",
-      "kind": "認定",
-      "title": "令和7年度葛城市各会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf",
+      "number_label": "議案第36号",
+      "kind": "議案",
+      "title": "宇陀市介護老人保健施設さんとぴあ榛原あり方検討委員会設置条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "katsuragi-r8-september-07",
+      "id": "uda-r8-september-07",
       "session_id": "r8-september",
-      "number_label": "認第2号",
-      "kind": "認定",
-      "title": "令和7年度葛城市各会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf",
+      "number_label": "議案第37号",
+      "kind": "議案",
+      "title": "宇陀市税条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "katsuragi-r8-september-08",
+      "id": "uda-r8-september-08",
       "session_id": "r8-september",
-      "number_label": "認第3号",
-      "kind": "認定",
-      "title": "令和7年度葛城市各会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf",
+      "number_label": "議案第38号",
+      "kind": "議案",
+      "title": "宇陀市心の森「多世代交流プラザ」条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "katsuragi-r8-september-09",
+      "id": "uda-r8-september-09",
       "session_id": "r8-september",
-      "number_label": "認第4号",
-      "kind": "認定",
-      "title": "令和7年度葛城市各会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf",
+      "number_label": "議案第39号",
+      "kind": "議案",
+      "title": "宇陀市保養センター美榛苑管理条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "katsuragi-r8-september-10",
+      "id": "uda-r8-september-10",
       "session_id": "r8-september",
-      "number_label": "認第5号",
-      "kind": "認定",
-      "title": "令和7年度葛城市各会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf",
+      "number_label": "議案第40号",
+      "kind": "議案",
+      "title": "宇陀市ひとり親家庭等医療費助成条例等の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "katsuragi-r8-september-11",
+      "id": "uda-r8-september-11",
       "session_id": "r8-september",
-      "number_label": "認第6号",
-      "kind": "認定",
-      "title": "令和7年度葛城市各会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf",
+      "number_label": "議案第41号",
+      "kind": "議案",
+      "title": "宇陀市介護老人保健施設事業の設置等に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "katsuragi-r8-september-12",
+      "id": "uda-r8-september-12",
       "session_id": "r8-september",
-      "number_label": "認第7号",
-      "kind": "認定",
-      "title": "令和7年度葛城市各会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf",
+      "number_label": "議案第42号",
+      "kind": "議案",
+      "title": "宇陀市消防団条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "katsuragi-r8-september-13",
+      "id": "uda-r8-september-13",
       "session_id": "r8-september",
-      "number_label": "認第8号",
-      "kind": "認定",
-      "title": "令和7年度葛城市各会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf",
+      "number_label": "議案第43号",
+      "kind": "議案",
+      "title": "令和8年度宇陀市一般会計補正予算（第2号）について",
+      "result": "原案可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "katsuragi-r8-september-14",
+      "id": "uda-r8-september-14",
       "session_id": "r8-september",
-      "number_label": "認第9号",
-      "kind": "認定",
-      "title": "令和7年度葛城市各会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf",
+      "number_label": "議案第44号",
+      "kind": "議案",
+      "title": "令和8年度宇陀市介護保険事業特別会計補正予算（第1号）について",
+      "result": "原案可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "katsuragi-r8-september-15",
+      "id": "uda-r8-september-15",
       "session_id": "r8-september",
-      "number_label": "議第56号",
+      "number_label": "議案第45号",
       "kind": "議案",
-      "title": "市道の変更について",
-      "result": "可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
+      "title": "令和8年度宇陀市後期高齢者医療事業特別会計補正予算（第1号）について",
+      "result": "原案可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "katsuragi-r8-september-16",
+      "id": "uda-r8-september-16",
       "session_id": "r8-september",
-      "number_label": "議第57号",
+      "number_label": "議案第46号",
       "kind": "議案",
-      "title": "条例の制定又は一部改正について",
-      "result": "可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
+      "title": "令和8年度宇陀市介護老人保健施設事業特別会計補正予算（第1号）について",
+      "result": "原案可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "katsuragi-r8-september-17",
+      "id": "uda-r8-september-17",
       "session_id": "r8-september",
-      "number_label": "議第58号",
-      "kind": "議案",
-      "title": "条例の制定又は一部改正について",
-      "result": "可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
+      "number_label": "認定第1号",
+      "kind": "認定",
+      "title": "令和7年度宇陀市一般会計歳入歳出決算認定について",
+      "result": "不認定",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "katsuragi-r8-september-18",
+      "id": "uda-r8-september-18",
       "session_id": "r8-september",
-      "number_label": "議第59号",
-      "kind": "議案",
-      "title": "条例の制定又は一部改正について",
-      "result": "可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
+      "number_label": "認定第2号",
+      "kind": "認定",
+      "title": "令和7年度宇陀市住宅新築資金等貸付事業特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "katsuragi-r8-september-19",
+      "id": "uda-r8-september-19",
       "session_id": "r8-september",
-      "number_label": "議第60号",
-      "kind": "議案",
-      "title": "条例の制定又は一部改正について",
-      "result": "可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
+      "number_label": "認定第3号",
+      "kind": "認定",
+      "title": "令和7年度宇陀市営霊苑事業特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "katsuragi-r8-september-20",
+      "id": "uda-r8-september-20",
       "session_id": "r8-september",
-      "number_label": "議第61号",
-      "kind": "議案",
-      "title": "条例の制定又は一部改正について",
-      "result": "可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
+      "number_label": "認定第4号",
+      "kind": "認定",
+      "title": "令和7年度宇陀市国民健康保険事業特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
       "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "katsuragi-r8-september-21",
+      "id": "uda-r8-september-21",
       "session_id": "r8-september",
-      "number_label": "議第62号",
-      "kind": "議案",
-      "title": "条例の制定又は一部改正について",
-      "result": "可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
+      "number_label": "認定第5号",
+      "kind": "認定",
+      "title": "令和7年度宇陀市介護保険事業特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
       "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "katsuragi-r8-september-22",
+      "id": "uda-r8-september-22",
       "session_id": "r8-september",
-      "number_label": "議第63号",
-      "kind": "議案",
-      "title": "財産の取得について（書庫用集密書架等）",
-      "result": "可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
+      "number_label": "認定第6号",
+      "kind": "認定",
+      "title": "令和7年度宇陀市後期高齢者医療事業特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
       "source_is_pdf": true,
       "sort_order": 22
     },
     {
-      "id": "katsuragi-r8-september-23",
+      "id": "uda-r8-september-23",
       "session_id": "r8-september",
-      "number_label": "議第64号",
-      "kind": "議案",
-      "title": "財産の取得について（庁舎事務室用什器等）",
-      "result": "可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
+      "number_label": "認定第7号",
+      "kind": "認定",
+      "title": "令和7年度宇陀市下水道事業特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
       "source_is_pdf": true,
       "sort_order": 23
     },
     {
-      "id": "katsuragi-r8-september-24",
+      "id": "uda-r8-september-24",
       "session_id": "r8-september",
-      "number_label": "議第65号",
-      "kind": "議案",
-      "title": "財産の取得について（避難所資機材）",
-      "result": "可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
+      "number_label": "認定第8号",
+      "kind": "認定",
+      "title": "令和7年度宇陀市立病院事業特別会計歳入歳出決算認定について",
+      "result": "不認定",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
       "source_is_pdf": true,
       "sort_order": 24
     },
     {
-      "id": "katsuragi-r8-september-25",
+      "id": "uda-r8-september-25",
       "session_id": "r8-september",
-      "number_label": "議第66号",
-      "kind": "議案",
-      "title": "令和8年度葛城市各会計補正予算について",
-      "result": "可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
+      "number_label": "認定第9号",
+      "kind": "認定",
+      "title": "令和7年度宇陀市介護老人保健施設事業特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
       "source_is_pdf": true,
       "sort_order": 25
     },
     {
-      "id": "katsuragi-r8-september-26",
+      "id": "uda-r8-september-26",
       "session_id": "r8-september",
-      "number_label": "議第67号",
+      "number_label": "議案第47号",
       "kind": "議案",
-      "title": "令和8年度葛城市各会計補正予算について",
-      "result": "可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
+      "title": "財産を取得することについて（消防ポンプ自動車の買入れに係るもの：危機管理課）",
+      "result": "原案可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
       "source_is_pdf": true,
       "sort_order": 26
     },
     {
-      "id": "katsuragi-r8-september-27",
+      "id": "uda-r8-september-27",
       "session_id": "r8-september",
-      "number_label": "議第68号",
+      "number_label": "議案第48号",
       "kind": "議案",
-      "title": "令和8年度葛城市各会計補正予算について",
-      "result": "可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
+      "title": "訴えを提起することについて（市有地上に所在する民間所有建物の建物収去土地明渡等を求めるもの：農林課）",
+      "result": "原案可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
       "source_is_pdf": true,
       "sort_order": 27
     },
     {
-      "id": "katsuragi-r8-september-28",
+      "id": "uda-r8-september-28",
       "session_id": "r8-september",
-      "number_label": "議第69号",
+      "number_label": "議案第49号",
       "kind": "議案",
-      "title": "令和8年度葛城市一般会計補正予算（第3号）について",
-      "result": "可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf",
+      "title": "令和8年度辺地総合整備計画の策定及び変更について",
+      "result": "原案可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
       "source_is_pdf": true,
       "sort_order": 28
     },
     {
-      "id": "katsuragi-r8-september-29",
+      "id": "uda-r8-september-29",
+      "session_id": "r8-september",
+      "number_label": "議案第50号",
+      "kind": "議案",
+      "title": "東宇陀環境衛生組合規約の変更について",
+      "result": "原案可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "source_is_pdf": true,
+      "sort_order": 29
+    },
+    {
+      "id": "uda-r8-september-30",
+      "session_id": "r8-september",
+      "number_label": "同意第4号",
+      "kind": "同意",
+      "title": "宇陀市財産区管理委員の選任同意について（令和8年9月28日任期満了に伴うもの）",
+      "result": "同意",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "source_is_pdf": true,
+      "sort_order": 30
+    },
+    {
+      "id": "uda-r8-september-31",
+      "session_id": "r8-september",
+      "number_label": "諮問第4号",
+      "kind": "諮問",
+      "title": "人権擁護委員の推薦につき意見を求めることについて（令和8年12月31日任期満了に伴うもの）",
+      "result": "適任",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "source_is_pdf": true,
+      "sort_order": 31
+    },
+    {
+      "id": "uda-r8-september-32",
+      "session_id": "r8-september",
+      "number_label": "諮問第5号",
+      "kind": "諮問",
+      "title": "人権擁護委員の推薦につき意見を求めることについて（令和8年12月31日任期満了に伴うもの）",
+      "result": "適任",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "source_is_pdf": true,
+      "sort_order": 32
+    },
+    {
+      "id": "uda-r8-september-33",
+      "session_id": "r8-september",
+      "number_label": "請願第1号",
+      "kind": "請願",
+      "title": "榛原東小学校の存続と東榛原地域の活性化を求める請願",
+      "result": "採択",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "source_is_pdf": true,
+      "sort_order": 33
+    },
+    {
+      "id": "uda-r8-september-34",
       "session_id": "r8-september",
       "number_label": "発議第2号",
       "kind": "発議",
-      "title": "物資集積拠点に関する調査特別委員会への１００条調査権付与に関する決議について",
-      "result": "可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf",
+      "title": "働く者の声を尊重した労働時間法制の実現とILO（国際労働機関）三者構成原則の堅持を求める意見書案",
+      "result": "原案可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
       "source_is_pdf": true,
-      "sort_order": 29
+      "sort_order": 34
     },
     {
-      "id": "katsuragi-r8-september-30",
+      "id": "uda-r8-september-35",
       "session_id": "r8-september",
       "number_label": "発議第3号",
       "kind": "発議",
-      "title": "物資集積拠点に関する調査特別委員会の名称変更に関する決議について",
-      "result": "可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf",
+      "title": "宇陀市立病院の経営継続における強力な制度的・財政的支援を求める意見書案",
+      "result": "原案可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
       "source_is_pdf": true,
-      "sort_order": 30
+      "sort_order": 35
     },
     {
-      "id": "katsuragi-r8-september-31",
+      "id": "uda-r8-september-36",
       "session_id": "r8-september",
       "number_label": "発議第4号",
       "kind": "発議",
-      "title": "議第57号の条例に対する附帯決議について",
-      "result": "可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf",
+      "title": "奈良県東部山間地域の医療崩壊を防ぐため、宇陀市立病院への奈良県の積極的な関与と強力な指導・財政支援を求める意見書案",
+      "result": "原案可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
       "source_is_pdf": true,
-      "sort_order": 31
+      "sort_order": 36
     },
     {
-      "id": "katsuragi-r8-december-1",
+      "id": "uda-r8-september-37",
+      "session_id": "r8-september",
+      "number_label": "発議第5号",
+      "kind": "発議",
+      "title": "県立橿原文化会館の閉館方針の見直しを求める意見書案",
+      "result": "原案可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "source_is_pdf": true,
+      "sort_order": 37
+    },
+    {
+      "id": "uda-r8-september-38",
+      "session_id": "r8-september",
+      "number_label": "発議第6号",
+      "kind": "発議",
+      "title": "監査請求に関する決議案",
+      "result": "原案可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "source_is_pdf": true,
+      "sort_order": 38
+    },
+    {
+      "id": "uda-r8-september-39",
+      "session_id": "r8-september",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "農業委員会中立委員の任命及び説明経過に係る事務調査に関する件",
+      "result": "原案可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "source_is_pdf": true,
+      "sort_order": 39
+    },
+    {
+      "id": "uda-r8-september-40",
+      "session_id": "r8-september",
+      "number_label": "発議第7号",
+      "kind": "発議",
+      "title": "金剛市長に対する辞職勧告決議案",
+      "result": "原案可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "source_is_pdf": true,
+      "sort_order": 40
+    },
+    {
+      "id": "uda-r8-september-41",
+      "session_id": "r8-september",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "閉会中の継続審査について（議会運営委員会）",
+      "result": "可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "source_is_pdf": true,
+      "sort_order": 41
+    },
+    {
+      "id": "uda-r8-september-42",
+      "session_id": "r8-september",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "閉会中の継続審査について（総務産業常任委員会）",
+      "result": "可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "source_is_pdf": true,
+      "sort_order": 42
+    },
+    {
+      "id": "uda-r8-september-43",
+      "session_id": "r8-september",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "閉会中の継続審査について（福祉文教常任委員会）",
+      "result": "可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "source_is_pdf": true,
+      "sort_order": 43
+    },
+    {
+      "id": "uda-r8-september-44",
+      "session_id": "r8-september",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "閉会中の継続審査について（予算審査特別委員会）",
+      "result": "可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "source_is_pdf": true,
+      "sort_order": 44
+    },
+    {
+      "id": "uda-r8-september-45",
+      "session_id": "r8-september",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "閉会中の継続審査について（議会改革特別委員会）",
+      "result": "可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "source_is_pdf": true,
+      "sort_order": 45
+    },
+    {
+      "id": "uda-r8-september-46",
+      "session_id": "r8-september",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "議員の派遣について",
+      "result": "可決",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf",
+      "source_is_pdf": true,
+      "sort_order": 46
+    },
+    {
+      "id": "uda-r8-december-01",
       "session_id": "r8-december",
-      "number_label": "議第72号",
+      "number_label": "議案第51号",
       "kind": "議案",
-      "title": "葛城市教育委員会委員の任命について",
-      "result": "原案同意",
-      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
-      "source_is_pdf": false,
+      "title": "宇陀市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "katsuragi-r8-december-2",
+      "id": "uda-r8-december-02",
       "session_id": "r8-december",
-      "number_label": "議第73号",
+      "number_label": "議案第52号",
       "kind": "議案",
-      "title": "葛城市附属機関設置条例を制定することについて",
-      "result": "原案可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
-      "source_is_pdf": false,
+      "title": "宇陀市の特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "katsuragi-r8-december-3",
+      "id": "uda-r8-december-03",
       "session_id": "r8-december",
-      "number_label": "議第74号",
+      "number_label": "議案第53号",
       "kind": "議案",
-      "title": "葛城市放課後児童健全育成事業施設条例を制定することについて",
-      "result": "原案可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
-      "source_is_pdf": false,
+      "title": "宇陀市の一般職の職員の給与に関する条例等の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "katsuragi-r8-december-4",
+      "id": "uda-r8-december-04",
       "session_id": "r8-december",
-      "number_label": "議第75号",
+      "number_label": "議案第54号",
       "kind": "議案",
-      "title": "葛城市一般職の任期付職員の採用及び給与の特例に関する条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
-      "source_is_pdf": false,
+      "title": "宇陀市一般職の職員の旅費に関する条例の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "katsuragi-r8-december-5",
+      "id": "uda-r8-december-05",
       "session_id": "r8-december",
-      "number_label": "議第76号",
+      "number_label": "議案第55号",
       "kind": "議案",
-      "title": "葛城市議会議員の議員報酬等に関する条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
-      "source_is_pdf": false,
+      "title": "宇陀市実費弁償条例の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "katsuragi-r8-december-6",
+      "id": "uda-r8-december-06",
       "session_id": "r8-december",
-      "number_label": "議第77号",
+      "number_label": "議案第56号",
       "kind": "議案",
-      "title": "葛城市特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
-      "source_is_pdf": false,
+      "title": "宇陀市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "katsuragi-r8-december-7",
+      "id": "uda-r8-december-07",
       "session_id": "r8-december",
-      "number_label": "議第78号",
+      "number_label": "議案第57号",
       "kind": "議案",
-      "title": "葛城市特別職の職員で常勤のものの給与に関する条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
-      "source_is_pdf": false,
+      "title": "宇陀市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例及び宇陀市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "katsuragi-r8-december-8",
+      "id": "uda-r8-december-08",
       "session_id": "r8-december",
-      "number_label": "議第79号",
+      "number_label": "議案第58号",
       "kind": "議案",
-      "title": "葛城市一般職の職員の給与に関する条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
-      "source_is_pdf": false,
+      "title": "宇陀市家庭的保育事業等の設備及び運営に関する基準を定める条例及び宇陀市乳児等通園支援事業の運営に関する基準を定める条例の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "katsuragi-r8-december-9",
+      "id": "uda-r8-december-09",
       "session_id": "r8-december",
-      "number_label": "議第80号",
+      "number_label": "議案第59号",
       "kind": "議案",
-      "title": "葛城市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
-      "source_is_pdf": false,
+      "title": "宇陀市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "katsuragi-r8-december-10",
+      "id": "uda-r8-december-10",
       "session_id": "r8-december",
-      "number_label": "議第81号",
+      "number_label": "議案第60号",
       "kind": "議案",
-      "title": "葛城市公民館条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
-      "source_is_pdf": false,
+      "title": "宇陀市室生山上公園芸術の森条例の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "katsuragi-r8-december-11",
+      "id": "uda-r8-december-11",
       "session_id": "r8-december",
-      "number_label": "議第82号",
+      "number_label": "議案第61号",
       "kind": "議案",
-      "title": "葛城市（仮称）當麻複合施設設置条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
-      "source_is_pdf": false,
+      "title": "宇陀市公共下水道条例の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "katsuragi-r8-december-12",
+      "id": "uda-r8-december-12",
       "session_id": "r8-december",
-      "number_label": "議第83号",
+      "number_label": "議案第62号",
       "kind": "議案",
-      "title": "葛城市文化会館条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
-      "source_is_pdf": false,
+      "title": "宇陀市病院事業の設置等に関する条例の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "katsuragi-r8-december-13",
+      "id": "uda-r8-december-13",
       "session_id": "r8-december",
-      "number_label": "議第84号",
+      "number_label": "議案第63号",
       "kind": "議案",
-      "title": "葛城市スポーツセンター条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
-      "source_is_pdf": false,
+      "title": "令和8年度宇陀市一般会計補正予算（第3号）について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "katsuragi-r8-december-14",
+      "id": "uda-r8-december-14",
       "session_id": "r8-december",
-      "number_label": "議第85号",
+      "number_label": "議案第64号",
       "kind": "議案",
-      "title": "葛城市体育館条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
-      "source_is_pdf": false,
+      "title": "令和8年度宇陀市国民健康保険事業特別会計補正予算（第1号）について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "katsuragi-r8-december-15",
+      "id": "uda-r8-december-15",
       "session_id": "r8-december",
-      "number_label": "議第86号",
+      "number_label": "議案第65号",
       "kind": "議案",
-      "title": "葛城市運動場条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
-      "source_is_pdf": false,
+      "title": "令和8年度宇陀市後期高齢者医療事業特別会計補正予算（第2号）について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "katsuragi-r8-december-16",
+      "id": "uda-r8-december-16",
       "session_id": "r8-december",
-      "number_label": "議第87号",
+      "number_label": "議案第66号",
       "kind": "議案",
-      "title": "葛城市歴史博物館ホール利用条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
-      "source_is_pdf": false,
+      "title": "令和8年度宇陀市下水道事業特別会計補正予算（第1号）について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "katsuragi-r8-december-17",
+      "id": "uda-r8-december-17",
       "session_id": "r8-december",
-      "number_label": "議第88号",
+      "number_label": "議案第67号",
       "kind": "議案",
-      "title": "葛城市廃棄物の処理及び清掃に関する条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
-      "source_is_pdf": false,
+      "title": "宇陀市の公の施設の指定管理者の指定について（宇陀市室生地域文化伝習展示施設に係るもの）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "katsuragi-r8-december-18",
+      "id": "uda-r8-december-18",
       "session_id": "r8-december",
-      "number_label": "議第89号",
+      "number_label": "議案第68号",
       "kind": "議案",
-      "title": "葛城市景観条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
-      "source_is_pdf": false,
+      "title": "宇陀市の公の施設の指定管理者の指定について（宇陀市心の森「多世代交流プラザ」に係るもの）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "katsuragi-r8-december-19",
+      "id": "uda-r8-december-19",
       "session_id": "r8-december",
-      "number_label": "議第90号",
+      "number_label": "議案第69号",
       "kind": "議案",
-      "title": "葛城市水道事業運営委員会条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
-      "source_is_pdf": false,
+      "title": "宇陀市の公の施設の指定管理者の指定について（宇陀市農産物直売所「菟田野アグリマート」に係るもの）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "katsuragi-r8-december-20",
+      "id": "uda-r8-december-20",
       "session_id": "r8-december",
-      "number_label": "議第91号",
+      "number_label": "議案第70号",
       "kind": "議案",
-      "title": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について",
-      "result": "原案可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
-      "source_is_pdf": false,
+      "title": "宇陀市の公の施設の指定管理者の指定について（宇陀市獣肉利活用施設に係るもの）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "katsuragi-r8-december-21",
+      "id": "uda-r8-december-21",
       "session_id": "r8-december",
-      "number_label": "議第92号",
+      "number_label": "議案第71号",
       "kind": "議案",
-      "title": "工事請負契約の締結について（葛城市屋内運動場空調設備整備事業）",
-      "result": "原案可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
-      "source_is_pdf": false,
+      "title": "宇陀市の公の施設の指定管理者の指定について（宇陀松山会館に係るもの）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "katsuragi-r8-december-22",
+      "id": "uda-r8-december-22",
       "session_id": "r8-december",
-      "number_label": "議第93号",
+      "number_label": "議案第72号",
       "kind": "議案",
-      "title": "令和8年度葛城市一般会計補正予算（第5号）の議決について",
-      "result": "原案可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
-      "source_is_pdf": false,
+      "title": "宇陀市の公の施設の指定管理者の指定について（道の駅「宇陀路大宇陀阿騎野宿」に係るもの）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "source_is_pdf": true,
       "sort_order": 22
     },
     {
-      "id": "katsuragi-r8-december-23",
+      "id": "uda-r8-december-23",
       "session_id": "r8-december",
-      "number_label": "発議第5号",
-      "kind": "発議",
-      "title": "議第93号 令和8年度葛城市一般会計補正予算（第5号）に対する附帯決議",
-      "result": "原案可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
-      "source_is_pdf": false,
+      "number_label": "議案第73号",
+      "kind": "議案",
+      "title": "宇陀市の公の施設の指定管理者の指定について（道の駅「宇陀路室生」に係るもの）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "source_is_pdf": true,
       "sort_order": 23
     },
     {
-      "id": "katsuragi-r8-december-24",
+      "id": "uda-r8-december-24",
       "session_id": "r8-december",
-      "number_label": "議第94号",
+      "number_label": "議案第74号",
       "kind": "議案",
-      "title": "令和8年度葛城市国民健康保険特別会計補正予算（第1号）の議決について",
-      "result": "原案可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
-      "source_is_pdf": false,
+      "title": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "source_is_pdf": true,
       "sort_order": 24
     },
     {
-      "id": "katsuragi-r8-december-25",
+      "id": "uda-r8-december-25",
       "session_id": "r8-december",
-      "number_label": "議第95号",
-      "kind": "議案",
-      "title": "令和8年度葛城市介護保険特別会計補正予算（第2号）の議決について",
-      "result": "原案可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
-      "source_is_pdf": false,
+      "number_label": "同意第5号",
+      "kind": "同意",
+      "title": "宇陀市財産区管理委員の選任同意について（令和9年3月4日任期満了に伴うもの）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "source_is_pdf": true,
       "sort_order": 25
     },
     {
-      "id": "katsuragi-r8-december-26",
+      "id": "uda-r8-december-26",
       "session_id": "r8-december",
-      "number_label": "議第96号",
-      "kind": "議案",
-      "title": "令和8年度葛城市学校給食特別会計補正予算（第1号）の議決について",
-      "result": "原案可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
-      "source_is_pdf": false,
+      "number_label": "同意第6号",
+      "kind": "同意",
+      "title": "宇陀市財産区管理委員の選任同意について（令和9年3月4日任期満了に伴うもの）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "source_is_pdf": true,
       "sort_order": 26
     },
     {
-      "id": "katsuragi-r8-december-27",
+      "id": "uda-r8-december-27",
       "session_id": "r8-december",
-      "number_label": "議第97号",
-      "kind": "議案",
-      "title": "令和8年度葛城市後期高齢者医療保険特別会計補正予算（第1号）の議決について",
-      "result": "原案可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
-      "source_is_pdf": false,
+      "number_label": "同意第7号",
+      "kind": "同意",
+      "title": "宇陀市財産区管理委員の選任同意について（令和9年3月4日任期満了に伴うもの）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf",
+      "source_is_pdf": true,
       "sort_order": 27
-    },
-    {
-      "id": "katsuragi-r8-december-28",
-      "session_id": "r8-december",
-      "number_label": "議第98号",
-      "kind": "議案",
-      "title": "令和8年度葛城市水道事業会計補正予算（第3号）の議決について",
-      "result": "原案可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
-      "source_is_pdf": false,
-      "sort_order": 28
-    },
-    {
-      "id": "katsuragi-r8-december-29",
-      "session_id": "r8-december",
-      "number_label": "議第99号",
-      "kind": "議案",
-      "title": "令和8年度葛城市下水道事業会計補正予算（第1号）の議決について",
-      "result": "原案可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
-      "source_is_pdf": false,
-      "sort_order": 29
-    },
-    {
-      "id": "katsuragi-r8-december-30",
-      "session_id": "r8-december",
-      "number_label": "議第100号",
-      "kind": "議案",
-      "title": "工事請負契約の変更契約の締結について((仮称)當麻複合施設整備工事)",
-      "result": "原案可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
-      "source_is_pdf": false,
-      "sort_order": 30
-    },
-    {
-      "id": "katsuragi-r8-december-31",
-      "session_id": "r8-december",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "総合計画等に関する特別委員会の設置について",
-      "result": "原案可決",
-      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
-      "source_is_pdf": false,
-      "sort_order": 31
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "katsuragi-r8-may-extra-01",
+      "bill_id": "uda-r8-may-extra-01",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて」は、令和8年第2回葛城市議会臨時会の公式会議録に承認第4号として掲載されています。結果は「承認」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認を求めることについて」は、令和8年第2回葛城市議会臨時会の公式会議録に承認第4号として掲載されています。結果は「承認」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260529rinzikai1.pdf"
+      "summary": "「専決処分の承認を求めることについて（宇陀市税条例の一部改正について）」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧に承認第2号として掲載されています。結果は「承認」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の承認を求めることについて（宇陀市税条例の一部改正について）」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧に承認第2号として掲載されています。結果は「承認」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-may-extra-02",
+      "bill_id": "uda-r8-may-extra-02",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて」は、令和8年第2回葛城市議会臨時会の公式会議録に承認第5号として掲載されています。結果は「承認」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認を求めることについて」は、令和8年第2回葛城市議会臨時会の公式会議録に承認第5号として掲載されています。結果は「承認」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260529rinzikai1.pdf"
+      "summary": "「専決処分の承認を求めることについて（宇陀市国民健康保険税条例の一部改正について）」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧に承認第3号として掲載されています。結果は「承認」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の承認を求めることについて（宇陀市国民健康保険税条例の一部改正について）」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧に承認第3号として掲載されています。結果は「承認」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-may-extra-03",
+      "bill_id": "uda-r8-may-extra-03",
       "level": "normal",
-      "summary": "「工事請負契約の締結について（忍海小学校区学童保育所施設整備工事）」は、令和8年第2回葛城市議会臨時会の公式会議録に議第28号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「工事請負契約の締結について（忍海小学校区学童保育所施設整備工事）」は、令和8年第2回葛城市議会臨時会の公式会議録に議第28号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260529rinzikai1.pdf"
+      "summary": "「議長の辞職について」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧にその他として掲載されています。結果は「辞職許可」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「議長の辞職について」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧にその他として掲載されています。結果は「辞職許可」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-may-extra-04",
+      "bill_id": "uda-r8-may-extra-04",
       "level": "normal",
-      "summary": "「補正予算について」は、令和8年第2回葛城市議会臨時会の公式会議録に議第29号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「補正予算について」は、令和8年第2回葛城市議会臨時会の公式会議録に議第29号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260529rinzikai1.pdf"
+      "summary": "「議長の選挙について」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧に選挙として掲載されています。結果は「選挙」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「議長の選挙について」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧に選挙として掲載されています。結果は「選挙」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-june-01",
+      "bill_id": "uda-r8-may-extra-05",
       "level": "normal",
-      "summary": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第30号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第30号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
+      "summary": "「副議長の選挙について」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧に選挙として掲載されています。結果は「選挙」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「副議長の選挙について」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧に選挙として掲載されています。結果は「選挙」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-june-02",
+      "bill_id": "uda-r8-may-extra-06",
       "level": "normal",
-      "summary": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第31号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第31号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
+      "summary": "「常任委員会委員の選任について」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧に選任として掲載されています。結果は「選任」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「常任委員会委員の選任について」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧に選任として掲載されています。結果は「選任」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-june-03",
+      "bill_id": "uda-r8-may-extra-07",
       "level": "normal",
-      "summary": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第32号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第32号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
+      "summary": "「議会運営委員会委員の選任について」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧に選任として掲載されています。結果は「選任」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「議会運営委員会委員の選任について」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧に選任として掲載されています。結果は「選任」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-june-04",
+      "bill_id": "uda-r8-may-extra-08",
       "level": "normal",
-      "summary": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第33号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第33号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
+      "summary": "「特別委員会委員の選任について」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧に選任として掲載されています。結果は「選任」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「特別委員会委員の選任について」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧に選任として掲載されています。結果は「選任」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-june-05",
+      "bill_id": "uda-r8-may-extra-09",
       "level": "normal",
-      "summary": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第34号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第34号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
+      "summary": "「奈良県広域消防組合議会議員の選出について」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧に選任として掲載されています。結果は「選出」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「奈良県広域消防組合議会議員の選出について」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧に選任として掲載されています。結果は「選出」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-june-06",
+      "bill_id": "uda-r8-may-extra-10",
       "level": "normal",
-      "summary": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第35号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第35号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
+      "summary": "「閉会中の継続審査について（議会運営委員会）」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「閉会中の継続審査について（議会運営委員会）」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-june-07",
+      "bill_id": "uda-r8-may-extra-11",
       "level": "normal",
-      "summary": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第36号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第36号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
+      "summary": "「閉会中の継続審査について（総務産業常任委員会）」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「閉会中の継続審査について（総務産業常任委員会）」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-june-08",
+      "bill_id": "uda-r8-may-extra-12",
       "level": "normal",
-      "summary": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第37号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第37号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
+      "summary": "「閉会中の継続審査について（福祉文教常任委員会）」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「閉会中の継続審査について（福祉文教常任委員会）」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-june-09",
+      "bill_id": "uda-r8-may-extra-13",
       "level": "normal",
-      "summary": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第38号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第38号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
+      "summary": "「閉会中の継続審査について（農業委員会中立委員の任命及び説明経過に係る事務調査特別委員会）」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「閉会中の継続審査について（農業委員会中立委員の任命及び説明経過に係る事務調査特別委員会）」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-june-10",
+      "bill_id": "uda-r8-may-extra-14",
       "level": "normal",
-      "summary": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第39号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第39号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
+      "summary": "「閉会中の継続審査について（予算審査特別委員会）」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「閉会中の継続審査について（予算審査特別委員会）」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-june-11",
+      "bill_id": "uda-r8-may-extra-15",
       "level": "normal",
-      "summary": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第40号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第40号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
+      "summary": "「閉会中の継続審査について（議会改革特別委員会）」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「閉会中の継続審査について（議会改革特別委員会）」は、令和8年第2回宇陀市議会臨時会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11256.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-june-12",
+      "bill_id": "uda-r8-june-01",
       "level": "normal",
-      "summary": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第41号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第41号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
+      "summary": "「専決処分の承認を求めることについて（令和8年度宇陀市住宅新築資金等貸付事業特別会計補正予算（第1号）について）」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧に承認第4号として掲載されています。結果は「承認」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の承認を求めることについて（令和8年度宇陀市住宅新築資金等貸付事業特別会計補正予算（第1号）について）」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧に承認第4号として掲載されています。結果は「承認」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-june-13",
+      "bill_id": "uda-r8-june-02",
       "level": "normal",
-      "summary": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第42号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第42号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
+      "summary": "「専決処分の報告について（令和8年1月9日に発生した事故に係る損害賠償の額を定め和解することについて：文化財課）」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧に報告第2号として掲載されています。結果は「報告」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について（令和8年1月9日に発生した事故に係る損害賠償の額を定め和解することについて：文化財課）」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧に報告第2号として掲載されています。結果は「報告」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-june-14",
+      "bill_id": "uda-r8-june-03",
       "level": "normal",
-      "summary": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第43号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第43号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
+      "summary": "「宇陀市監査委員に関する条例等の一部改正について」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧に議案第31号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市監査委員に関する条例等の一部改正について」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧に議案第31号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-june-15",
+      "bill_id": "uda-r8-june-04",
       "level": "normal",
-      "summary": "「葛城市土地開発公社の経営状況に関する報告について」は、令和8年第2回葛城市議会定例会の公式会議録に報第2号として掲載されています。結果は「報告のみ」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「葛城市土地開発公社の経営状況に関する報告について」は、令和8年第2回葛城市議会定例会の公式会議録に報第2号として掲載されています。結果は「報告のみ」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
+      "summary": "「宇陀市消防団員等公務災害補償条例の一部改正について」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧に議案第32号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市消防団員等公務災害補償条例の一部改正について」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧に議案第32号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-june-16",
+      "bill_id": "uda-r8-june-05",
       "level": "normal",
-      "summary": "「令和7年度葛城市一般会計繰越明許費繰越計算書について」は、令和8年第2回葛城市議会定例会の公式会議録に報第3号として掲載されています。結果は「報告のみ」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度葛城市一般会計繰越明許費繰越計算書について」は、令和8年第2回葛城市議会定例会の公式会議録に報第3号として掲載されています。結果は「報告のみ」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
+      "summary": "「令和8年度宇陀市一般会計補正予算（第1号）について」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧に議案第33号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度宇陀市一般会計補正予算（第1号）について」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧に議案第33号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-june-17",
+      "bill_id": "uda-r8-june-06",
       "level": "normal",
-      "summary": "「令和7年度葛城市水道事業会計繰越計算書について」は、令和8年第2回葛城市議会定例会の公式会議録に報第4号として掲載されています。結果は「報告のみ」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度葛城市水道事業会計繰越計算書について」は、令和8年第2回葛城市議会定例会の公式会議録に報第4号として掲載されています。結果は「報告のみ」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
+      "summary": "「農業委員会中立委員の任命及び説明経過に係る事務調査特別委員会の調査経費の追加に関する決議案について」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧に発議第2号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会中立委員の任命及び説明経過に係る事務調査特別委員会の調査経費の追加に関する決議案について」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧に発議第2号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-june-18",
+      "bill_id": "uda-r8-june-07",
       "level": "normal",
-      "summary": "「令和7年度葛城市下水道事業会計繰越計算書について」は、令和8年第2回葛城市議会定例会の公式会議録に報第5号として掲載されています。結果は「報告のみ」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度葛城市下水道事業会計繰越計算書について」は、令和8年第2回葛城市議会定例会の公式会議録に報第5号として掲載されています。結果は「報告のみ」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
+      "summary": "「閉会中の継続審査について（議会運営委員会）」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「閉会中の継続審査について（議会運営委員会）」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-june-19",
+      "bill_id": "uda-r8-june-08",
       "level": "normal",
-      "summary": "「条例の制定又は一部改正について」は、令和8年第2回葛城市議会定例会の公式会議録に議第44号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「条例の制定又は一部改正について」は、令和8年第2回葛城市議会定例会の公式会議録に議第44号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
+      "summary": "「閉会中の継続審査について（総務産業常任委員会）」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「閉会中の継続審査について（総務産業常任委員会）」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-june-20",
+      "bill_id": "uda-r8-june-09",
       "level": "normal",
-      "summary": "「条例の制定又は一部改正について」は、令和8年第2回葛城市議会定例会の公式会議録に議第45号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「条例の制定又は一部改正について」は、令和8年第2回葛城市議会定例会の公式会議録に議第45号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
+      "summary": "「閉会中の継続審査について（福祉文教常任委員会）」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「閉会中の継続審査について（福祉文教常任委員会）」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-june-21",
+      "bill_id": "uda-r8-june-10",
       "level": "normal",
-      "summary": "「条例の制定又は一部改正について」は、令和8年第2回葛城市議会定例会の公式会議録に議第46号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「条例の制定又は一部改正について」は、令和8年第2回葛城市議会定例会の公式会議録に議第46号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
+      "summary": "「閉会中の継続審査について（予査審査特別委員会）」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「閉会中の継続審査について（予査審査特別委員会）」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-june-22",
+      "bill_id": "uda-r8-june-11",
       "level": "normal",
-      "summary": "「条例の制定又は一部改正について」は、令和8年第2回葛城市議会定例会の公式会議録に議第47号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「条例の制定又は一部改正について」は、令和8年第2回葛城市議会定例会の公式会議録に議第47号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
+      "summary": "「閉会中の継続審査について（議会改革特別委員会）」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「閉会中の継続審査について（議会改革特別委員会）」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-june-23",
+      "bill_id": "uda-r8-june-12",
       "level": "normal",
-      "summary": "「条例の制定又は一部改正について」は、令和8年第2回葛城市議会定例会の公式会議録に議第48号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「条例の制定又は一部改正について」は、令和8年第2回葛城市議会定例会の公式会議録に議第48号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
+      "summary": "「閉会中の継続調査について（農業委員会中立委員の任命及び説明経過に係る事務調査特別委員会）」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「閉会中の継続調査について（農業委員会中立委員の任命及び説明経過に係る事務調査特別委員会）」は、令和8年第2回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/11659.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-june-24",
+      "bill_id": "uda-r8-september-01",
       "level": "normal",
-      "summary": "「条例の制定又は一部改正について」は、令和8年第2回葛城市議会定例会の公式会議録に議第49号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「条例の制定又は一部改正について」は、令和8年第2回葛城市議会定例会の公式会議録に議第49号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
+      "summary": "「専決処分の報告について（令和8年6月3日に発生した事故に係る損害賠償の額を定め和解することについて:建設課）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に報告第3号として掲載されています。結果は「報告」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について（令和8年6月3日に発生した事故に係る損害賠償の額を定め和解することについて:建設課）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に報告第3号として掲載されています。結果は「報告」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-june-25",
+      "bill_id": "uda-r8-september-02",
       "level": "normal",
-      "summary": "「条例の制定又は一部改正について」は、令和8年第2回葛城市議会定例会の公式会議録に議第50号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「条例の制定又は一部改正について」は、令和8年第2回葛城市議会定例会の公式会議録に議第50号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
+      "summary": "「令和7年度財政健全化判断比率の報告について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に報告第4号として掲載されています。結果は「報告」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度財政健全化判断比率の報告について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に報告第4号として掲載されています。結果は「報告」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-june-26",
+      "bill_id": "uda-r8-september-03",
       "level": "normal",
-      "summary": "「令和8年度葛城市一般会計補正予算について」は、令和8年第2回葛城市議会定例会の公式会議録に議第51号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度葛城市一般会計補正予算について」は、令和8年第2回葛城市議会定例会の公式会議録に議第51号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
+      "summary": "「令和7年度資金不足比率の報告について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に報告第5号として掲載されています。結果は「報告」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度資金不足比率の報告について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に報告第5号として掲載されています。結果は「報告」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-june-27",
+      "bill_id": "uda-r8-september-04",
       "level": "normal",
-      "summary": "「財産の取得について」は、令和8年第2回葛城市議会定例会の公式会議録に議第52号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「財産の取得について」は、令和8年第2回葛城市議会定例会の公式会議録に議第52号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260626honkaigi1.pdf"
+      "summary": "「宇陀市印鑑条例の一部改正について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第34号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市印鑑条例の一部改正について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第34号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-september-01",
+      "bill_id": "uda-r8-september-05",
       "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第3回葛城市議会定例会の公式会議録に議第53号として掲載されています。結果は「適任と認める」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第3回葛城市議会定例会の公式会議録に議第53号として掲載されています。結果は「適任と認める」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
+      "summary": "「宇陀市認可地縁団体印鑑登録及び証明に関する条例の一部改正について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第35号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市認可地縁団体印鑑登録及び証明に関する条例の一部改正について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第35号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-september-02",
+      "bill_id": "uda-r8-september-06",
       "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第3回葛城市議会定例会の公式会議録に議第54号として掲載されています。結果は「適任と認める」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第3回葛城市議会定例会の公式会議録に議第54号として掲載されています。結果は「適任と認める」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
+      "summary": "「宇陀市介護老人保健施設さんとぴあ榛原あり方検討委員会設置条例の制定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第36号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市介護老人保健施設さんとぴあ榛原あり方検討委員会設置条例の制定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第36号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-september-03",
+      "bill_id": "uda-r8-september-07",
       "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第3回葛城市議会定例会の公式会議録に議第55号として掲載されています。結果は「適任と認める」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第3回葛城市議会定例会の公式会議録に議第55号として掲載されています。結果は「適任と認める」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
+      "summary": "「宇陀市税条例の一部改正について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第37号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市税条例の一部改正について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第37号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-september-04",
+      "bill_id": "uda-r8-september-08",
       "level": "normal",
-      "summary": "「令和7年度決算に基づく健全化判断比率について」は、令和8年第3回葛城市議会定例会の公式会議録に報第6号として掲載されています。結果は「報告のみ」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度決算に基づく健全化判断比率について」は、令和8年第3回葛城市議会定例会の公式会議録に報第6号として掲載されています。結果は「報告のみ」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
+      "summary": "「宇陀市心の森「多世代交流プラザ」条例の一部改正について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第38号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市心の森「多世代交流プラザ」条例の一部改正について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第38号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-september-05",
+      "bill_id": "uda-r8-september-09",
       "level": "normal",
-      "summary": "「令和7年度決算に基づく資金不足比率について」は、令和8年第3回葛城市議会定例会の公式会議録に報第7号として掲載されています。結果は「報告のみ」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度決算に基づく資金不足比率について」は、令和8年第3回葛城市議会定例会の公式会議録に報第7号として掲載されています。結果は「報告のみ」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
+      "summary": "「宇陀市保養センター美榛苑管理条例の一部改正について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第39号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市保養センター美榛苑管理条例の一部改正について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第39号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-september-06",
+      "bill_id": "uda-r8-september-10",
       "level": "normal",
-      "summary": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第1号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第1号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf"
+      "summary": "「宇陀市ひとり親家庭等医療費助成条例等の一部改正について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第40号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市ひとり親家庭等医療費助成条例等の一部改正について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第40号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-september-07",
+      "bill_id": "uda-r8-september-11",
       "level": "normal",
-      "summary": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第2号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第2号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf"
+      "summary": "「宇陀市介護老人保健施設事業の設置等に関する条例の一部改正について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第41号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市介護老人保健施設事業の設置等に関する条例の一部改正について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第41号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-september-08",
+      "bill_id": "uda-r8-september-12",
       "level": "normal",
-      "summary": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第3号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第3号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf"
+      "summary": "「宇陀市消防団条例の一部改正について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第42号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市消防団条例の一部改正について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第42号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-september-09",
+      "bill_id": "uda-r8-september-13",
       "level": "normal",
-      "summary": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第4号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第4号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf"
+      "summary": "「令和8年度宇陀市一般会計補正予算（第2号）について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第43号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度宇陀市一般会計補正予算（第2号）について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第43号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-september-10",
+      "bill_id": "uda-r8-september-14",
       "level": "normal",
-      "summary": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第5号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第5号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf"
+      "summary": "「令和8年度宇陀市介護保険事業特別会計補正予算（第1号）について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第44号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度宇陀市介護保険事業特別会計補正予算（第1号）について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第44号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-september-11",
+      "bill_id": "uda-r8-september-15",
       "level": "normal",
-      "summary": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第6号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第6号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf"
+      "summary": "「令和8年度宇陀市後期高齢者医療事業特別会計補正予算（第1号）について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第45号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度宇陀市後期高齢者医療事業特別会計補正予算（第1号）について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第45号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-september-12",
+      "bill_id": "uda-r8-september-16",
       "level": "normal",
-      "summary": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第7号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第7号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf"
+      "summary": "「令和8年度宇陀市介護老人保健施設事業特別会計補正予算（第1号）について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第46号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度宇陀市介護老人保健施設事業特別会計補正予算（第1号）について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第46号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-september-13",
+      "bill_id": "uda-r8-september-17",
       "level": "normal",
-      "summary": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第8号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第8号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf"
+      "summary": "「令和7年度宇陀市一般会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第1号として掲載されています。結果は「不認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度宇陀市一般会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第1号として掲載されています。結果は「不認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-september-14",
+      "bill_id": "uda-r8-september-18",
       "level": "normal",
-      "summary": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第9号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第9号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf"
+      "summary": "「令和7年度宇陀市住宅新築資金等貸付事業特別会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第2号として掲載されています。結果は「認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度宇陀市住宅新築資金等貸付事業特別会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第2号として掲載されています。結果は「認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-september-15",
+      "bill_id": "uda-r8-september-19",
       "level": "normal",
-      "summary": "「市道の変更について」は、令和8年第3回葛城市議会定例会の公式会議録に議第56号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「市道の変更について」は、令和8年第3回葛城市議会定例会の公式会議録に議第56号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
+      "summary": "「令和7年度宇陀市営霊苑事業特別会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第3号として掲載されています。結果は「認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度宇陀市営霊苑事業特別会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第3号として掲載されています。結果は「認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-september-16",
+      "bill_id": "uda-r8-september-20",
       "level": "normal",
-      "summary": "「条例の制定又は一部改正について」は、令和8年第3回葛城市議会定例会の公式会議録に議第57号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「条例の制定又は一部改正について」は、令和8年第3回葛城市議会定例会の公式会議録に議第57号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
+      "summary": "「令和7年度宇陀市国民健康保険事業特別会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第4号として掲載されています。結果は「認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度宇陀市国民健康保険事業特別会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第4号として掲載されています。結果は「認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-september-17",
+      "bill_id": "uda-r8-september-21",
       "level": "normal",
-      "summary": "「条例の制定又は一部改正について」は、令和8年第3回葛城市議会定例会の公式会議録に議第58号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「条例の制定又は一部改正について」は、令和8年第3回葛城市議会定例会の公式会議録に議第58号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
+      "summary": "「令和7年度宇陀市介護保険事業特別会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第5号として掲載されています。結果は「認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度宇陀市介護保険事業特別会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第5号として掲載されています。結果は「認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-september-18",
+      "bill_id": "uda-r8-september-22",
       "level": "normal",
-      "summary": "「条例の制定又は一部改正について」は、令和8年第3回葛城市議会定例会の公式会議録に議第59号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「条例の制定又は一部改正について」は、令和8年第3回葛城市議会定例会の公式会議録に議第59号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
+      "summary": "「令和7年度宇陀市後期高齢者医療事業特別会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第6号として掲載されています。結果は「認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度宇陀市後期高齢者医療事業特別会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第6号として掲載されています。結果は「認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-september-19",
+      "bill_id": "uda-r8-september-23",
       "level": "normal",
-      "summary": "「条例の制定又は一部改正について」は、令和8年第3回葛城市議会定例会の公式会議録に議第60号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「条例の制定又は一部改正について」は、令和8年第3回葛城市議会定例会の公式会議録に議第60号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
+      "summary": "「令和7年度宇陀市下水道事業特別会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第7号として掲載されています。結果は「認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度宇陀市下水道事業特別会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第7号として掲載されています。結果は「認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-september-20",
+      "bill_id": "uda-r8-september-24",
       "level": "normal",
-      "summary": "「条例の制定又は一部改正について」は、令和8年第3回葛城市議会定例会の公式会議録に議第61号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「条例の制定又は一部改正について」は、令和8年第3回葛城市議会定例会の公式会議録に議第61号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
+      "summary": "「令和7年度宇陀市立病院事業特別会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第8号として掲載されています。結果は「不認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度宇陀市立病院事業特別会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第8号として掲載されています。結果は「不認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-september-21",
+      "bill_id": "uda-r8-september-25",
       "level": "normal",
-      "summary": "「条例の制定又は一部改正について」は、令和8年第3回葛城市議会定例会の公式会議録に議第62号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「条例の制定又は一部改正について」は、令和8年第3回葛城市議会定例会の公式会議録に議第62号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
+      "summary": "「令和7年度宇陀市介護老人保健施設事業特別会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第9号として掲載されています。結果は「認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度宇陀市介護老人保健施設事業特別会計歳入歳出決算認定について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に認定第9号として掲載されています。結果は「認定」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-september-22",
+      "bill_id": "uda-r8-september-26",
       "level": "normal",
-      "summary": "「財産の取得について（書庫用集密書架等）」は、令和8年第3回葛城市議会定例会の公式会議録に議第63号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「財産の取得について（書庫用集密書架等）」は、令和8年第3回葛城市議会定例会の公式会議録に議第63号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
+      "summary": "「財産を取得することについて（消防ポンプ自動車の買入れに係るもの：危機管理課）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第47号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「財産を取得することについて（消防ポンプ自動車の買入れに係るもの：危機管理課）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第47号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-september-23",
+      "bill_id": "uda-r8-september-27",
       "level": "normal",
-      "summary": "「財産の取得について（庁舎事務室用什器等）」は、令和8年第3回葛城市議会定例会の公式会議録に議第64号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「財産の取得について（庁舎事務室用什器等）」は、令和8年第3回葛城市議会定例会の公式会議録に議第64号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
+      "summary": "「訴えを提起することについて（市有地上に所在する民間所有建物の建物収去土地明渡等を求めるもの：農林課）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第48号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「訴えを提起することについて（市有地上に所在する民間所有建物の建物収去土地明渡等を求めるもの：農林課）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第48号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-september-24",
+      "bill_id": "uda-r8-september-28",
       "level": "normal",
-      "summary": "「財産の取得について（避難所資機材）」は、令和8年第3回葛城市議会定例会の公式会議録に議第65号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「財産の取得について（避難所資機材）」は、令和8年第3回葛城市議会定例会の公式会議録に議第65号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
+      "summary": "「令和8年度辺地総合整備計画の策定及び変更について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第49号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度辺地総合整備計画の策定及び変更について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第49号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-september-25",
+      "bill_id": "uda-r8-september-29",
       "level": "normal",
-      "summary": "「令和8年度葛城市各会計補正予算について」は、令和8年第3回葛城市議会定例会の公式会議録に議第66号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度葛城市各会計補正予算について」は、令和8年第3回葛城市議会定例会の公式会議録に議第66号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
+      "summary": "「東宇陀環境衛生組合規約の変更について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第50号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「東宇陀環境衛生組合規約の変更について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に議案第50号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-september-26",
+      "bill_id": "uda-r8-september-30",
       "level": "normal",
-      "summary": "「令和8年度葛城市各会計補正予算について」は、令和8年第3回葛城市議会定例会の公式会議録に議第67号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度葛城市各会計補正予算について」は、令和8年第3回葛城市議会定例会の公式会議録に議第67号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
+      "summary": "「宇陀市財産区管理委員の選任同意について（令和8年9月28日任期満了に伴うもの）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に同意第4号として掲載されています。結果は「同意」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市財産区管理委員の選任同意について（令和8年9月28日任期満了に伴うもの）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に同意第4号として掲載されています。結果は「同意」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-september-27",
+      "bill_id": "uda-r8-september-31",
       "level": "normal",
-      "summary": "「令和8年度葛城市各会計補正予算について」は、令和8年第3回葛城市議会定例会の公式会議録に議第68号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度葛城市各会計補正予算について」は、令和8年第3回葛城市議会定例会の公式会議録に議第68号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
+      "summary": "「人権擁護委員の推薦につき意見を求めることについて（令和8年12月31日任期満了に伴うもの）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に諮問第4号として掲載されています。結果は「適任」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「人権擁護委員の推薦につき意見を求めることについて（令和8年12月31日任期満了に伴うもの）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に諮問第4号として掲載されています。結果は「適任」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-september-28",
+      "bill_id": "uda-r8-september-32",
       "level": "normal",
-      "summary": "「令和8年度葛城市一般会計補正予算（第3号）について」は、令和8年第3回葛城市議会定例会の公式会議録に議第69号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度葛城市一般会計補正予算（第3号）について」は、令和8年第3回葛城市議会定例会の公式会議録に議第69号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf"
+      "summary": "「人権擁護委員の推薦につき意見を求めることについて（令和8年12月31日任期満了に伴うもの）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に諮問第5号として掲載されています。結果は「適任」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「人権擁護委員の推薦につき意見を求めることについて（令和8年12月31日任期満了に伴うもの）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に諮問第5号として掲載されています。結果は「適任」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-september-29",
+      "bill_id": "uda-r8-september-33",
       "level": "normal",
-      "summary": "「物資集積拠点に関する調査特別委員会への１００条調査権付与に関する決議について」は、令和8年第3回葛城市議会定例会の公式会議録に発議第2号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「物資集積拠点に関する調査特別委員会への１００条調査権付与に関する決議について」は、令和8年第3回葛城市議会定例会の公式会議録に発議第2号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf"
+      "summary": "「榛原東小学校の存続と東榛原地域の活性化を求める請願」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に請願第1号として掲載されています。結果は「採択」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「榛原東小学校の存続と東榛原地域の活性化を求める請願」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に請願第1号として掲載されています。結果は「採択」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-september-30",
+      "bill_id": "uda-r8-september-34",
       "level": "normal",
-      "summary": "「物資集積拠点に関する調査特別委員会の名称変更に関する決議について」は、令和8年第3回葛城市議会定例会の公式会議録に発議第3号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「物資集積拠点に関する調査特別委員会の名称変更に関する決議について」は、令和8年第3回葛城市議会定例会の公式会議録に発議第3号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf"
+      "summary": "「働く者の声を尊重した労働時間法制の実現とILO（国際労働機関）三者構成原則の堅持を求める意見書案」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に発議第2号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「働く者の声を尊重した労働時間法制の実現とILO（国際労働機関）三者構成原則の堅持を求める意見書案」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に発議第2号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-september-31",
+      "bill_id": "uda-r8-september-35",
       "level": "normal",
-      "summary": "「議第57号の条例に対する附帯決議について」は、令和8年第3回葛城市議会定例会の公式会議録に発議第4号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議第57号の条例に対する附帯決議について」は、令和8年第3回葛城市議会定例会の公式会議録に発議第4号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf"
+      "summary": "「宇陀市立病院の経営継続における強力な制度的・財政的支援を求める意見書案」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に発議第3号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市立病院の経営継続における強力な制度的・財政的支援を求める意見書案」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に発議第3号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-december-1",
+      "bill_id": "uda-r8-september-36",
       "level": "normal",
-      "body": "令和8年12月8日に原案同意。公式審議結果ページに掲載されています。"
+      "summary": "「奈良県東部山間地域の医療崩壊を防ぐため、宇陀市立病院への奈良県の積極的な関与と強力な指導・財政支援を求める意見書案」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に発議第4号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「奈良県東部山間地域の医療崩壊を防ぐため、宇陀市立病院への奈良県の積極的な関与と強力な指導・財政支援を求める意見書案」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に発議第4号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-december-2",
+      "bill_id": "uda-r8-september-37",
       "level": "normal",
-      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+      "summary": "「県立橿原文化会館の閉館方針の見直しを求める意見書案」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に発議第5号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「県立橿原文化会館の閉館方針の見直しを求める意見書案」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に発議第5号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-december-3",
+      "bill_id": "uda-r8-september-38",
       "level": "normal",
-      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+      "summary": "「監査請求に関する決議案」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に発議第6号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「監査請求に関する決議案」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に発議第6号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-december-4",
+      "bill_id": "uda-r8-september-39",
       "level": "normal",
-      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+      "summary": "「農業委員会中立委員の任命及び説明経過に係る事務調査に関する件」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会中立委員の任命及び説明経過に係る事務調査に関する件」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-december-5",
+      "bill_id": "uda-r8-september-40",
       "level": "normal",
-      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+      "summary": "「金剛市長に対する辞職勧告決議案」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に発議第7号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「金剛市長に対する辞職勧告決議案」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧に発議第7号として掲載されています。結果は「原案可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-december-6",
+      "bill_id": "uda-r8-september-41",
       "level": "normal",
-      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+      "summary": "「閉会中の継続審査について（議会運営委員会）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「閉会中の継続審査について（議会運営委員会）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-december-7",
+      "bill_id": "uda-r8-september-42",
       "level": "normal",
-      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+      "summary": "「閉会中の継続審査について（総務産業常任委員会）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「閉会中の継続審査について（総務産業常任委員会）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-december-8",
+      "bill_id": "uda-r8-september-43",
       "level": "normal",
-      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+      "summary": "「閉会中の継続審査について（福祉文教常任委員会）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「閉会中の継続審査について（福祉文教常任委員会）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-december-9",
+      "bill_id": "uda-r8-september-44",
       "level": "normal",
-      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+      "summary": "「閉会中の継続審査について（予算審査特別委員会）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「閉会中の継続審査について（予算審査特別委員会）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-december-10",
+      "bill_id": "uda-r8-september-45",
       "level": "normal",
-      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+      "summary": "「閉会中の継続審査について（議会改革特別委員会）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「閉会中の継続審査について（議会改革特別委員会）」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-december-11",
+      "bill_id": "uda-r8-september-46",
       "level": "normal",
-      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+      "summary": "「議員の派遣について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「議員の派遣について」は、令和8年第3回宇陀市議会定例会の公式審議結果一覧にその他として掲載されています。結果は「可決」です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12245.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-december-12",
+      "bill_id": "uda-r8-december-01",
       "level": "normal",
-      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+      "summary": "「宇陀市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第51号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第51号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-december-13",
+      "bill_id": "uda-r8-december-02",
       "level": "normal",
-      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+      "summary": "「宇陀市の特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第52号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市の特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第52号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-december-14",
+      "bill_id": "uda-r8-december-03",
       "level": "normal",
-      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+      "summary": "「宇陀市の一般職の職員の給与に関する条例等の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第53号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市の一般職の職員の給与に関する条例等の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第53号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-december-15",
+      "bill_id": "uda-r8-december-04",
       "level": "normal",
-      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+      "summary": "「宇陀市一般職の職員の旅費に関する条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第54号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市一般職の職員の旅費に関する条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第54号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-december-16",
+      "bill_id": "uda-r8-december-05",
       "level": "normal",
-      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+      "summary": "「宇陀市実費弁償条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第55号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市実費弁償条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第55号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-december-17",
+      "bill_id": "uda-r8-december-06",
       "level": "normal",
-      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+      "summary": "「宇陀市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第56号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第56号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-december-18",
+      "bill_id": "uda-r8-december-07",
       "level": "normal",
-      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+      "summary": "「宇陀市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例及び宇陀市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第57号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例及び宇陀市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第57号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-december-19",
+      "bill_id": "uda-r8-december-08",
       "level": "normal",
-      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+      "summary": "「宇陀市家庭的保育事業等の設備及び運営に関する基準を定める条例及び宇陀市乳児等通園支援事業の運営に関する基準を定める条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第58号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市家庭的保育事業等の設備及び運営に関する基準を定める条例及び宇陀市乳児等通園支援事業の運営に関する基準を定める条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第58号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-december-20",
+      "bill_id": "uda-r8-december-09",
       "level": "normal",
-      "body": "令和8年12月8日に原案可決。公式審議結果ページに掲載されています。"
+      "summary": "「宇陀市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第59号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第59号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-december-21",
+      "bill_id": "uda-r8-december-10",
       "level": "normal",
-      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+      "summary": "「宇陀市室生山上公園芸術の森条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第60号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市室生山上公園芸術の森条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第60号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-december-22",
+      "bill_id": "uda-r8-december-11",
       "level": "normal",
-      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+      "summary": "「宇陀市公共下水道条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第61号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市公共下水道条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第61号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-december-23",
+      "bill_id": "uda-r8-december-12",
       "level": "normal",
-      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+      "summary": "「宇陀市病院事業の設置等に関する条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第62号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市病院事業の設置等に関する条例の一部改正について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第62号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-december-24",
+      "bill_id": "uda-r8-december-13",
       "level": "normal",
-      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+      "summary": "「令和8年度宇陀市一般会計補正予算（第3号）について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第63号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度宇陀市一般会計補正予算（第3号）について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第63号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-december-25",
+      "bill_id": "uda-r8-december-14",
       "level": "normal",
-      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+      "summary": "「令和8年度宇陀市国民健康保険事業特別会計補正予算（第1号）について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第64号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度宇陀市国民健康保険事業特別会計補正予算（第1号）について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第64号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-december-26",
+      "bill_id": "uda-r8-december-15",
       "level": "normal",
-      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+      "summary": "「令和8年度宇陀市後期高齢者医療事業特別会計補正予算（第2号）について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第65号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度宇陀市後期高齢者医療事業特別会計補正予算（第2号）について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第65号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-december-27",
+      "bill_id": "uda-r8-december-16",
       "level": "normal",
-      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+      "summary": "「令和8年度宇陀市下水道事業特別会計補正予算（第1号）について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第66号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度宇陀市下水道事業特別会計補正予算（第1号）について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第66号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-december-28",
+      "bill_id": "uda-r8-december-17",
       "level": "normal",
-      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+      "summary": "「宇陀市の公の施設の指定管理者の指定について（宇陀市室生地域文化伝習展示施設に係るもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第67号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市の公の施設の指定管理者の指定について（宇陀市室生地域文化伝習展示施設に係るもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第67号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-december-29",
+      "bill_id": "uda-r8-december-18",
       "level": "normal",
-      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+      "summary": "「宇陀市の公の施設の指定管理者の指定について（宇陀市心の森「多世代交流プラザ」に係るもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第68号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市の公の施設の指定管理者の指定について（宇陀市心の森「多世代交流プラザ」に係るもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第68号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-december-30",
+      "bill_id": "uda-r8-december-19",
       "level": "normal",
-      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+      "summary": "「宇陀市の公の施設の指定管理者の指定について（宇陀市農産物直売所「菟田野アグリマート」に係るもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第69号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市の公の施設の指定管理者の指定について（宇陀市農産物直売所「菟田野アグリマート」に係るもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第69号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
     },
     {
-      "bill_id": "katsuragi-r8-december-31",
+      "bill_id": "uda-r8-december-20",
       "level": "normal",
-      "body": "令和8年12月8日に原案可決。公式審議結果ページに掲載されています。"
+      "summary": "「宇陀市の公の施設の指定管理者の指定について（宇陀市獣肉利活用施設に係るもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第70号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市の公の施設の指定管理者の指定について（宇陀市獣肉利活用施設に係るもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第70号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
+    },
+    {
+      "bill_id": "uda-r8-december-21",
+      "level": "normal",
+      "summary": "「宇陀市の公の施設の指定管理者の指定について（宇陀松山会館に係るもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第71号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市の公の施設の指定管理者の指定について（宇陀松山会館に係るもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第71号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
+    },
+    {
+      "bill_id": "uda-r8-december-22",
+      "level": "normal",
+      "summary": "「宇陀市の公の施設の指定管理者の指定について（道の駅「宇陀路大宇陀阿騎野宿」に係るもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第72号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市の公の施設の指定管理者の指定について（道の駅「宇陀路大宇陀阿騎野宿」に係るもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第72号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
+    },
+    {
+      "bill_id": "uda-r8-december-23",
+      "level": "normal",
+      "summary": "「宇陀市の公の施設の指定管理者の指定について（道の駅「宇陀路室生」に係るもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第73号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市の公の施設の指定管理者の指定について（道の駅「宇陀路室生」に係るもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第73号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
+    },
+    {
+      "bill_id": "uda-r8-december-24",
+      "level": "normal",
+      "summary": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第74号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に議案第74号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
+    },
+    {
+      "bill_id": "uda-r8-december-25",
+      "level": "normal",
+      "summary": "「宇陀市財産区管理委員の選任同意について（令和9年3月4日任期満了に伴うもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に同意第5号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市財産区管理委員の選任同意について（令和9年3月4日任期満了に伴うもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に同意第5号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
+    },
+    {
+      "bill_id": "uda-r8-december-26",
+      "level": "normal",
+      "summary": "「宇陀市財産区管理委員の選任同意について（令和9年3月4日任期満了に伴うもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に同意第6号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市財産区管理委員の選任同意について（令和9年3月4日任期満了に伴うもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に同意第6号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
+    },
+    {
+      "bill_id": "uda-r8-december-27",
+      "level": "normal",
+      "summary": "「宇陀市財産区管理委員の選任同意について（令和9年3月4日任期満了に伴うもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に同意第7号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宇陀市財産区管理委員の選任同意について（令和9年3月4日任期満了に伴うもの）」は、令和8年第4回宇陀市議会定例会の公式提出案件一覧に同意第7号として掲載されています。審議結果は公式サイトで未公表です。公式資料（宇陀市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.uda.lg.jp/uploaded/attachment/12546.pdf"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-june",
-      "member_name": "靏本義明",
+      "member_name": "松浦利久子",
       "faction": null,
       "topics": [
-        "不登校児童・生徒への支援と子どもの居場所づくりについて",
-        "耕作放棄地対策について"
+        "宇陀市が進めるソーシャルアントレプレナーシップ人材育成とアントレプレナー教育について",
+        "安心・安全なまちづくりについて",
+        "今後の公共施設等のあり方について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260616honkaigi1.pdf",
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/24124.html",
       "sort_order": 1
     },
     {
       "session_id": "r8-june",
-      "member_name": "西川善浩",
+      "member_name": "森田明子",
       "faction": null,
       "topics": [
-        "本市のスポーツ振興等について"
+        "防災・減災対策と業務継続体制の強化について",
+        "献血推進体制と啓発について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260616honkaigi1.pdf",
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/24124.html",
       "sort_order": 2
     },
     {
       "session_id": "r8-june",
-      "member_name": "木村公",
+      "member_name": "亀井雅之",
       "faction": null,
       "topics": [
-        "屋外施設のトイレの整備について",
-        "屋敷山公園、周辺施設の整備について"
+        "稼ぐ宇陀市の取組について",
+        "災害発生時や観光地等で活躍する移動式水洗卜イレの必要性について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260616honkaigi1.pdf",
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/24124.html",
       "sort_order": 3
     },
     {
       "session_id": "r8-june",
-      "member_name": "吉村始",
+      "member_name": "勝井太郎",
       "faction": null,
       "topics": [
-        "「指定校変更に関する基準」の運用状況と、今後の小学校区のあり方について"
+        "生成AI及びAIエージェントを活用した行政DXについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260616honkaigi1.pdf",
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/24124.html",
       "sort_order": 4
     },
     {
       "session_id": "r8-june",
-      "member_name": "奥本佳史",
+      "member_name": "八木勝光",
       "faction": null,
       "topics": [
-        "市民活動への支援について"
+        "公営住宅制度の拡充について",
+        "OTC類似薬の保険適用一部除外で影響を受ける市民への支援について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260616honkaigi1.pdf",
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/24124.html",
       "sort_order": 5
     },
     {
       "session_id": "r8-june",
-      "member_name": "速水一生",
+      "member_name": "南浦寿雄",
       "faction": null,
       "topics": [
-        "農業振興地域の整備に関する法律の改正について",
-        "ゴミの分別と収集に関するバランスの調整について"
+        "自治会が維持する防犯灯の行政移管と負担軽減について",
+        "中東情勢の緊迫による原材料供給リスクと市民生活への影響について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260616honkaigi1.pdf",
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/24124.html",
       "sort_order": 6
     },
     {
       "session_id": "r8-june",
-      "member_name": "川村優子",
+      "member_name": "西岡宏泰",
       "faction": null,
       "topics": [
-        "自転車の交通反則通告制度の導入に伴う自転車道の整備について",
-        "市内都市公園の利用促進と整備について",
-        "市職員の異動と職員育成のための人事配置について"
+        "企業版ふるさと納税とＤＸ研修について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260616honkaigi1.pdf",
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/24124.html",
       "sort_order": 7
     },
     {
       "session_id": "r8-june",
-      "member_name": "福本善之",
+      "member_name": "奥隆",
       "faction": null,
       "topics": [
-        "教員の休憩について",
-        "子どもたちの運動能力について"
+        "議会から金剛市長へ辞職勧告が出されたことについて",
+        "「榛原地域小学校の統合について協議する会」について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260616honkaigi1.pdf",
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/24124.html",
       "sort_order": 8
     },
     {
       "session_id": "r8-june",
-      "member_name": "谷原一安",
+      "member_name": "中川ゆり子",
       "faction": null,
       "topics": [
-        "コミュニティーバス運行の現状と改善にむけた課題"
+        "学校統合とまちづくり",
+        "市民説明と情報共有のあり方（健康増進エリア、自動運転、電話録音）"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260616honkaigi1.pdf",
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/24124.html",
       "sort_order": 9
     },
     {
       "session_id": "r8-june",
-      "member_name": "藤井本浩",
+      "member_name": "井戸家理夫",
       "faction": null,
       "topics": [
-        "市水道事業経営現状と見通し"
+        "学校部活動地域移行の現状と課題について",
+        "学校体育館における空調設備の設置について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260616honkaigi1.pdf",
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/24124.html",
       "sort_order": 10
     },
     {
-      "session_id": "r8-september",
-      "member_name": "木村公",
+      "session_id": "r8-june",
+      "member_name": "多田與四朗",
       "faction": null,
       "topics": [
-        "屋外施設、学校の屋外のトイレの整備、防災について",
-        "都市公園、屋外施設の担当課について"
+        "市長公約の遂行と行財政運営について",
+        "鴻池副市長の役割・使命について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260902teireikai2nitime.pdf",
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/24124.html",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "森田明子",
+      "faction": null,
+      "topics": [
+        "高齢社会に対応した行政サービスについて",
+        "ひとりでも安心して暮らせるまちへ",
+        "持続可能な鳥獣被害対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/25431.html",
       "sort_order": 1
     },
     {
       "session_id": "r8-september",
-      "member_name": "靏本義明",
+      "member_name": "松浦利久子",
       "faction": null,
       "topics": [
-        "成年後見人について",
-        "市民サービス向上につながるデジタルアプリの導入について"
+        "平和学習と戦争の記憶の継承について",
+        "地域公共交通の現状と今後の在り方について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260902teireikai2nitime.pdf",
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/25431.html",
       "sort_order": 2
     },
     {
       "session_id": "r8-september",
-      "member_name": "西川善浩",
+      "member_name": "亀井雅之",
       "faction": null,
       "topics": [
-        "駅前駐輪場の規定について",
-        "市内小中学校の夏休み期間と創立記念日について"
+        "宇陀市の人口減少対策と課題について",
+        "宇陀市消防団の安全対策と装備品について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260902teireikai2nitime.pdf",
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/25431.html",
       "sort_order": 3
     },
     {
       "session_id": "r8-september",
-      "member_name": "谷原一安",
+      "member_name": "八木勝光",
       "faction": null,
       "topics": [
-        "安心して避難所生活が送れる環境の備え",
-        "会計年度任用職員の公募によらない任用のあり方",
-        "土日に室内で子どもを遊ばせられる子育て支援拠点施設の開設を"
+        "介護保険料の引下げ提案について ―第10期介護保険事業計画策定に向けて―",
+        "小中学校体育館へのエアコンの設置について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260902teireikai2nitime.pdf",
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/25431.html",
       "sort_order": 4
     },
     {
       "session_id": "r8-september",
-      "member_name": "吉村始",
+      "member_name": "南浦寿雄",
       "faction": null,
       "topics": [
-        "市立図書館の新たな二館体制と利便性向上について"
+        "文字を学ぶ権利の保障と人権施策について",
+        "市文化財遺物保管状況と課題について",
+        "クラブ活動地域移行の現状と課題について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260902teireikai2nitime.pdf",
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/25431.html",
       "sort_order": 5
     },
     {
       "session_id": "r8-september",
-      "member_name": "梨本洪珪",
+      "member_name": "勝井太郎",
       "faction": null,
       "topics": [
-        "第二次総合計画の検証を踏まえた、実効性ある第三次総合計画の策定について",
-        "人口減少・高齢化社会に対応した持続可能な移動政策について"
+        "過疎地域から、新しい教育モデルを ―これからの宇陀市の学校のあり方について―"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260902teireikai2nitime.pdf",
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/25431.html",
       "sort_order": 6
     },
     {
       "session_id": "r8-september",
-      "member_name": "速水一生",
+      "member_name": "中川ゆり子",
       "faction": null,
       "topics": [
-        "来るべき地震災害への対策について"
+        "災害時の危機管理体制 ～学校＝避難所は誰のもの？～",
+        "統廃合の意思決定過程 ～十分な情報提供と意見集約～"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260902teireikai2nitime.pdf",
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/25431.html",
       "sort_order": 7
     },
     {
       "session_id": "r8-september",
-      "member_name": "藤井本浩",
+      "member_name": "西岡宏泰",
       "faction": null,
       "topics": [
-        "点字ブロック設置の進捗について",
-        "山麓公園墓地の利用状況について"
+        "事業の進め方と情報共有について",
+        "カスタマーハラスメント対策と職務環境について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260902teireikai2nitime.pdf",
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/25431.html",
       "sort_order": 8
     },
     {
       "session_id": "r8-september",
-      "member_name": "奥本佳史",
+      "member_name": "多田與四朗",
       "faction": null,
       "topics": [
-        "日本版ＤＢＳ（こども性暴力防止法）への対応について"
+        "「山本政策監の突然の退職について」金剛市長に問う"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260902teireikai2nitime.pdf",
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/25431.html",
       "sort_order": 9
     },
     {
       "session_id": "r8-september",
-      "member_name": "川村優子",
+      "member_name": "井戸家理夫",
       "faction": null,
       "topics": [
-        "近鉄尺土駅前整備の進捗について",
-        "自主防災組織の推進について"
+        "攻めの空き家対策について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260902teireikai2nitime.pdf",
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/25431.html",
       "sort_order": 10
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "松浦利久子",
+      "faction": null,
+      "topics": [
+        "行政視察を終えて（教育特区・ICTを活用した高齢者の見守り支援及び介護予防について）",
+        "市政運営の安定と職員のモチベーションについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/27130.html",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "井戸家理夫",
+      "faction": null,
+      "topics": [
+        "相次ぐツキノワグマの出没と「緊急銃猟」の実施を踏まえた、実効性ある鳥獣害対策および児童生徒の通学安全確保について",
+        "切れ目ない子育て支援と次世代の学びを支える体制・施設整備について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/27130.html",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "森田明子",
+      "faction": null,
+      "topics": [
+        "「あたまの健康づくりプロジェクト」について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/27130.html",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "亀井雅之",
+      "faction": null,
+      "topics": [
+        "宇陀市の教育施設の維持管理と保全計画について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/27130.html",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "勝井太郎",
+      "faction": null,
+      "topics": [
+        "自動配送ロボットの実証の具体化について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/27130.html",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "八木勝光",
+      "faction": null,
+      "topics": [
+        "自衛隊への若者名簿の提供について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/27130.html",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "中川ゆり子",
+      "faction": null,
+      "topics": [
+        "半年で6000万円を投じたデジタル活用研修の成果 入札せずに1社特命随意契約で実施！？",
+        "榛原小学校での土石流、がけ崩れ対策と避難方法",
+        "若者が増えるまちへ ―移住対策と再生のまちづくり計画―"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/27130.html",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "西岡宏泰",
+      "faction": null,
+      "topics": [
+        "「この土地を核にして大宇陀をどういう地域にするのか」について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/27130.html",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "奥隆",
+      "faction": null,
+      "topics": [
+        "宇陀市における運動施設について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/27130.html",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "南浦寿雄",
+      "faction": null,
+      "topics": [
+        "物価高騰対策における国の交付金活用と市独自の追加・上乗せ支援の取り組みについて",
+        "「女性に対する暴力をなくす運動」を契機としたDV・性暴力対策および相談・支援体制について",
+        "学校跡地利活用施設における修繕支援のあり方と施設間の均衡について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/27130.html",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "多田與四朗",
+      "faction": null,
+      "topics": [
+        "宇陀市政チェック 一年間の総括でスッキリしない市民の気になるところを質す"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/27130.html",
+      "sort_order": 11
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "福本善之",
+      "name": "中川ゆり子",
       "role": null,
       "faction": null,
-      "source_url": "https://www.city.katsuragi.nara.jp/shisei/shigikai/4/6515.html"
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/1300.html"
     },
     {
       "seat_number": 2,
-      "name": "木村公",
+      "name": "森田明子",
       "role": null,
       "faction": null,
-      "source_url": "https://www.city.katsuragi.nara.jp/shisei/shigikai/4/6515.html"
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/1300.html"
     },
     {
       "seat_number": 3,
-      "name": "靏本義明",
+      "name": "南浦寿雄",
       "role": null,
       "faction": null,
-      "source_url": "https://www.city.katsuragi.nara.jp/shisei/shigikai/4/6515.html"
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/1300.html"
     },
     {
       "seat_number": 4,
-      "name": "速水一生",
+      "name": "奥隆",
       "role": null,
       "faction": null,
-      "source_url": "https://www.city.katsuragi.nara.jp/shisei/shigikai/4/6515.html"
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/1300.html"
     },
     {
       "seat_number": 5,
-      "name": "西川善浩",
+      "name": "井戸家理夫",
       "role": null,
       "faction": null,
-      "source_url": "https://www.city.katsuragi.nara.jp/shisei/shigikai/4/6515.html"
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/1300.html"
     },
     {
       "seat_number": 6,
-      "name": "杉本訓規",
+      "name": "亀井雅之",
       "role": null,
       "faction": null,
-      "source_url": "https://www.city.katsuragi.nara.jp/shisei/shigikai/4/6515.html"
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/1300.html"
     },
     {
       "seat_number": 7,
-      "name": "梨本洪珪",
-      "role": null,
+      "name": "廣澤孝英",
+      "role": "議長",
       "faction": null,
-      "source_url": "https://www.city.katsuragi.nara.jp/shisei/shigikai/4/6515.html"
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/1300.html"
     },
     {
       "seat_number": 8,
-      "name": "吉村始",
+      "name": "松浦利久子",
       "role": null,
       "faction": null,
-      "source_url": "https://www.city.katsuragi.nara.jp/shisei/shigikai/4/6515.html"
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/1300.html"
     },
     {
       "seat_number": 9,
-      "name": "奥本佳史",
+      "name": "西岡宏泰",
       "role": null,
       "faction": null,
-      "source_url": "https://www.city.katsuragi.nara.jp/shisei/shigikai/4/6515.html"
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/1300.html"
     },
     {
       "seat_number": 10,
-      "name": "谷原一安",
-      "role": null,
+      "name": "八木勝光",
+      "role": "副議長",
       "faction": null,
-      "source_url": "https://www.city.katsuragi.nara.jp/shisei/shigikai/4/6515.html"
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/1300.html"
     },
     {
       "seat_number": 11,
-      "name": "川村優子",
+      "name": "勝井太郎",
       "role": null,
       "faction": null,
-      "source_url": "https://www.city.katsuragi.nara.jp/shisei/shigikai/4/6515.html"
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/1300.html"
     },
     {
       "seat_number": 12,
-      "name": "増田順弘",
+      "name": "多田與四朗",
       "role": null,
       "faction": null,
-      "source_url": "https://www.city.katsuragi.nara.jp/shisei/shigikai/4/6515.html"
-    },
-    {
-      "seat_number": 13,
-      "name": "藤井本浩",
-      "role": "議長",
-      "faction": null,
-      "source_url": "https://www.city.katsuragi.nara.jp/shisei/shigikai/4/6515.html"
+      "source_url": "https://www.city.uda.lg.jp/site/gikai/1300.html"
     }
   ]
 }
