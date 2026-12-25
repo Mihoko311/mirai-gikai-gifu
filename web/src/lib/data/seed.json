@@ -1,2181 +1,2024 @@
 {
   "sessions": [
     {
-      "id": "r8-april-extra",
-      "name": "令和8年4月（第3回）臨時会",
+      "id": "r8-may-extra",
+      "name": "令和8年第2回葛城市議会臨時会",
       "kind": "臨時会",
-      "starts_on": "2026-04-22",
-      "ends_on": "2026-04-22",
+      "starts_on": "2026-05-29",
+      "ends_on": "2026-05-29",
       "status": "held",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/31514.pdf",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260529rinzikai1.pdf",
       "sort_order": 1,
-      "summary": "報告・承認・議案4件と議員提案4件の計8件を収録。議長選挙と委員会委員選任がありました。"
+      "summary": "承認2件・議案2件の計4件を収録。専決処分の承認、学童保育所施設整備工事の工事請負契約、補正予算を審議しました。"
     },
     {
       "id": "r8-june",
-      "name": "令和8年6月（第4回）定例会",
+      "name": "令和8年第2回葛城市議会定例会",
       "kind": "定例会",
-      "starts_on": "2026-06-01",
-      "ends_on": "2026-06-17",
+      "starts_on": "2026-06-12",
+      "ends_on": "2026-06-26",
       "status": "held",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32329.pdf",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
       "sort_order": 2,
-      "summary": "議案等14件、代表質問4人・一般質問9人を収録。一般会計補正予算（第2号）は賛成12・反対2で可決されました。"
+      "summary": "農業委員会委員の任命同意14件、報告4件、条例の制定・改正7件、補正予算、追加の財産取得など計27件を収録。一般質問は10名です。"
     },
     {
       "id": "r8-september",
-      "name": "令和8年9月（第5回）定例会",
+      "name": "令和8年第3回葛城市議会定例会",
       "kind": "定例会",
-      "starts_on": "2026-09-02",
-      "ends_on": "2026-09-29",
+      "starts_on": "2026-09-01",
+      "ends_on": "2026-09-18",
       "status": "held",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
       "sort_order": 3,
-      "summary": "議案等35件、代表質問4人・一般質問10人を収録。令和7年度一般会計決算は賛成6・反対8で不認定、指定管理者の指定は賛否同数で議長採決により可決されました。"
+      "summary": "人事3件・報告2件・決算認定9件・議決案件13件の27件に、追加補正予算と発議3件を加えた計31件を収録。一般質問は10名です。物資集積拠点に関する調査特別委員会への100条調査権付与が賛成多数で可決されました。"
     },
     {
       "id": "r8-december",
-      "name": "令和8年12月（第6回）定例会",
+      "name": "令和8年第4回葛城市議会定例会",
       "kind": "定例会",
-      "starts_on": "2026-12-01",
-      "ends_on": "2026-12-17",
+      "starts_on": "2026-12-08",
+      "ends_on": "2026-12-22",
       "status": "held",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf",
+      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
       "sort_order": 4,
-      "summary": "議案等26件、代表質問4人・一般質問7人を収録。非核三原則の堅持を求める意見書（案）は否決、下水道事業会計補正予算は撤回承認されました。"
+      "summary": "議案等31件を収録（議第72号〜第100号、発議第5号、総合計画等に関する特別委員会の設置）。一般質問の通告一覧は公式サイトで確認できず未収録です。"
     },
     {
       "id": "r9-march",
-      "name": "令和9年3月定例会",
+      "name": "令和9年第1回葛城市議会定例会（予定）",
       "kind": "定例会",
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.city.kashiba.lg.jp/site/shigikai/list21-67.html",
+      "source_url": "https://www.city.katsuragi.nara.jp/shisei/shigikai/index.html",
       "sort_order": 5,
-      "summary": "開催予定です。日程・議案・質問者は公式サイトで未公表です。"
+      "summary": "令和9年3月定例会は開催予定です。資料は未公表のため掲載していません。"
     }
   ],
   "bills": [
     {
-      "id": "kashiba-r8-april-extra-01",
-      "session_id": "r8-april-extra",
-      "number_label": "報第1号",
-      "kind": "報告",
-      "title": "令和6年度畑分川線（1工区）上部工築造工事請負変更契約の締結の専決処分の報告について",
-      "result": "報告受理",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/31514.pdf",
+      "id": "katsuragi-r8-may-extra-01",
+      "session_id": "r8-may-extra",
+      "number_label": "承認第4号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて",
+      "result": "承認",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260529rinzikai1.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "kashiba-r8-april-extra-02",
-      "session_id": "r8-april-extra",
-      "number_label": "承第2号",
+      "id": "katsuragi-r8-may-extra-02",
+      "session_id": "r8-may-extra",
+      "number_label": "承認第5号",
       "kind": "承認",
-      "title": "香芝市税条例の一部を改正する条例の専決処分の報告及び承認について",
-      "result": "原案承認（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/31514.pdf",
+      "title": "専決処分の承認を求めることについて",
+      "result": "承認",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260529rinzikai1.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "kashiba-r8-april-extra-03",
-      "session_id": "r8-april-extra",
-      "number_label": "議第26号",
+      "id": "katsuragi-r8-may-extra-03",
+      "session_id": "r8-may-extra",
+      "number_label": "議第28号",
       "kind": "議案",
-      "title": "令和8年度香芝市一般会計補正予算（第1号）について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/31514.pdf",
+      "title": "工事請負契約の締結について（忍海小学校区学童保育所施設整備工事）",
+      "result": "可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260529rinzikai1.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "kashiba-r8-april-extra-04",
-      "session_id": "r8-april-extra",
-      "number_label": "議第27号",
+      "id": "katsuragi-r8-may-extra-04",
+      "session_id": "r8-may-extra",
+      "number_label": "議第29号",
       "kind": "議案",
-      "title": "関屋小学校南館他改修工事請負契約の締結について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/31514.pdf",
+      "title": "補正予算について",
+      "result": "可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260529rinzikai1.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "kashiba-r8-april-extra-05",
-      "session_id": "r8-april-extra",
-      "number_label": "選挙",
-      "kind": "選挙",
-      "title": "香芝市議会議長の選挙について",
-      "result": "投票",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/31514.pdf",
+      "id": "katsuragi-r8-june-01",
+      "session_id": "r8-june",
+      "number_label": "議第30号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "katsuragi-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "議第31号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "katsuragi-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "議第32号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "katsuragi-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "議第33号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "katsuragi-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "議第34号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "kashiba-r8-april-extra-06",
-      "session_id": "r8-april-extra",
-      "number_label": "選任",
-      "kind": "選任",
-      "title": "常任委員会の委員の選任について",
-      "result": "選任",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/31514.pdf",
+      "id": "katsuragi-r8-june-06",
+      "session_id": "r8-june",
+      "number_label": "議第35号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "kashiba-r8-april-extra-07",
-      "session_id": "r8-april-extra",
-      "number_label": "選任",
-      "kind": "選任",
-      "title": "議会運営委員会の委員の選任について",
-      "result": "選任",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/31514.pdf",
+      "id": "katsuragi-r8-june-07",
+      "session_id": "r8-june",
+      "number_label": "議第36号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "kashiba-r8-april-extra-08",
-      "session_id": "r8-april-extra",
-      "number_label": "選任",
-      "kind": "選任",
-      "title": "議会改革推進委員会の委員の選任について",
-      "result": "選任",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/31514.pdf",
+      "id": "katsuragi-r8-june-08",
+      "session_id": "r8-june",
+      "number_label": "議第37号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "kashiba-r8-june-01",
+      "id": "katsuragi-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "議第38号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "katsuragi-r8-june-10",
+      "session_id": "r8-june",
+      "number_label": "議第39号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "katsuragi-r8-june-11",
+      "session_id": "r8-june",
+      "number_label": "議第40号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "katsuragi-r8-june-12",
+      "session_id": "r8-june",
+      "number_label": "議第41号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "katsuragi-r8-june-13",
+      "session_id": "r8-june",
+      "number_label": "議第42号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "katsuragi-r8-june-14",
+      "session_id": "r8-june",
+      "number_label": "議第43号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "katsuragi-r8-june-15",
       "session_id": "r8-june",
       "number_label": "報第2号",
       "kind": "報告",
-      "title": "令和7年度香芝市一般会計繰越明許費繰越計算書の報告について",
-      "result": "報告受理",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32329.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "kashiba-r8-june-02",
-      "session_id": "r8-june",
-      "number_label": "報第3号",
-      "kind": "報告",
-      "title": "損害賠償の額の決定及び和解の専決処分の報告について",
-      "result": "報告受理",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32329.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "kashiba-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "報第4号",
-      "kind": "報告",
-      "title": "香芝市税条例の一部を改正する条例の専決処分の報告について",
-      "result": "報告受理",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32329.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "kashiba-r8-june-04",
-      "session_id": "r8-june",
-      "number_label": "議第28号",
-      "kind": "議案",
-      "title": "香芝市行政手続条例の一部を改正することについて",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32329.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "kashiba-r8-june-05",
-      "session_id": "r8-june",
-      "number_label": "議第29号",
-      "kind": "議案",
-      "title": "香芝市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正することについて",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32329.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "kashiba-r8-june-06",
-      "session_id": "r8-june",
-      "number_label": "議第30号",
-      "kind": "議案",
-      "title": "香芝市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正することについて",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32329.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "kashiba-r8-june-07",
-      "session_id": "r8-june",
-      "number_label": "議第31号",
-      "kind": "議案",
-      "title": "令和8年度香芝市一般会計補正予算（第2号）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32329.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "kashiba-r8-june-08",
-      "session_id": "r8-june",
-      "number_label": "議第32号",
-      "kind": "議案",
-      "title": "下田小学校長寿命化改修工事請負契約の締結について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32329.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "kashiba-r8-june-09",
-      "session_id": "r8-june",
-      "number_label": "議第33号",
-      "kind": "議案",
-      "title": "財産の取得について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32329.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "kashiba-r8-june-10",
-      "session_id": "r8-june",
-      "number_label": "同第16号",
-      "kind": "同意",
-      "title": "香芝市固定資産評価審査委員会の委員の選任につき同意を求めることについて",
-      "result": "原案同意（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32329.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "kashiba-r8-june-11",
-      "session_id": "r8-june",
-      "number_label": "報第5号",
-      "kind": "報告",
-      "title": "香芝市印鑑条例の一部を改正する条例の専決処分の報告について",
-      "result": "報告受理",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32329.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "kashiba-r8-june-12",
-      "session_id": "r8-june",
-      "number_label": "議第34号",
-      "kind": "議案",
-      "title": "香芝市消防団員等公務災害補償条例の一部を改正することについて",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32329.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "kashiba-r8-june-13",
-      "session_id": "r8-june",
-      "number_label": "議第35号",
-      "kind": "議案",
-      "title": "令和8年度香芝市一般会計補正予算（第3号）について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32329.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "kashiba-r8-june-14",
-      "session_id": "r8-june",
-      "number_label": "選出",
-      "kind": "選出",
-      "title": "奈良県広域消防組合議会議員の選出について",
-      "result": "指名推薦",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32329.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "kashiba-r8-september-01",
-      "session_id": "r8-september",
-      "number_label": "報第6号",
-      "kind": "報告",
-      "title": "令和7年度決算における健全化判断比率及び資金不足比率の報告について",
-      "result": "報告受理",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "kashiba-r8-september-02",
-      "session_id": "r8-september",
-      "number_label": "報第7号",
-      "kind": "報告",
-      "title": "損害賠償の額の決定及び和解の専決処分の報告について",
-      "result": "報告受理",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "kashiba-r8-september-03",
-      "session_id": "r8-september",
-      "number_label": "報第8号",
-      "kind": "報告",
-      "title": "損害賠償の額の決定の専決処分の報告について",
-      "result": "報告受理",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "kashiba-r8-september-04",
-      "session_id": "r8-september",
-      "number_label": "報第9号",
-      "kind": "報告",
-      "title": "損害賠償の額の決定及び和解の専決処分の報告について",
-      "result": "報告受理",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "kashiba-r8-september-05",
-      "session_id": "r8-september",
-      "number_label": "報第10号",
-      "kind": "報告",
-      "title": "香芝市家庭的保育事業等の設備及び運営に関する基準を定める条例及び香芝市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の専決処分の報告について",
-      "result": "報告受理",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "kashiba-r8-september-06",
-      "session_id": "r8-september",
-      "number_label": "報第11号",
-      "kind": "報告",
-      "title": "香芝市特定教育・保育施設及び特定地域型保育事業の利用者負担に関する条例の一部を改正する条例の専決処分の報告について",
-      "result": "報告受理",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "kashiba-r8-september-07",
-      "session_id": "r8-september",
-      "number_label": "報第12号",
-      "kind": "報告",
-      "title": "香芝市監査委員条例等の一部を改正する条例の専決処分の報告について",
-      "result": "報告受理",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "kashiba-r8-september-08",
-      "session_id": "r8-september",
-      "number_label": "報第13号",
-      "kind": "報告",
-      "title": "香芝市子ども医療費助成条例等の一部を改正する条例の専決処分の報告について",
-      "result": "報告受理",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "kashiba-r8-september-09",
-      "session_id": "r8-september",
-      "number_label": "報第14号",
-      "kind": "報告",
-      "title": "香芝市個人番号の利用に関する条例の一部を改正する条例の専決処分の報告について",
-      "result": "報告受理",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "kashiba-r8-september-10",
-      "session_id": "r8-september",
-      "number_label": "報第15号",
-      "kind": "報告",
-      "title": "香芝市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例の専決処分の報告について",
-      "result": "報告受理",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "kashiba-r8-september-11",
-      "session_id": "r8-september",
-      "number_label": "議第36号",
-      "kind": "議案",
-      "title": "香芝市更生支援の推進に関する条例を制定することについて",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "kashiba-r8-september-12",
-      "session_id": "r8-september",
-      "number_label": "議第37号",
-      "kind": "議案",
-      "title": "香芝市景観条例を制定することについて",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "kashiba-r8-september-13",
-      "session_id": "r8-september",
-      "number_label": "議第38号",
-      "kind": "議案",
-      "title": "香芝市の特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正することについて",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "kashiba-r8-september-14",
-      "session_id": "r8-september",
-      "number_label": "議第39号",
-      "kind": "議案",
-      "title": "香芝市コミュニティバスの運行に関する条例の一部を改正することについて",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "kashiba-r8-september-15",
-      "session_id": "r8-september",
-      "number_label": "議第40号",
-      "kind": "議案",
-      "title": "令和8年度香芝市一般会計補正予算（第4号）について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
+      "title": "葛城市土地開発公社の経営状況に関する報告について",
+      "result": "報告のみ",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "kashiba-r8-september-16",
-      "session_id": "r8-september",
-      "number_label": "議第41号",
-      "kind": "議案",
-      "title": "令和8年度香芝市介護保険特別会計補正予算（第1号）について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
+      "id": "katsuragi-r8-june-16",
+      "session_id": "r8-june",
+      "number_label": "報第3号",
+      "kind": "報告",
+      "title": "令和7年度葛城市一般会計繰越明許費繰越計算書について",
+      "result": "報告のみ",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "kashiba-r8-september-17",
-      "session_id": "r8-september",
-      "number_label": "議第42号",
-      "kind": "議案",
-      "title": "指定管理者の指定について",
-      "result": "原案可決（議長採決）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
+      "id": "katsuragi-r8-june-17",
+      "session_id": "r8-june",
+      "number_label": "報第4号",
+      "kind": "報告",
+      "title": "令和7年度葛城市水道事業会計繰越計算書について",
+      "result": "報告のみ",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "kashiba-r8-september-18",
-      "session_id": "r8-september",
-      "number_label": "認第1号",
-      "kind": "認定",
-      "title": "令和7年度香芝市一般会計歳入歳出決算の認定について",
-      "result": "原案不認定",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
+      "id": "katsuragi-r8-june-18",
+      "session_id": "r8-june",
+      "number_label": "報第5号",
+      "kind": "報告",
+      "title": "令和7年度葛城市下水道事業会計繰越計算書について",
+      "result": "報告のみ",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "kashiba-r8-september-19",
-      "session_id": "r8-september",
-      "number_label": "認第2号",
-      "kind": "認定",
-      "title": "令和7年度香芝市国民健康保険特別会計歳入歳出決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
+      "id": "katsuragi-r8-june-19",
+      "session_id": "r8-june",
+      "number_label": "議第44号",
+      "kind": "議案",
+      "title": "条例の制定又は一部改正について",
+      "result": "可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "kashiba-r8-september-20",
-      "session_id": "r8-september",
-      "number_label": "認第3号",
-      "kind": "認定",
-      "title": "令和7年度香芝市後期高齢者医療特別会計歳入歳出決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
+      "id": "katsuragi-r8-june-20",
+      "session_id": "r8-june",
+      "number_label": "議第45号",
+      "kind": "議案",
+      "title": "条例の制定又は一部改正について",
+      "result": "可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
       "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "kashiba-r8-september-21",
-      "session_id": "r8-september",
-      "number_label": "認第4号",
-      "kind": "認定",
-      "title": "令和7年度香芝市介護保険特別会計歳入歳出決算の認定について",
-      "result": "原案認定（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
+      "id": "katsuragi-r8-june-21",
+      "session_id": "r8-june",
+      "number_label": "議第46号",
+      "kind": "議案",
+      "title": "条例の制定又は一部改正について",
+      "result": "可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
       "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "kashiba-r8-september-22",
-      "session_id": "r8-september",
-      "number_label": "認第5号",
-      "kind": "認定",
-      "title": "令和7年度香芝市土地取得特別会計歳入歳出決算の認定について",
-      "result": "原案認定（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
+      "id": "katsuragi-r8-june-22",
+      "session_id": "r8-june",
+      "number_label": "議第47号",
+      "kind": "議案",
+      "title": "条例の制定又は一部改正について",
+      "result": "可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
       "source_is_pdf": true,
       "sort_order": 22
     },
     {
-      "id": "kashiba-r8-september-23",
-      "session_id": "r8-september",
-      "number_label": "認第6号",
-      "kind": "認定",
-      "title": "令和7年度香芝市財産区財産特別会計歳入歳出決算の認定について",
-      "result": "原案認定（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
+      "id": "katsuragi-r8-june-23",
+      "session_id": "r8-june",
+      "number_label": "議第48号",
+      "kind": "議案",
+      "title": "条例の制定又は一部改正について",
+      "result": "可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
       "source_is_pdf": true,
       "sort_order": 23
     },
     {
-      "id": "kashiba-r8-september-24",
-      "session_id": "r8-september",
-      "number_label": "認第7号",
-      "kind": "認定",
-      "title": "令和7年度香芝市下水道事業会計決算の認定について",
-      "result": "原案認定（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
+      "id": "katsuragi-r8-june-24",
+      "session_id": "r8-june",
+      "number_label": "議第49号",
+      "kind": "議案",
+      "title": "条例の制定又は一部改正について",
+      "result": "可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
       "source_is_pdf": true,
       "sort_order": 24
     },
     {
-      "id": "kashiba-r8-september-25",
-      "session_id": "r8-september",
-      "number_label": "同第17号",
-      "kind": "同意",
-      "title": "香芝市教育委員会の委員の任命につき同意を求めることについて",
-      "result": "原案同意（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
+      "id": "katsuragi-r8-june-25",
+      "session_id": "r8-june",
+      "number_label": "議第50号",
+      "kind": "議案",
+      "title": "条例の制定又は一部改正について",
+      "result": "可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
       "source_is_pdf": true,
       "sort_order": 25
     },
     {
-      "id": "kashiba-r8-september-26",
-      "session_id": "r8-september",
-      "number_label": "同第18号",
-      "kind": "同意",
-      "title": "香芝市公平委員会の委員の選任につき同意を求めることについて",
-      "result": "原案同意（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
+      "id": "katsuragi-r8-june-26",
+      "session_id": "r8-june",
+      "number_label": "議第51号",
+      "kind": "議案",
+      "title": "令和8年度葛城市一般会計補正予算について",
+      "result": "可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf",
       "source_is_pdf": true,
       "sort_order": 26
     },
     {
-      "id": "kashiba-r8-september-27",
-      "session_id": "r8-september",
-      "number_label": "諮第4号",
-      "kind": "諮問",
-      "title": "人権擁護委員の推薦につき意見を求めることについて",
-      "result": "原案承認（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
+      "id": "katsuragi-r8-june-27",
+      "session_id": "r8-june",
+      "number_label": "議第52号",
+      "kind": "議案",
+      "title": "財産の取得について",
+      "result": "可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260626honkaigi1.pdf",
       "source_is_pdf": true,
       "sort_order": 27
     },
     {
-      "id": "kashiba-r8-september-28",
+      "id": "katsuragi-r8-september-01",
       "session_id": "r8-september",
-      "number_label": "諮第5号",
-      "kind": "諮問",
-      "title": "人権擁護委員の推薦につき意見を求めることについて",
-      "result": "原案承認（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
-      "source_is_pdf": true,
-      "sort_order": 28
-    },
-    {
-      "id": "kashiba-r8-september-29",
-      "session_id": "r8-september",
-      "number_label": "諮第6号",
-      "kind": "諮問",
-      "title": "人権擁護委員の推薦につき意見を求めることについて",
-      "result": "原案承認（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
-      "source_is_pdf": true,
-      "sort_order": 29
-    },
-    {
-      "id": "kashiba-r8-september-30",
-      "session_id": "r8-september",
-      "number_label": "諮第7号",
-      "kind": "諮問",
-      "title": "人権擁護委員の推薦につき意見を求めることについて",
-      "result": "原案承認（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
-      "source_is_pdf": true,
-      "sort_order": 30
-    },
-    {
-      "id": "kashiba-r8-september-31",
-      "session_id": "r8-september",
-      "number_label": "議第43号",
+      "number_label": "議第53号",
       "kind": "議案",
-      "title": "香芝西中学校南側法面整備工事請負契約の締結について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
-      "source_is_pdf": true,
-      "sort_order": 31
-    },
-    {
-      "id": "kashiba-r8-september-32",
-      "session_id": "r8-september",
-      "number_label": "同第19号",
-      "kind": "同意",
-      "title": "香芝市副市長の選任につき同意を求めることについて",
-      "result": "原案同意（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
-      "source_is_pdf": true,
-      "sort_order": 32
-    },
-    {
-      "id": "kashiba-r8-september-33",
-      "session_id": "r8-september",
-      "number_label": "意見書第1号",
-      "kind": "意見書",
-      "title": "働く者の声を尊重した労働時間法制の実現とＩＬＯ三者構成原則の堅持を求める意見書（案）",
-      "result": "原案可決",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
-      "source_is_pdf": true,
-      "sort_order": 33
-    },
-    {
-      "id": "kashiba-r8-september-34",
-      "session_id": "r8-september",
-      "number_label": "発議第3号",
-      "kind": "発議",
-      "title": "香芝市議会の議決すべき事件を定める条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
-      "source_is_pdf": true,
-      "sort_order": 34
-    },
-    {
-      "id": "kashiba-r8-september-35",
-      "session_id": "r8-september",
-      "number_label": "発議第4号",
-      "kind": "発議",
-      "title": "地方自治法第98条第1項の規定による検査について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf",
-      "source_is_pdf": true,
-      "sort_order": 35
-    },
-    {
-      "id": "kashiba-r8-december-01",
-      "session_id": "r8-december",
-      "number_label": "報第16号",
-      "kind": "報告",
-      "title": "損害賠償の額の決定及び和解の専決処分の報告について",
-      "result": "報告受理",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf",
+      "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
+      "result": "適任と認める",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "kashiba-r8-december-02",
-      "session_id": "r8-december",
-      "number_label": "報第17号",
-      "kind": "報告",
-      "title": "香芝市景観条例の一部を改正する条例の専決処分の報告について",
-      "result": "報告受理",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf",
+      "id": "katsuragi-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "議第54号",
+      "kind": "議案",
+      "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
+      "result": "適任と認める",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "kashiba-r8-december-03",
-      "session_id": "r8-december",
-      "number_label": "報第18号",
-      "kind": "報告",
-      "title": "香芝市下水道条例及び香芝市公共下水道の構造の技術上の基準に関する条例の一部を改正する条例の専決処分の報告について",
-      "result": "報告受理",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf",
+      "id": "katsuragi-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "議第55号",
+      "kind": "議案",
+      "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
+      "result": "適任と認める",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "kashiba-r8-december-04",
-      "session_id": "r8-december",
-      "number_label": "議第44号",
-      "kind": "議案",
-      "title": "香芝市こどもの権利に関する条例を制定することについて",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf",
+      "id": "katsuragi-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "報第6号",
+      "kind": "報告",
+      "title": "令和7年度決算に基づく健全化判断比率について",
+      "result": "報告のみ",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "kashiba-r8-december-05",
-      "session_id": "r8-december",
-      "number_label": "議第45号",
-      "kind": "議案",
-      "title": "香芝市特定乳児等通園支援事業の運営に関する基準を定める条例を制定することについて",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf",
+      "id": "katsuragi-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "報第7号",
+      "kind": "報告",
+      "title": "令和7年度決算に基づく資金不足比率について",
+      "result": "報告のみ",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "kashiba-r8-december-06",
-      "session_id": "r8-december",
-      "number_label": "議第46号",
-      "kind": "議案",
-      "title": "香芝市特定教育・保育施設等重大事故検証委員会条例を制定することについて",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf",
+      "id": "katsuragi-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "認第1号",
+      "kind": "認定",
+      "title": "令和7年度葛城市各会計決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "kashiba-r8-december-07",
-      "session_id": "r8-december",
-      "number_label": "議第47号",
-      "kind": "議案",
-      "title": "香芝市の一般職の職員の給与に関する条例等の一部を改正することについて",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf",
+      "id": "katsuragi-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "認第2号",
+      "kind": "認定",
+      "title": "令和7年度葛城市各会計決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "kashiba-r8-december-08",
-      "session_id": "r8-december",
-      "number_label": "議第48号",
-      "kind": "議案",
-      "title": "香芝市の特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf",
+      "id": "katsuragi-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "認第3号",
+      "kind": "認定",
+      "title": "令和7年度葛城市各会計決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "kashiba-r8-december-09",
-      "session_id": "r8-december",
-      "number_label": "議第49号",
-      "kind": "議案",
-      "title": "香芝市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正することについて",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf",
+      "id": "katsuragi-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "認第4号",
+      "kind": "認定",
+      "title": "令和7年度葛城市各会計決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "kashiba-r8-december-10",
-      "session_id": "r8-december",
-      "number_label": "議第50号",
-      "kind": "議案",
-      "title": "香芝市子ども医療費助成条例等の一部を改正することについて",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf",
+      "id": "katsuragi-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "認第5号",
+      "kind": "認定",
+      "title": "令和7年度葛城市各会計決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "kashiba-r8-december-11",
-      "session_id": "r8-december",
-      "number_label": "議第51号",
-      "kind": "議案",
-      "title": "香芝市道路占用料に関する条例及び香芝市都市公園条例の一部を改正することについて",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf",
+      "id": "katsuragi-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "認第6号",
+      "kind": "認定",
+      "title": "令和7年度葛城市各会計決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "kashiba-r8-december-12",
-      "session_id": "r8-december",
-      "number_label": "議第52号",
-      "kind": "議案",
-      "title": "議第52号令和8年度香芝市一般会計補正予算（第5号）に対する修正動議",
-      "result": "修正案否決",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf",
+      "id": "katsuragi-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "認第7号",
+      "kind": "認定",
+      "title": "令和7年度葛城市各会計決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "kashiba-r8-december-13",
-      "session_id": "r8-december",
-      "number_label": "議第52号",
-      "kind": "議案",
-      "title": "令和8年度香芝市一般会計補正予算（第5号）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf",
+      "id": "katsuragi-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "認第8号",
+      "kind": "認定",
+      "title": "令和7年度葛城市各会計決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "kashiba-r8-december-14",
-      "session_id": "r8-december",
-      "number_label": "議第53号",
-      "kind": "議案",
-      "title": "令和8年度香芝市国民健康保険特別会計補正予算（第1号）について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf",
+      "id": "katsuragi-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "認第9号",
+      "kind": "認定",
+      "title": "令和7年度葛城市各会計決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "kashiba-r8-december-15",
-      "session_id": "r8-december",
-      "number_label": "議第54号",
+      "id": "katsuragi-r8-september-15",
+      "session_id": "r8-september",
+      "number_label": "議第56号",
       "kind": "議案",
-      "title": "令和8年度香芝市介護保険特別会計補正予算（第2号）について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf",
+      "title": "市道の変更について",
+      "result": "可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "kashiba-r8-december-16",
-      "session_id": "r8-december",
-      "number_label": "議第55号",
+      "id": "katsuragi-r8-september-16",
+      "session_id": "r8-september",
+      "number_label": "議第57号",
       "kind": "議案",
-      "title": "令和8年度香芝市下水道事業会計補正予算（第1号）について",
-      "result": "撤回承認",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf",
+      "title": "条例の制定又は一部改正について",
+      "result": "可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "kashiba-r8-december-17",
-      "session_id": "r8-december",
-      "number_label": "議第56号",
+      "id": "katsuragi-r8-september-17",
+      "session_id": "r8-september",
+      "number_label": "議第58号",
       "kind": "議案",
-      "title": "指定管理者の指定について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf",
+      "title": "条例の制定又は一部改正について",
+      "result": "可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "kashiba-r8-december-18",
-      "session_id": "r8-december",
-      "number_label": "議第57号",
+      "id": "katsuragi-r8-september-18",
+      "session_id": "r8-september",
+      "number_label": "議第59号",
       "kind": "議案",
-      "title": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の一部を変更することについて",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf",
+      "title": "条例の制定又は一部改正について",
+      "result": "可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "kashiba-r8-december-19",
-      "session_id": "r8-december",
-      "number_label": "議第58号",
+      "id": "katsuragi-r8-september-19",
+      "session_id": "r8-september",
+      "number_label": "議第60号",
       "kind": "議案",
-      "title": "香芝市道路線の認定について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf",
+      "title": "条例の制定又は一部改正について",
+      "result": "可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "kashiba-r8-december-20",
-      "session_id": "r8-december",
-      "number_label": "議第59号",
+      "id": "katsuragi-r8-september-20",
+      "session_id": "r8-september",
+      "number_label": "議第61号",
       "kind": "議案",
-      "title": "計画の変更について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf",
+      "title": "条例の制定又は一部改正について",
+      "result": "可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
       "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "kashiba-r8-december-21",
-      "session_id": "r8-december",
-      "number_label": "発議第5号",
-      "kind": "発議",
-      "title": "香芝市議会の個人情報の保護に関する条例の一部を改正することについて",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf",
+      "id": "katsuragi-r8-september-21",
+      "session_id": "r8-september",
+      "number_label": "議第62号",
+      "kind": "議案",
+      "title": "条例の制定又は一部改正について",
+      "result": "可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
       "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "kashiba-r8-december-22",
-      "session_id": "r8-december",
-      "number_label": "選挙",
-      "kind": "選挙",
-      "title": "奈良県広域水道企業団議会議員の選挙について",
-      "result": "投票",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf",
+      "id": "katsuragi-r8-september-22",
+      "session_id": "r8-september",
+      "number_label": "議第63号",
+      "kind": "議案",
+      "title": "財産の取得について（書庫用集密書架等）",
+      "result": "可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
       "source_is_pdf": true,
       "sort_order": 22
     },
     {
-      "id": "kashiba-r8-december-23",
-      "session_id": "r8-december",
-      "number_label": "発議第6号",
-      "kind": "発議",
-      "title": "香芝市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf",
+      "id": "katsuragi-r8-september-23",
+      "session_id": "r8-september",
+      "number_label": "議第64号",
+      "kind": "議案",
+      "title": "財産の取得について（庁舎事務室用什器等）",
+      "result": "可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
       "source_is_pdf": true,
       "sort_order": 23
     },
     {
-      "id": "kashiba-r8-december-24",
-      "session_id": "r8-december",
-      "number_label": "意見書第2号",
-      "kind": "意見書",
-      "title": "非核三原則の堅持を求める意見書（案）",
-      "result": "原案否決",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf",
+      "id": "katsuragi-r8-september-24",
+      "session_id": "r8-september",
+      "number_label": "議第65号",
+      "kind": "議案",
+      "title": "財産の取得について（避難所資機材）",
+      "result": "可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
       "source_is_pdf": true,
       "sort_order": 24
     },
     {
-      "id": "kashiba-r8-december-25",
-      "session_id": "r8-december",
-      "number_label": "発議第7号",
-      "kind": "発議",
-      "title": "香芝市議会会議規則の一部を改正することについて",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf",
+      "id": "katsuragi-r8-september-25",
+      "session_id": "r8-september",
+      "number_label": "議第66号",
+      "kind": "議案",
+      "title": "令和8年度葛城市各会計補正予算について",
+      "result": "可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
       "source_is_pdf": true,
       "sort_order": 25
     },
     {
-      "id": "kashiba-r8-december-26",
-      "session_id": "r8-december",
-      "number_label": "決議第1号",
-      "kind": "決議",
-      "title": "議第52号 令和8年度香芝市一般会計補正予算（第5号）に対する附帯決議について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf",
+      "id": "katsuragi-r8-september-26",
+      "session_id": "r8-september",
+      "number_label": "議第67号",
+      "kind": "議案",
+      "title": "令和8年度葛城市各会計補正予算について",
+      "result": "可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
       "source_is_pdf": true,
       "sort_order": 26
+    },
+    {
+      "id": "katsuragi-r8-september-27",
+      "session_id": "r8-september",
+      "number_label": "議第68号",
+      "kind": "議案",
+      "title": "令和8年度葛城市各会計補正予算について",
+      "result": "可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "katsuragi-r8-september-28",
+      "session_id": "r8-september",
+      "number_label": "議第69号",
+      "kind": "議案",
+      "title": "令和8年度葛城市一般会計補正予算（第3号）について",
+      "result": "可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
+    },
+    {
+      "id": "katsuragi-r8-september-29",
+      "session_id": "r8-september",
+      "number_label": "発議第2号",
+      "kind": "発議",
+      "title": "物資集積拠点に関する調査特別委員会への１００条調査権付与に関する決議について",
+      "result": "可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf",
+      "source_is_pdf": true,
+      "sort_order": 29
+    },
+    {
+      "id": "katsuragi-r8-september-30",
+      "session_id": "r8-september",
+      "number_label": "発議第3号",
+      "kind": "発議",
+      "title": "物資集積拠点に関する調査特別委員会の名称変更に関する決議について",
+      "result": "可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf",
+      "source_is_pdf": true,
+      "sort_order": 30
+    },
+    {
+      "id": "katsuragi-r8-september-31",
+      "session_id": "r8-september",
+      "number_label": "発議第4号",
+      "kind": "発議",
+      "title": "議第57号の条例に対する附帯決議について",
+      "result": "可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf",
+      "source_is_pdf": true,
+      "sort_order": 31
+    },
+    {
+      "id": "katsuragi-r8-december-1",
+      "session_id": "r8-december",
+      "number_label": "議第72号",
+      "kind": "議案",
+      "title": "葛城市教育委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "katsuragi-r8-december-2",
+      "session_id": "r8-december",
+      "number_label": "議第73号",
+      "kind": "議案",
+      "title": "葛城市附属機関設置条例を制定することについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "katsuragi-r8-december-3",
+      "session_id": "r8-december",
+      "number_label": "議第74号",
+      "kind": "議案",
+      "title": "葛城市放課後児童健全育成事業施設条例を制定することについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "katsuragi-r8-december-4",
+      "session_id": "r8-december",
+      "number_label": "議第75号",
+      "kind": "議案",
+      "title": "葛城市一般職の任期付職員の採用及び給与の特例に関する条例の一部を改正することについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "katsuragi-r8-december-5",
+      "session_id": "r8-december",
+      "number_label": "議第76号",
+      "kind": "議案",
+      "title": "葛城市議会議員の議員報酬等に関する条例の一部を改正することについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "katsuragi-r8-december-6",
+      "session_id": "r8-december",
+      "number_label": "議第77号",
+      "kind": "議案",
+      "title": "葛城市特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正することについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "katsuragi-r8-december-7",
+      "session_id": "r8-december",
+      "number_label": "議第78号",
+      "kind": "議案",
+      "title": "葛城市特別職の職員で常勤のものの給与に関する条例の一部を改正することについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "katsuragi-r8-december-8",
+      "session_id": "r8-december",
+      "number_label": "議第79号",
+      "kind": "議案",
+      "title": "葛城市一般職の職員の給与に関する条例の一部を改正することについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "katsuragi-r8-december-9",
+      "session_id": "r8-december",
+      "number_label": "議第80号",
+      "kind": "議案",
+      "title": "葛城市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正することについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "katsuragi-r8-december-10",
+      "session_id": "r8-december",
+      "number_label": "議第81号",
+      "kind": "議案",
+      "title": "葛城市公民館条例の一部を改正することについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "katsuragi-r8-december-11",
+      "session_id": "r8-december",
+      "number_label": "議第82号",
+      "kind": "議案",
+      "title": "葛城市（仮称）當麻複合施設設置条例の一部を改正することについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "katsuragi-r8-december-12",
+      "session_id": "r8-december",
+      "number_label": "議第83号",
+      "kind": "議案",
+      "title": "葛城市文化会館条例の一部を改正することについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "katsuragi-r8-december-13",
+      "session_id": "r8-december",
+      "number_label": "議第84号",
+      "kind": "議案",
+      "title": "葛城市スポーツセンター条例の一部を改正することについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
+      "source_is_pdf": false,
+      "sort_order": 13
+    },
+    {
+      "id": "katsuragi-r8-december-14",
+      "session_id": "r8-december",
+      "number_label": "議第85号",
+      "kind": "議案",
+      "title": "葛城市体育館条例の一部を改正することについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
+      "source_is_pdf": false,
+      "sort_order": 14
+    },
+    {
+      "id": "katsuragi-r8-december-15",
+      "session_id": "r8-december",
+      "number_label": "議第86号",
+      "kind": "議案",
+      "title": "葛城市運動場条例の一部を改正することについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
+      "source_is_pdf": false,
+      "sort_order": 15
+    },
+    {
+      "id": "katsuragi-r8-december-16",
+      "session_id": "r8-december",
+      "number_label": "議第87号",
+      "kind": "議案",
+      "title": "葛城市歴史博物館ホール利用条例の一部を改正することについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
+      "source_is_pdf": false,
+      "sort_order": 16
+    },
+    {
+      "id": "katsuragi-r8-december-17",
+      "session_id": "r8-december",
+      "number_label": "議第88号",
+      "kind": "議案",
+      "title": "葛城市廃棄物の処理及び清掃に関する条例の一部を改正することについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
+      "source_is_pdf": false,
+      "sort_order": 17
+    },
+    {
+      "id": "katsuragi-r8-december-18",
+      "session_id": "r8-december",
+      "number_label": "議第89号",
+      "kind": "議案",
+      "title": "葛城市景観条例の一部を改正することについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
+      "source_is_pdf": false,
+      "sort_order": 18
+    },
+    {
+      "id": "katsuragi-r8-december-19",
+      "session_id": "r8-december",
+      "number_label": "議第90号",
+      "kind": "議案",
+      "title": "葛城市水道事業運営委員会条例の一部を改正することについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
+      "source_is_pdf": false,
+      "sort_order": 19
+    },
+    {
+      "id": "katsuragi-r8-december-20",
+      "session_id": "r8-december",
+      "number_label": "議第91号",
+      "kind": "議案",
+      "title": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について",
+      "result": "原案可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
+      "source_is_pdf": false,
+      "sort_order": 20
+    },
+    {
+      "id": "katsuragi-r8-december-21",
+      "session_id": "r8-december",
+      "number_label": "議第92号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（葛城市屋内運動場空調設備整備事業）",
+      "result": "原案可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
+      "source_is_pdf": false,
+      "sort_order": 21
+    },
+    {
+      "id": "katsuragi-r8-december-22",
+      "session_id": "r8-december",
+      "number_label": "議第93号",
+      "kind": "議案",
+      "title": "令和8年度葛城市一般会計補正予算（第5号）の議決について",
+      "result": "原案可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
+      "source_is_pdf": false,
+      "sort_order": 22
+    },
+    {
+      "id": "katsuragi-r8-december-23",
+      "session_id": "r8-december",
+      "number_label": "発議第5号",
+      "kind": "発議",
+      "title": "議第93号 令和8年度葛城市一般会計補正予算（第5号）に対する附帯決議",
+      "result": "原案可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
+      "source_is_pdf": false,
+      "sort_order": 23
+    },
+    {
+      "id": "katsuragi-r8-december-24",
+      "session_id": "r8-december",
+      "number_label": "議第94号",
+      "kind": "議案",
+      "title": "令和8年度葛城市国民健康保険特別会計補正予算（第1号）の議決について",
+      "result": "原案可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
+      "source_is_pdf": false,
+      "sort_order": 24
+    },
+    {
+      "id": "katsuragi-r8-december-25",
+      "session_id": "r8-december",
+      "number_label": "議第95号",
+      "kind": "議案",
+      "title": "令和8年度葛城市介護保険特別会計補正予算（第2号）の議決について",
+      "result": "原案可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
+      "source_is_pdf": false,
+      "sort_order": 25
+    },
+    {
+      "id": "katsuragi-r8-december-26",
+      "session_id": "r8-december",
+      "number_label": "議第96号",
+      "kind": "議案",
+      "title": "令和8年度葛城市学校給食特別会計補正予算（第1号）の議決について",
+      "result": "原案可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
+      "source_is_pdf": false,
+      "sort_order": 26
+    },
+    {
+      "id": "katsuragi-r8-december-27",
+      "session_id": "r8-december",
+      "number_label": "議第97号",
+      "kind": "議案",
+      "title": "令和8年度葛城市後期高齢者医療保険特別会計補正予算（第1号）の議決について",
+      "result": "原案可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
+      "source_is_pdf": false,
+      "sort_order": 27
+    },
+    {
+      "id": "katsuragi-r8-december-28",
+      "session_id": "r8-december",
+      "number_label": "議第98号",
+      "kind": "議案",
+      "title": "令和8年度葛城市水道事業会計補正予算（第3号）の議決について",
+      "result": "原案可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
+      "source_is_pdf": false,
+      "sort_order": 28
+    },
+    {
+      "id": "katsuragi-r8-december-29",
+      "session_id": "r8-december",
+      "number_label": "議第99号",
+      "kind": "議案",
+      "title": "令和8年度葛城市下水道事業会計補正予算（第1号）の議決について",
+      "result": "原案可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
+      "source_is_pdf": false,
+      "sort_order": 29
+    },
+    {
+      "id": "katsuragi-r8-december-30",
+      "session_id": "r8-december",
+      "number_label": "議第100号",
+      "kind": "議案",
+      "title": "工事請負契約の変更契約の締結について((仮称)當麻複合施設整備工事)",
+      "result": "原案可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
+      "source_is_pdf": false,
+      "sort_order": 30
+    },
+    {
+      "id": "katsuragi-r8-december-31",
+      "session_id": "r8-december",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "総合計画等に関する特別委員会の設置について",
+      "result": "原案可決",
+      "source_url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/11198.html",
+      "source_is_pdf": false,
+      "sort_order": 31
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "kashiba-r8-april-extra-01",
+      "bill_id": "katsuragi-r8-may-extra-01",
       "level": "normal",
-      "summary": "「令和6年度畑分川線（1工区）上部工築造工事請負変更契約の締結の専決処分の報告について」は、令和8年4月（第3回）臨時会の公式審議結果一覧に報第1号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「令和6年度畑分川線（1工区）上部工築造工事請負変更契約の締結の専決処分の報告について」は、令和8年4月（第3回）臨時会の公式審議結果一覧に報第1号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/31514.pdf"
+      "summary": "「専決処分の承認を求めることについて」は、令和8年第2回葛城市議会臨時会の公式会議録に承認第4号として掲載されています。結果は「承認」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の承認を求めることについて」は、令和8年第2回葛城市議会臨時会の公式会議録に承認第4号として掲載されています。結果は「承認」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260529rinzikai1.pdf"
     },
     {
-      "bill_id": "kashiba-r8-april-extra-02",
+      "bill_id": "katsuragi-r8-may-extra-02",
       "level": "normal",
-      "summary": "「香芝市税条例の一部を改正する条例の専決処分の報告及び承認について」は、令和8年4月（第3回）臨時会の公式審議結果一覧に承第2号として掲載されています。結果は「原案承認（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市税条例の一部を改正する条例の専決処分の報告及び承認について」は、令和8年4月（第3回）臨時会の公式審議結果一覧に承第2号として掲載されています。結果は「原案承認（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/31514.pdf"
+      "summary": "「専決処分の承認を求めることについて」は、令和8年第2回葛城市議会臨時会の公式会議録に承認第5号として掲載されています。結果は「承認」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の承認を求めることについて」は、令和8年第2回葛城市議会臨時会の公式会議録に承認第5号として掲載されています。結果は「承認」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260529rinzikai1.pdf"
     },
     {
-      "bill_id": "kashiba-r8-april-extra-03",
+      "bill_id": "katsuragi-r8-may-extra-03",
       "level": "normal",
-      "summary": "「令和8年度香芝市一般会計補正予算（第1号）について」は、令和8年4月（第3回）臨時会の公式審議結果一覧に議第26号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「令和8年度香芝市一般会計補正予算（第1号）について」は、令和8年4月（第3回）臨時会の公式審議結果一覧に議第26号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/31514.pdf"
+      "summary": "「工事請負契約の締結について（忍海小学校区学童保育所施設整備工事）」は、令和8年第2回葛城市議会臨時会の公式会議録に議第28号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「工事請負契約の締結について（忍海小学校区学童保育所施設整備工事）」は、令和8年第2回葛城市議会臨時会の公式会議録に議第28号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260529rinzikai1.pdf"
     },
     {
-      "bill_id": "kashiba-r8-april-extra-04",
+      "bill_id": "katsuragi-r8-may-extra-04",
       "level": "normal",
-      "summary": "「関屋小学校南館他改修工事請負契約の締結について」は、令和8年4月（第3回）臨時会の公式審議結果一覧に議第27号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「関屋小学校南館他改修工事請負契約の締結について」は、令和8年4月（第3回）臨時会の公式審議結果一覧に議第27号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/31514.pdf"
+      "summary": "「補正予算について」は、令和8年第2回葛城市議会臨時会の公式会議録に議第29号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「補正予算について」は、令和8年第2回葛城市議会臨時会の公式会議録に議第29号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260529rinzikai1.pdf"
     },
     {
-      "bill_id": "kashiba-r8-april-extra-05",
+      "bill_id": "katsuragi-r8-june-01",
       "level": "normal",
-      "summary": "「香芝市議会議長の選挙について」は、令和8年4月（第3回）臨時会の公式審議結果一覧に選挙として掲載されています。結果は「投票」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市議会議長の選挙について」は、令和8年4月（第3回）臨時会の公式審議結果一覧に選挙として掲載されています。結果は「投票」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/31514.pdf"
+      "summary": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第30号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第30号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
     },
     {
-      "bill_id": "kashiba-r8-april-extra-06",
+      "bill_id": "katsuragi-r8-june-02",
       "level": "normal",
-      "summary": "「常任委員会の委員の選任について」は、令和8年4月（第3回）臨時会の公式審議結果一覧に選任として掲載されています。結果は「選任」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「常任委員会の委員の選任について」は、令和8年4月（第3回）臨時会の公式審議結果一覧に選任として掲載されています。結果は「選任」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/31514.pdf"
+      "summary": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第31号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第31号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
     },
     {
-      "bill_id": "kashiba-r8-april-extra-07",
+      "bill_id": "katsuragi-r8-june-03",
       "level": "normal",
-      "summary": "「議会運営委員会の委員の選任について」は、令和8年4月（第3回）臨時会の公式審議結果一覧に選任として掲載されています。結果は「選任」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「議会運営委員会の委員の選任について」は、令和8年4月（第3回）臨時会の公式審議結果一覧に選任として掲載されています。結果は「選任」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/31514.pdf"
+      "summary": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第32号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第32号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
     },
     {
-      "bill_id": "kashiba-r8-april-extra-08",
+      "bill_id": "katsuragi-r8-june-04",
       "level": "normal",
-      "summary": "「議会改革推進委員会の委員の選任について」は、令和8年4月（第3回）臨時会の公式審議結果一覧に選任として掲載されています。結果は「選任」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「議会改革推進委員会の委員の選任について」は、令和8年4月（第3回）臨時会の公式審議結果一覧に選任として掲載されています。結果は「選任」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/31514.pdf"
+      "summary": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第33号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第33号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
     },
     {
-      "bill_id": "kashiba-r8-june-01",
+      "bill_id": "katsuragi-r8-june-05",
       "level": "normal",
-      "summary": "「令和7年度香芝市一般会計繰越明許費繰越計算書の報告について」は、令和8年6月（第4回）定例会の公式審議結果一覧に報第2号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「令和7年度香芝市一般会計繰越明許費繰越計算書の報告について」は、令和8年6月（第4回）定例会の公式審議結果一覧に報第2号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32329.pdf"
+      "summary": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第34号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第34号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
     },
     {
-      "bill_id": "kashiba-r8-june-02",
+      "bill_id": "katsuragi-r8-june-06",
       "level": "normal",
-      "summary": "「損害賠償の額の決定及び和解の専決処分の報告について」は、令和8年6月（第4回）定例会の公式審議結果一覧に報第3号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「損害賠償の額の決定及び和解の専決処分の報告について」は、令和8年6月（第4回）定例会の公式審議結果一覧に報第3号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32329.pdf"
+      "summary": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第35号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第35号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
     },
     {
-      "bill_id": "kashiba-r8-june-03",
+      "bill_id": "katsuragi-r8-june-07",
       "level": "normal",
-      "summary": "「香芝市税条例の一部を改正する条例の専決処分の報告について」は、令和8年6月（第4回）定例会の公式審議結果一覧に報第4号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市税条例の一部を改正する条例の専決処分の報告について」は、令和8年6月（第4回）定例会の公式審議結果一覧に報第4号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32329.pdf"
+      "summary": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第36号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第36号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
     },
     {
-      "bill_id": "kashiba-r8-june-04",
+      "bill_id": "katsuragi-r8-june-08",
       "level": "normal",
-      "summary": "「香芝市行政手続条例の一部を改正することについて」は、令和8年6月（第4回）定例会の公式審議結果一覧に議第28号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市行政手続条例の一部を改正することについて」は、令和8年6月（第4回）定例会の公式審議結果一覧に議第28号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32329.pdf"
+      "summary": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第37号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第37号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
     },
     {
-      "bill_id": "kashiba-r8-june-05",
+      "bill_id": "katsuragi-r8-june-09",
       "level": "normal",
-      "summary": "「香芝市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正することについて」は、令和8年6月（第4回）定例会の公式審議結果一覧に議第29号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正することについて」は、令和8年6月（第4回）定例会の公式審議結果一覧に議第29号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32329.pdf"
+      "summary": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第38号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第38号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
     },
     {
-      "bill_id": "kashiba-r8-june-06",
+      "bill_id": "katsuragi-r8-june-10",
       "level": "normal",
-      "summary": "「香芝市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正することについて」は、令和8年6月（第4回）定例会の公式審議結果一覧に議第30号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正することについて」は、令和8年6月（第4回）定例会の公式審議結果一覧に議第30号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32329.pdf"
+      "summary": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第39号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第39号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
     },
     {
-      "bill_id": "kashiba-r8-june-07",
+      "bill_id": "katsuragi-r8-june-11",
       "level": "normal",
-      "summary": "「令和8年度香芝市一般会計補正予算（第2号）について」は、令和8年6月（第4回）定例会の公式審議結果一覧に議第31号として掲載されています。結果は「原案可決」です。賛成12名・反対2名。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「令和8年度香芝市一般会計補正予算（第2号）について」は、令和8年6月（第4回）定例会の公式審議結果一覧に議第31号として掲載されています。結果は「原案可決」です。賛成12名・反対2名。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32329.pdf"
+      "summary": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第40号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第40号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
     },
     {
-      "bill_id": "kashiba-r8-june-08",
+      "bill_id": "katsuragi-r8-june-12",
       "level": "normal",
-      "summary": "「下田小学校長寿命化改修工事請負契約の締結について」は、令和8年6月（第4回）定例会の公式審議結果一覧に議第32号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「下田小学校長寿命化改修工事請負契約の締結について」は、令和8年6月（第4回）定例会の公式審議結果一覧に議第32号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32329.pdf"
+      "summary": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第41号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第41号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
     },
     {
-      "bill_id": "kashiba-r8-june-09",
+      "bill_id": "katsuragi-r8-june-13",
       "level": "normal",
-      "summary": "「財産の取得について」は、令和8年6月（第4回）定例会の公式審議結果一覧に議第33号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「財産の取得について」は、令和8年6月（第4回）定例会の公式審議結果一覧に議第33号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32329.pdf"
+      "summary": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第42号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第42号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
     },
     {
-      "bill_id": "kashiba-r8-june-10",
+      "bill_id": "katsuragi-r8-june-14",
       "level": "normal",
-      "summary": "「香芝市固定資産評価審査委員会の委員の選任につき同意を求めることについて」は、令和8年6月（第4回）定例会の公式審議結果一覧に同第16号として掲載されています。結果は「原案同意（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市固定資産評価審査委員会の委員の選任につき同意を求めることについて」は、令和8年6月（第4回）定例会の公式審議結果一覧に同第16号として掲載されています。結果は「原案同意（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32329.pdf"
+      "summary": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第43号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回葛城市議会定例会の公式会議録に議第43号として掲載されています。結果は「同意」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
     },
     {
-      "bill_id": "kashiba-r8-june-11",
+      "bill_id": "katsuragi-r8-june-15",
       "level": "normal",
-      "summary": "「香芝市印鑑条例の一部を改正する条例の専決処分の報告について」は、令和8年6月（第4回）定例会の公式審議結果一覧に報第5号として掲載されています。結果は「報告受理」です。追加議案。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市印鑑条例の一部を改正する条例の専決処分の報告について」は、令和8年6月（第4回）定例会の公式審議結果一覧に報第5号として掲載されています。結果は「報告受理」です。追加議案。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32329.pdf"
+      "summary": "「葛城市土地開発公社の経営状況に関する報告について」は、令和8年第2回葛城市議会定例会の公式会議録に報第2号として掲載されています。結果は「報告のみ」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「葛城市土地開発公社の経営状況に関する報告について」は、令和8年第2回葛城市議会定例会の公式会議録に報第2号として掲載されています。結果は「報告のみ」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
     },
     {
-      "bill_id": "kashiba-r8-june-12",
+      "bill_id": "katsuragi-r8-june-16",
       "level": "normal",
-      "summary": "「香芝市消防団員等公務災害補償条例の一部を改正することについて」は、令和8年6月（第4回）定例会の公式審議結果一覧に議第34号として掲載されています。結果は「原案可決（全会一致）」です。追加議案。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市消防団員等公務災害補償条例の一部を改正することについて」は、令和8年6月（第4回）定例会の公式審議結果一覧に議第34号として掲載されています。結果は「原案可決（全会一致）」です。追加議案。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32329.pdf"
+      "summary": "「令和7年度葛城市一般会計繰越明許費繰越計算書について」は、令和8年第2回葛城市議会定例会の公式会議録に報第3号として掲載されています。結果は「報告のみ」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度葛城市一般会計繰越明許費繰越計算書について」は、令和8年第2回葛城市議会定例会の公式会議録に報第3号として掲載されています。結果は「報告のみ」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
     },
     {
-      "bill_id": "kashiba-r8-june-13",
+      "bill_id": "katsuragi-r8-june-17",
       "level": "normal",
-      "summary": "「令和8年度香芝市一般会計補正予算（第3号）について」は、令和8年6月（第4回）定例会の公式審議結果一覧に議第35号として掲載されています。結果は「原案可決（全会一致）」です。追加議案。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「令和8年度香芝市一般会計補正予算（第3号）について」は、令和8年6月（第4回）定例会の公式審議結果一覧に議第35号として掲載されています。結果は「原案可決（全会一致）」です。追加議案。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32329.pdf"
+      "summary": "「令和7年度葛城市水道事業会計繰越計算書について」は、令和8年第2回葛城市議会定例会の公式会議録に報第4号として掲載されています。結果は「報告のみ」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度葛城市水道事業会計繰越計算書について」は、令和8年第2回葛城市議会定例会の公式会議録に報第4号として掲載されています。結果は「報告のみ」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
     },
     {
-      "bill_id": "kashiba-r8-june-14",
+      "bill_id": "katsuragi-r8-june-18",
       "level": "normal",
-      "summary": "「奈良県広域消防組合議会議員の選出について」は、令和8年6月（第4回）定例会の公式審議結果一覧に選出として掲載されています。結果は「指名推薦」です。議員提案。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「奈良県広域消防組合議会議員の選出について」は、令和8年6月（第4回）定例会の公式審議結果一覧に選出として掲載されています。結果は「指名推薦」です。議員提案。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32329.pdf"
+      "summary": "「令和7年度葛城市下水道事業会計繰越計算書について」は、令和8年第2回葛城市議会定例会の公式会議録に報第5号として掲載されています。結果は「報告のみ」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度葛城市下水道事業会計繰越計算書について」は、令和8年第2回葛城市議会定例会の公式会議録に報第5号として掲載されています。結果は「報告のみ」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-01",
+      "bill_id": "katsuragi-r8-june-19",
       "level": "normal",
-      "summary": "「令和7年度決算における健全化判断比率及び資金不足比率の報告について」は、令和8年9月（第5回）定例会の公式審議結果一覧に報第6号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「令和7年度決算における健全化判断比率及び資金不足比率の報告について」は、令和8年9月（第5回）定例会の公式審議結果一覧に報第6号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「条例の制定又は一部改正について」は、令和8年第2回葛城市議会定例会の公式会議録に議第44号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「条例の制定又は一部改正について」は、令和8年第2回葛城市議会定例会の公式会議録に議第44号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-02",
+      "bill_id": "katsuragi-r8-june-20",
       "level": "normal",
-      "summary": "「損害賠償の額の決定及び和解の専決処分の報告について」は、令和8年9月（第5回）定例会の公式審議結果一覧に報第7号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「損害賠償の額の決定及び和解の専決処分の報告について」は、令和8年9月（第5回）定例会の公式審議結果一覧に報第7号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「条例の制定又は一部改正について」は、令和8年第2回葛城市議会定例会の公式会議録に議第45号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「条例の制定又は一部改正について」は、令和8年第2回葛城市議会定例会の公式会議録に議第45号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-03",
+      "bill_id": "katsuragi-r8-june-21",
       "level": "normal",
-      "summary": "「損害賠償の額の決定の専決処分の報告について」は、令和8年9月（第5回）定例会の公式審議結果一覧に報第8号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「損害賠償の額の決定の専決処分の報告について」は、令和8年9月（第5回）定例会の公式審議結果一覧に報第8号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「条例の制定又は一部改正について」は、令和8年第2回葛城市議会定例会の公式会議録に議第46号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「条例の制定又は一部改正について」は、令和8年第2回葛城市議会定例会の公式会議録に議第46号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-04",
+      "bill_id": "katsuragi-r8-june-22",
       "level": "normal",
-      "summary": "「損害賠償の額の決定及び和解の専決処分の報告について」は、令和8年9月（第5回）定例会の公式審議結果一覧に報第9号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「損害賠償の額の決定及び和解の専決処分の報告について」は、令和8年9月（第5回）定例会の公式審議結果一覧に報第9号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「条例の制定又は一部改正について」は、令和8年第2回葛城市議会定例会の公式会議録に議第47号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「条例の制定又は一部改正について」は、令和8年第2回葛城市議会定例会の公式会議録に議第47号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-05",
+      "bill_id": "katsuragi-r8-june-23",
       "level": "normal",
-      "summary": "「香芝市家庭的保育事業等の設備及び運営に関する基準を定める条例及び香芝市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の専決処分の報告について」は、令和8年9月（第5回）定例会の公式審議結果一覧に報第10号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市家庭的保育事業等の設備及び運営に関する基準を定める条例及び香芝市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の専決処分の報告について」は、令和8年9月（第5回）定例会の公式審議結果一覧に報第10号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「条例の制定又は一部改正について」は、令和8年第2回葛城市議会定例会の公式会議録に議第48号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「条例の制定又は一部改正について」は、令和8年第2回葛城市議会定例会の公式会議録に議第48号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-06",
+      "bill_id": "katsuragi-r8-june-24",
       "level": "normal",
-      "summary": "「香芝市特定教育・保育施設及び特定地域型保育事業の利用者負担に関する条例の一部を改正する条例の専決処分の報告について」は、令和8年9月（第5回）定例会の公式審議結果一覧に報第11号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市特定教育・保育施設及び特定地域型保育事業の利用者負担に関する条例の一部を改正する条例の専決処分の報告について」は、令和8年9月（第5回）定例会の公式審議結果一覧に報第11号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「条例の制定又は一部改正について」は、令和8年第2回葛城市議会定例会の公式会議録に議第49号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「条例の制定又は一部改正について」は、令和8年第2回葛城市議会定例会の公式会議録に議第49号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-07",
+      "bill_id": "katsuragi-r8-june-25",
       "level": "normal",
-      "summary": "「香芝市監査委員条例等の一部を改正する条例の専決処分の報告について」は、令和8年9月（第5回）定例会の公式審議結果一覧に報第12号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市監査委員条例等の一部を改正する条例の専決処分の報告について」は、令和8年9月（第5回）定例会の公式審議結果一覧に報第12号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「条例の制定又は一部改正について」は、令和8年第2回葛城市議会定例会の公式会議録に議第50号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「条例の制定又は一部改正について」は、令和8年第2回葛城市議会定例会の公式会議録に議第50号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-08",
+      "bill_id": "katsuragi-r8-june-26",
       "level": "normal",
-      "summary": "「香芝市子ども医療費助成条例等の一部を改正する条例の専決処分の報告について」は、令和8年9月（第5回）定例会の公式審議結果一覧に報第13号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市子ども医療費助成条例等の一部を改正する条例の専決処分の報告について」は、令和8年9月（第5回）定例会の公式審議結果一覧に報第13号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「令和8年度葛城市一般会計補正予算について」は、令和8年第2回葛城市議会定例会の公式会議録に議第51号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度葛城市一般会計補正予算について」は、令和8年第2回葛城市議会定例会の公式会議録に議第51号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260612honkaigi1.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-09",
+      "bill_id": "katsuragi-r8-june-27",
       "level": "normal",
-      "summary": "「香芝市個人番号の利用に関する条例の一部を改正する条例の専決処分の報告について」は、令和8年9月（第5回）定例会の公式審議結果一覧に報第14号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市個人番号の利用に関する条例の一部を改正する条例の専決処分の報告について」は、令和8年9月（第5回）定例会の公式審議結果一覧に報第14号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「財産の取得について」は、令和8年第2回葛城市議会定例会の公式会議録に議第52号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「財産の取得について」は、令和8年第2回葛城市議会定例会の公式会議録に議第52号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260626honkaigi1.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-10",
+      "bill_id": "katsuragi-r8-september-01",
       "level": "normal",
-      "summary": "「香芝市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例の専決処分の報告について」は、令和8年9月（第5回）定例会の公式審議結果一覧に報第15号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例の専決処分の報告について」は、令和8年9月（第5回）定例会の公式審議結果一覧に報第15号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第3回葛城市議会定例会の公式会議録に議第53号として掲載されています。結果は「適任と認める」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第3回葛城市議会定例会の公式会議録に議第53号として掲載されています。結果は「適任と認める」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-11",
+      "bill_id": "katsuragi-r8-september-02",
       "level": "normal",
-      "summary": "「香芝市更生支援の推進に関する条例を制定することについて」は、令和8年9月（第5回）定例会の公式審議結果一覧に議第36号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市更生支援の推進に関する条例を制定することについて」は、令和8年9月（第5回）定例会の公式審議結果一覧に議第36号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第3回葛城市議会定例会の公式会議録に議第54号として掲載されています。結果は「適任と認める」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第3回葛城市議会定例会の公式会議録に議第54号として掲載されています。結果は「適任と認める」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-12",
+      "bill_id": "katsuragi-r8-september-03",
       "level": "normal",
-      "summary": "「香芝市景観条例を制定することについて」は、令和8年9月（第5回）定例会の公式審議結果一覧に議第37号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市景観条例を制定することについて」は、令和8年9月（第5回）定例会の公式審議結果一覧に議第37号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第3回葛城市議会定例会の公式会議録に議第55号として掲載されています。結果は「適任と認める」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第3回葛城市議会定例会の公式会議録に議第55号として掲載されています。結果は「適任と認める」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-13",
+      "bill_id": "katsuragi-r8-september-04",
       "level": "normal",
-      "summary": "「香芝市の特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正することについて」は、令和8年9月（第5回）定例会の公式審議結果一覧に議第38号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市の特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正することについて」は、令和8年9月（第5回）定例会の公式審議結果一覧に議第38号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「令和7年度決算に基づく健全化判断比率について」は、令和8年第3回葛城市議会定例会の公式会議録に報第6号として掲載されています。結果は「報告のみ」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度決算に基づく健全化判断比率について」は、令和8年第3回葛城市議会定例会の公式会議録に報第6号として掲載されています。結果は「報告のみ」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-14",
+      "bill_id": "katsuragi-r8-september-05",
       "level": "normal",
-      "summary": "「香芝市コミュニティバスの運行に関する条例の一部を改正することについて」は、令和8年9月（第5回）定例会の公式審議結果一覧に議第39号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市コミュニティバスの運行に関する条例の一部を改正することについて」は、令和8年9月（第5回）定例会の公式審議結果一覧に議第39号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「令和7年度決算に基づく資金不足比率について」は、令和8年第3回葛城市議会定例会の公式会議録に報第7号として掲載されています。結果は「報告のみ」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度決算に基づく資金不足比率について」は、令和8年第3回葛城市議会定例会の公式会議録に報第7号として掲載されています。結果は「報告のみ」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-15",
+      "bill_id": "katsuragi-r8-september-06",
       "level": "normal",
-      "summary": "「令和8年度香芝市一般会計補正予算（第4号）について」は、令和8年9月（第5回）定例会の公式審議結果一覧に議第40号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「令和8年度香芝市一般会計補正予算（第4号）について」は、令和8年9月（第5回）定例会の公式審議結果一覧に議第40号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第1号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第1号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-16",
+      "bill_id": "katsuragi-r8-september-07",
       "level": "normal",
-      "summary": "「令和8年度香芝市介護保険特別会計補正予算（第1号）について」は、令和8年9月（第5回）定例会の公式審議結果一覧に議第41号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「令和8年度香芝市介護保険特別会計補正予算（第1号）について」は、令和8年9月（第5回）定例会の公式審議結果一覧に議第41号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第2号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第2号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-17",
+      "bill_id": "katsuragi-r8-september-08",
       "level": "normal",
-      "summary": "「指定管理者の指定について」は、令和8年9月（第5回）定例会の公式審議結果一覧に議第42号として掲載されています。結果は「原案可決（議長採決）」です。賛成7名・反対7名。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について」は、令和8年9月（第5回）定例会の公式審議結果一覧に議第42号として掲載されています。結果は「原案可決（議長採決）」です。賛成7名・反対7名。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第3号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第3号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-18",
+      "bill_id": "katsuragi-r8-september-09",
       "level": "normal",
-      "summary": "「令和7年度香芝市一般会計歳入歳出決算の認定について」は、令和8年9月（第5回）定例会の公式審議結果一覧に認第1号として掲載されています。結果は「原案不認定」です。賛成6名・反対8名。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「令和7年度香芝市一般会計歳入歳出決算の認定について」は、令和8年9月（第5回）定例会の公式審議結果一覧に認第1号として掲載されています。結果は「原案不認定」です。賛成6名・反対8名。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第4号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第4号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-19",
+      "bill_id": "katsuragi-r8-september-10",
       "level": "normal",
-      "summary": "「令和7年度香芝市国民健康保険特別会計歳入歳出決算の認定について」は、令和8年9月（第5回）定例会の公式審議結果一覧に認第2号として掲載されています。結果は「原案認定」です。賛成12名・反対2名。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「令和7年度香芝市国民健康保険特別会計歳入歳出決算の認定について」は、令和8年9月（第5回）定例会の公式審議結果一覧に認第2号として掲載されています。結果は「原案認定」です。賛成12名・反対2名。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第5号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第5号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-20",
+      "bill_id": "katsuragi-r8-september-11",
       "level": "normal",
-      "summary": "「令和7年度香芝市後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年9月（第5回）定例会の公式審議結果一覧に認第3号として掲載されています。結果は「原案認定」です。賛成12名・反対2名。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「令和7年度香芝市後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年9月（第5回）定例会の公式審議結果一覧に認第3号として掲載されています。結果は「原案認定」です。賛成12名・反対2名。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第6号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第6号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-21",
+      "bill_id": "katsuragi-r8-september-12",
       "level": "normal",
-      "summary": "「令和7年度香芝市介護保険特別会計歳入歳出決算の認定について」は、令和8年9月（第5回）定例会の公式審議結果一覧に認第4号として掲載されています。結果は「原案認定（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「令和7年度香芝市介護保険特別会計歳入歳出決算の認定について」は、令和8年9月（第5回）定例会の公式審議結果一覧に認第4号として掲載されています。結果は「原案認定（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第7号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第7号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-22",
+      "bill_id": "katsuragi-r8-september-13",
       "level": "normal",
-      "summary": "「令和7年度香芝市土地取得特別会計歳入歳出決算の認定について」は、令和8年9月（第5回）定例会の公式審議結果一覧に認第5号として掲載されています。結果は「原案認定（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「令和7年度香芝市土地取得特別会計歳入歳出決算の認定について」は、令和8年9月（第5回）定例会の公式審議結果一覧に認第5号として掲載されています。結果は「原案認定（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第8号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第8号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-23",
+      "bill_id": "katsuragi-r8-september-14",
       "level": "normal",
-      "summary": "「令和7年度香芝市財産区財産特別会計歳入歳出決算の認定について」は、令和8年9月（第5回）定例会の公式審議結果一覧に認第6号として掲載されています。結果は「原案認定（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「令和7年度香芝市財産区財産特別会計歳入歳出決算の認定について」は、令和8年9月（第5回）定例会の公式審議結果一覧に認第6号として掲載されています。結果は「原案認定（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第9号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度葛城市各会計決算の認定について」は、令和8年第3回葛城市議会定例会の公式会議録に認第9号として掲載されています。結果は「認定」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-24",
+      "bill_id": "katsuragi-r8-september-15",
       "level": "normal",
-      "summary": "「令和7年度香芝市下水道事業会計決算の認定について」は、令和8年9月（第5回）定例会の公式審議結果一覧に認第7号として掲載されています。結果は「原案認定（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「令和7年度香芝市下水道事業会計決算の認定について」は、令和8年9月（第5回）定例会の公式審議結果一覧に認第7号として掲載されています。結果は「原案認定（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「市道の変更について」は、令和8年第3回葛城市議会定例会の公式会議録に議第56号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「市道の変更について」は、令和8年第3回葛城市議会定例会の公式会議録に議第56号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-25",
+      "bill_id": "katsuragi-r8-september-16",
       "level": "normal",
-      "summary": "「香芝市教育委員会の委員の任命につき同意を求めることについて」は、令和8年9月（第5回）定例会の公式審議結果一覧に同第17号として掲載されています。結果は「原案同意（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市教育委員会の委員の任命につき同意を求めることについて」は、令和8年9月（第5回）定例会の公式審議結果一覧に同第17号として掲載されています。結果は「原案同意（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「条例の制定又は一部改正について」は、令和8年第3回葛城市議会定例会の公式会議録に議第57号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「条例の制定又は一部改正について」は、令和8年第3回葛城市議会定例会の公式会議録に議第57号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-26",
+      "bill_id": "katsuragi-r8-september-17",
       "level": "normal",
-      "summary": "「香芝市公平委員会の委員の選任につき同意を求めることについて」は、令和8年9月（第5回）定例会の公式審議結果一覧に同第18号として掲載されています。結果は「原案同意（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市公平委員会の委員の選任につき同意を求めることについて」は、令和8年9月（第5回）定例会の公式審議結果一覧に同第18号として掲載されています。結果は「原案同意（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「条例の制定又は一部改正について」は、令和8年第3回葛城市議会定例会の公式会議録に議第58号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「条例の制定又は一部改正について」は、令和8年第3回葛城市議会定例会の公式会議録に議第58号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-27",
+      "bill_id": "katsuragi-r8-september-18",
       "level": "normal",
-      "summary": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年9月（第5回）定例会の公式審議結果一覧に諮第4号として掲載されています。結果は「原案承認（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年9月（第5回）定例会の公式審議結果一覧に諮第4号として掲載されています。結果は「原案承認（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「条例の制定又は一部改正について」は、令和8年第3回葛城市議会定例会の公式会議録に議第59号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「条例の制定又は一部改正について」は、令和8年第3回葛城市議会定例会の公式会議録に議第59号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-28",
+      "bill_id": "katsuragi-r8-september-19",
       "level": "normal",
-      "summary": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年9月（第5回）定例会の公式審議結果一覧に諮第5号として掲載されています。結果は「原案承認（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年9月（第5回）定例会の公式審議結果一覧に諮第5号として掲載されています。結果は「原案承認（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「条例の制定又は一部改正について」は、令和8年第3回葛城市議会定例会の公式会議録に議第60号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「条例の制定又は一部改正について」は、令和8年第3回葛城市議会定例会の公式会議録に議第60号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-29",
+      "bill_id": "katsuragi-r8-september-20",
       "level": "normal",
-      "summary": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年9月（第5回）定例会の公式審議結果一覧に諮第6号として掲載されています。結果は「原案承認（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年9月（第5回）定例会の公式審議結果一覧に諮第6号として掲載されています。結果は「原案承認（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「条例の制定又は一部改正について」は、令和8年第3回葛城市議会定例会の公式会議録に議第61号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「条例の制定又は一部改正について」は、令和8年第3回葛城市議会定例会の公式会議録に議第61号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-30",
+      "bill_id": "katsuragi-r8-september-21",
       "level": "normal",
-      "summary": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年9月（第5回）定例会の公式審議結果一覧に諮第7号として掲載されています。結果は「原案承認（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年9月（第5回）定例会の公式審議結果一覧に諮第7号として掲載されています。結果は「原案承認（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「条例の制定又は一部改正について」は、令和8年第3回葛城市議会定例会の公式会議録に議第62号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「条例の制定又は一部改正について」は、令和8年第3回葛城市議会定例会の公式会議録に議第62号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-31",
+      "bill_id": "katsuragi-r8-september-22",
       "level": "normal",
-      "summary": "「香芝西中学校南側法面整備工事請負契約の締結について」は、令和8年9月（第5回）定例会の公式審議結果一覧に議第43号として掲載されています。結果は「原案可決（全会一致）」です。追加議案。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝西中学校南側法面整備工事請負契約の締結について」は、令和8年9月（第5回）定例会の公式審議結果一覧に議第43号として掲載されています。結果は「原案可決（全会一致）」です。追加議案。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「財産の取得について（書庫用集密書架等）」は、令和8年第3回葛城市議会定例会の公式会議録に議第63号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「財産の取得について（書庫用集密書架等）」は、令和8年第3回葛城市議会定例会の公式会議録に議第63号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-32",
+      "bill_id": "katsuragi-r8-september-23",
       "level": "normal",
-      "summary": "「香芝市副市長の選任につき同意を求めることについて」は、令和8年9月（第5回）定例会の公式審議結果一覧に同第19号として掲載されています。結果は「原案同意（全会一致）」です。追加議案。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市副市長の選任につき同意を求めることについて」は、令和8年9月（第5回）定例会の公式審議結果一覧に同第19号として掲載されています。結果は「原案同意（全会一致）」です。追加議案。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「財産の取得について（庁舎事務室用什器等）」は、令和8年第3回葛城市議会定例会の公式会議録に議第64号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「財産の取得について（庁舎事務室用什器等）」は、令和8年第3回葛城市議会定例会の公式会議録に議第64号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-33",
+      "bill_id": "katsuragi-r8-september-24",
       "level": "normal",
-      "summary": "「働く者の声を尊重した労働時間法制の実現とＩＬＯ三者構成原則の堅持を求める意見書（案）」は、令和8年9月（第5回）定例会の公式審議結果一覧に意見書第1号として掲載されています。結果は「原案可決」です。賛成10名・反対4名。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「働く者の声を尊重した労働時間法制の実現とＩＬＯ三者構成原則の堅持を求める意見書（案）」は、令和8年9月（第5回）定例会の公式審議結果一覧に意見書第1号として掲載されています。結果は「原案可決」です。賛成10名・反対4名。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「財産の取得について（避難所資機材）」は、令和8年第3回葛城市議会定例会の公式会議録に議第65号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「財産の取得について（避難所資機材）」は、令和8年第3回葛城市議会定例会の公式会議録に議第65号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-34",
+      "bill_id": "katsuragi-r8-september-25",
       "level": "normal",
-      "summary": "「香芝市議会の議決すべき事件を定める条例の一部改正について」は、令和8年9月（第5回）定例会の公式審議結果一覧に発議第3号として掲載されています。結果は「原案可決」です。賛成10名・反対4名、追加議案。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市議会の議決すべき事件を定める条例の一部改正について」は、令和8年9月（第5回）定例会の公式審議結果一覧に発議第3号として掲載されています。結果は「原案可決」です。賛成10名・反対4名、追加議案。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「令和8年度葛城市各会計補正予算について」は、令和8年第3回葛城市議会定例会の公式会議録に議第66号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度葛城市各会計補正予算について」は、令和8年第3回葛城市議会定例会の公式会議録に議第66号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
     },
     {
-      "bill_id": "kashiba-r8-september-35",
+      "bill_id": "katsuragi-r8-september-26",
       "level": "normal",
-      "summary": "「地方自治法第98条第1項の規定による検査について」は、令和8年9月（第5回）定例会の公式審議結果一覧に発議第4号として掲載されています。結果は「原案可決」です。賛成10名・反対4名、追加議案。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「地方自治法第98条第1項の規定による検査について」は、令和8年9月（第5回）定例会の公式審議結果一覧に発議第4号として掲載されています。結果は「原案可決」です。賛成10名・反対4名、追加議案。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33895.pdf"
+      "summary": "「令和8年度葛城市各会計補正予算について」は、令和8年第3回葛城市議会定例会の公式会議録に議第67号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度葛城市各会計補正予算について」は、令和8年第3回葛城市議会定例会の公式会議録に議第67号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
     },
     {
-      "bill_id": "kashiba-r8-december-01",
+      "bill_id": "katsuragi-r8-september-27",
       "level": "normal",
-      "summary": "「損害賠償の額の決定及び和解の専決処分の報告について」は、令和8年12月（第6回）定例会の公式審議結果一覧に報第16号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「損害賠償の額の決定及び和解の専決処分の報告について」は、令和8年12月（第6回）定例会の公式審議結果一覧に報第16号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf"
+      "summary": "「令和8年度葛城市各会計補正予算について」は、令和8年第3回葛城市議会定例会の公式会議録に議第68号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度葛城市各会計補正予算について」は、令和8年第3回葛城市議会定例会の公式会議録に議第68号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260901teireikai1nitime.pdf"
     },
     {
-      "bill_id": "kashiba-r8-december-02",
+      "bill_id": "katsuragi-r8-september-28",
       "level": "normal",
-      "summary": "「香芝市景観条例の一部を改正する条例の専決処分の報告について」は、令和8年12月（第6回）定例会の公式審議結果一覧に報第17号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市景観条例の一部を改正する条例の専決処分の報告について」は、令和8年12月（第6回）定例会の公式審議結果一覧に報第17号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf"
+      "summary": "「令和8年度葛城市一般会計補正予算（第3号）について」は、令和8年第3回葛城市議会定例会の公式会議録に議第69号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度葛城市一般会計補正予算（第3号）について」は、令和8年第3回葛城市議会定例会の公式会議録に議第69号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf"
     },
     {
-      "bill_id": "kashiba-r8-december-03",
+      "bill_id": "katsuragi-r8-september-29",
       "level": "normal",
-      "summary": "「香芝市下水道条例及び香芝市公共下水道の構造の技術上の基準に関する条例の一部を改正する条例の専決処分の報告について」は、令和8年12月（第6回）定例会の公式審議結果一覧に報第18号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市下水道条例及び香芝市公共下水道の構造の技術上の基準に関する条例の一部を改正する条例の専決処分の報告について」は、令和8年12月（第6回）定例会の公式審議結果一覧に報第18号として掲載されています。結果は「報告受理」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf"
+      "summary": "「物資集積拠点に関する調査特別委員会への１００条調査権付与に関する決議について」は、令和8年第3回葛城市議会定例会の公式会議録に発議第2号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「物資集積拠点に関する調査特別委員会への１００条調査権付与に関する決議について」は、令和8年第3回葛城市議会定例会の公式会議録に発議第2号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf"
     },
     {
-      "bill_id": "kashiba-r8-december-04",
+      "bill_id": "katsuragi-r8-september-30",
       "level": "normal",
-      "summary": "「香芝市こどもの権利に関する条例を制定することについて」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第44号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市こどもの権利に関する条例を制定することについて」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第44号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf"
+      "summary": "「物資集積拠点に関する調査特別委員会の名称変更に関する決議について」は、令和8年第3回葛城市議会定例会の公式会議録に発議第3号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「物資集積拠点に関する調査特別委員会の名称変更に関する決議について」は、令和8年第3回葛城市議会定例会の公式会議録に発議第3号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf"
     },
     {
-      "bill_id": "kashiba-r8-december-05",
+      "bill_id": "katsuragi-r8-september-31",
       "level": "normal",
-      "summary": "「香芝市特定乳児等通園支援事業の運営に関する基準を定める条例を制定することについて」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第45号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市特定乳児等通園支援事業の運営に関する基準を定める条例を制定することについて」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第45号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf"
+      "summary": "「議第57号の条例に対する附帯決議について」は、令和8年第3回葛城市議会定例会の公式会議録に発議第4号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「議第57号の条例に対する附帯決議について」は、令和8年第3回葛城市議会定例会の公式会議録に発議第4号として掲載されています。結果は「可決」です。公式資料（葛城市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260918teireikai4nitime.pdf"
     },
     {
-      "bill_id": "kashiba-r8-december-06",
+      "bill_id": "katsuragi-r8-december-1",
       "level": "normal",
-      "summary": "「香芝市特定教育・保育施設等重大事故検証委員会条例を制定することについて」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第46号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市特定教育・保育施設等重大事故検証委員会条例を制定することについて」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第46号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf"
+      "body": "令和8年12月8日に原案同意。公式審議結果ページに掲載されています。"
     },
     {
-      "bill_id": "kashiba-r8-december-07",
+      "bill_id": "katsuragi-r8-december-2",
       "level": "normal",
-      "summary": "「香芝市の一般職の職員の給与に関する条例等の一部を改正することについて」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第47号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市の一般職の職員の給与に関する条例等の一部を改正することについて」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第47号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf"
+      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
     },
     {
-      "bill_id": "kashiba-r8-december-08",
+      "bill_id": "katsuragi-r8-december-3",
       "level": "normal",
-      "summary": "「香芝市の特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正することについて」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第48号として掲載されています。結果は「原案可決」です。賛成9名・反対5名。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市の特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正することについて」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第48号として掲載されています。結果は「原案可決」です。賛成9名・反対5名。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf"
+      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
     },
     {
-      "bill_id": "kashiba-r8-december-09",
+      "bill_id": "katsuragi-r8-december-4",
       "level": "normal",
-      "summary": "「香芝市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正することについて」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第49号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正することについて」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第49号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf"
+      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
     },
     {
-      "bill_id": "kashiba-r8-december-10",
+      "bill_id": "katsuragi-r8-december-5",
       "level": "normal",
-      "summary": "「香芝市子ども医療費助成条例等の一部を改正することについて」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第50号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市子ども医療費助成条例等の一部を改正することについて」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第50号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf"
+      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
     },
     {
-      "bill_id": "kashiba-r8-december-11",
+      "bill_id": "katsuragi-r8-december-6",
       "level": "normal",
-      "summary": "「香芝市道路占用料に関する条例及び香芝市都市公園条例の一部を改正することについて」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第51号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市道路占用料に関する条例及び香芝市都市公園条例の一部を改正することについて」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第51号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf"
+      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
     },
     {
-      "bill_id": "kashiba-r8-december-12",
+      "bill_id": "katsuragi-r8-december-7",
       "level": "normal",
-      "summary": "「議第52号令和8年度香芝市一般会計補正予算（第5号）に対する修正動議」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第52号として掲載されています。結果は「修正案否決」です。賛成2名・反対12名。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「議第52号令和8年度香芝市一般会計補正予算（第5号）に対する修正動議」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第52号として掲載されています。結果は「修正案否決」です。賛成2名・反対12名。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf"
+      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
     },
     {
-      "bill_id": "kashiba-r8-december-13",
+      "bill_id": "katsuragi-r8-december-8",
       "level": "normal",
-      "summary": "「令和8年度香芝市一般会計補正予算（第5号）について」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第52号として掲載されています。結果は「原案可決」です。賛成12名・反対2名。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「令和8年度香芝市一般会計補正予算（第5号）について」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第52号として掲載されています。結果は「原案可決」です。賛成12名・反対2名。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf"
+      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
     },
     {
-      "bill_id": "kashiba-r8-december-14",
+      "bill_id": "katsuragi-r8-december-9",
       "level": "normal",
-      "summary": "「令和8年度香芝市国民健康保険特別会計補正予算（第1号）について」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第53号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「令和8年度香芝市国民健康保険特別会計補正予算（第1号）について」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第53号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf"
+      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
     },
     {
-      "bill_id": "kashiba-r8-december-15",
+      "bill_id": "katsuragi-r8-december-10",
       "level": "normal",
-      "summary": "「令和8年度香芝市介護保険特別会計補正予算（第2号）について」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第54号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「令和8年度香芝市介護保険特別会計補正予算（第2号）について」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第54号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf"
+      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
     },
     {
-      "bill_id": "kashiba-r8-december-16",
+      "bill_id": "katsuragi-r8-december-11",
       "level": "normal",
-      "summary": "「令和8年度香芝市下水道事業会計補正予算（第1号）について」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第55号として掲載されています。結果は「撤回承認」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「令和8年度香芝市下水道事業会計補正予算（第1号）について」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第55号として掲載されています。結果は「撤回承認」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf"
+      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
     },
     {
-      "bill_id": "kashiba-r8-december-17",
+      "bill_id": "katsuragi-r8-december-12",
       "level": "normal",
-      "summary": "「指定管理者の指定について」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第56号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第56号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf"
+      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
     },
     {
-      "bill_id": "kashiba-r8-december-18",
+      "bill_id": "katsuragi-r8-december-13",
       "level": "normal",
-      "summary": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の一部を変更することについて」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第57号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の一部を変更することについて」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第57号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf"
+      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
     },
     {
-      "bill_id": "kashiba-r8-december-19",
+      "bill_id": "katsuragi-r8-december-14",
       "level": "normal",
-      "summary": "「香芝市道路線の認定について」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第58号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市道路線の認定について」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第58号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf"
+      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
     },
     {
-      "bill_id": "kashiba-r8-december-20",
+      "bill_id": "katsuragi-r8-december-15",
       "level": "normal",
-      "summary": "「計画の変更について」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第59号として掲載されています。結果は「原案可決」です。賛成12名・反対2名。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「計画の変更について」は、令和8年12月（第6回）定例会の公式審議結果一覧に議第59号として掲載されています。結果は「原案可決」です。賛成12名・反対2名。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf"
+      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
     },
     {
-      "bill_id": "kashiba-r8-december-21",
+      "bill_id": "katsuragi-r8-december-16",
       "level": "normal",
-      "summary": "「香芝市議会の個人情報の保護に関する条例の一部を改正することについて」は、令和8年12月（第6回）定例会の公式審議結果一覧に発議第5号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市議会の個人情報の保護に関する条例の一部を改正することについて」は、令和8年12月（第6回）定例会の公式審議結果一覧に発議第5号として掲載されています。結果は「原案可決（全会一致）」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf"
+      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
     },
     {
-      "bill_id": "kashiba-r8-december-22",
+      "bill_id": "katsuragi-r8-december-17",
       "level": "normal",
-      "summary": "「奈良県広域水道企業団議会議員の選挙について」は、令和8年12月（第6回）定例会の公式審議結果一覧に選挙として掲載されています。結果は「投票」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「奈良県広域水道企業団議会議員の選挙について」は、令和8年12月（第6回）定例会の公式審議結果一覧に選挙として掲載されています。結果は「投票」です。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf"
+      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
     },
     {
-      "bill_id": "kashiba-r8-december-23",
+      "bill_id": "katsuragi-r8-december-18",
       "level": "normal",
-      "summary": "「香芝市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正することについて」は、令和8年12月（第6回）定例会の公式審議結果一覧に発議第6号として掲載されています。結果は「原案可決」です。賛成8名・反対6名。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正することについて」は、令和8年12月（第6回）定例会の公式審議結果一覧に発議第6号として掲載されています。結果は「原案可決」です。賛成8名・反対6名。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf"
+      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
     },
     {
-      "bill_id": "kashiba-r8-december-24",
+      "bill_id": "katsuragi-r8-december-19",
       "level": "normal",
-      "summary": "「非核三原則の堅持を求める意見書（案）」は、令和8年12月（第6回）定例会の公式審議結果一覧に意見書第2号として掲載されています。結果は「原案否決」です。賛成6名・反対8名。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「非核三原則の堅持を求める意見書（案）」は、令和8年12月（第6回）定例会の公式審議結果一覧に意見書第2号として掲載されています。結果は「原案否決」です。賛成6名・反対8名。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf"
+      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
     },
     {
-      "bill_id": "kashiba-r8-december-25",
+      "bill_id": "katsuragi-r8-december-20",
       "level": "normal",
-      "summary": "「香芝市議会会議規則の一部を改正することについて」は、令和8年12月（第6回）定例会の公式審議結果一覧に発議第7号として掲載されています。結果は「原案可決（全会一致）」です。追加議案。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「香芝市議会会議規則の一部を改正することについて」は、令和8年12月（第6回）定例会の公式審議結果一覧に発議第7号として掲載されています。結果は「原案可決（全会一致）」です。追加議案。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf"
+      "body": "令和8年12月8日に原案可決。公式審議結果ページに掲載されています。"
     },
     {
-      "bill_id": "kashiba-r8-december-26",
+      "bill_id": "katsuragi-r8-december-21",
       "level": "normal",
-      "summary": "「議第52号 令和8年度香芝市一般会計補正予算（第5号）に対する附帯決議について」は、令和8年12月（第6回）定例会の公式審議結果一覧に決議第1号として掲載されています。結果は「原案可決」です。賛成7名・反対6名・退席1名、追加議案。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "body": "「議第52号 令和8年度香芝市一般会計補正予算（第5号）に対する附帯決議について」は、令和8年12月（第6回）定例会の公式審議結果一覧に決議第1号として掲載されています。結果は「原案可決」です。賛成7名・反対6名・退席1名、追加議案。公式資料（香芝市公式ホームページ市議会ページ）に基づきます。",
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34883.pdf"
+      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+    },
+    {
+      "bill_id": "katsuragi-r8-december-22",
+      "level": "normal",
+      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+    },
+    {
+      "bill_id": "katsuragi-r8-december-23",
+      "level": "normal",
+      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+    },
+    {
+      "bill_id": "katsuragi-r8-december-24",
+      "level": "normal",
+      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+    },
+    {
+      "bill_id": "katsuragi-r8-december-25",
+      "level": "normal",
+      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+    },
+    {
+      "bill_id": "katsuragi-r8-december-26",
+      "level": "normal",
+      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+    },
+    {
+      "bill_id": "katsuragi-r8-december-27",
+      "level": "normal",
+      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+    },
+    {
+      "bill_id": "katsuragi-r8-december-28",
+      "level": "normal",
+      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+    },
+    {
+      "bill_id": "katsuragi-r8-december-29",
+      "level": "normal",
+      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+    },
+    {
+      "bill_id": "katsuragi-r8-december-30",
+      "level": "normal",
+      "body": "令和8年12月22日に原案可決。公式審議結果ページに掲載されています。"
+    },
+    {
+      "bill_id": "katsuragi-r8-december-31",
+      "level": "normal",
+      "body": "令和8年12月8日に原案可決。公式審議結果ページに掲載されています。"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-june",
-      "member_name": "中井政友",
-      "faction": "香芝日本共産党",
+      "member_name": "靏本義明",
+      "faction": null,
       "topics": [
-        "五位堂小学校建て替えの実施設計について",
-        "香芝市の公共交通に対する考えかたについて",
-        "市史編纂事業について"
+        "不登校児童・生徒への支援と子どもの居場所づくりについて",
+        "耕作放棄地対策について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32166.pdf",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260616honkaigi1.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-june",
-      "member_name": "上田井良二",
-      "faction": "香芝市議会公明党",
+      "member_name": "西川善浩",
+      "faction": null,
       "topics": [
-        "最近の新しい施策等について"
+        "本市のスポーツ振興等について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32166.pdf",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260616honkaigi1.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-june",
-      "member_name": "清川希代子",
-      "faction": "日本維新の会",
+      "member_name": "木村公",
+      "faction": null,
       "topics": [
-        "子どもたちの未来のための取組について",
-        "誰もが安心して暮らせる生活支援の充実について"
+        "屋外施設のトイレの整備について",
+        "屋敷山公園、周辺施設の整備について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32166.pdf",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260616honkaigi1.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-june",
-      "member_name": "下村佳史",
-      "faction": "香芝市議会自由民主党",
+      "member_name": "吉村始",
+      "faction": null,
       "topics": [
-        "環境に配慮した取組について",
-        "学びの推進のための施策について"
+        "「指定校変更に関する基準」の運用状況と、今後の小学校区のあり方について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32166.pdf",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260616honkaigi1.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-june",
-      "member_name": "小西高吉",
+      "member_name": "奥本佳史",
       "faction": null,
       "topics": [
-        "香芝市の「稼ぐ」戦略について"
+        "市民活動への支援について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32166.pdf",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260616honkaigi1.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-june",
-      "member_name": "吉田弘明",
+      "member_name": "速水一生",
       "faction": null,
       "topics": [
-        "お年寄りの安全安心な生活確保（交通）",
-        "お年寄りの安全安心な生活確保（生活）"
+        "農業振興地域の整備に関する法律の改正について",
+        "ゴミの分別と収集に関するバランスの調整について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32166.pdf",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260616honkaigi1.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-june",
-      "member_name": "青木恒子",
-      "faction": "香芝日本共産党",
+      "member_name": "川村優子",
+      "faction": null,
       "topics": [
-        "デマンドタクシー値上げ反対署名の名簿利用",
-        "五位堂小学校複合化の課題",
-        "生活保護の違法減額の対応 窓口での利用者支援"
+        "自転車の交通反則通告制度の導入に伴う自転車道の整備について",
+        "市内都市公園の利用促進と整備について",
+        "市職員の異動と職員育成のための人事配置について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32166.pdf",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260616honkaigi1.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-june",
-      "member_name": "野口昌史",
-      "faction": "日本維新の会",
+      "member_name": "福本善之",
+      "faction": null,
       "topics": [
-        "空き家問題と高齢化―地域の力で守るまちの未来",
-        "景観行政団体への移行について―自然との共生"
+        "教員の休憩について",
+        "子どもたちの運動能力について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32166.pdf",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260616honkaigi1.pdf",
       "sort_order": 8
     },
     {
       "session_id": "r8-june",
-      "member_name": "福岡憲宏",
+      "member_name": "谷原一安",
       "faction": null,
       "topics": [
-        "地域経済と市民生活を支える脱炭素政策について",
-        "不登校児童生徒の学びの保障と包括的支援体制の構築"
+        "コミュニティーバス運行の現状と改善にむけた課題"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32166.pdf",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260616honkaigi1.pdf",
       "sort_order": 9
     },
     {
       "session_id": "r8-june",
-      "member_name": "川畑勝世",
-      "faction": "香芝市議会公明党",
+      "member_name": "藤井本浩",
+      "faction": null,
       "topics": [
-        "介護予防について",
-        "防災について"
+        "市水道事業経営現状と見通し"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32166.pdf",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260616honkaigi1.pdf",
       "sort_order": 10
     },
     {
-      "session_id": "r8-june",
-      "member_name": "富家章裕",
-      "faction": "日本維新の会",
-      "topics": [
-        "保育現場を支える人材の確保と処遇について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32166.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "木下充啓",
-      "faction": "香芝市議会自由民主党",
-      "topics": [
-        "市内ため池の管理体制の課題と今後の方向性について",
-        "公園整備の必要性と候補地選定のあり方について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32166.pdf",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "川田裕",
+      "session_id": "r8-september",
+      "member_name": "木村公",
       "faction": null,
       "topics": [
-        "市長入退室時における職員の起立慣行と職務専念義務について",
-        "危機管理部門における職員の離職・長期休業の状況と、職場環境・安全配慮義務への市の対応について",
-        "職務命令及び事務分掌の適正な範囲と、議案に関する庁内の指示・対応について",
-        "議員に対する議案説明等の公平性と、平等取扱いの原則について",
-        "時間外勤務適正化に関する依命通達の法的根拠と、勤務時間管理・安全配慮義務について"
+        "屋外施設、学校の屋外のトイレの整備、防災について",
+        "都市公園、屋外施設の担当課について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/32166.pdf",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "青木恒子",
-      "faction": "香芝日本共産党",
-      "topics": [
-        "ハラスメントの防止の条例が必要では",
-        "五位堂小学校のこども園との複合化について",
-        "香芝市立学童保育所",
-        "デマンドタクシー値上げ反対署名（氏名・住所）と利用申請者登録名簿を照合したのは違法ではないか"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33508.pdf",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260902teireikai2nitime.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-september",
-      "member_name": "下村佳史",
-      "faction": "香芝市議会自由民主党",
+      "member_name": "靏本義明",
+      "faction": null,
       "topics": [
-        "日本に誇りを持つ教育について",
-        "郷土香芝に誇りを持つ教育について",
-        "手話に関する施策の推進に関する法律について"
+        "成年後見人について",
+        "市民サービス向上につながるデジタルアプリの導入について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33508.pdf",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260902teireikai2nitime.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-september",
-      "member_name": "富家章裕",
-      "faction": "日本維新の会",
+      "member_name": "西川善浩",
+      "faction": null,
       "topics": [
-        "歳入の確保（市税）",
-        "各種計画の議案審査等",
-        "希望人事制度",
-        "冬彩負担金",
-        "特定健康診査受診促進事業",
-        "福祉団体からの要望等",
-        "民生委員・児童委員",
-        "医療的ケア児と家族への支援",
-        "放課後子ども教室"
+        "駅前駐輪場の規定について",
+        "市内小中学校の夏休み期間と創立記念日について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33508.pdf",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260902teireikai2nitime.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-september",
-      "member_name": "川畑勝世",
-      "faction": "香芝市議会公明党",
+      "member_name": "谷原一安",
+      "faction": null,
       "topics": [
-        "帯状疱疹の予防接種について",
-        "障害者が利用しやすいスポーツ施設の環境整備について",
-        "近鉄五位堂駅周辺の交通環境と子どもの遊び場の整備について",
-        "香芝市ふたかみ文化センターのトイレ環境の改善について"
+        "安心して避難所生活が送れる環境の備え",
+        "会計年度任用職員の公募によらない任用のあり方",
+        "土日に室内で子どもを遊ばせられる子育て支援拠点施設の開設を"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33508.pdf",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260902teireikai2nitime.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-september",
-      "member_name": "福岡憲宏",
+      "member_name": "吉村始",
       "faction": null,
       "topics": [
-        "災害対応",
-        "日本版ＤＢＳ"
+        "市立図書館の新たな二館体制と利便性向上について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33508.pdf",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260902teireikai2nitime.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-september",
-      "member_name": "木下充啓",
-      "faction": "香芝市議会自由民主党",
+      "member_name": "梨本洪珪",
+      "faction": null,
       "topics": [
-        "令和8年度全国学力・学習状況調査の結果と課題、今後の取組について"
+        "第二次総合計画の検証を踏まえた、実効性ある第三次総合計画の策定について",
+        "人口減少・高齢化社会に対応した持続可能な移動政策について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33508.pdf",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260902teireikai2nitime.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-september",
-      "member_name": "野口昌史",
-      "faction": "日本維新の会",
+      "member_name": "速水一生",
+      "faction": null,
       "topics": [
-        "情報リテラシー‐市民への情報発信と読む力",
-        "教職員等のメンタルヘルスと働きやすい職場環境について"
+        "来るべき地震災害への対策について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33508.pdf",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260902teireikai2nitime.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-september",
-      "member_name": "筒井寛",
+      "member_name": "藤井本浩",
       "faction": null,
       "topics": [
-        "児童生徒への有害薬物使用防止教育について"
+        "点字ブロック設置の進捗について",
+        "山麓公園墓地の利用状況について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33508.pdf",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260902teireikai2nitime.pdf",
       "sort_order": 8
     },
     {
       "session_id": "r8-september",
-      "member_name": "川田裕",
+      "member_name": "奥本佳史",
       "faction": null,
       "topics": [
-        "署名簿と利用登録者名簿の照合（名寄せ）に係る安全管理措置及び意思決定過程の記録の存否について",
-        "保有個人情報の適正な取扱いと職員の端末稼働ログの管理について",
-        "市長の行政報告における退職者の退職理由に関する認識について",
-        "時間外勤務の適正化に関する依命通達の法的根拠 ― 労働基準監督機関の職権の範囲について",
-        "市長、副市長への秘書広報課及び総合政策課の職員の起立挨拶について"
+        "日本版ＤＢＳ（こども性暴力防止法）への対応について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33508.pdf",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260902teireikai2nitime.pdf",
       "sort_order": 9
     },
     {
       "session_id": "r8-september",
-      "member_name": "清川希代子",
-      "faction": "日本維新の会",
+      "member_name": "川村優子",
+      "faction": null,
       "topics": [
-        "災害への備えについて"
+        "近鉄尺土駅前整備の進捗について",
+        "自主防災組織の推進について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33508.pdf",
+      "source_url": "https://www.city.katsuragi.nara.jp/material/files/group/39/20260902teireikai2nitime.pdf",
       "sort_order": 10
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "吉田弘明",
-      "faction": null,
-      "topics": [
-        "高齢者の安全安心な生活確保（交通）",
-        "市中心エリア外の地域活性について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33508.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "小西高吉",
-      "faction": null,
-      "topics": [
-        "スポーツを活用した地域活性化について",
-        "放課後児童クラブ（学童保育）について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33508.pdf",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "中井政友",
-      "faction": "香芝日本共産党",
-      "topics": [
-        "五位堂小学校複合化による建て替えについて",
-        "市民生活について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33508.pdf",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "上田井良二",
-      "faction": "香芝市議会公明党",
-      "topics": [
-        "小学校の水泳授業と施設整備について",
-        "香芝市スポーツ公園について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/33508.pdf",
-      "sort_order": 14
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "野口昌史",
-      "faction": "日本維新の会",
-      "topics": [
-        "情報システム関連経費について",
-        "切れ目のない発達支援について",
-        "職員の人材育成・確保と職場環境の整備について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34507.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "下村佳史",
-      "faction": "香芝市議会自由民主党",
-      "topics": [
-        "ごみ屋敷対策について",
-        "コミュニティバスの路線等の再編について",
-        "香芝市道の整備について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34507.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "上田井良二",
-      "faction": "香芝市議会公明党",
-      "topics": [
-        "防災庁設置・発足について",
-        "舗装長寿命化について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34507.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "中井政友",
-      "faction": "香芝日本共産党",
-      "topics": [
-        "持続可能な保育・教育をどのように実現していくのかについて",
-        "近鉄大阪線五位堂駅南側駅前広場整備基本構想について",
-        "ＯＴＣ類似薬の一部保険適用外と市の福祉医療受給者との関係について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34507.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "川田裕",
-      "faction": null,
-      "topics": [
-        "参与の職の設置及び運用について",
-        "教育委員会事務局における参与の配置及び職員の人事の決定手続について",
-        "審査請求の処理状況と審理手続の迅速化について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34507.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "青木恒子",
-      "faction": "香芝日本共産党",
-      "topics": [
-        "民間教育・保育施設での重大事故について",
-        "五位堂小学校複合化について",
-        "費用対効果",
-        "分川池の景観・不法投棄"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34507.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "川畑勝世",
-      "faction": "香芝市議会公明党",
-      "topics": [
-        "安全・安心な暮らしについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34507.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "福岡憲宏",
-      "faction": null,
-      "topics": [
-        "介護問題",
-        "女性の健康"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34507.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "小西高吉",
-      "faction": null,
-      "topics": [
-        "家庭ゴミ集積所におけるカラス等よけ網等の購入補助について",
-        "休園中の志都美幼稚園の安全管理と市民参加による利活用について",
-        "真の「こどもまんなか社会」の実現に向けた不登校対策について",
-        "学童保育所指定管理料の使途に関する疑義及び指定管理者選定の公平性について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34507.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "吉田弘明",
-      "faction": null,
-      "topics": [
-        "広報かしばの在り方について",
-        "高齢者に優しい公共交通政策の進捗について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34507.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "清川希代子",
-      "faction": "日本維新の会",
-      "topics": [
-        "子どもたちの未来のための取組について",
-        "誰もが安心して暮らせる生活支援の充実について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34507.pdf",
-      "sort_order": 11
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "富家章裕",
+      "name": "福本善之",
       "role": null,
-      "faction": "日本維新の会",
-      "source_url": "https://www.city.kashiba.lg.jp/site/shigikai/6878.html"
+      "faction": null,
+      "source_url": "https://www.city.katsuragi.nara.jp/shisei/shigikai/4/6515.html"
     },
     {
       "seat_number": 2,
-      "name": "川畑勝世",
+      "name": "木村公",
       "role": null,
-      "faction": "香芝市議会公明党",
-      "source_url": "https://www.city.kashiba.lg.jp/site/shigikai/6878.html"
+      "faction": null,
+      "source_url": "https://www.city.katsuragi.nara.jp/shisei/shigikai/4/6515.html"
     },
     {
       "seat_number": 3,
-      "name": "吉田弘明",
+      "name": "靏本義明",
       "role": null,
       "faction": null,
-      "source_url": "https://www.city.kashiba.lg.jp/site/shigikai/6878.html"
+      "source_url": "https://www.city.katsuragi.nara.jp/shisei/shigikai/4/6515.html"
     },
     {
       "seat_number": 4,
-      "name": "野口昌史",
+      "name": "速水一生",
       "role": null,
-      "faction": "日本維新の会",
-      "source_url": "https://www.city.kashiba.lg.jp/site/shigikai/6878.html"
+      "faction": null,
+      "source_url": "https://www.city.katsuragi.nara.jp/shisei/shigikai/4/6515.html"
     },
     {
       "seat_number": 5,
-      "name": "清川希代子",
+      "name": "西川善浩",
       "role": null,
-      "faction": "日本維新の会",
-      "source_url": "https://www.city.kashiba.lg.jp/site/shigikai/6878.html"
+      "faction": null,
+      "source_url": "https://www.city.katsuragi.nara.jp/shisei/shigikai/4/6515.html"
+    },
+    {
+      "seat_number": 6,
+      "name": "杉本訓規",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.city.katsuragi.nara.jp/shisei/shigikai/4/6515.html"
     },
     {
       "seat_number": 7,
-      "name": "木下充啓",
-      "role": "副議長",
-      "faction": "香芝市議会自由民主党",
-      "source_url": "https://www.city.kashiba.lg.jp/site/shigikai/6878.html"
+      "name": "梨本洪珪",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.city.katsuragi.nara.jp/shisei/shigikai/4/6515.html"
     },
     {
       "seat_number": 8,
-      "name": "青木恒子",
+      "name": "吉村始",
       "role": null,
-      "faction": "香芝日本共産党",
-      "source_url": "https://www.city.kashiba.lg.jp/site/shigikai/6878.html"
+      "faction": null,
+      "source_url": "https://www.city.katsuragi.nara.jp/shisei/shigikai/4/6515.html"
     },
     {
       "seat_number": 9,
-      "name": "福岡憲宏",
+      "name": "奥本佳史",
       "role": null,
       "faction": null,
-      "source_url": "https://www.city.kashiba.lg.jp/site/shigikai/6878.html"
+      "source_url": "https://www.city.katsuragi.nara.jp/shisei/shigikai/4/6515.html"
     },
     {
       "seat_number": 10,
-      "name": "中井政友",
+      "name": "谷原一安",
       "role": null,
-      "faction": "香芝日本共産党",
-      "source_url": "https://www.city.kashiba.lg.jp/site/shigikai/6878.html"
+      "faction": null,
+      "source_url": "https://www.city.katsuragi.nara.jp/shisei/shigikai/4/6515.html"
     },
     {
       "seat_number": 11,
-      "name": "筒井寛",
+      "name": "川村優子",
       "role": null,
       "faction": null,
-      "source_url": "https://www.city.kashiba.lg.jp/site/shigikai/6878.html"
+      "source_url": "https://www.city.katsuragi.nara.jp/shisei/shigikai/4/6515.html"
     },
     {
       "seat_number": 12,
-      "name": "上田井良二",
+      "name": "増田順弘",
       "role": null,
-      "faction": "香芝市議会公明党",
-      "source_url": "https://www.city.kashiba.lg.jp/site/shigikai/6878.html"
+      "faction": null,
+      "source_url": "https://www.city.katsuragi.nara.jp/shisei/shigikai/4/6515.html"
     },
     {
       "seat_number": 13,
-      "name": "下村佳史",
-      "role": null,
-      "faction": "香芝市議会自由民主党",
-      "source_url": "https://www.city.kashiba.lg.jp/site/shigikai/6878.html"
-    },
-    {
-      "seat_number": 14,
-      "name": "川田裕",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.city.kashiba.lg.jp/site/shigikai/6878.html"
-    },
-    {
-      "seat_number": 15,
-      "name": "中山武彦",
+      "name": "藤井本浩",
       "role": "議長",
-      "faction": "香芝市議会公明党",
-      "source_url": "https://www.city.kashiba.lg.jp/site/shigikai/6878.html"
-    },
-    {
-      "seat_number": 16,
-      "name": "小西高吉",
-      "role": null,
       "faction": null,
-      "source_url": "https://www.city.kashiba.lg.jp/site/shigikai/6878.html"
+      "source_url": "https://www.city.katsuragi.nara.jp/shisei/shigikai/4/6515.html"
     }
   ]
 }
