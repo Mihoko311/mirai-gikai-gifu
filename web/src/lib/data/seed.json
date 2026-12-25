@@ -2,2764 +2,2027 @@
   "sessions": [
     {
       "id": "r8-may-extra",
-      "name": "令和8年5月（第2回）臨時会",
+      "name": "令和8年第2回市議会臨時会",
       "kind": "臨時会",
-      "starts_on": "2026-05-11",
-      "ends_on": "2026-05-12",
+      "starts_on": "2026-05-14",
+      "ends_on": "2026-05-14",
       "status": "held",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17325.html",
       "sort_order": 1,
-      "summary": "5月11日から12日まで開催。付議案件22件を収録。専決処分の報告（承第3号）は不承認、堀内大造市長に対する辞職勧告決議（発議第3号）は原案可決されました。議長・副議長の辞職と選挙も行われました。"
+      "summary": "報告3件・議案1件の計4件を収録。いずれも賛成全員で承認・原案可決されました。議長・副議長が選出されました。"
     },
     {
       "id": "r8-june",
-      "name": "令和8年6月（第3回）定例会",
+      "name": "令和8年第2回市議会定例会",
       "kind": "定例会",
       "starts_on": "2026-06-11",
-      "ends_on": "2026-06-25",
+      "ends_on": "2026-06-24",
       "status": "held",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html",
       "sort_order": 2,
-      "summary": "6月11日から25日まで開催。付議案件28件を収録し、一般質問は11人が通告しています。一般会計補正予算（第2号）と特別職給与条例改正は否決、堀内大造市長に対する問責決議は原案可決されました。答弁要旨は市広報誌の議会情報で未転記です。"
+      "summary": "同意案8件・議案8件・意見書案6件の計22件を収録。意見書案3件が否決されました。"
     },
     {
       "id": "r8-september",
-      "name": "令和8年9月（第4回）定例会",
+      "name": "令和8年第3回市議会定例会",
       "kind": "定例会",
-      "starts_on": "2026-09-10",
-      "ends_on": "2026-09-30",
+      "starts_on": "2026-08-31",
+      "ends_on": "2026-09-16",
       "status": "held",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html",
       "sort_order": 3,
-      "summary": "9月10日から30日まで開催。付議案件41件を収録し、一般質問は10人が通告しています。病院事業会計決算は不認定、総合体育館条例改正と市長不信任決議は否決、辞職勧告決議は原案可決されました。答弁要旨は広報誌やまとたかだ2026年12月号（No.1099）8〜14ページに掲載ありますが未転記です。"
+      "summary": "同意案4件・議案7件・議認8件・意見書案5件の計24件を収録。令和7年度決算8件が認定され、意見書案1件が否決されました。"
     },
     {
       "id": "r8-december",
-      "name": "令和8年12月（第5回）定例会",
+      "name": "令和8年第4回市議会定例会",
       "kind": "定例会",
-      "starts_on": "2026-12-01",
-      "ends_on": "2026-12-11",
+      "starts_on": "2026-12-03",
+      "ends_on": "2026-12-16",
       "status": "held",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html",
       "sort_order": 4,
-      "summary": "12月1日から11日まで開催。付議案件29件を収録し、一般質問は11人が通告しています。総合体育館条例改正は否決、堀内大造市長に対する問責決議は原案可決されました。答弁要旨は公式資料で未公表です（2026年12月25日確認時点）。"
+      "summary": "同意案2件・議案14件・議員提出議案2件・意見書案4件の計22件を収録。議員・市長等の期末手当増額に関する議案第43号・第44号が否決されました。"
     },
     {
       "id": "r9-march",
-      "name": "令和9年3月（第1回）定例会",
+      "name": "令和9年第1回市議会定例会",
       "kind": "定例会",
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/index.html",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/index.html",
       "sort_order": 5,
-      "summary": "開催予定です。日程・議案・質問者は公式サイトで未公表です。"
+      "summary": "令和9年3月に予定されています。日程・議案・一般質問者は公式未公表です。"
     }
   ],
   "bills": [
     {
-      "id": "yamatotakada-r8-may-extra-01",
+      "id": "yamatokoriyama-r8-may-extra-01",
       "session_id": "r8-may-extra",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "会議録署名議員の指名",
-      "result": "指名",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
-      "source_is_pdf": true,
+      "number_label": "報告第2号",
+      "kind": "報告",
+      "title": "専決処分報告について（大和郡山市税条例の一部を改正する条例）",
+      "result": "承認",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17325.html",
+      "source_is_pdf": false,
       "sort_order": 1
     },
     {
-      "id": "yamatotakada-r8-may-extra-02",
+      "id": "yamatokoriyama-r8-may-extra-02",
       "session_id": "r8-may-extra",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "会期の決定について",
-      "result": "決定",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
-      "source_is_pdf": true,
+      "number_label": "報告第3号",
+      "kind": "報告",
+      "title": "専決処分報告について（大和郡山市国民健康保険税条例の一部を改正する条例）",
+      "result": "承認",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17325.html",
+      "source_is_pdf": false,
       "sort_order": 2
     },
     {
-      "id": "yamatotakada-r8-may-extra-03",
+      "id": "yamatokoriyama-r8-may-extra-03",
       "session_id": "r8-may-extra",
-      "number_label": "承第3号",
-      "kind": "承認",
-      "title": "専決処分の報告について",
-      "result": "不承認",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
-      "source_is_pdf": true,
+      "number_label": "報告第4号",
+      "kind": "報告",
+      "title": "専決処分報告について（令和7年度大和郡山市一般会計補正予算（第9号））",
+      "result": "承認",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17325.html",
+      "source_is_pdf": false,
       "sort_order": 3
     },
     {
-      "id": "yamatotakada-r8-may-extra-04",
+      "id": "yamatokoriyama-r8-may-extra-04",
       "session_id": "r8-may-extra",
-      "number_label": "承第4号",
-      "kind": "承認",
-      "title": "専決処分の報告について",
-      "result": "承認",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
-      "source_is_pdf": true,
+      "number_label": "議案第27号",
+      "kind": "議案",
+      "title": "令和8年度大和郡山市国民健康保険事業特別会計補正予算（第1号）について",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17325.html",
+      "source_is_pdf": false,
       "sort_order": 4
     },
     {
-      "id": "yamatotakada-r8-may-extra-05",
-      "session_id": "r8-may-extra",
-      "number_label": "議第28号",
-      "kind": "議案",
-      "title": "大和高田市消防団員等公務災害補償条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
-      "source_is_pdf": true,
+      "id": "yamatokoriyama-r8-june-01",
+      "session_id": "r8-june",
+      "number_label": "同意案第2号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "yamatokoriyama-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "同意案第3号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "yamatokoriyama-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "同意案第4号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "yamatokoriyama-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "同意案第5号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "yamatokoriyama-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "同意案第6号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html",
+      "source_is_pdf": false,
       "sort_order": 5
     },
     {
-      "id": "yamatotakada-r8-may-extra-06",
-      "session_id": "r8-may-extra",
-      "number_label": "発議第3号",
-      "kind": "発議",
-      "title": "堀内大造市長に対する辞職勧告決議",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
-      "source_is_pdf": true,
+      "id": "yamatokoriyama-r8-june-06",
+      "session_id": "r8-june",
+      "number_label": "同意案第7号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html",
+      "source_is_pdf": false,
       "sort_order": 6
     },
     {
-      "id": "yamatotakada-r8-may-extra-07",
-      "session_id": "r8-may-extra",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "議長の辞職について",
-      "result": "許可",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
-      "source_is_pdf": true,
+      "id": "yamatokoriyama-r8-june-07",
+      "session_id": "r8-june",
+      "number_label": "同意案第8号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html",
+      "source_is_pdf": false,
       "sort_order": 7
     },
     {
-      "id": "yamatotakada-r8-may-extra-08",
-      "session_id": "r8-may-extra",
-      "number_label": "選挙",
-      "kind": "選挙",
-      "title": "議長選挙について",
-      "result": "投票",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
-      "source_is_pdf": true,
+      "id": "yamatokoriyama-r8-june-08",
+      "session_id": "r8-june",
+      "number_label": "同意案第9号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html",
+      "source_is_pdf": false,
       "sort_order": 8
     },
     {
-      "id": "yamatotakada-r8-may-extra-09",
-      "session_id": "r8-may-extra",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "副議長の辞職について",
-      "result": "許可",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
-      "source_is_pdf": true,
+      "id": "yamatokoriyama-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "議案第28号",
+      "kind": "議案",
+      "title": "大和郡山市印鑑条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html",
+      "source_is_pdf": false,
       "sort_order": 9
     },
     {
-      "id": "yamatotakada-r8-may-extra-10",
-      "session_id": "r8-may-extra",
-      "number_label": "選挙",
-      "kind": "選挙",
-      "title": "副議長選挙について",
-      "result": "指名推選",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
-      "source_is_pdf": true,
+      "id": "yamatokoriyama-r8-june-10",
+      "session_id": "r8-june",
+      "number_label": "議案第29号",
+      "kind": "議案",
+      "title": "大和郡山市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html",
+      "source_is_pdf": false,
       "sort_order": 10
     },
     {
-      "id": "yamatotakada-r8-may-extra-11",
-      "session_id": "r8-may-extra",
-      "number_label": "選任",
-      "kind": "選任",
-      "title": "各常任委員会の委員の選任について",
-      "result": "選任",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
-      "source_is_pdf": true,
+      "id": "yamatokoriyama-r8-june-11",
+      "session_id": "r8-june",
+      "number_label": "議案第30号",
+      "kind": "議案",
+      "title": "大和郡山市消防団員等公務災害補償条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html",
+      "source_is_pdf": false,
       "sort_order": 11
     },
     {
-      "id": "yamatotakada-r8-may-extra-12",
-      "session_id": "r8-may-extra",
-      "number_label": "選任",
-      "kind": "選任",
-      "title": "議会運営委員会の委員の選任について",
-      "result": "選任",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
-      "source_is_pdf": true,
+      "id": "yamatokoriyama-r8-june-12",
+      "session_id": "r8-june",
+      "number_label": "議案第31号",
+      "kind": "議案",
+      "title": "大和郡山市監査委員に関する条例等の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html",
+      "source_is_pdf": false,
       "sort_order": 12
     },
     {
-      "id": "yamatotakada-r8-may-extra-13",
-      "session_id": "r8-may-extra",
-      "number_label": "選任",
-      "kind": "選任",
-      "title": "クリーンセンター施設整備特別委員会の委員の選任について",
-      "result": "選任",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
-      "source_is_pdf": true,
+      "id": "yamatokoriyama-r8-june-13",
+      "session_id": "r8-june",
+      "number_label": "議案第32号",
+      "kind": "議案",
+      "title": "市道路線の認定について",
+      "result": "可決",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html",
+      "source_is_pdf": false,
       "sort_order": 13
     },
     {
-      "id": "yamatotakada-r8-may-extra-14",
-      "session_id": "r8-may-extra",
-      "number_label": "選任",
-      "kind": "選任",
-      "title": "議会改革特別委員会の委員の選任について",
-      "result": "選任",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
-      "source_is_pdf": true,
+      "id": "yamatokoriyama-r8-june-14",
+      "session_id": "r8-june",
+      "number_label": "議案第33号",
+      "kind": "議案",
+      "title": "大和郡山市清浄会館再整備工事請負契約について",
+      "result": "可決",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html",
+      "source_is_pdf": false,
       "sort_order": 14
     },
     {
-      "id": "yamatotakada-r8-may-extra-15",
-      "session_id": "r8-may-extra",
-      "number_label": "選任",
-      "kind": "選任",
-      "title": "市立病院に関する特別委員会の委員の選任について",
-      "result": "選任",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
-      "source_is_pdf": true,
+      "id": "yamatokoriyama-r8-june-15",
+      "session_id": "r8-june",
+      "number_label": "議案第34号",
+      "kind": "議案",
+      "title": "城廻り跨線橋橋梁補修工事施行変更協定について",
+      "result": "可決",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html",
+      "source_is_pdf": false,
       "sort_order": 15
     },
     {
-      "id": "yamatotakada-r8-may-extra-16",
-      "session_id": "r8-may-extra",
-      "number_label": "選任",
-      "kind": "選任",
-      "title": "総合体育館に関する特別委員会の委員の選任について",
-      "result": "選任",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
-      "source_is_pdf": true,
+      "id": "yamatokoriyama-r8-june-16",
+      "session_id": "r8-june",
+      "number_label": "議案第35号",
+      "kind": "議案",
+      "title": "令和8年度大和郡山市一般会計補正予算（第1号）について",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html",
+      "source_is_pdf": false,
       "sort_order": 16
     },
     {
-      "id": "yamatotakada-r8-may-extra-17",
-      "session_id": "r8-may-extra",
-      "number_label": "選任",
-      "kind": "選任",
-      "title": "大和高田市水洗便所改造資金貸付基金の滞納不明金及び下水道使用料賦課徴収漏れに関する調査特別委員会の委員の選任について",
-      "result": "選任",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
-      "source_is_pdf": true,
+      "id": "yamatokoriyama-r8-june-17",
+      "session_id": "r8-june",
+      "number_label": "意見書案第3号",
+      "kind": "意見書案",
+      "title": "OTC類似薬の保険給付見直しの中止を求める意見書",
+      "result": "否決",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html",
+      "source_is_pdf": false,
       "sort_order": 17
     },
     {
-      "id": "yamatotakada-r8-may-extra-18",
-      "session_id": "r8-may-extra",
-      "number_label": "選出",
-      "kind": "選出",
-      "title": "奈良県葛城地区清掃事務組合議会議員の選出について",
-      "result": "選出",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
-      "source_is_pdf": true,
+      "id": "yamatokoriyama-r8-june-18",
+      "session_id": "r8-june",
+      "number_label": "意見書案第4号",
+      "kind": "意見書案",
+      "title": "平和憲法9条の堅持を求める意見書",
+      "result": "否決",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html",
+      "source_is_pdf": false,
       "sort_order": 18
     },
     {
-      "id": "yamatotakada-r8-may-extra-19",
-      "session_id": "r8-may-extra",
-      "number_label": "選出",
-      "kind": "選出",
-      "title": "山辺・県北西部広域環境衛生組合議会議員の選出について",
-      "result": "選出",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
-      "source_is_pdf": true,
+      "id": "yamatokoriyama-r8-june-19",
+      "session_id": "r8-june",
+      "number_label": "意見書案第5号",
+      "kind": "意見書案",
+      "title": "物価高騰・ナフサ不足から暮らしと事業者を守るための意見書",
+      "result": "否決",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html",
+      "source_is_pdf": false,
       "sort_order": 19
     },
     {
-      "id": "yamatotakada-r8-may-extra-20",
-      "session_id": "r8-may-extra",
-      "number_label": "選出",
-      "kind": "選出",
-      "title": "奈良県広域消防組合議会議員の選出について",
-      "result": "選出",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
-      "source_is_pdf": true,
+      "id": "yamatokoriyama-r8-june-20",
+      "session_id": "r8-june",
+      "number_label": "意見書案第6号",
+      "kind": "意見書案",
+      "title": "核兵器禁止条約第1回再検討会議へのオブザーバー参加を求める意見書",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html",
+      "source_is_pdf": false,
       "sort_order": 20
     },
     {
-      "id": "yamatotakada-r8-may-extra-21",
-      "session_id": "r8-may-extra",
-      "number_label": "選挙",
-      "kind": "選挙",
-      "title": "奈良県広域水道企業団議会議員の選挙について",
-      "result": "指名推選",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
-      "source_is_pdf": true,
+      "id": "yamatokoriyama-r8-june-21",
+      "session_id": "r8-june",
+      "number_label": "意見書案第7号",
+      "kind": "意見書案",
+      "title": "すべてのケアラーに対する包括的な支援と法的枠組みの整備を求める意見書",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html",
+      "source_is_pdf": false,
       "sort_order": 21
     },
     {
-      "id": "yamatotakada-r8-may-extra-22",
-      "session_id": "r8-may-extra",
-      "number_label": "同第3号",
-      "kind": "同意",
-      "title": "監査委員の選任について",
-      "result": "同意",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf",
-      "source_is_pdf": true,
+      "id": "yamatokoriyama-r8-june-22",
+      "session_id": "r8-june",
+      "number_label": "意見書案第8号",
+      "kind": "意見書案",
+      "title": "ドナーミルクの利用拡大を求める意見書",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html",
+      "source_is_pdf": false,
       "sort_order": 22
     },
     {
-      "id": "yamatotakada-r8-june-01",
-      "session_id": "r8-june",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "会議録署名議員の指名",
-      "result": "指名",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
-      "source_is_pdf": true,
+      "id": "yamatokoriyama-r8-september-01",
+      "session_id": "r8-september",
+      "number_label": "同意案第10号",
+      "kind": "同意",
+      "title": "固定資産評価審査委員会委員の選任について",
+      "result": "同意",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html",
+      "source_is_pdf": false,
       "sort_order": 1
     },
     {
-      "id": "yamatotakada-r8-june-02",
-      "session_id": "r8-june",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "会期の決定について",
-      "result": "決定",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "yamatotakada-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "報第4号",
-      "kind": "報告",
-      "title": "専決処分の報告について",
-      "result": "報告受理",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "yamatotakada-r8-june-04",
-      "session_id": "r8-june",
-      "number_label": "報第5号",
-      "kind": "報告",
-      "title": "専決処分の報告について",
-      "result": "報告受理",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "yamatotakada-r8-june-05",
-      "session_id": "r8-june",
-      "number_label": "報第6号",
-      "kind": "報告",
-      "title": "令和7年度大和高田市一般会計繰越明許費繰越計算書の報告について",
-      "result": "報告受理",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "yamatotakada-r8-june-06",
-      "session_id": "r8-june",
-      "number_label": "報第7号",
-      "kind": "報告",
-      "title": "令和7年度大和高田市下水道事業会計予算繰越計算書の報告について",
-      "result": "報告受理",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "yamatotakada-r8-june-07",
-      "session_id": "r8-june",
-      "number_label": "承第5号",
-      "kind": "承認",
-      "title": "専決処分の報告について",
-      "result": "承認",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "yamatotakada-r8-june-08",
-      "session_id": "r8-june",
-      "number_label": "同第4号",
-      "kind": "同意",
-      "title": "固定資産評価審査委員会の委員の選任について",
-      "result": "同意",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "yamatotakada-r8-june-09",
-      "session_id": "r8-june",
-      "number_label": "同第5号",
-      "kind": "同意",
-      "title": "農業委員会の委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "yamatotakada-r8-june-10",
-      "session_id": "r8-june",
-      "number_label": "同第6号",
-      "kind": "同意",
-      "title": "農業委員会の委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "yamatotakada-r8-june-11",
-      "session_id": "r8-june",
-      "number_label": "同第7号",
-      "kind": "同意",
-      "title": "農業委員会の委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "yamatotakada-r8-june-12",
-      "session_id": "r8-june",
-      "number_label": "同第8号",
-      "kind": "同意",
-      "title": "農業委員会の委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "yamatotakada-r8-june-13",
-      "session_id": "r8-june",
-      "number_label": "同第9号",
-      "kind": "同意",
-      "title": "農業委員会の委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "yamatotakada-r8-june-14",
-      "session_id": "r8-june",
-      "number_label": "同第10号",
-      "kind": "同意",
-      "title": "農業委員会の委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "yamatotakada-r8-june-15",
-      "session_id": "r8-june",
-      "number_label": "同第11号",
-      "kind": "同意",
-      "title": "農業委員会の委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "yamatotakada-r8-june-16",
-      "session_id": "r8-june",
-      "number_label": "同第12号",
-      "kind": "同意",
-      "title": "農業委員会の委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "yamatotakada-r8-june-17",
-      "session_id": "r8-june",
-      "number_label": "同第13号",
-      "kind": "同意",
-      "title": "農業委員会の委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "yamatotakada-r8-june-18",
-      "session_id": "r8-june",
-      "number_label": "同第14号",
-      "kind": "同意",
-      "title": "農業委員会の委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "yamatotakada-r8-june-19",
-      "session_id": "r8-june",
-      "number_label": "同第15号",
-      "kind": "同意",
-      "title": "農業委員会の委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "yamatotakada-r8-june-20",
-      "session_id": "r8-june",
-      "number_label": "同第16号",
-      "kind": "同意",
-      "title": "農業委員会の委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "yamatotakada-r8-june-21",
-      "session_id": "r8-june",
-      "number_label": "同第17号",
-      "kind": "同意",
-      "title": "農業委員会の委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "yamatotakada-r8-june-22",
-      "session_id": "r8-june",
-      "number_label": "議第29号",
-      "kind": "議案",
-      "title": "令和8年度大和高田市一般会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
-      "source_is_pdf": true,
-      "sort_order": 22
-    },
-    {
-      "id": "yamatotakada-r8-june-23",
-      "session_id": "r8-june",
-      "number_label": "議第30号",
-      "kind": "議案",
-      "title": "令和8年度大和高田市介護保険事業特別会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
-      "source_is_pdf": true,
-      "sort_order": 23
-    },
-    {
-      "id": "yamatotakada-r8-june-24",
-      "session_id": "r8-june",
-      "number_label": "議第31号",
-      "kind": "議案",
-      "title": "令和8年度大和高田市病院事業会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
-      "source_is_pdf": true,
-      "sort_order": 24
-    },
-    {
-      "id": "yamatotakada-r8-june-25",
-      "session_id": "r8-june",
-      "number_label": "議第32号",
-      "kind": "議案",
-      "title": "令和8年度大和高田市一般会計補正予算（第2号）",
-      "result": "否決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
-      "source_is_pdf": true,
-      "sort_order": 25
-    },
-    {
-      "id": "yamatotakada-r8-june-26",
-      "session_id": "r8-june",
-      "number_label": "議第33号",
-      "kind": "議案",
-      "title": "特別職の職員で常勤のものの給与に関する条例の一部改正について",
-      "result": "否決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
-      "source_is_pdf": true,
-      "sort_order": 26
-    },
-    {
-      "id": "yamatotakada-r8-june-27",
-      "session_id": "r8-june",
-      "number_label": "発議第4号",
-      "kind": "発議",
-      "title": "堀内大造市長に対する問責決議",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
-      "source_is_pdf": true,
-      "sort_order": 27
-    },
-    {
-      "id": "yamatotakada-r8-june-28",
-      "session_id": "r8-june",
-      "number_label": "発議第5号",
-      "kind": "発議",
-      "title": "議第31号 令和8年度大和高田市病院事業会計補正予算（第1号）に対する附帯決議",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf",
-      "source_is_pdf": true,
-      "sort_order": 28
-    },
-    {
-      "id": "yamatotakada-r8-september-01",
+      "id": "yamatokoriyama-r8-september-02",
       "session_id": "r8-september",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "会議録署名議員の指名",
-      "result": "指名",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "yamatotakada-r8-september-02",
-      "session_id": "r8-september",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "会期の決定について",
-      "result": "決定",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "yamatotakada-r8-september-03",
-      "session_id": "r8-september",
-      "number_label": "報第8号",
-      "kind": "報告",
-      "title": "専決処分の報告について",
-      "result": "報告受理",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "yamatotakada-r8-september-04",
-      "session_id": "r8-september",
-      "number_label": "報第9号",
-      "kind": "報告",
-      "title": "専決処分の報告について",
-      "result": "報告受理",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "yamatotakada-r8-september-05",
-      "session_id": "r8-september",
-      "number_label": "報第10号",
-      "kind": "報告",
-      "title": "専決処分の報告について",
-      "result": "報告受理",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "yamatotakada-r8-september-06",
-      "session_id": "r8-september",
-      "number_label": "報第11号",
-      "kind": "報告",
-      "title": "専決処分の報告について",
-      "result": "報告受理",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "yamatotakada-r8-september-07",
-      "session_id": "r8-september",
-      "number_label": "報第12号",
-      "kind": "報告",
-      "title": "大和高田市土地開発公社の経営状況（決算）の報告について",
-      "result": "報告受理",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "yamatotakada-r8-september-08",
-      "session_id": "r8-september",
-      "number_label": "報第13号",
-      "kind": "報告",
-      "title": "令和7年度決算に基づく健全化判断比率及び資金不足比率の報告について",
-      "result": "報告受理",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "yamatotakada-r8-september-09",
-      "session_id": "r8-september",
-      "number_label": "発議第6号",
-      "kind": "発議",
-      "title": "堀内大造市長の大和高田市政治倫理条例違反の疑いに対する調査特別委員会の設置について",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "yamatotakada-r8-september-10",
-      "session_id": "r8-september",
-      "number_label": "同第18号",
+      "number_label": "同意案第11号",
       "kind": "同意",
-      "title": "教育委員会の委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "yamatotakada-r8-september-11",
-      "session_id": "r8-september",
-      "number_label": "同第19号",
-      "kind": "同意",
-      "title": "教育委員会の委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "yamatotakada-r8-september-12",
-      "session_id": "r8-september",
-      "number_label": "諮第1号",
-      "kind": "諮問",
       "title": "人権擁護委員の推薦について",
-      "result": "適任",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "yamatotakada-r8-september-13",
-      "session_id": "r8-september",
-      "number_label": "発議第7号",
-      "kind": "発議",
-      "title": "議員定数の検討に関する特別委員会の設置について",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "yamatotakada-r8-september-14",
-      "session_id": "r8-september",
-      "number_label": "認第1号",
-      "kind": "認定",
-      "title": "令和7年度大和高田市一般会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "yamatotakada-r8-september-15",
-      "session_id": "r8-september",
-      "number_label": "認第2号",
-      "kind": "認定",
-      "title": "令和7年度大和高田市国民健康保険事業特別会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "yamatotakada-r8-september-16",
-      "session_id": "r8-september",
-      "number_label": "認第3号",
-      "kind": "認定",
-      "title": "令和7年度大和高田市国民健康保険天満診療所特別会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "yamatotakada-r8-september-17",
-      "session_id": "r8-september",
-      "number_label": "認第4号",
-      "kind": "認定",
-      "title": "令和7年度大和高田市駐車場事業特別会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "yamatotakada-r8-september-18",
-      "session_id": "r8-september",
-      "number_label": "認第5号",
-      "kind": "認定",
-      "title": "令和7年度大和高田市介護保険事業特別会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "yamatotakada-r8-september-19",
-      "session_id": "r8-september",
-      "number_label": "認第6号",
-      "kind": "認定",
-      "title": "令和7年度大和高田市後期高齢者医療保険事業特別会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "yamatotakada-r8-september-20",
-      "session_id": "r8-september",
-      "number_label": "認第7号",
-      "kind": "認定",
-      "title": "令和7年度大和高田市休日診療所特別会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "yamatotakada-r8-september-21",
-      "session_id": "r8-september",
-      "number_label": "認第8号",
-      "kind": "認定",
-      "title": "令和7年度大和高田市下水道事業会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "yamatotakada-r8-september-22",
-      "session_id": "r8-september",
-      "number_label": "認第9号",
-      "kind": "認定",
-      "title": "令和7年度大和高田市病院事業会計決算の認定について",
-      "result": "不認定",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 22
-    },
-    {
-      "id": "yamatotakada-r8-september-23",
-      "session_id": "r8-september",
-      "number_label": "議第34号",
-      "kind": "議案",
-      "title": "令和8年度大和高田市一般会計補正予算（第3号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 23
-    },
-    {
-      "id": "yamatotakada-r8-september-24",
-      "session_id": "r8-september",
-      "number_label": "議第35号",
-      "kind": "議案",
-      "title": "令和8年度大和高田市国民健康保険事業特別会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 24
-    },
-    {
-      "id": "yamatotakada-r8-september-25",
-      "session_id": "r8-september",
-      "number_label": "議第36号",
-      "kind": "議案",
-      "title": "令和8年度大和高田市介護保険事業特別会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 25
-    },
-    {
-      "id": "yamatotakada-r8-september-26",
-      "session_id": "r8-september",
-      "number_label": "議第37号",
-      "kind": "議案",
-      "title": "令和8年度大和高田市後期高齢者医療保険事業特別会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 26
-    },
-    {
-      "id": "yamatotakada-r8-september-27",
-      "session_id": "r8-september",
-      "number_label": "議第38号",
-      "kind": "議案",
-      "title": "令和8年度大和高田市休日診療所特別会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 27
-    },
-    {
-      "id": "yamatotakada-r8-september-28",
-      "session_id": "r8-september",
-      "number_label": "議第39号",
-      "kind": "議案",
-      "title": "令和8年度大和高田市下水道事業会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 28
-    },
-    {
-      "id": "yamatotakada-r8-september-29",
-      "session_id": "r8-september",
-      "number_label": "議第40号",
-      "kind": "議案",
-      "title": "大和高田市特別職の職員で常勤のものの給与に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 29
-    },
-    {
-      "id": "yamatotakada-r8-september-30",
-      "session_id": "r8-september",
-      "number_label": "議第41号",
-      "kind": "議案",
-      "title": "大和高田市税賦課徴収条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 30
-    },
-    {
-      "id": "yamatotakada-r8-september-31",
-      "session_id": "r8-september",
-      "number_label": "議第42号",
-      "kind": "議案",
-      "title": "大和高田市認可地縁団体印鑑条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 31
-    },
-    {
-      "id": "yamatotakada-r8-september-32",
-      "session_id": "r8-september",
-      "number_label": "議第43号",
-      "kind": "議案",
-      "title": "大和高田市印鑑条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 32
-    },
-    {
-      "id": "yamatotakada-r8-september-33",
-      "session_id": "r8-september",
-      "number_label": "議第44号",
-      "kind": "議案",
-      "title": "大和高田市立総合体育館条例の一部改正について",
-      "result": "否決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 33
-    },
-    {
-      "id": "yamatotakada-r8-september-34",
-      "session_id": "r8-september",
-      "number_label": "議第45号",
-      "kind": "議案",
-      "title": "医療法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 34
-    },
-    {
-      "id": "yamatotakada-r8-september-35",
-      "session_id": "r8-september",
-      "number_label": "議第46号",
-      "kind": "議案",
-      "title": "大和高田市廃棄物の減量化、資源化及び適正処理に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 35
-    },
-    {
-      "id": "yamatotakada-r8-september-36",
-      "session_id": "r8-september",
-      "number_label": "議第47号",
-      "kind": "議案",
-      "title": "令和8年度大和高田市一般会計補正予算（第4号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 36
-    },
-    {
-      "id": "yamatotakada-r8-september-37",
-      "session_id": "r8-september",
-      "number_label": "発議第8号",
-      "kind": "発議",
-      "title": "自治体病院に対する財政支援の拡充を求める意見書の提出について",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 37
-    },
-    {
-      "id": "yamatotakada-r8-september-38",
-      "session_id": "r8-september",
-      "number_label": "発議第9号",
-      "kind": "発議",
-      "title": "大和高田市水洗便所改造資金貸付基金の滞納不明金及び下水道使用料賦課徴収漏れに関する調査特別委員会の廃止に関する決議について",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 38
-    },
-    {
-      "id": "yamatotakada-r8-september-39",
-      "session_id": "r8-september",
-      "number_label": "発議第10号",
-      "kind": "発議",
-      "title": "堀内大造市長に対する不信任決議",
-      "result": "否決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 39
-    },
-    {
-      "id": "yamatotakada-r8-september-40",
-      "session_id": "r8-september",
-      "number_label": "発議第11号",
-      "kind": "発議",
-      "title": "堀内大造市長に対する辞職勧告決議",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 40
-    },
-    {
-      "id": "yamatotakada-r8-september-41",
-      "session_id": "r8-september",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "議員派遣について",
-      "result": "決定",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf",
-      "source_is_pdf": true,
-      "sort_order": 41
-    },
-    {
-      "id": "yamatotakada-r8-december-01",
-      "session_id": "r8-december",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "会議録署名議員の指名",
-      "result": "指名",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "yamatotakada-r8-december-02",
-      "session_id": "r8-december",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "会期の決定について",
-      "result": "決定",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
-      "source_is_pdf": true,
+      "result": "同意",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html",
+      "source_is_pdf": false,
       "sort_order": 2
     },
     {
-      "id": "yamatotakada-r8-december-03",
-      "session_id": "r8-december",
-      "number_label": "報第14号",
-      "kind": "報告",
-      "title": "専決処分の報告について",
-      "result": "報告受理",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
-      "source_is_pdf": true,
+      "id": "yamatokoriyama-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "同意案第12号",
+      "kind": "同意",
+      "title": "人権擁護委員の推薦について",
+      "result": "同意",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html",
+      "source_is_pdf": false,
       "sort_order": 3
     },
     {
-      "id": "yamatotakada-r8-december-04",
-      "session_id": "r8-december",
-      "number_label": "報第15号",
-      "kind": "報告",
-      "title": "専決処分の報告について",
-      "result": "報告受理",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
-      "source_is_pdf": true,
+      "id": "yamatokoriyama-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "同意案第13号",
+      "kind": "同意",
+      "title": "人権擁護委員の推薦について",
+      "result": "同意",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html",
+      "source_is_pdf": false,
       "sort_order": 4
     },
     {
-      "id": "yamatotakada-r8-december-05",
-      "session_id": "r8-december",
-      "number_label": "報第16号",
-      "kind": "報告",
-      "title": "専決処分の報告について",
-      "result": "報告受理",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
-      "source_is_pdf": true,
+      "id": "yamatokoriyama-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "議案第36号",
+      "kind": "議案",
+      "title": "大和郡山市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html",
+      "source_is_pdf": false,
       "sort_order": 5
     },
     {
-      "id": "yamatotakada-r8-december-06",
-      "session_id": "r8-december",
-      "number_label": "議第48号",
+      "id": "yamatokoriyama-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "議案第37号",
       "kind": "議案",
-      "title": "令和8年度大和高田市一般会計補正予算（第5号）",
+      "title": "大和郡山市認可地縁団体印鑑条例の一部改正について",
       "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
-      "source_is_pdf": true,
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html",
+      "source_is_pdf": false,
       "sort_order": 6
     },
     {
-      "id": "yamatotakada-r8-december-07",
-      "session_id": "r8-december",
-      "number_label": "議第49号",
+      "id": "yamatokoriyama-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "議案第38号",
       "kind": "議案",
-      "title": "令和8年度大和高田市国民健康保険事業特別会計補正予算（第2号）",
+      "title": "大和郡山市子ども医療費の助成に関する条例等の一部改正について",
       "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
-      "source_is_pdf": true,
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html",
+      "source_is_pdf": false,
       "sort_order": 7
     },
     {
-      "id": "yamatotakada-r8-december-08",
-      "session_id": "r8-december",
-      "number_label": "議第50号",
+      "id": "yamatokoriyama-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "議案第39号",
       "kind": "議案",
-      "title": "令和8年度大和高田市国民健康保険天満診療所特別会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
-      "source_is_pdf": true,
+      "title": "市道路線の認定について",
+      "result": "可決",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html",
+      "source_is_pdf": false,
       "sort_order": 8
     },
     {
-      "id": "yamatotakada-r8-december-09",
-      "session_id": "r8-december",
-      "number_label": "議第51号",
+      "id": "yamatokoriyama-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "議案第40号",
       "kind": "議案",
-      "title": "令和8年度大和高田市介護保険事業特別会計補正予算（第3号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
-      "source_is_pdf": true,
+      "title": "大和郡山市立図書館資料ICタグ関連機器購入契約について",
+      "result": "可決",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html",
+      "source_is_pdf": false,
       "sort_order": 9
     },
     {
-      "id": "yamatotakada-r8-december-10",
-      "session_id": "r8-december",
-      "number_label": "議第52号",
+      "id": "yamatokoriyama-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "議案第41号",
       "kind": "議案",
-      "title": "令和8年度大和高田市後期高齢者医療保険事業特別会計補正予算（第2号）",
+      "title": "令和8年度大和郡山市一般会計補正予算（第2号）について",
       "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
-      "source_is_pdf": true,
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html",
+      "source_is_pdf": false,
       "sort_order": 10
     },
     {
-      "id": "yamatotakada-r8-december-11",
-      "session_id": "r8-december",
-      "number_label": "議第53号",
+      "id": "yamatokoriyama-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "議案第42号",
       "kind": "議案",
-      "title": "令和8年度大和高田市休日診療所特別会計補正予算（第2号）",
+      "title": "令和8年度大和郡山市介護保険事業特別会計補正予算（第1号）について",
       "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
-      "source_is_pdf": true,
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html",
+      "source_is_pdf": false,
       "sort_order": 11
     },
     {
-      "id": "yamatotakada-r8-december-12",
-      "session_id": "r8-december",
-      "number_label": "議第54号",
-      "kind": "議案",
-      "title": "令和8年度大和高田市下水道事業会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
-      "source_is_pdf": true,
+      "id": "yamatokoriyama-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "議認第1号",
+      "kind": "認定",
+      "title": "令和7年度大和郡山市一般会計歳入歳出決算について",
+      "result": "認定",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html",
+      "source_is_pdf": false,
       "sort_order": 12
     },
     {
-      "id": "yamatotakada-r8-december-13",
-      "session_id": "r8-december",
-      "number_label": "議第55号",
-      "kind": "議案",
-      "title": "令和8年度大和高田市病院事業会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
-      "source_is_pdf": true,
+      "id": "yamatokoriyama-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "議認第2号",
+      "kind": "認定",
+      "title": "令和7年度大和郡山市国民健康保険事業特別会計歳入歳出決算について",
+      "result": "認定",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html",
+      "source_is_pdf": false,
       "sort_order": 13
     },
     {
-      "id": "yamatotakada-r8-december-14",
-      "session_id": "r8-december",
-      "number_label": "議第56号",
-      "kind": "議案",
-      "title": "議会の議員その他非常勤の職員の公務災害補償等に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
-      "source_is_pdf": true,
+      "id": "yamatokoriyama-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "議認第3号",
+      "kind": "認定",
+      "title": "令和7年度大和郡山市後期高齢者医療事業特別会計歳入歳出決算について",
+      "result": "認定",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html",
+      "source_is_pdf": false,
       "sort_order": 14
     },
     {
-      "id": "yamatotakada-r8-december-15",
-      "session_id": "r8-december",
-      "number_label": "議第57号",
-      "kind": "議案",
-      "title": "一般職の職員の給与等に関する条例及び大和高田市一般職の任期付職員の採用及び給与の特例に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
-      "source_is_pdf": true,
+      "id": "yamatokoriyama-r8-september-15",
+      "session_id": "r8-september",
+      "number_label": "議認第4号",
+      "kind": "認定",
+      "title": "令和7年度大和郡山市介護保険事業特別会計歳入歳出決算について",
+      "result": "認定",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html",
+      "source_is_pdf": false,
       "sort_order": 15
     },
     {
-      "id": "yamatotakada-r8-december-16",
-      "session_id": "r8-december",
-      "number_label": "議第58号",
-      "kind": "議案",
-      "title": "特別職の職員で常勤のものの給与に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
-      "source_is_pdf": true,
+      "id": "yamatokoriyama-r8-september-16",
+      "session_id": "r8-september",
+      "number_label": "議認第5号",
+      "kind": "認定",
+      "title": "令和7年度大和郡山市介護サービス事業特別会計歳入歳出決算について",
+      "result": "認定",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html",
+      "source_is_pdf": false,
       "sort_order": 16
     },
     {
-      "id": "yamatotakada-r8-december-17",
-      "session_id": "r8-december",
-      "number_label": "議第59号",
-      "kind": "議案",
-      "title": "大和高田市立総合体育館条例の一部改正について",
-      "result": "否決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
-      "source_is_pdf": true,
+      "id": "yamatokoriyama-r8-september-17",
+      "session_id": "r8-september",
+      "number_label": "議認第6号",
+      "kind": "認定",
+      "title": "令和7年度大和郡山市公園墓地事業特別会計歳入歳出決算について",
+      "result": "認定",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html",
+      "source_is_pdf": false,
       "sort_order": 17
     },
     {
-      "id": "yamatotakada-r8-december-18",
-      "session_id": "r8-december",
-      "number_label": "議第60号",
-      "kind": "議案",
-      "title": "大和高田市保育所条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
-      "source_is_pdf": true,
+      "id": "yamatokoriyama-r8-september-18",
+      "session_id": "r8-september",
+      "number_label": "議認第7号",
+      "kind": "認定",
+      "title": "令和7年度大和郡山市公共用地先行取得事業特別会計歳入歳出決算について",
+      "result": "認定",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html",
+      "source_is_pdf": false,
       "sort_order": 18
     },
     {
-      "id": "yamatotakada-r8-december-19",
-      "session_id": "r8-december",
-      "number_label": "議第61号",
-      "kind": "議案",
-      "title": "大和高田市子ども医療費助成条例等の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
-      "source_is_pdf": true,
+      "id": "yamatokoriyama-r8-september-19",
+      "session_id": "r8-september",
+      "number_label": "議認第8号",
+      "kind": "認定",
+      "title": "令和7年度大和郡山市下水道事業会計決算について",
+      "result": "認定",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html",
+      "source_is_pdf": false,
       "sort_order": 19
     },
     {
-      "id": "yamatotakada-r8-december-20",
-      "session_id": "r8-december",
-      "number_label": "議第62号",
-      "kind": "議案",
-      "title": "大和高田市子どものための教育・保育に関する利用者負担等を定める条例の一部改正について",
+      "id": "yamatokoriyama-r8-september-20",
+      "session_id": "r8-september",
+      "number_label": "意見書案第9号",
+      "kind": "意見書案",
+      "title": "働く者の声を尊重した労働時間法制の実現とILO三者構成原則の堅持を求める意見書について",
       "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
-      "source_is_pdf": true,
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html",
+      "source_is_pdf": false,
       "sort_order": 20
     },
     {
-      "id": "yamatotakada-r8-december-21",
-      "session_id": "r8-december",
-      "number_label": "議第63号",
-      "kind": "議案",
-      "title": "大和高田市下水道条例の一部改正について",
+      "id": "yamatokoriyama-r8-september-21",
+      "session_id": "r8-september",
+      "number_label": "意見書案第10号",
+      "kind": "意見書案",
+      "title": "「防災庁」発足を見据えた地方自治体との連携強化および防災体制の抜本的強化を求める意見書について",
       "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
-      "source_is_pdf": true,
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html",
+      "source_is_pdf": false,
       "sort_order": 21
     },
     {
-      "id": "yamatotakada-r8-december-22",
-      "session_id": "r8-december",
-      "number_label": "議第64号",
-      "kind": "議案",
-      "title": "権利の放棄について",
+      "id": "yamatokoriyama-r8-september-22",
+      "session_id": "r8-september",
+      "number_label": "意見書案第11号",
+      "kind": "意見書案",
+      "title": "化学物質過敏症に関する対策強化を求める意見書について",
       "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
-      "source_is_pdf": true,
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html",
+      "source_is_pdf": false,
       "sort_order": 22
     },
     {
-      "id": "yamatotakada-r8-december-23",
-      "session_id": "r8-december",
-      "number_label": "議第65号",
-      "kind": "議案",
-      "title": "公の施設の区域外設置及び行政区域を異にする施設利用に関する協議について",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
-      "source_is_pdf": true,
+      "id": "yamatokoriyama-r8-september-23",
+      "session_id": "r8-september",
+      "number_label": "意見書案第12号",
+      "kind": "意見書案",
+      "title": "衆議院議員の比例定数削減に関する意見書について",
+      "result": "否決",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html",
+      "source_is_pdf": false,
       "sort_order": 23
     },
     {
-      "id": "yamatotakada-r8-december-24",
+      "id": "yamatokoriyama-r8-september-24",
+      "session_id": "r8-september",
+      "number_label": "意見書案第13号",
+      "kind": "意見書案",
+      "title": "奨学金の金利上昇に対する負担軽減と給付型奨学金の拡充を求める意見書について",
+      "result": "原案可決",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html",
+      "source_is_pdf": false,
+      "sort_order": 24
+    },
+    {
+      "id": "yamatokoriyama-r8-december-01",
       "session_id": "r8-december",
-      "number_label": "議第66号",
+      "number_label": "同意案第14号",
+      "kind": "同意",
+      "title": "公平委員会委員の選任について",
+      "result": "同意 (賛成全員）",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "yamatokoriyama-r8-december-02",
+      "session_id": "r8-december",
+      "number_label": "同意案第15号",
+      "kind": "同意",
+      "title": "公平委員会委員の選任について",
+      "result": "同意 (賛成全員）",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "yamatokoriyama-r8-december-03",
+      "session_id": "r8-december",
+      "number_label": "議案第43号",
+      "kind": "議案",
+      "title": "大和郡山市の議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について",
+      "result": "否決 (賛成なし）",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "yamatokoriyama-r8-december-04",
+      "session_id": "r8-december",
+      "number_label": "議案第44号",
+      "kind": "議案",
+      "title": "大和郡山市の市長等の給与に関する条例及び大和郡山市教育委員会の教育長の給与等に関する条例の一部改正について",
+      "result": "否決 (賛成少数） 賛否は別表",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "yamatokoriyama-r8-december-05",
+      "session_id": "r8-december",
+      "number_label": "議案第45号",
+      "kind": "議案",
+      "title": "大和郡山市の一般職の職員の給与に関する条例及び大和郡山市会計年度任用職員の給与及び費用弁償に関する条例の一部改正について",
+      "result": "原案可決 (賛成全員）",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "yamatokoriyama-r8-december-06",
+      "session_id": "r8-december",
+      "number_label": "議案第46号",
+      "kind": "議案",
+      "title": "大和郡山市役所駐車場使用料条例の一部改正について",
+      "result": "原案可決 (賛成全員）",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "yamatokoriyama-r8-december-07",
+      "session_id": "r8-december",
+      "number_label": "議案第47号",
+      "kind": "議案",
+      "title": "大和郡山市廃棄物の処理及び清掃に関する条例の一部改正について",
+      "result": "原案可決 (賛成全員）",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "yamatokoriyama-r8-december-08",
+      "session_id": "r8-december",
+      "number_label": "議案第48号",
+      "kind": "議案",
+      "title": "大和郡山市家庭的保育事業等の設備及び運営に関する基準を定める条例及び大和郡山市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について",
+      "result": "原案可決 (賛成全員）",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "yamatokoriyama-r8-december-09",
+      "session_id": "r8-december",
+      "number_label": "議案第49号",
+      "kind": "議案",
+      "title": "大和郡山市税条例の一部改正について",
+      "result": "原案可決 (賛成多数） 賛否は別表",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "yamatokoriyama-r8-december-10",
+      "session_id": "r8-december",
+      "number_label": "議案第50号",
+      "kind": "議案",
+      "title": "やまと郡山城ホール条例の一部改正について",
+      "result": "原案可決 (賛成全員）",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "yamatokoriyama-r8-december-11",
+      "session_id": "r8-december",
+      "number_label": "議案第51号",
+      "kind": "議案",
+      "title": "大和郡山市子ども医療費の助成に関する条例等の一部改正について",
+      "result": "原案可決 (賛成全員）",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "yamatokoriyama-r8-december-12",
+      "session_id": "r8-december",
+      "number_label": "議案第52号",
+      "kind": "議案",
+      "title": "大和郡山市火葬場条例の一部改正について",
+      "result": "原案可決 (賛成全員）",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "yamatokoriyama-r8-december-13",
+      "session_id": "r8-december",
+      "number_label": "議案第53号",
       "kind": "議案",
       "title": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
-      "source_is_pdf": true,
-      "sort_order": 24
+      "result": "可決 (賛成全員）",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html",
+      "source_is_pdf": false,
+      "sort_order": 13
     },
     {
-      "id": "yamatotakada-r8-december-25",
+      "id": "yamatokoriyama-r8-december-14",
       "session_id": "r8-december",
-      "number_label": "議第67号",
+      "number_label": "議案第54号",
       "kind": "議案",
-      "title": "令和8年度大和高田市一般会計補正予算（第6号）",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
-      "source_is_pdf": true,
-      "sort_order": 25
+      "title": "市道路線の認定について",
+      "result": "可決 (賛成全員）",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html",
+      "source_is_pdf": false,
+      "sort_order": 14
     },
     {
-      "id": "yamatotakada-r8-december-26",
+      "id": "yamatokoriyama-r8-december-15",
       "session_id": "r8-december",
-      "number_label": "発議第12号",
-      "kind": "発議",
-      "title": "大和高田市議会の個人情報の保護に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
-      "source_is_pdf": true,
-      "sort_order": 26
+      "number_label": "議案第55号",
+      "kind": "議案",
+      "title": "令和8年度大和郡山市一般会計補正予算（第3号）について",
+      "result": "原案可決 (賛成全員）",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html",
+      "source_is_pdf": false,
+      "sort_order": 15
     },
     {
-      "id": "yamatotakada-r8-december-27",
+      "id": "yamatokoriyama-r8-december-16",
       "session_id": "r8-december",
-      "number_label": "発議第13号",
-      "kind": "発議",
-      "title": "障害厚生年金における「初診日」要件の運用見直しを求める意見書について",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
-      "source_is_pdf": true,
-      "sort_order": 27
+      "number_label": "議案第56号",
+      "kind": "議案",
+      "title": "令和8年度大和郡山市一般会計補正予算（第4号）について",
+      "result": "原案可決 (賛成全員）",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html",
+      "source_is_pdf": false,
+      "sort_order": 16
     },
     {
-      "id": "yamatotakada-r8-december-28",
+      "id": "yamatokoriyama-r8-december-17",
       "session_id": "r8-december",
-      "number_label": "発議第14号",
-      "kind": "発議",
-      "title": "堀内大造市長の大和高田市政治倫理条例違反の疑いに対する調査特別委員会の廃止に関する決議",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
-      "source_is_pdf": true,
-      "sort_order": 28
+      "number_label": "議員提出議案第1号",
+      "kind": "議員提出議案",
+      "title": "大和郡山市議会の個人情報の保護に関する条例の一部改正について",
+      "result": "原案可決 (賛成全員）",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html",
+      "source_is_pdf": false,
+      "sort_order": 17
     },
     {
-      "id": "yamatotakada-r8-december-29",
+      "id": "yamatokoriyama-r8-december-18",
       "session_id": "r8-december",
-      "number_label": "発議第15号",
-      "kind": "発議",
-      "title": "堀内大造市長に対する問責決議",
-      "result": "原案可決",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf",
-      "source_is_pdf": true,
-      "sort_order": 29
+      "number_label": "議員提出議案第2号",
+      "kind": "議員提出議案",
+      "title": "大和郡山市議会委員会条例の一部改正について",
+      "result": "原案可決 (賛成全員）",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html",
+      "source_is_pdf": false,
+      "sort_order": 18
+    },
+    {
+      "id": "yamatokoriyama-r8-december-19",
+      "session_id": "r8-december",
+      "number_label": "意見書案第14号",
+      "kind": "意見書案",
+      "title": "社会福祉施設職員等退職手当共済制度における保育所等に対する公費助成継続を求める意見書（案）について",
+      "result": "原案可決 (賛成全員）",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html",
+      "source_is_pdf": false,
+      "sort_order": 19
+    },
+    {
+      "id": "yamatokoriyama-r8-december-20",
+      "session_id": "r8-december",
+      "number_label": "意見書案第15号",
+      "kind": "意見書案",
+      "title": "特別児童扶養手当の所得制限の撤廃を求める意見書（案）について",
+      "result": "原案可決 (賛成全員）",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html",
+      "source_is_pdf": false,
+      "sort_order": 20
+    },
+    {
+      "id": "yamatokoriyama-r8-december-21",
+      "session_id": "r8-december",
+      "number_label": "意見書案第16号",
+      "kind": "意見書案",
+      "title": "医療的ケア児ならびに重症心身障害児者を社会全体で温かく守るための支援の充実を求める意見書（案）について",
+      "result": "原案可決 (賛成全員）",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html",
+      "source_is_pdf": false,
+      "sort_order": 21
+    },
+    {
+      "id": "yamatokoriyama-r8-december-22",
+      "session_id": "r8-december",
+      "number_label": "意見書案第17号",
+      "kind": "意見書案",
+      "title": "地方公共団体の情報システム標準化に伴うセキュリティ対策の強化を求める意見書（案）について",
+      "result": "原案可決 (賛成全員）",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html",
+      "source_is_pdf": false,
+      "sort_order": 22
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "yamatotakada-r8-may-extra-01",
+      "bill_id": "yamatokoriyama-r8-may-extra-01",
       "level": "normal",
-      "summary": "「会議録署名議員の指名」は、令和8年5月（第2回）臨時会の公式審議結果にその他として掲載されています。結果は「指名」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「会議録署名議員の指名」は、令和8年5月（第2回）臨時会の公式審議結果にその他として掲載されています。結果は「指名」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
+      "summary": "「専決処分報告について（大和郡山市税条例の一部を改正する条例）」は、令和8年第2回市議会臨時会の公式資料に報告第2号として掲載されています。結果は「承認」でした。公式資料の説明: 地方税法等の一部改正に伴い、軽自動車税の環境性能割廃止による規定の整理を行いました。また、バリアフリー改修工事が行われた建築物の固定資産税等の減額措置について、対象となる建築物を拡大し、適用期限を3年間延長したものです。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「専決処分報告について（大和郡山市税条例の一部を改正する条例）」は、令和8年第2回市議会臨時会の公式資料に報告第2号として掲載されています。結果は「承認」でした。公式資料の説明: 地方税法等の一部改正に伴い、軽自動車税の環境性能割廃止による規定の整理を行いました。また、バリアフリー改修工事が行われた建築物の固定資産税等の減額措置について、対象となる建築物を拡大し、適用期限を3年間延長したものです。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17325.html"
     },
     {
-      "bill_id": "yamatotakada-r8-may-extra-02",
+      "bill_id": "yamatokoriyama-r8-may-extra-02",
       "level": "normal",
-      "summary": "「会期の決定について」は、令和8年5月（第2回）臨時会の公式審議結果にその他として掲載されています。結果は「決定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「会期の決定について」は、令和8年5月（第2回）臨時会の公式審議結果にその他として掲載されています。結果は「決定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
+      "summary": "「専決処分報告について（大和郡山市国民健康保険税条例の一部を改正する条例）」は、令和8年第2回市議会臨時会の公式資料に報告第3号として掲載されています。結果は「承認」でした。公式資料の説明: 国で創設された子ども・子育て支援納付金制度に対応するため、国民健康保険税の課税区分に子ども・子育て支援金分を新設し規定の整備を行ったほか、軽減措置対象世帯の拡大を図ったものです。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「専決処分報告について（大和郡山市国民健康保険税条例の一部を改正する条例）」は、令和8年第2回市議会臨時会の公式資料に報告第3号として掲載されています。結果は「承認」でした。公式資料の説明: 国で創設された子ども・子育て支援納付金制度に対応するため、国民健康保険税の課税区分に子ども・子育て支援金分を新設し規定の整備を行ったほか、軽減措置対象世帯の拡大を図ったものです。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17325.html"
     },
     {
-      "bill_id": "yamatotakada-r8-may-extra-03",
+      "bill_id": "yamatokoriyama-r8-may-extra-03",
       "level": "normal",
-      "summary": "「専決処分の報告について」は、令和8年5月（第2回）臨時会の公式審議結果に承第3号として掲載されています。結果は「不承認」でした。内訳は令和7年度大和高田市一般会計補正予算（第8号）・令和7年度大和高田市病院事業会計補正予算（第2号）・令和8年度大和高田市病院事業会計予算です。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告について」は、令和8年5月（第2回）臨時会の公式審議結果に承第3号として掲載されています。結果は「不承認」でした。内訳は令和7年度大和高田市一般会計補正予算（第8号）・令和7年度大和高田市病院事業会計補正予算（第2号）・令和8年度大和高田市病院事業会計予算です。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
+      "summary": "「専決処分報告について（令和7年度大和郡山市一般会計補正予算（第9号））」は、令和8年第2回市議会臨時会の公式資料に報告第4号として掲載されています。結果は「承認」でした。公式資料の説明: ・補正額 3,730万円の増額 ・歳入歳出総額 402億1,868万円 ・主な内容：城廻り線整備事業債の増額公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「専決処分報告について（令和7年度大和郡山市一般会計補正予算（第9号））」は、令和8年第2回市議会臨時会の公式資料に報告第4号として掲載されています。結果は「承認」でした。公式資料の説明: ・補正額 3,730万円の増額 ・歳入歳出総額 402億1,868万円 ・主な内容：城廻り線整備事業債の増額公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17325.html"
     },
     {
-      "bill_id": "yamatotakada-r8-may-extra-04",
+      "bill_id": "yamatokoriyama-r8-may-extra-04",
       "level": "normal",
-      "summary": "「専決処分の報告について」は、令和8年5月（第2回）臨時会の公式審議結果に承第4号として掲載されています。結果は「承認」でした。内訳は令和7年度大和高田市一般会計補正予算（第9号）・令和7年度大和高田市介護保険事業特別会計補正予算（第4号）・大和高田市税賦課徴収条例の一部改正について・大和高田市国民健康保険税条例の一部改正についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告について」は、令和8年5月（第2回）臨時会の公式審議結果に承第4号として掲載されています。結果は「承認」でした。内訳は令和7年度大和高田市一般会計補正予算（第9号）・令和7年度大和高田市介護保険事業特別会計補正予算（第4号）・大和高田市税賦課徴収条例の一部改正について・大和高田市国民健康保険税条例の一部改正についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
+      "summary": "「令和8年度大和郡山市国民健康保険事業特別会計補正予算（第1号）について」は、令和8年第2回市議会臨時会の公式資料に議案第27号として掲載されています。結果は「原案可決」でした。公式資料の説明: ・補正額 550万円の増額 ・歳入歳出総額 92億7,525万5,000円 ・主な内容：子ども・子育て支援金の導入に伴う国民健康保険税課税システムの改修経費など公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「令和8年度大和郡山市国民健康保険事業特別会計補正予算（第1号）について」は、令和8年第2回市議会臨時会の公式資料に議案第27号として掲載されています。結果は「原案可決」でした。公式資料の説明: ・補正額 550万円の増額 ・歳入歳出総額 92億7,525万5,000円 ・主な内容：子ども・子育て支援金の導入に伴う国民健康保険税課税システムの改修経費など公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17325.html"
     },
     {
-      "bill_id": "yamatotakada-r8-may-extra-05",
+      "bill_id": "yamatokoriyama-r8-june-01",
       "level": "normal",
-      "summary": "「大和高田市消防団員等公務災害補償条例の一部改正について」は、令和8年5月（第2回）臨時会の公式審議結果に議第28号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「大和高田市消防団員等公務災害補償条例の一部改正について」は、令和8年5月（第2回）臨時会の公式審議結果に議第28号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
+      "summary": "「農業委員会委員の任命について」は、令和8年第2回市議会定例会の公式資料に同意案第2号として掲載されています。結果は「同意」でした。公式資料の説明: 飯田 喜代視 氏を農業委員会委員に任命することについて、議会の同意を得ます。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について」は、令和8年第2回市議会定例会の公式資料に同意案第2号として掲載されています。結果は「同意」でした。公式資料の説明: 飯田 喜代視 氏を農業委員会委員に任命することについて、議会の同意を得ます。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html"
     },
     {
-      "bill_id": "yamatotakada-r8-may-extra-06",
+      "bill_id": "yamatokoriyama-r8-june-02",
       "level": "normal",
-      "summary": "「堀内大造市長に対する辞職勧告決議」は、令和8年5月（第2回）臨時会の公式審議結果に発議第3号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「堀内大造市長に対する辞職勧告決議」は、令和8年5月（第2回）臨時会の公式審議結果に発議第3号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
+      "summary": "「農業委員会委員の任命について」は、令和8年第2回市議会定例会の公式資料に同意案第3号として掲載されています。結果は「同意」でした。公式資料の説明: 大垣 光宏 氏を農業委員会委員に任命することについて、議会の同意を得ます。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について」は、令和8年第2回市議会定例会の公式資料に同意案第3号として掲載されています。結果は「同意」でした。公式資料の説明: 大垣 光宏 氏を農業委員会委員に任命することについて、議会の同意を得ます。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html"
     },
     {
-      "bill_id": "yamatotakada-r8-may-extra-07",
+      "bill_id": "yamatokoriyama-r8-june-03",
       "level": "normal",
-      "summary": "「議長の辞職について」は、令和8年5月（第2回）臨時会の公式審議結果にその他として掲載されています。結果は「許可」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議長の辞職について」は、令和8年5月（第2回）臨時会の公式審議結果にその他として掲載されています。結果は「許可」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
+      "summary": "「農業委員会委員の任命について」は、令和8年第2回市議会定例会の公式資料に同意案第4号として掲載されています。結果は「同意」でした。公式資料の説明: 乾 貞夫 氏を農業委員会委員に任命することについて、議会の同意を得ます。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について」は、令和8年第2回市議会定例会の公式資料に同意案第4号として掲載されています。結果は「同意」でした。公式資料の説明: 乾 貞夫 氏を農業委員会委員に任命することについて、議会の同意を得ます。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html"
     },
     {
-      "bill_id": "yamatotakada-r8-may-extra-08",
+      "bill_id": "yamatokoriyama-r8-june-04",
       "level": "normal",
-      "summary": "「議長選挙について」は、令和8年5月（第2回）臨時会の公式審議結果に選挙として掲載されています。結果は「投票」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議長選挙について」は、令和8年5月（第2回）臨時会の公式審議結果に選挙として掲載されています。結果は「投票」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
+      "summary": "「農業委員会委員の任命について」は、令和8年第2回市議会定例会の公式資料に同意案第5号として掲載されています。結果は「同意」でした。公式資料の説明: 今西 高弘 氏を農業委員会委員に任命することについて、議会の同意を得ます。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について」は、令和8年第2回市議会定例会の公式資料に同意案第5号として掲載されています。結果は「同意」でした。公式資料の説明: 今西 高弘 氏を農業委員会委員に任命することについて、議会の同意を得ます。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html"
     },
     {
-      "bill_id": "yamatotakada-r8-may-extra-09",
+      "bill_id": "yamatokoriyama-r8-june-05",
       "level": "normal",
-      "summary": "「副議長の辞職について」は、令和8年5月（第2回）臨時会の公式審議結果にその他として掲載されています。結果は「許可」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「副議長の辞職について」は、令和8年5月（第2回）臨時会の公式審議結果にその他として掲載されています。結果は「許可」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
+      "summary": "「農業委員会委員の任命について」は、令和8年第2回市議会定例会の公式資料に同意案第6号として掲載されています。結果は「同意」でした。公式資料の説明: 中野 敦司 氏を農業委員会委員に任命することについて、議会の同意を得ます。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について」は、令和8年第2回市議会定例会の公式資料に同意案第6号として掲載されています。結果は「同意」でした。公式資料の説明: 中野 敦司 氏を農業委員会委員に任命することについて、議会の同意を得ます。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html"
     },
     {
-      "bill_id": "yamatotakada-r8-may-extra-10",
+      "bill_id": "yamatokoriyama-r8-june-06",
       "level": "normal",
-      "summary": "「副議長選挙について」は、令和8年5月（第2回）臨時会の公式審議結果に選挙として掲載されています。結果は「指名推選」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「副議長選挙について」は、令和8年5月（第2回）臨時会の公式審議結果に選挙として掲載されています。結果は「指名推選」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
+      "summary": "「農業委員会委員の任命について」は、令和8年第2回市議会定例会の公式資料に同意案第7号として掲載されています。結果は「同意」でした。公式資料の説明: 亀岡 靜代 氏を農業委員会委員に任命することについて、議会の同意を得ます。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について」は、令和8年第2回市議会定例会の公式資料に同意案第7号として掲載されています。結果は「同意」でした。公式資料の説明: 亀岡 靜代 氏を農業委員会委員に任命することについて、議会の同意を得ます。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html"
     },
     {
-      "bill_id": "yamatotakada-r8-may-extra-11",
+      "bill_id": "yamatokoriyama-r8-june-07",
       "level": "normal",
-      "summary": "「各常任委員会の委員の選任について」は、令和8年5月（第2回）臨時会の公式審議結果に選任として掲載されています。結果は「選任」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「各常任委員会の委員の選任について」は、令和8年5月（第2回）臨時会の公式審議結果に選任として掲載されています。結果は「選任」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
+      "summary": "「農業委員会委員の任命について」は、令和8年第2回市議会定例会の公式資料に同意案第8号として掲載されています。結果は「同意」でした。公式資料の説明: 奥 信子 氏を農業委員会委員に任命することについて、議会の同意を得ます。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について」は、令和8年第2回市議会定例会の公式資料に同意案第8号として掲載されています。結果は「同意」でした。公式資料の説明: 奥 信子 氏を農業委員会委員に任命することについて、議会の同意を得ます。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html"
     },
     {
-      "bill_id": "yamatotakada-r8-may-extra-12",
+      "bill_id": "yamatokoriyama-r8-june-08",
       "level": "normal",
-      "summary": "「議会運営委員会の委員の選任について」は、令和8年5月（第2回）臨時会の公式審議結果に選任として掲載されています。結果は「選任」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議会運営委員会の委員の選任について」は、令和8年5月（第2回）臨時会の公式審議結果に選任として掲載されています。結果は「選任」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
+      "summary": "「農業委員会委員の任命について」は、令和8年第2回市議会定例会の公式資料に同意案第9号として掲載されています。結果は「同意」でした。公式資料の説明: 横川 豊和 氏を農業委員会委員に任命することについて、議会の同意を得ます。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について」は、令和8年第2回市議会定例会の公式資料に同意案第9号として掲載されています。結果は「同意」でした。公式資料の説明: 横川 豊和 氏を農業委員会委員に任命することについて、議会の同意を得ます。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html"
     },
     {
-      "bill_id": "yamatotakada-r8-may-extra-13",
+      "bill_id": "yamatokoriyama-r8-june-09",
       "level": "normal",
-      "summary": "「クリーンセンター施設整備特別委員会の委員の選任について」は、令和8年5月（第2回）臨時会の公式審議結果に選任として掲載されています。結果は「選任」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「クリーンセンター施設整備特別委員会の委員の選任について」は、令和8年5月（第2回）臨時会の公式審議結果に選任として掲載されています。結果は「選任」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
+      "summary": "「大和郡山市印鑑条例の一部改正について」は、令和8年第2回市議会定例会の公式資料に議案第28号として掲載されています。結果は「原案可決」でした。公式資料の説明: 出入国管理及び難民認定法等の一部改正等に伴い、コンビニ等に設置されているマルチコピー機での印鑑登録証明書の交付について、個人番号カードに加え、個人番号カードの機能が付加された特定在留カード及び特定特別永住者証明書による交付を可能とします。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「大和郡山市印鑑条例の一部改正について」は、令和8年第2回市議会定例会の公式資料に議案第28号として掲載されています。結果は「原案可決」でした。公式資料の説明: 出入国管理及び難民認定法等の一部改正等に伴い、コンビニ等に設置されているマルチコピー機での印鑑登録証明書の交付について、個人番号カードに加え、個人番号カードの機能が付加された特定在留カード及び特定特別永住者証明書による交付を可能とします。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html"
     },
     {
-      "bill_id": "yamatotakada-r8-may-extra-14",
+      "bill_id": "yamatokoriyama-r8-june-10",
       "level": "normal",
-      "summary": "「議会改革特別委員会の委員の選任について」は、令和8年5月（第2回）臨時会の公式審議結果に選任として掲載されています。結果は「選任」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議会改革特別委員会の委員の選任について」は、令和8年5月（第2回）臨時会の公式審議結果に選任として掲載されています。結果は「選任」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
+      "summary": "「大和郡山市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について」は、令和8年第2回市議会定例会の公式資料に議案第29号として掲載されています。結果は「原案可決」でした。公式資料の説明: 児童福祉法の一部改正に伴い、保育士不足の解消を図るため一般制度化された地域限定保育士制度が奈良県にも導入されたため、所要の改正を行います。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「大和郡山市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について」は、令和8年第2回市議会定例会の公式資料に議案第29号として掲載されています。結果は「原案可決」でした。公式資料の説明: 児童福祉法の一部改正に伴い、保育士不足の解消を図るため一般制度化された地域限定保育士制度が奈良県にも導入されたため、所要の改正を行います。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html"
     },
     {
-      "bill_id": "yamatotakada-r8-may-extra-15",
+      "bill_id": "yamatokoriyama-r8-june-11",
       "level": "normal",
-      "summary": "「市立病院に関する特別委員会の委員の選任について」は、令和8年5月（第2回）臨時会の公式審議結果に選任として掲載されています。結果は「選任」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「市立病院に関する特別委員会の委員の選任について」は、令和8年5月（第2回）臨時会の公式審議結果に選任として掲載されています。結果は「選任」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
+      "summary": "「大和郡山市消防団員等公務災害補償条例の一部改正について」は、令和8年第2回市議会定例会の公式資料に議案第30号として掲載されています。結果は「原案可決」でした。公式資料の説明: 政令において、非常勤消防団員等が公務等により死亡した場合における葬祭補償の算定基礎額が改められたため、本市もこれに準じ所要の改正を行います。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「大和郡山市消防団員等公務災害補償条例の一部改正について」は、令和8年第2回市議会定例会の公式資料に議案第30号として掲載されています。結果は「原案可決」でした。公式資料の説明: 政令において、非常勤消防団員等が公務等により死亡した場合における葬祭補償の算定基礎額が改められたため、本市もこれに準じ所要の改正を行います。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html"
     },
     {
-      "bill_id": "yamatotakada-r8-may-extra-16",
+      "bill_id": "yamatokoriyama-r8-june-12",
       "level": "normal",
-      "summary": "「総合体育館に関する特別委員会の委員の選任について」は、令和8年5月（第2回）臨時会の公式審議結果に選任として掲載されています。結果は「選任」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「総合体育館に関する特別委員会の委員の選任について」は、令和8年5月（第2回）臨時会の公式審議結果に選任として掲載されています。結果は「選任」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
+      "summary": "「大和郡山市監査委員に関する条例等の一部改正について」は、令和8年第2回市議会定例会の公式資料に議案第31号として掲載されています。結果は「原案可決」でした。公式資料の説明: 地方自治法の一部改正に伴い、関係する3条例について所要の改正を行います。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「大和郡山市監査委員に関する条例等の一部改正について」は、令和8年第2回市議会定例会の公式資料に議案第31号として掲載されています。結果は「原案可決」でした。公式資料の説明: 地方自治法の一部改正に伴い、関係する3条例について所要の改正を行います。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html"
     },
     {
-      "bill_id": "yamatotakada-r8-may-extra-17",
+      "bill_id": "yamatokoriyama-r8-june-13",
       "level": "normal",
-      "summary": "「大和高田市水洗便所改造資金貸付基金の滞納不明金及び下水道使用料賦課徴収漏れに関する調査特別委員会の委員の選任について」は、令和8年5月（第2回）臨時会の公式審議結果に選任として掲載されています。結果は「選任」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「大和高田市水洗便所改造資金貸付基金の滞納不明金及び下水道使用料賦課徴収漏れに関する調査特別委員会の委員の選任について」は、令和8年5月（第2回）臨時会の公式審議結果に選任として掲載されています。結果は「選任」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
+      "summary": "「市道路線の認定について」は、令和8年第2回市議会定例会の公式資料に議案第32号として掲載されています。結果は「可決」でした。公式資料の説明: 寄附行為を受けた柳町筒井近浦線を市道認定します。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「市道路線の認定について」は、令和8年第2回市議会定例会の公式資料に議案第32号として掲載されています。結果は「可決」でした。公式資料の説明: 寄附行為を受けた柳町筒井近浦線を市道認定します。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html"
     },
     {
-      "bill_id": "yamatotakada-r8-may-extra-18",
+      "bill_id": "yamatokoriyama-r8-june-14",
       "level": "normal",
-      "summary": "「奈良県葛城地区清掃事務組合議会議員の選出について」は、令和8年5月（第2回）臨時会の公式審議結果に選出として掲載されています。結果は「選出」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「奈良県葛城地区清掃事務組合議会議員の選出について」は、令和8年5月（第2回）臨時会の公式審議結果に選出として掲載されています。結果は「選出」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
+      "summary": "「大和郡山市清浄会館再整備工事請負契約について」は、令和8年第2回市議会定例会の公式資料に議案第33号として掲載されています。結果は「可決」でした。公式資料の説明: 清浄会館の新火葬棟の建設、現火葬棟の解体及び新斎場棟の建設のため、淺沼・藤本・宮本・内藤特定建設工事共同企業体 代表者 株式会社淺沼組奈良営業所 所長 大江英一と、契約金額22億7,359万円で、工事請負契約を締結します。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「大和郡山市清浄会館再整備工事請負契約について」は、令和8年第2回市議会定例会の公式資料に議案第33号として掲載されています。結果は「可決」でした。公式資料の説明: 清浄会館の新火葬棟の建設、現火葬棟の解体及び新斎場棟の建設のため、淺沼・藤本・宮本・内藤特定建設工事共同企業体 代表者 株式会社淺沼組奈良営業所 所長 大江英一と、契約金額22億7,359万円で、工事請負契約を締結します。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html"
     },
     {
-      "bill_id": "yamatotakada-r8-may-extra-19",
+      "bill_id": "yamatokoriyama-r8-june-15",
       "level": "normal",
-      "summary": "「山辺・県北西部広域環境衛生組合議会議員の選出について」は、令和8年5月（第2回）臨時会の公式審議結果に選出として掲載されています。結果は「選出」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「山辺・県北西部広域環境衛生組合議会議員の選出について」は、令和8年5月（第2回）臨時会の公式審議結果に選出として掲載されています。結果は「選出」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
+      "summary": "「城廻り跨線橋橋梁補修工事施行変更協定について」は、令和8年第2回市議会定例会の公式資料に議案第34号として掲載されています。結果は「可決」でした。公式資料の説明: 工事完了後の精算の結果、請負額及び度量衡の変更により、当初の協定金額から5,064万4,164円の減額となったため、協定金額を2億6,254万8,000円から2億1,190万3,836円とする変更協定を締結します。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「城廻り跨線橋橋梁補修工事施行変更協定について」は、令和8年第2回市議会定例会の公式資料に議案第34号として掲載されています。結果は「可決」でした。公式資料の説明: 工事完了後の精算の結果、請負額及び度量衡の変更により、当初の協定金額から5,064万4,164円の減額となったため、協定金額を2億6,254万8,000円から2億1,190万3,836円とする変更協定を締結します。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html"
     },
     {
-      "bill_id": "yamatotakada-r8-may-extra-20",
+      "bill_id": "yamatokoriyama-r8-june-16",
       "level": "normal",
-      "summary": "「奈良県広域消防組合議会議員の選出について」は、令和8年5月（第2回）臨時会の公式審議結果に選出として掲載されています。結果は「選出」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「奈良県広域消防組合議会議員の選出について」は、令和8年5月（第2回）臨時会の公式審議結果に選出として掲載されています。結果は「選出」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
+      "summary": "「令和8年度大和郡山市一般会計補正予算（第1号）について」は、令和8年第2回市議会定例会の公式資料に議案第35号として掲載されています。結果は「原案可決」でした。公式資料の説明: ・補正額 1,470万円の増額 ・歳入歳出総額 393億1,470万円 ・主な内容：コミュニティ助成事業補助金、中学校給食センターの蒸気配管等改修経費など公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「令和8年度大和郡山市一般会計補正予算（第1号）について」は、令和8年第2回市議会定例会の公式資料に議案第35号として掲載されています。結果は「原案可決」でした。公式資料の説明: ・補正額 1,470万円の増額 ・歳入歳出総額 393億1,470万円 ・主な内容：コミュニティ助成事業補助金、中学校給食センターの蒸気配管等改修経費など公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html"
     },
     {
-      "bill_id": "yamatotakada-r8-may-extra-21",
+      "bill_id": "yamatokoriyama-r8-june-17",
       "level": "normal",
-      "summary": "「奈良県広域水道企業団議会議員の選挙について」は、令和8年5月（第2回）臨時会の公式審議結果に選挙として掲載されています。結果は「指名推選」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「奈良県広域水道企業団議会議員の選挙について」は、令和8年5月（第2回）臨時会の公式審議結果に選挙として掲載されています。結果は「指名推選」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
+      "summary": "「OTC類似薬の保険給付見直しの中止を求める意見書」は、令和8年第2回市議会定例会の公式資料に意見書案第3号として掲載されています。結果は「否決」でした。公式賛否表の集計では賛成8・反対11でした。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「OTC類似薬の保険給付見直しの中止を求める意見書」は、令和8年第2回市議会定例会の公式資料に意見書案第3号として掲載されています。結果は「否決」でした。公式賛否表の集計では賛成8・反対11でした。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html"
     },
     {
-      "bill_id": "yamatotakada-r8-may-extra-22",
+      "bill_id": "yamatokoriyama-r8-june-18",
       "level": "normal",
-      "summary": "「監査委員の選任について」は、令和8年5月（第2回）臨時会の公式審議結果に同第3号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「監査委員の選任について」は、令和8年5月（第2回）臨時会の公式審議結果に同第3号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0805.pdf"
+      "summary": "「平和憲法9条の堅持を求める意見書」は、令和8年第2回市議会定例会の公式資料に意見書案第4号として掲載されています。結果は「否決」でした。公式賛否表の集計では賛成6・反対13でした。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「平和憲法9条の堅持を求める意見書」は、令和8年第2回市議会定例会の公式資料に意見書案第4号として掲載されています。結果は「否決」でした。公式賛否表の集計では賛成6・反対13でした。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html"
     },
     {
-      "bill_id": "yamatotakada-r8-june-01",
+      "bill_id": "yamatokoriyama-r8-june-19",
       "level": "normal",
-      "summary": "「会議録署名議員の指名」は、令和8年6月（第3回）定例会の公式審議結果にその他として掲載されています。結果は「指名」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「会議録署名議員の指名」は、令和8年6月（第3回）定例会の公式審議結果にその他として掲載されています。結果は「指名」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
+      "summary": "「物価高騰・ナフサ不足から暮らしと事業者を守るための意見書」は、令和8年第2回市議会定例会の公式資料に意見書案第5号として掲載されています。結果は「否決」でした。公式賛否表の集計では賛成9・反対10でした。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「物価高騰・ナフサ不足から暮らしと事業者を守るための意見書」は、令和8年第2回市議会定例会の公式資料に意見書案第5号として掲載されています。結果は「否決」でした。公式賛否表の集計では賛成9・反対10でした。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html"
     },
     {
-      "bill_id": "yamatotakada-r8-june-02",
+      "bill_id": "yamatokoriyama-r8-june-20",
       "level": "normal",
-      "summary": "「会期の決定について」は、令和8年6月（第3回）定例会の公式審議結果にその他として掲載されています。結果は「決定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「会期の決定について」は、令和8年6月（第3回）定例会の公式審議結果にその他として掲載されています。結果は「決定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
+      "summary": "「核兵器禁止条約第1回再検討会議へのオブザーバー参加を求める意見書」は、令和8年第2回市議会定例会の公式資料に意見書案第6号として掲載されています。結果は「原案可決」でした。公式賛否表の集計では賛成14・反対5でした。公式資料の説明: 核兵器禁止条約第1回再検討会議へのオブザーバー参加を求める意見書(PDFファイル:114KB)公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「核兵器禁止条約第1回再検討会議へのオブザーバー参加を求める意見書」は、令和8年第2回市議会定例会の公式資料に意見書案第6号として掲載されています。結果は「原案可決」でした。公式賛否表の集計では賛成14・反対5でした。公式資料の説明: 核兵器禁止条約第1回再検討会議へのオブザーバー参加を求める意見書(PDFファイル:114KB)公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html"
     },
     {
-      "bill_id": "yamatotakada-r8-june-03",
+      "bill_id": "yamatokoriyama-r8-june-21",
       "level": "normal",
-      "summary": "「専決処分の報告について」は、令和8年6月（第3回）定例会の公式審議結果に報第4号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告について」は、令和8年6月（第3回）定例会の公式審議結果に報第4号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
+      "summary": "「すべてのケアラーに対する包括的な支援と法的枠組みの整備を求める意見書」は、令和8年第2回市議会定例会の公式資料に意見書案第7号として掲載されています。結果は「原案可決」でした。公式資料の説明: すべてのケアラーに対する包括的な支援と法的枠組みの整備を求める意見書(PDFファイル:118.7KB)公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「すべてのケアラーに対する包括的な支援と法的枠組みの整備を求める意見書」は、令和8年第2回市議会定例会の公式資料に意見書案第7号として掲載されています。結果は「原案可決」でした。公式資料の説明: すべてのケアラーに対する包括的な支援と法的枠組みの整備を求める意見書(PDFファイル:118.7KB)公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html"
     },
     {
-      "bill_id": "yamatotakada-r8-june-04",
+      "bill_id": "yamatokoriyama-r8-june-22",
       "level": "normal",
-      "summary": "「専決処分の報告について」は、令和8年6月（第3回）定例会の公式審議結果に報第5号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告について」は、令和8年6月（第3回）定例会の公式審議結果に報第5号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
+      "summary": "「ドナーミルクの利用拡大を求める意見書」は、令和8年第2回市議会定例会の公式資料に意見書案第8号として掲載されています。結果は「原案可決」でした。公式資料の説明: ドナーミルクの利用拡大を求める意見書(PDFファイル:108.4KB)公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「ドナーミルクの利用拡大を求める意見書」は、令和8年第2回市議会定例会の公式資料に意見書案第8号として掲載されています。結果は「原案可決」でした。公式資料の説明: ドナーミルクの利用拡大を求める意見書(PDFファイル:108.4KB)公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17326.html"
     },
     {
-      "bill_id": "yamatotakada-r8-june-05",
+      "bill_id": "yamatokoriyama-r8-september-01",
       "level": "normal",
-      "summary": "「令和7年度大和高田市一般会計繰越明許費繰越計算書の報告について」は、令和8年6月（第3回）定例会の公式審議結果に報第6号として掲載されています。結果は「報告受理」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度大和高田市一般会計繰越明許費繰越計算書の報告について」は、令和8年6月（第3回）定例会の公式審議結果に報第6号として掲載されています。結果は「報告受理」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
+      "summary": "「固定資産評価審査委員会委員の選任について」は、令和8年第3回市議会定例会の公式資料に同意案第10号として掲載されています。結果は「同意」でした。公式資料の説明: 小野 修一 氏を固定資産評価審査委員会委員に選任することについて、議会の同意を得ます。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「固定資産評価審査委員会委員の選任について」は、令和8年第3回市議会定例会の公式資料に同意案第10号として掲載されています。結果は「同意」でした。公式資料の説明: 小野 修一 氏を固定資産評価審査委員会委員に選任することについて、議会の同意を得ます。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html"
     },
     {
-      "bill_id": "yamatotakada-r8-june-06",
+      "bill_id": "yamatokoriyama-r8-september-02",
       "level": "normal",
-      "summary": "「令和7年度大和高田市下水道事業会計予算繰越計算書の報告について」は、令和8年6月（第3回）定例会の公式審議結果に報第7号として掲載されています。結果は「報告受理」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度大和高田市下水道事業会計予算繰越計算書の報告について」は、令和8年6月（第3回）定例会の公式審議結果に報第7号として掲載されています。結果は「報告受理」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
+      "summary": "「人権擁護委員の推薦について」は、令和8年第3回市議会定例会の公式資料に同意案第11号として掲載されています。結果は「同意」でした。公式資料の説明: 磯部 信孝 氏を人権擁護委員に推薦することについて、議会の同意を得ます。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「人権擁護委員の推薦について」は、令和8年第3回市議会定例会の公式資料に同意案第11号として掲載されています。結果は「同意」でした。公式資料の説明: 磯部 信孝 氏を人権擁護委員に推薦することについて、議会の同意を得ます。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html"
     },
     {
-      "bill_id": "yamatotakada-r8-june-07",
+      "bill_id": "yamatokoriyama-r8-september-03",
       "level": "normal",
-      "summary": "「専決処分の報告について」は、令和8年6月（第3回）定例会の公式審議結果に承第5号として掲載されています。結果は「承認」でした。内訳は令和8年度大和高田市駐車場事業特別会計補正予算（第1号）です。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告について」は、令和8年6月（第3回）定例会の公式審議結果に承第5号として掲載されています。結果は「承認」でした。内訳は令和8年度大和高田市駐車場事業特別会計補正予算（第1号）です。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
+      "summary": "「人権擁護委員の推薦について」は、令和8年第3回市議会定例会の公式資料に同意案第12号として掲載されています。結果は「同意」でした。公式資料の説明: 市村 公一 氏を人権擁護委員に推薦することについて、議会の同意を得ます。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「人権擁護委員の推薦について」は、令和8年第3回市議会定例会の公式資料に同意案第12号として掲載されています。結果は「同意」でした。公式資料の説明: 市村 公一 氏を人権擁護委員に推薦することについて、議会の同意を得ます。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html"
     },
     {
-      "bill_id": "yamatotakada-r8-june-08",
+      "bill_id": "yamatokoriyama-r8-september-04",
       "level": "normal",
-      "summary": "「固定資産評価審査委員会の委員の選任について」は、令和8年6月（第3回）定例会の公式審議結果に同第4号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「固定資産評価審査委員会の委員の選任について」は、令和8年6月（第3回）定例会の公式審議結果に同第4号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
+      "summary": "「人権擁護委員の推薦について」は、令和8年第3回市議会定例会の公式資料に同意案第13号として掲載されています。結果は「同意」でした。公式資料の説明: 福井 貴世 氏を人権擁護委員に推薦することについて、議会の同意を得ます。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「人権擁護委員の推薦について」は、令和8年第3回市議会定例会の公式資料に同意案第13号として掲載されています。結果は「同意」でした。公式資料の説明: 福井 貴世 氏を人権擁護委員に推薦することについて、議会の同意を得ます。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html"
     },
     {
-      "bill_id": "yamatotakada-r8-june-09",
+      "bill_id": "yamatokoriyama-r8-september-05",
       "level": "normal",
-      "summary": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第5号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第5号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
+      "summary": "「大和郡山市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について」は、令和8年第3回市議会定例会の公式資料に議案第36号として掲載されています。結果は「原案可決」でした。公式賛否表の集計では賛成16・反対3でした。公式資料の説明: 小規模保育事業として「満3歳以上限定小規模保育事業」を規定し、保育所での保育士の数の算定に当たり、理学療法士等も一人に限り保育士とみなすことを可能とするほか、3歳児に対する保育士等の配置基準の緩和に関する経過措置の終期を定めるため、所要の改正を行います。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「大和郡山市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について」は、令和8年第3回市議会定例会の公式資料に議案第36号として掲載されています。結果は「原案可決」でした。公式賛否表の集計では賛成16・反対3でした。公式資料の説明: 小規模保育事業として「満3歳以上限定小規模保育事業」を規定し、保育所での保育士の数の算定に当たり、理学療法士等も一人に限り保育士とみなすことを可能とするほか、3歳児に対する保育士等の配置基準の緩和に関する経過措置の終期を定めるため、所要の改正を行います。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html"
     },
     {
-      "bill_id": "yamatotakada-r8-june-10",
+      "bill_id": "yamatokoriyama-r8-september-06",
       "level": "normal",
-      "summary": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第6号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第6号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
+      "summary": "「大和郡山市認可地縁団体印鑑条例の一部改正について」は、令和8年第3回市議会定例会の公式資料に議案第37号として掲載されています。結果は「原案可決」でした。公式資料の説明: 地方自治法施行規則の一部改正に伴い、引用条文の整理を行うため、所要の改正を行います。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「大和郡山市認可地縁団体印鑑条例の一部改正について」は、令和8年第3回市議会定例会の公式資料に議案第37号として掲載されています。結果は「原案可決」でした。公式資料の説明: 地方自治法施行規則の一部改正に伴い、引用条文の整理を行うため、所要の改正を行います。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html"
     },
     {
-      "bill_id": "yamatotakada-r8-june-11",
+      "bill_id": "yamatokoriyama-r8-september-07",
       "level": "normal",
-      "summary": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第7号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第7号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
+      "summary": "「大和郡山市子ども医療費の助成に関する条例等の一部改正について」は、令和8年第3回市議会定例会の公式資料に議案第38号として掲載されています。結果は「原案可決」でした。公式資料の説明: 社会保険診療報酬支払基金法の一部改正に伴い、審査支払機関である「社会保険診療報酬支払基金」の名称が変更されたため、所要の改正を行います。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「大和郡山市子ども医療費の助成に関する条例等の一部改正について」は、令和8年第3回市議会定例会の公式資料に議案第38号として掲載されています。結果は「原案可決」でした。公式資料の説明: 社会保険診療報酬支払基金法の一部改正に伴い、審査支払機関である「社会保険診療報酬支払基金」の名称が変更されたため、所要の改正を行います。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html"
     },
     {
-      "bill_id": "yamatotakada-r8-june-12",
+      "bill_id": "yamatokoriyama-r8-september-08",
       "level": "normal",
-      "summary": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第8号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第8号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
+      "summary": "「市道路線の認定について」は、令和8年第3回市議会定例会の公式資料に議案第39号として掲載されています。結果は「可決」でした。公式資料の説明: 都市計画法により帰属した道路5路線を市道認定します。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「市道路線の認定について」は、令和8年第3回市議会定例会の公式資料に議案第39号として掲載されています。結果は「可決」でした。公式資料の説明: 都市計画法により帰属した道路5路線を市道認定します。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html"
     },
     {
-      "bill_id": "yamatotakada-r8-june-13",
+      "bill_id": "yamatokoriyama-r8-september-09",
       "level": "normal",
-      "summary": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第9号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第9号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
+      "summary": "「大和郡山市立図書館資料ICタグ関連機器購入契約について」は、令和8年第3回市議会定例会の公式資料に議案第40号として掲載されています。結果は「可決」でした。公式資料の説明: 図書館にICタグ関連機器を配置するため、トーテックアメニティ株式会社大阪事業所 所長 西戸 勇美と、契約金額3,795万円で購入契約を締結します。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「大和郡山市立図書館資料ICタグ関連機器購入契約について」は、令和8年第3回市議会定例会の公式資料に議案第40号として掲載されています。結果は「可決」でした。公式資料の説明: 図書館にICタグ関連機器を配置するため、トーテックアメニティ株式会社大阪事業所 所長 西戸 勇美と、契約金額3,795万円で購入契約を締結します。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html"
     },
     {
-      "bill_id": "yamatotakada-r8-june-14",
+      "bill_id": "yamatokoriyama-r8-september-10",
       "level": "normal",
-      "summary": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第10号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第10号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
+      "summary": "「令和8年度大和郡山市一般会計補正予算（第2号）について」は、令和8年第3回市議会定例会の公式資料に議案第41号として掲載されています。結果は「原案可決」でした。公式資料の説明: ・補正額 9,191万5,000円の増額 ・歳入歳出総額 394億661万5,000円 ・主な補正内容：市税修正申告等に伴う還付金、高齢者グループホーム等施設整備補助金、対象の省エネ家電への買い換えに対する補助金、本年6月の台風7号による豪雨被害を受けた農地等の復旧に要する経費など公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「令和8年度大和郡山市一般会計補正予算（第2号）について」は、令和8年第3回市議会定例会の公式資料に議案第41号として掲載されています。結果は「原案可決」でした。公式資料の説明: ・補正額 9,191万5,000円の増額 ・歳入歳出総額 394億661万5,000円 ・主な補正内容：市税修正申告等に伴う還付金、高齢者グループホーム等施設整備補助金、対象の省エネ家電への買い換えに対する補助金、本年6月の台風7号による豪雨被害を受けた農地等の復旧に要する経費など公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html"
     },
     {
-      "bill_id": "yamatotakada-r8-june-15",
+      "bill_id": "yamatokoriyama-r8-september-11",
       "level": "normal",
-      "summary": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第11号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第11号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
+      "summary": "「令和8年度大和郡山市介護保険事業特別会計補正予算（第1号）について」は、令和8年第3回市議会定例会の公式資料に議案第42号として掲載されています。結果は「原案可決」でした。公式資料の説明: ・補正額 7,123万8,000円の増額 ・歳入歳出総額 110億633万7,000円 ・主な補正内容：国及び県負担金等の精算の結果、超過交付が発生したことによる償還金に要する経費公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「令和8年度大和郡山市介護保険事業特別会計補正予算（第1号）について」は、令和8年第3回市議会定例会の公式資料に議案第42号として掲載されています。結果は「原案可決」でした。公式資料の説明: ・補正額 7,123万8,000円の増額 ・歳入歳出総額 110億633万7,000円 ・主な補正内容：国及び県負担金等の精算の結果、超過交付が発生したことによる償還金に要する経費公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html"
     },
     {
-      "bill_id": "yamatotakada-r8-june-16",
+      "bill_id": "yamatokoriyama-r8-september-12",
       "level": "normal",
-      "summary": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第12号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第12号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
+      "summary": "「令和7年度大和郡山市一般会計歳入歳出決算について」は、令和8年第3回市議会定例会の公式資料に議認第1号として掲載されています。結果は「認定」でした。公式賛否表の集計では賛成12・反対7でした。公式資料の説明: 歳入総額 388億8,546万円 歳出総額 379億5,739万4,000円 実質収支額 7億4,797万5,000円公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「令和7年度大和郡山市一般会計歳入歳出決算について」は、令和8年第3回市議会定例会の公式資料に議認第1号として掲載されています。結果は「認定」でした。公式賛否表の集計では賛成12・反対7でした。公式資料の説明: 歳入総額 388億8,546万円 歳出総額 379億5,739万4,000円 実質収支額 7億4,797万5,000円公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html"
     },
     {
-      "bill_id": "yamatotakada-r8-june-17",
+      "bill_id": "yamatokoriyama-r8-september-13",
       "level": "normal",
-      "summary": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第13号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第13号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
+      "summary": "「令和7年度大和郡山市国民健康保険事業特別会計歳入歳出決算について」は、令和8年第3回市議会定例会の公式資料に議認第2号として掲載されています。結果は「認定」でした。公式賛否表の集計では賛成16・反対3でした。公式資料の説明: 歳入総額 86億6,901万6,000円 歳出総額 84億9,870万8,000円 実質収支額 1億7,030万8,000円公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「令和7年度大和郡山市国民健康保険事業特別会計歳入歳出決算について」は、令和8年第3回市議会定例会の公式資料に議認第2号として掲載されています。結果は「認定」でした。公式賛否表の集計では賛成16・反対3でした。公式資料の説明: 歳入総額 86億6,901万6,000円 歳出総額 84億9,870万8,000円 実質収支額 1億7,030万8,000円公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html"
     },
     {
-      "bill_id": "yamatotakada-r8-june-18",
+      "bill_id": "yamatokoriyama-r8-september-14",
       "level": "normal",
-      "summary": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第14号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第14号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
+      "summary": "「令和7年度大和郡山市後期高齢者医療事業特別会計歳入歳出決算について」は、令和8年第3回市議会定例会の公式資料に議認第3号として掲載されています。結果は「認定」でした。公式資料の説明: 歳入総額 19億6,880万円 歳出総額 19億6,452万1,000円 実質収支額 427万9,000円公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「令和7年度大和郡山市後期高齢者医療事業特別会計歳入歳出決算について」は、令和8年第3回市議会定例会の公式資料に議認第3号として掲載されています。結果は「認定」でした。公式資料の説明: 歳入総額 19億6,880万円 歳出総額 19億6,452万1,000円 実質収支額 427万9,000円公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html"
     },
     {
-      "bill_id": "yamatotakada-r8-june-19",
+      "bill_id": "yamatokoriyama-r8-september-15",
       "level": "normal",
-      "summary": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第15号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第15号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
+      "summary": "「令和7年度大和郡山市介護保険事業特別会計歳入歳出決算について」は、令和8年第3回市議会定例会の公式資料に議認第4号として掲載されています。結果は「認定」でした。公式資料の説明: 歳入総額 102億1,681万5,000円 歳出総額 102億1,507万1,000円 実質収支額 174万4,000円公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「令和7年度大和郡山市介護保険事業特別会計歳入歳出決算について」は、令和8年第3回市議会定例会の公式資料に議認第4号として掲載されています。結果は「認定」でした。公式資料の説明: 歳入総額 102億1,681万5,000円 歳出総額 102億1,507万1,000円 実質収支額 174万4,000円公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html"
     },
     {
-      "bill_id": "yamatotakada-r8-june-20",
+      "bill_id": "yamatokoriyama-r8-september-16",
       "level": "normal",
-      "summary": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第16号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第16号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
+      "summary": "「令和7年度大和郡山市介護サービス事業特別会計歳入歳出決算について」は、令和8年第3回市議会定例会の公式資料に議認第5号として掲載されています。結果は「認定」でした。公式資料の説明: 歳入総額 2,552万4,000円 歳出総額 2,098万1,000円 実質収支額 454万3,000円公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「令和7年度大和郡山市介護サービス事業特別会計歳入歳出決算について」は、令和8年第3回市議会定例会の公式資料に議認第5号として掲載されています。結果は「認定」でした。公式資料の説明: 歳入総額 2,552万4,000円 歳出総額 2,098万1,000円 実質収支額 454万3,000円公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html"
     },
     {
-      "bill_id": "yamatotakada-r8-june-21",
+      "bill_id": "yamatokoriyama-r8-september-17",
       "level": "normal",
-      "summary": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第17号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会の委員の任命について」は、令和8年6月（第3回）定例会の公式審議結果に同第17号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
+      "summary": "「令和7年度大和郡山市公園墓地事業特別会計歳入歳出決算について」は、令和8年第3回市議会定例会の公式資料に議認第6号として掲載されています。結果は「認定」でした。公式資料の説明: 歳入総額 5,366万9,000円 歳出総額 983万6,000円 実質収支額 4,383万3,000円公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「令和7年度大和郡山市公園墓地事業特別会計歳入歳出決算について」は、令和8年第3回市議会定例会の公式資料に議認第6号として掲載されています。結果は「認定」でした。公式資料の説明: 歳入総額 5,366万9,000円 歳出総額 983万6,000円 実質収支額 4,383万3,000円公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html"
     },
     {
-      "bill_id": "yamatotakada-r8-june-22",
+      "bill_id": "yamatokoriyama-r8-september-18",
       "level": "normal",
-      "summary": "「令和8年度大和高田市一般会計補正予算（第1号）」は、令和8年6月（第3回）定例会の公式審議結果に議第29号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度大和高田市一般会計補正予算（第1号）」は、令和8年6月（第3回）定例会の公式審議結果に議第29号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
+      "summary": "「令和7年度大和郡山市公共用地先行取得事業特別会計歳入歳出決算について」は、令和8年第3回市議会定例会の公式資料に議認第7号として掲載されています。結果は「認定」でした。公式資料の説明: 歳入総額 838万円 歳出総額 838万円 実質収支額 0円公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「令和7年度大和郡山市公共用地先行取得事業特別会計歳入歳出決算について」は、令和8年第3回市議会定例会の公式資料に議認第7号として掲載されています。結果は「認定」でした。公式資料の説明: 歳入総額 838万円 歳出総額 838万円 実質収支額 0円公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html"
     },
     {
-      "bill_id": "yamatotakada-r8-june-23",
+      "bill_id": "yamatokoriyama-r8-september-19",
       "level": "normal",
-      "summary": "「令和8年度大和高田市介護保険事業特別会計補正予算（第1号）」は、令和8年6月（第3回）定例会の公式審議結果に議第30号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度大和高田市介護保険事業特別会計補正予算（第1号）」は、令和8年6月（第3回）定例会の公式審議結果に議第30号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
+      "summary": "「令和7年度大和郡山市下水道事業会計決算について」は、令和8年第3回市議会定例会の公式資料に議認第8号として掲載されています。結果は「認定」でした。公式資料の説明: 収益決算額（税抜）25億4,104万9,000円 費用決算額（税抜）22億2,506万4,000円 収入決算額（税込）13億4,081万7,000円 支出決算額（税込）22億7,864万6,000円公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「令和7年度大和郡山市下水道事業会計決算について」は、令和8年第3回市議会定例会の公式資料に議認第8号として掲載されています。結果は「認定」でした。公式資料の説明: 収益決算額（税抜）25億4,104万9,000円 費用決算額（税抜）22億2,506万4,000円 収入決算額（税込）13億4,081万7,000円 支出決算額（税込）22億7,864万6,000円公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html"
     },
     {
-      "bill_id": "yamatotakada-r8-june-24",
+      "bill_id": "yamatokoriyama-r8-september-20",
       "level": "normal",
-      "summary": "「令和8年度大和高田市病院事業会計補正予算（第1号）」は、令和8年6月（第3回）定例会の公式審議結果に議第31号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度大和高田市病院事業会計補正予算（第1号）」は、令和8年6月（第3回）定例会の公式審議結果に議第31号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
+      "summary": "「働く者の声を尊重した労働時間法制の実現とILO三者構成原則の堅持を求める意見書について」は、令和8年第3回市議会定例会の公式資料に意見書案第9号として掲載されています。結果は「原案可決」でした。公式賛否表の集計では賛成13・反対6でした。公式資料の説明: 働く者の声を尊重した労働時間法制の実現とILO三者構成原則の堅持を求める意見書について(PDFファイル:130.4KB)公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「働く者の声を尊重した労働時間法制の実現とILO三者構成原則の堅持を求める意見書について」は、令和8年第3回市議会定例会の公式資料に意見書案第9号として掲載されています。結果は「原案可決」でした。公式賛否表の集計では賛成13・反対6でした。公式資料の説明: 働く者の声を尊重した労働時間法制の実現とILO三者構成原則の堅持を求める意見書について(PDFファイル:130.4KB)公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html"
     },
     {
-      "bill_id": "yamatotakada-r8-june-25",
+      "bill_id": "yamatokoriyama-r8-september-21",
       "level": "normal",
-      "summary": "「令和8年度大和高田市一般会計補正予算（第2号）」は、令和8年6月（第3回）定例会の公式審議結果に議第32号として掲載されています。結果は「否決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度大和高田市一般会計補正予算（第2号）」は、令和8年6月（第3回）定例会の公式審議結果に議第32号として掲載されています。結果は「否決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
+      "summary": "「「防災庁」発足を見据えた地方自治体との連携強化および防災体制の抜本的強化を求める意見書について」は、令和8年第3回市議会定例会の公式資料に意見書案第10号として掲載されています。結果は「原案可決」でした。公式資料の説明: 「防災庁」発足を見据えた地方自治体との連携強化および防災体制の抜本的強化を求める意見書について(PDFファイル:155.2KB)公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「「防災庁」発足を見据えた地方自治体との連携強化および防災体制の抜本的強化を求める意見書について」は、令和8年第3回市議会定例会の公式資料に意見書案第10号として掲載されています。結果は「原案可決」でした。公式資料の説明: 「防災庁」発足を見据えた地方自治体との連携強化および防災体制の抜本的強化を求める意見書について(PDFファイル:155.2KB)公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html"
     },
     {
-      "bill_id": "yamatotakada-r8-june-26",
+      "bill_id": "yamatokoriyama-r8-september-22",
       "level": "normal",
-      "summary": "「特別職の職員で常勤のものの給与に関する条例の一部改正について」は、令和8年6月（第3回）定例会の公式審議結果に議第33号として掲載されています。結果は「否決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「特別職の職員で常勤のものの給与に関する条例の一部改正について」は、令和8年6月（第3回）定例会の公式審議結果に議第33号として掲載されています。結果は「否決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
+      "summary": "「化学物質過敏症に関する対策強化を求める意見書について」は、令和8年第3回市議会定例会の公式資料に意見書案第11号として掲載されています。結果は「原案可決」でした。公式資料の説明: 化学物質過敏症に関する対策強化を求める意見書について(PDFファイル:166.8KB)公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「化学物質過敏症に関する対策強化を求める意見書について」は、令和8年第3回市議会定例会の公式資料に意見書案第11号として掲載されています。結果は「原案可決」でした。公式資料の説明: 化学物質過敏症に関する対策強化を求める意見書について(PDFファイル:166.8KB)公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html"
     },
     {
-      "bill_id": "yamatotakada-r8-june-27",
+      "bill_id": "yamatokoriyama-r8-september-23",
       "level": "normal",
-      "summary": "「堀内大造市長に対する問責決議」は、令和8年6月（第3回）定例会の公式審議結果に発議第4号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「堀内大造市長に対する問責決議」は、令和8年6月（第3回）定例会の公式審議結果に発議第4号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
+      "summary": "「衆議院議員の比例定数削減に関する意見書について」は、令和8年第3回市議会定例会の公式資料に意見書案第12号として掲載されています。結果は「否決」でした。公式賛否表の集計では賛成7・反対12でした。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「衆議院議員の比例定数削減に関する意見書について」は、令和8年第3回市議会定例会の公式資料に意見書案第12号として掲載されています。結果は「否決」でした。公式賛否表の集計では賛成7・反対12でした。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html"
     },
     {
-      "bill_id": "yamatotakada-r8-june-28",
+      "bill_id": "yamatokoriyama-r8-september-24",
       "level": "normal",
-      "summary": "「議第31号 令和8年度大和高田市病院事業会計補正予算（第1号）に対する附帯決議」は、令和8年6月（第3回）定例会の公式審議結果に発議第5号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議第31号 令和8年度大和高田市病院事業会計補正予算（第1号）に対する附帯決議」は、令和8年6月（第3回）定例会の公式審議結果に発議第5号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R080625.pdf"
+      "summary": "「奨学金の金利上昇に対する負担軽減と給付型奨学金の拡充を求める意見書について」は、令和8年第3回市議会定例会の公式資料に意見書案第13号として掲載されています。結果は「原案可決」でした。公式資料の説明: 奨学金の金利上昇に対する負担軽減と給付型奨学金の拡充を求める意見書について(PDFファイル:103.8KB)公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「奨学金の金利上昇に対する負担軽減と給付型奨学金の拡充を求める意見書について」は、令和8年第3回市議会定例会の公式資料に意見書案第13号として掲載されています。結果は「原案可決」でした。公式資料の説明: 奨学金の金利上昇に対する負担軽減と給付型奨学金の拡充を求める意見書について(PDFファイル:103.8KB)公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17327.html"
     },
     {
-      "bill_id": "yamatotakada-r8-september-01",
+      "bill_id": "yamatokoriyama-r8-december-01",
       "level": "normal",
-      "summary": "「会議録署名議員の指名」は、令和8年9月（第4回）定例会の公式審議結果にその他として掲載されています。結果は「指名」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「会議録署名議員の指名」は、令和8年9月（第4回）定例会の公式審議結果にその他として掲載されています。結果は「指名」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
+      "summary": "「公平委員会委員の選任について」は、令和8年第4回市議会定例会の公式資料に同意案第14号として掲載されています。結果は「同意 (賛成全員）」でした。公式資料の説明: 大久保 英二 氏を公平委員会委員に選任することについて、議会の同意を得ます。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「公平委員会委員の選任について」は、令和8年第4回市議会定例会の公式資料に同意案第14号として掲載されています。結果は「同意 (賛成全員）」でした。公式資料の説明: 大久保 英二 氏を公平委員会委員に選任することについて、議会の同意を得ます。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html"
     },
     {
-      "bill_id": "yamatotakada-r8-september-02",
+      "bill_id": "yamatokoriyama-r8-december-02",
       "level": "normal",
-      "summary": "「会期の決定について」は、令和8年9月（第4回）定例会の公式審議結果にその他として掲載されています。結果は「決定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「会期の決定について」は、令和8年9月（第4回）定例会の公式審議結果にその他として掲載されています。結果は「決定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
+      "summary": "「公平委員会委員の選任について」は、令和8年第4回市議会定例会の公式資料に同意案第15号として掲載されています。結果は「同意 (賛成全員）」でした。公式資料の説明: 酒井 久明 氏を公平委員会委員に選任することについて、議会の同意を得ます。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「公平委員会委員の選任について」は、令和8年第4回市議会定例会の公式資料に同意案第15号として掲載されています。結果は「同意 (賛成全員）」でした。公式資料の説明: 酒井 久明 氏を公平委員会委員に選任することについて、議会の同意を得ます。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html"
     },
     {
-      "bill_id": "yamatotakada-r8-september-03",
+      "bill_id": "yamatokoriyama-r8-december-03",
       "level": "normal",
-      "summary": "「専決処分の報告について」は、令和8年9月（第4回）定例会の公式審議結果に報第8号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告について」は、令和8年9月（第4回）定例会の公式審議結果に報第8号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
+      "summary": "「大和郡山市の議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について」は、令和8年第4回市議会定例会の公式資料に議案第43号として掲載されています。結果は「否決 (賛成なし）」でした。公式賛否表の集計では賛成0・反対19でした。公式資料の説明: 人事院勧告に伴い、議会の議長、副議長及び議員の期末手当について国の給与制度に準じ、0．05月分の増額改定を行い、本年12月支給分から適用します。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「大和郡山市の議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について」は、令和8年第4回市議会定例会の公式資料に議案第43号として掲載されています。結果は「否決 (賛成なし）」でした。公式賛否表の集計では賛成0・反対19でした。公式資料の説明: 人事院勧告に伴い、議会の議長、副議長及び議員の期末手当について国の給与制度に準じ、0．05月分の増額改定を行い、本年12月支給分から適用します。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html"
     },
     {
-      "bill_id": "yamatotakada-r8-september-04",
+      "bill_id": "yamatokoriyama-r8-december-04",
       "level": "normal",
-      "summary": "「専決処分の報告について」は、令和8年9月（第4回）定例会の公式審議結果に報第9号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告について」は、令和8年9月（第4回）定例会の公式審議結果に報第9号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
+      "summary": "「大和郡山市の市長等の給与に関する条例及び大和郡山市教育委員会の教育長の給与等に関する条例の一部改正について」は、令和8年第4回市議会定例会の公式資料に議案第44号として掲載されています。結果は「否決 (賛成少数） 賛否は別表」でした。公式賛否表の集計では賛成6・反対13でした。公式資料の説明: 人事院勧告に伴い、市長、副市長及び教育長の期末手当について国の給与制度に準じ、0．05月分の増額改定を行い、本年12月支給分から適用します。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「大和郡山市の市長等の給与に関する条例及び大和郡山市教育委員会の教育長の給与等に関する条例の一部改正について」は、令和8年第4回市議会定例会の公式資料に議案第44号として掲載されています。結果は「否決 (賛成少数） 賛否は別表」でした。公式賛否表の集計では賛成6・反対13でした。公式資料の説明: 人事院勧告に伴い、市長、副市長及び教育長の期末手当について国の給与制度に準じ、0．05月分の増額改定を行い、本年12月支給分から適用します。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html"
     },
     {
-      "bill_id": "yamatotakada-r8-september-05",
+      "bill_id": "yamatokoriyama-r8-december-05",
       "level": "normal",
-      "summary": "「専決処分の報告について」は、令和8年9月（第4回）定例会の公式審議結果に報第10号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告について」は、令和8年9月（第4回）定例会の公式審議結果に報第10号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
+      "summary": "「大和郡山市の一般職の職員の給与に関する条例及び大和郡山市会計年度任用職員の給与及び費用弁償に関する条例の一部改正について」は、令和8年第4回市議会定例会の公式資料に議案第45号として掲載されています。結果は「原案可決 (賛成全員）」でした。公式資料の説明: 人事院勧告に伴い、一般職の職員の給料月額は平均3．3％、会計年度任用職員の給料月額は平均4．0％の増額を本年4月に遡及して適用、期末手当及び勤勉手当は、いずれも本年12月支給分から0．025月分の増額改定を行います。また、奈良県条例の規定を準用していた幼稚園教諭に係る教職調整額について、本市の条例にて新たに規定します。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「大和郡山市の一般職の職員の給与に関する条例及び大和郡山市会計年度任用職員の給与及び費用弁償に関する条例の一部改正について」は、令和8年第4回市議会定例会の公式資料に議案第45号として掲載されています。結果は「原案可決 (賛成全員）」でした。公式資料の説明: 人事院勧告に伴い、一般職の職員の給料月額は平均3．3％、会計年度任用職員の給料月額は平均4．0％の増額を本年4月に遡及して適用、期末手当及び勤勉手当は、いずれも本年12月支給分から0．025月分の増額改定を行います。また、奈良県条例の規定を準用していた幼稚園教諭に係る教職調整額について、本市の条例にて新たに規定します。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html"
     },
     {
-      "bill_id": "yamatotakada-r8-september-06",
+      "bill_id": "yamatokoriyama-r8-december-06",
       "level": "normal",
-      "summary": "「専決処分の報告について」は、令和8年9月（第4回）定例会の公式審議結果に報第11号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告について」は、令和8年9月（第4回）定例会の公式審議結果に報第11号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
+      "summary": "「大和郡山市役所駐車場使用料条例の一部改正について」は、令和8年第4回市議会定例会の公式資料に議案第46号として掲載されています。結果は「原案可決 (賛成全員）」でした。公式資料の説明: 休日における市役所駐車場の使用料について、大河ドラマ「豊臣兄弟！」関連施設の閉館に伴い近隣民間駐車場の価格を勘案し見直しを行うとともに、条例の有効期限を近鉄郡山駅前周辺整備事業における官民複合施設完成予定時期の令和10年11月30日まで延長します。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「大和郡山市役所駐車場使用料条例の一部改正について」は、令和8年第4回市議会定例会の公式資料に議案第46号として掲載されています。結果は「原案可決 (賛成全員）」でした。公式資料の説明: 休日における市役所駐車場の使用料について、大河ドラマ「豊臣兄弟！」関連施設の閉館に伴い近隣民間駐車場の価格を勘案し見直しを行うとともに、条例の有効期限を近鉄郡山駅前周辺整備事業における官民複合施設完成予定時期の令和10年11月30日まで延長します。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html"
     },
     {
-      "bill_id": "yamatotakada-r8-september-07",
+      "bill_id": "yamatokoriyama-r8-december-07",
       "level": "normal",
-      "summary": "「大和高田市土地開発公社の経営状況（決算）の報告について」は、令和8年9月（第4回）定例会の公式審議結果に報第12号として掲載されています。結果は「報告受理」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「大和高田市土地開発公社の経営状況（決算）の報告について」は、令和8年9月（第4回）定例会の公式審議結果に報第12号として掲載されています。結果は「報告受理」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
+      "summary": "「大和郡山市廃棄物の処理及び清掃に関する条例の一部改正について」は、令和8年第4回市議会定例会の公式資料に議案第47号として掲載されています。結果は「原案可決 (賛成全員）」でした。公式資料の説明: 廃棄物の処理及び清掃に関する法律の一部改正に伴い、条文中の引用条項にずれが生じたため、所要の整理を行います。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「大和郡山市廃棄物の処理及び清掃に関する条例の一部改正について」は、令和8年第4回市議会定例会の公式資料に議案第47号として掲載されています。結果は「原案可決 (賛成全員）」でした。公式資料の説明: 廃棄物の処理及び清掃に関する法律の一部改正に伴い、条文中の引用条項にずれが生じたため、所要の整理を行います。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html"
     },
     {
-      "bill_id": "yamatotakada-r8-september-08",
+      "bill_id": "yamatokoriyama-r8-december-08",
       "level": "normal",
-      "summary": "「令和7年度決算に基づく健全化判断比率及び資金不足比率の報告について」は、令和8年9月（第4回）定例会の公式審議結果に報第13号として掲載されています。結果は「報告受理」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度決算に基づく健全化判断比率及び資金不足比率の報告について」は、令和8年9月（第4回）定例会の公式審議結果に報第13号として掲載されています。結果は「報告受理」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
+      "summary": "「大和郡山市家庭的保育事業等の設備及び運営に関する基準を定める条例及び大和郡山市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年第4回市議会定例会の公式資料に議案第48号として掲載されています。結果は「原案可決 (賛成全員）」でした。公式資料の説明: 家庭的保育事業者等において、従事者による児童対象性暴力等を防止する措置等の実施が義務化されたため、所要の改正を行います。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「大和郡山市家庭的保育事業等の設備及び運営に関する基準を定める条例及び大和郡山市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年第4回市議会定例会の公式資料に議案第48号として掲載されています。結果は「原案可決 (賛成全員）」でした。公式資料の説明: 家庭的保育事業者等において、従事者による児童対象性暴力等を防止する措置等の実施が義務化されたため、所要の改正を行います。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html"
     },
     {
-      "bill_id": "yamatotakada-r8-september-09",
+      "bill_id": "yamatokoriyama-r8-december-09",
       "level": "normal",
-      "summary": "「堀内大造市長の大和高田市政治倫理条例違反の疑いに対する調査特別委員会の設置について」は、令和8年9月（第4回）定例会の公式審議結果に発議第6号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「堀内大造市長の大和高田市政治倫理条例違反の疑いに対する調査特別委員会の設置について」は、令和8年9月（第4回）定例会の公式審議結果に発議第6号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
+      "summary": "「大和郡山市税条例の一部改正について」は、令和8年第4回市議会定例会の公式資料に議案第49号として掲載されています。結果は「原案可決 (賛成多数） 賛否は別表」でした。公式賛否表の集計では賛成16・反対3でした。公式資料の説明: 個人住民税について、特定暗号資産取引に係る課税方法が総合課税から申告分離課税となることや固定資産税に係る課税標準額の免税点が引き上げられることから所要の改正を行います。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「大和郡山市税条例の一部改正について」は、令和8年第4回市議会定例会の公式資料に議案第49号として掲載されています。結果は「原案可決 (賛成多数） 賛否は別表」でした。公式賛否表の集計では賛成16・反対3でした。公式資料の説明: 個人住民税について、特定暗号資産取引に係る課税方法が総合課税から申告分離課税となることや固定資産税に係る課税標準額の免税点が引き上げられることから所要の改正を行います。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html"
     },
     {
-      "bill_id": "yamatotakada-r8-september-10",
+      "bill_id": "yamatokoriyama-r8-december-10",
       "level": "normal",
-      "summary": "「教育委員会の委員の任命について」は、令和8年9月（第4回）定例会の公式審議結果に同第18号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「教育委員会の委員の任命について」は、令和8年9月（第4回）定例会の公式審議結果に同第18号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
+      "summary": "「やまと郡山城ホール条例の一部改正について」は、令和8年第4回市議会定例会の公式資料に議案第50号として掲載されています。結果は「原案可決 (賛成全員）」でした。公式資料の説明: やまと郡山城ホール駐車場の利用料金について近隣民間駐車場の価格を勘案し、見直します。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「やまと郡山城ホール条例の一部改正について」は、令和8年第4回市議会定例会の公式資料に議案第50号として掲載されています。結果は「原案可決 (賛成全員）」でした。公式資料の説明: やまと郡山城ホール駐車場の利用料金について近隣民間駐車場の価格を勘案し、見直します。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html"
     },
     {
-      "bill_id": "yamatotakada-r8-september-11",
+      "bill_id": "yamatokoriyama-r8-december-11",
       "level": "normal",
-      "summary": "「教育委員会の委員の任命について」は、令和8年9月（第4回）定例会の公式審議結果に同第19号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「教育委員会の委員の任命について」は、令和8年9月（第4回）定例会の公式審議結果に同第19号として掲載されています。結果は「同意」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
+      "summary": "「大和郡山市子ども医療費の助成に関する条例等の一部改正について」は、令和8年第4回市議会定例会の公式資料に議案第51号として掲載されています。結果は「原案可決 (賛成全員）」でした。公式資料の説明: 医療費助成制度を利用する市民の利便性の向上及び医療機関等における医療費請求事務の効率化のため、マイナンバーカード等での医療費助成のオンライン資格確認を可能とします。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「大和郡山市子ども医療費の助成に関する条例等の一部改正について」は、令和8年第4回市議会定例会の公式資料に議案第51号として掲載されています。結果は「原案可決 (賛成全員）」でした。公式資料の説明: 医療費助成制度を利用する市民の利便性の向上及び医療機関等における医療費請求事務の効率化のため、マイナンバーカード等での医療費助成のオンライン資格確認を可能とします。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html"
     },
     {
-      "bill_id": "yamatotakada-r8-september-12",
+      "bill_id": "yamatokoriyama-r8-december-12",
       "level": "normal",
-      "summary": "「人権擁護委員の推薦について」は、令和8年9月（第4回）定例会の公式審議結果に諮第1号として掲載されています。結果は「適任」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「人権擁護委員の推薦について」は、令和8年9月（第4回）定例会の公式審議結果に諮第1号として掲載されています。結果は「適任」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
+      "summary": "「大和郡山市火葬場条例の一部改正について」は、令和8年第4回市議会定例会の公式資料に議案第52号として掲載されています。結果は「原案可決 (賛成全員）」でした。公式資料の説明: 新火葬場施設について、近隣各市との均衡も考慮して火葬場使用料の見直しを行うほか、指定管理者制度を導入することに伴い、所要の事項を定めます。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「大和郡山市火葬場条例の一部改正について」は、令和8年第4回市議会定例会の公式資料に議案第52号として掲載されています。結果は「原案可決 (賛成全員）」でした。公式資料の説明: 新火葬場施設について、近隣各市との均衡も考慮して火葬場使用料の見直しを行うほか、指定管理者制度を導入することに伴い、所要の事項を定めます。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html"
     },
     {
-      "bill_id": "yamatotakada-r8-september-13",
+      "bill_id": "yamatokoriyama-r8-december-13",
       "level": "normal",
-      "summary": "「議員定数の検討に関する特別委員会の設置について」は、令和8年9月（第4回）定例会の公式審議結果に発議第7号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議員定数の検討に関する特別委員会の設置について」は、令和8年9月（第4回）定例会の公式審議結果に発議第7号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
+      "summary": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回市議会定例会の公式資料に議案第53号として掲載されています。結果は「可決 (賛成全員）」でした。公式資料の説明: 奈良県市町村総合事務組合の構成団体である「南和広域衛生組合」が令和9年3月31日付で解散するため、規約の変更を行います。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回市議会定例会の公式資料に議案第53号として掲載されています。結果は「可決 (賛成全員）」でした。公式資料の説明: 奈良県市町村総合事務組合の構成団体である「南和広域衛生組合」が令和9年3月31日付で解散するため、規約の変更を行います。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html"
     },
     {
-      "bill_id": "yamatotakada-r8-september-14",
+      "bill_id": "yamatokoriyama-r8-december-14",
       "level": "normal",
-      "summary": "「令和7年度大和高田市一般会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第1号として掲載されています。結果は「認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度大和高田市一般会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第1号として掲載されています。結果は「認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
+      "summary": "「市道路線の認定について」は、令和8年第4回市議会定例会の公式資料に議案第54号として掲載されています。結果は「可決 (賛成全員）」でした。公式資料の説明: 都市計画法により帰属した九条南浦線及び奥新池線の2路線を市道認定します。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「市道路線の認定について」は、令和8年第4回市議会定例会の公式資料に議案第54号として掲載されています。結果は「可決 (賛成全員）」でした。公式資料の説明: 都市計画法により帰属した九条南浦線及び奥新池線の2路線を市道認定します。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html"
     },
     {
-      "bill_id": "yamatotakada-r8-september-15",
+      "bill_id": "yamatokoriyama-r8-december-15",
       "level": "normal",
-      "summary": "「令和7年度大和高田市国民健康保険事業特別会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第2号として掲載されています。結果は「認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度大和高田市国民健康保険事業特別会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第2号として掲載されています。結果は「認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
+      "summary": "「令和8年度大和郡山市一般会計補正予算（第3号）について」は、令和8年第4回市議会定例会の公式資料に議案第55号として掲載されています。結果は「原案可決 (賛成全員）」でした。公式資料の説明: ・補正額 2,330万円の増額 ・歳入歳出総額 394億2,991万5,000円・主な内容：11月より実施している省エネ家電買い換え促進事業において、不足する補助金の交付に要する経費公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「令和8年度大和郡山市一般会計補正予算（第3号）について」は、令和8年第4回市議会定例会の公式資料に議案第55号として掲載されています。結果は「原案可決 (賛成全員）」でした。公式資料の説明: ・補正額 2,330万円の増額 ・歳入歳出総額 394億2,991万5,000円・主な内容：11月より実施している省エネ家電買い換え促進事業において、不足する補助金の交付に要する経費公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html"
     },
     {
-      "bill_id": "yamatotakada-r8-september-16",
+      "bill_id": "yamatokoriyama-r8-december-16",
       "level": "normal",
-      "summary": "「令和7年度大和高田市国民健康保険天満診療所特別会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第3号として掲載されています。結果は「認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度大和高田市国民健康保険天満診療所特別会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第3号として掲載されています。結果は「認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
+      "summary": "「令和8年度大和郡山市一般会計補正予算（第4号）について」は、令和8年第4回市議会定例会の公式資料に議案第56号として掲載されています。結果は「原案可決 (賛成全員）」でした。公式資料の説明: ・補正額 3億5,473万円の増額 ・歳入歳出総額 397億8,464万5,000円・主な内容：人事院勧告等に伴う職員給与費等、国及び県補助金の超過交付額返還に要する経費、令和9年4月執行予定の選挙に係る本年度準備経費、児童扶養手当受給対象となる子ども一人につき2万円を支給するための経費、清浄会館火葬業務に係る燃料費不足に要する経費、小・中学校におけるネットワーク通信速度改善のための機器更新及び光熱水費不足に係る経費など公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「令和8年度大和郡山市一般会計補正予算（第4号）について」は、令和8年第4回市議会定例会の公式資料に議案第56号として掲載されています。結果は「原案可決 (賛成全員）」でした。公式資料の説明: ・補正額 3億5,473万円の増額 ・歳入歳出総額 397億8,464万5,000円・主な内容：人事院勧告等に伴う職員給与費等、国及び県補助金の超過交付額返還に要する経費、令和9年4月執行予定の選挙に係る本年度準備経費、児童扶養手当受給対象となる子ども一人につき2万円を支給するための経費、清浄会館火葬業務に係る燃料費不足に要する経費、小・中学校におけるネットワーク通信速度改善のための機器更新及び光熱水費不足に係る経費など公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html"
     },
     {
-      "bill_id": "yamatotakada-r8-september-17",
+      "bill_id": "yamatokoriyama-r8-december-17",
       "level": "normal",
-      "summary": "「令和7年度大和高田市駐車場事業特別会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第4号として掲載されています。結果は「認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度大和高田市駐車場事業特別会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第4号として掲載されています。結果は「認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
+      "summary": "「大和郡山市議会の個人情報の保護に関する条例の一部改正について」は、令和8年第4回市議会定例会の公式資料に議員提出議案第1号として掲載されています。結果は「原案可決 (賛成全員）」でした。公式資料の説明: 個人情報の保護に関する法律の改正に伴い、所要の改正を行います。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「大和郡山市議会の個人情報の保護に関する条例の一部改正について」は、令和8年第4回市議会定例会の公式資料に議員提出議案第1号として掲載されています。結果は「原案可決 (賛成全員）」でした。公式資料の説明: 個人情報の保護に関する法律の改正に伴い、所要の改正を行います。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html"
     },
     {
-      "bill_id": "yamatotakada-r8-september-18",
+      "bill_id": "yamatokoriyama-r8-december-18",
       "level": "normal",
-      "summary": "「令和7年度大和高田市介護保険事業特別会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第5号として掲載されています。結果は「認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度大和高田市介護保険事業特別会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第5号として掲載されています。結果は「認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
+      "summary": "「大和郡山市議会委員会条例の一部改正について」は、令和8年第4回市議会定例会の公式資料に議員提出議案第2号として掲載されています。結果は「原案可決 (賛成全員）」でした。公式資料の説明: 議員定数を18名とすることに伴い、「産業厚生常任委員会」をなくし、「建設常任委員会」を「産業建設常任委員会」に変更します。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「大和郡山市議会委員会条例の一部改正について」は、令和8年第4回市議会定例会の公式資料に議員提出議案第2号として掲載されています。結果は「原案可決 (賛成全員）」でした。公式資料の説明: 議員定数を18名とすることに伴い、「産業厚生常任委員会」をなくし、「建設常任委員会」を「産業建設常任委員会」に変更します。公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html"
     },
     {
-      "bill_id": "yamatotakada-r8-september-19",
+      "bill_id": "yamatokoriyama-r8-december-19",
       "level": "normal",
-      "summary": "「令和7年度大和高田市後期高齢者医療保険事業特別会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第6号として掲載されています。結果は「認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度大和高田市後期高齢者医療保険事業特別会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第6号として掲載されています。結果は「認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
+      "summary": "「社会福祉施設職員等退職手当共済制度における保育所等に対する公費助成継続を求める意見書（案）について」は、令和8年第4回市議会定例会の公式資料に意見書案第14号として掲載されています。結果は「原案可決 (賛成全員）」でした。公式資料の説明: 意見書案第14号 社会福祉施設職員等退職手当共済制度における保育所等に対する公費助成継続を求める意見書（案）について 意見書詳細(PDFファイル:111.6KB)公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「社会福祉施設職員等退職手当共済制度における保育所等に対する公費助成継続を求める意見書（案）について」は、令和8年第4回市議会定例会の公式資料に意見書案第14号として掲載されています。結果は「原案可決 (賛成全員）」でした。公式資料の説明: 意見書案第14号 社会福祉施設職員等退職手当共済制度における保育所等に対する公費助成継続を求める意見書（案）について 意見書詳細(PDFファイル:111.6KB)公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html"
     },
     {
-      "bill_id": "yamatotakada-r8-september-20",
+      "bill_id": "yamatokoriyama-r8-december-20",
       "level": "normal",
-      "summary": "「令和7年度大和高田市休日診療所特別会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第7号として掲載されています。結果は「認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度大和高田市休日診療所特別会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第7号として掲載されています。結果は「認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
+      "summary": "「特別児童扶養手当の所得制限の撤廃を求める意見書（案）について」は、令和8年第4回市議会定例会の公式資料に意見書案第15号として掲載されています。結果は「原案可決 (賛成全員）」でした。公式資料の説明: 意見書案第15号 特別児童扶養手当の所得制限の撤廃を求める意見書（案）について 意見書詳細(PDFファイル:111.3KB)公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「特別児童扶養手当の所得制限の撤廃を求める意見書（案）について」は、令和8年第4回市議会定例会の公式資料に意見書案第15号として掲載されています。結果は「原案可決 (賛成全員）」でした。公式資料の説明: 意見書案第15号 特別児童扶養手当の所得制限の撤廃を求める意見書（案）について 意見書詳細(PDFファイル:111.3KB)公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html"
     },
     {
-      "bill_id": "yamatotakada-r8-september-21",
+      "bill_id": "yamatokoriyama-r8-december-21",
       "level": "normal",
-      "summary": "「令和7年度大和高田市下水道事業会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第8号として掲載されています。結果は「認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度大和高田市下水道事業会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第8号として掲載されています。結果は「認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
+      "summary": "「医療的ケア児ならびに重症心身障害児者を社会全体で温かく守るための支援の充実を求める意見書（案）について」は、令和8年第4回市議会定例会の公式資料に意見書案第16号として掲載されています。結果は「原案可決 (賛成全員）」でした。公式資料の説明: 意見書案第16号 医療的ケア児ならびに重症心身障害児者を社会全体で温かく守るための支援の充実を求める意見書（案）について 意見書詳細(PDFファイル:173.6KB)公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「医療的ケア児ならびに重症心身障害児者を社会全体で温かく守るための支援の充実を求める意見書（案）について」は、令和8年第4回市議会定例会の公式資料に意見書案第16号として掲載されています。結果は「原案可決 (賛成全員）」でした。公式資料の説明: 意見書案第16号 医療的ケア児ならびに重症心身障害児者を社会全体で温かく守るための支援の充実を求める意見書（案）について 意見書詳細(PDFファイル:173.6KB)公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html"
     },
     {
-      "bill_id": "yamatotakada-r8-september-22",
+      "bill_id": "yamatokoriyama-r8-december-22",
       "level": "normal",
-      "summary": "「令和7年度大和高田市病院事業会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第9号として掲載されています。結果は「不認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度大和高田市病院事業会計決算の認定について」は、令和8年9月（第4回）定例会の公式審議結果に認第9号として掲載されています。結果は「不認定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-september-23",
-      "level": "normal",
-      "summary": "「令和8年度大和高田市一般会計補正予算（第3号）」は、令和8年9月（第4回）定例会の公式審議結果に議第34号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度大和高田市一般会計補正予算（第3号）」は、令和8年9月（第4回）定例会の公式審議結果に議第34号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-september-24",
-      "level": "normal",
-      "summary": "「令和8年度大和高田市国民健康保険事業特別会計補正予算（第1号）」は、令和8年9月（第4回）定例会の公式審議結果に議第35号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度大和高田市国民健康保険事業特別会計補正予算（第1号）」は、令和8年9月（第4回）定例会の公式審議結果に議第35号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-september-25",
-      "level": "normal",
-      "summary": "「令和8年度大和高田市介護保険事業特別会計補正予算（第2号）」は、令和8年9月（第4回）定例会の公式審議結果に議第36号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度大和高田市介護保険事業特別会計補正予算（第2号）」は、令和8年9月（第4回）定例会の公式審議結果に議第36号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-september-26",
-      "level": "normal",
-      "summary": "「令和8年度大和高田市後期高齢者医療保険事業特別会計補正予算（第1号）」は、令和8年9月（第4回）定例会の公式審議結果に議第37号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度大和高田市後期高齢者医療保険事業特別会計補正予算（第1号）」は、令和8年9月（第4回）定例会の公式審議結果に議第37号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-september-27",
-      "level": "normal",
-      "summary": "「令和8年度大和高田市休日診療所特別会計補正予算（第1号）」は、令和8年9月（第4回）定例会の公式審議結果に議第38号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度大和高田市休日診療所特別会計補正予算（第1号）」は、令和8年9月（第4回）定例会の公式審議結果に議第38号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-september-28",
-      "level": "normal",
-      "summary": "「令和8年度大和高田市下水道事業会計補正予算（第1号）」は、令和8年9月（第4回）定例会の公式審議結果に議第39号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度大和高田市下水道事業会計補正予算（第1号）」は、令和8年9月（第4回）定例会の公式審議結果に議第39号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-september-29",
-      "level": "normal",
-      "summary": "「大和高田市特別職の職員で常勤のものの給与に関する条例の一部改正について」は、令和8年9月（第4回）定例会の公式審議結果に議第40号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「大和高田市特別職の職員で常勤のものの給与に関する条例の一部改正について」は、令和8年9月（第4回）定例会の公式審議結果に議第40号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-september-30",
-      "level": "normal",
-      "summary": "「大和高田市税賦課徴収条例の一部改正について」は、令和8年9月（第4回）定例会の公式審議結果に議第41号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「大和高田市税賦課徴収条例の一部改正について」は、令和8年9月（第4回）定例会の公式審議結果に議第41号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-september-31",
-      "level": "normal",
-      "summary": "「大和高田市認可地縁団体印鑑条例の一部改正について」は、令和8年9月（第4回）定例会の公式審議結果に議第42号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「大和高田市認可地縁団体印鑑条例の一部改正について」は、令和8年9月（第4回）定例会の公式審議結果に議第42号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-september-32",
-      "level": "normal",
-      "summary": "「大和高田市印鑑条例の一部改正について」は、令和8年9月（第4回）定例会の公式審議結果に議第43号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「大和高田市印鑑条例の一部改正について」は、令和8年9月（第4回）定例会の公式審議結果に議第43号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-september-33",
-      "level": "normal",
-      "summary": "「大和高田市立総合体育館条例の一部改正について」は、令和8年9月（第4回）定例会の公式審議結果に議第44号として掲載されています。結果は「否決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「大和高田市立総合体育館条例の一部改正について」は、令和8年9月（第4回）定例会の公式審議結果に議第44号として掲載されています。結果は「否決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-september-34",
-      "level": "normal",
-      "summary": "「医療法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例について」は、令和8年9月（第4回）定例会の公式審議結果に議第45号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「医療法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例について」は、令和8年9月（第4回）定例会の公式審議結果に議第45号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-september-35",
-      "level": "normal",
-      "summary": "「大和高田市廃棄物の減量化、資源化及び適正処理に関する条例の一部改正について」は、令和8年9月（第4回）定例会の公式審議結果に議第46号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「大和高田市廃棄物の減量化、資源化及び適正処理に関する条例の一部改正について」は、令和8年9月（第4回）定例会の公式審議結果に議第46号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-september-36",
-      "level": "normal",
-      "summary": "「令和8年度大和高田市一般会計補正予算（第4号）」は、令和8年9月（第4回）定例会の公式審議結果に議第47号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度大和高田市一般会計補正予算（第4号）」は、令和8年9月（第4回）定例会の公式審議結果に議第47号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-september-37",
-      "level": "normal",
-      "summary": "「自治体病院に対する財政支援の拡充を求める意見書の提出について」は、令和8年9月（第4回）定例会の公式審議結果に発議第8号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「自治体病院に対する財政支援の拡充を求める意見書の提出について」は、令和8年9月（第4回）定例会の公式審議結果に発議第8号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-september-38",
-      "level": "normal",
-      "summary": "「大和高田市水洗便所改造資金貸付基金の滞納不明金及び下水道使用料賦課徴収漏れに関する調査特別委員会の廃止に関する決議について」は、令和8年9月（第4回）定例会の公式審議結果に発議第9号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「大和高田市水洗便所改造資金貸付基金の滞納不明金及び下水道使用料賦課徴収漏れに関する調査特別委員会の廃止に関する決議について」は、令和8年9月（第4回）定例会の公式審議結果に発議第9号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-september-39",
-      "level": "normal",
-      "summary": "「堀内大造市長に対する不信任決議」は、令和8年9月（第4回）定例会の公式審議結果に発議第10号として掲載されています。結果は「否決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「堀内大造市長に対する不信任決議」は、令和8年9月（第4回）定例会の公式審議結果に発議第10号として掲載されています。結果は「否決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-september-40",
-      "level": "normal",
-      "summary": "「堀内大造市長に対する辞職勧告決議」は、令和8年9月（第4回）定例会の公式審議結果に発議第11号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「堀内大造市長に対する辞職勧告決議」は、令和8年9月（第4回）定例会の公式審議結果に発議第11号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-september-41",
-      "level": "normal",
-      "summary": "「議員派遣について」は、令和8年9月（第4回）定例会の公式審議結果にその他として掲載されています。結果は「決定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議員派遣について」は、令和8年9月（第4回）定例会の公式審議結果にその他として掲載されています。結果は「決定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R80930.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-december-01",
-      "level": "normal",
-      "summary": "「会議録署名議員の指名」は、令和8年12月（第5回）定例会の公式審議結果にその他として掲載されています。結果は「指名」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「会議録署名議員の指名」は、令和8年12月（第5回）定例会の公式審議結果にその他として掲載されています。結果は「指名」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-december-02",
-      "level": "normal",
-      "summary": "「会期の決定について」は、令和8年12月（第5回）定例会の公式審議結果にその他として掲載されています。結果は「決定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「会期の決定について」は、令和8年12月（第5回）定例会の公式審議結果にその他として掲載されています。結果は「決定」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-december-03",
-      "level": "normal",
-      "summary": "「専決処分の報告について」は、令和8年12月（第5回）定例会の公式審議結果に報第14号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告について」は、令和8年12月（第5回）定例会の公式審議結果に報第14号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-december-04",
-      "level": "normal",
-      "summary": "「専決処分の報告について」は、令和8年12月（第5回）定例会の公式審議結果に報第15号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告について」は、令和8年12月（第5回）定例会の公式審議結果に報第15号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-december-05",
-      "level": "normal",
-      "summary": "「専決処分の報告について」は、令和8年12月（第5回）定例会の公式審議結果に報第16号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告について」は、令和8年12月（第5回）定例会の公式審議結果に報第16号として掲載されています。結果は「報告受理」でした。内訳は損害賠償の額の決定及び和解についてです。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-december-06",
-      "level": "normal",
-      "summary": "「令和8年度大和高田市一般会計補正予算（第5号）」は、令和8年12月（第5回）定例会の公式審議結果に議第48号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度大和高田市一般会計補正予算（第5号）」は、令和8年12月（第5回）定例会の公式審議結果に議第48号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-december-07",
-      "level": "normal",
-      "summary": "「令和8年度大和高田市国民健康保険事業特別会計補正予算（第2号）」は、令和8年12月（第5回）定例会の公式審議結果に議第49号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度大和高田市国民健康保険事業特別会計補正予算（第2号）」は、令和8年12月（第5回）定例会の公式審議結果に議第49号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-december-08",
-      "level": "normal",
-      "summary": "「令和8年度大和高田市国民健康保険天満診療所特別会計補正予算（第1号）」は、令和8年12月（第5回）定例会の公式審議結果に議第50号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度大和高田市国民健康保険天満診療所特別会計補正予算（第1号）」は、令和8年12月（第5回）定例会の公式審議結果に議第50号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-december-09",
-      "level": "normal",
-      "summary": "「令和8年度大和高田市介護保険事業特別会計補正予算（第3号）」は、令和8年12月（第5回）定例会の公式審議結果に議第51号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度大和高田市介護保険事業特別会計補正予算（第3号）」は、令和8年12月（第5回）定例会の公式審議結果に議第51号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-december-10",
-      "level": "normal",
-      "summary": "「令和8年度大和高田市後期高齢者医療保険事業特別会計補正予算（第2号）」は、令和8年12月（第5回）定例会の公式審議結果に議第52号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度大和高田市後期高齢者医療保険事業特別会計補正予算（第2号）」は、令和8年12月（第5回）定例会の公式審議結果に議第52号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-december-11",
-      "level": "normal",
-      "summary": "「令和8年度大和高田市休日診療所特別会計補正予算（第2号）」は、令和8年12月（第5回）定例会の公式審議結果に議第53号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度大和高田市休日診療所特別会計補正予算（第2号）」は、令和8年12月（第5回）定例会の公式審議結果に議第53号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-december-12",
-      "level": "normal",
-      "summary": "「令和8年度大和高田市下水道事業会計補正予算（第2号）」は、令和8年12月（第5回）定例会の公式審議結果に議第54号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度大和高田市下水道事業会計補正予算（第2号）」は、令和8年12月（第5回）定例会の公式審議結果に議第54号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-december-13",
-      "level": "normal",
-      "summary": "「令和8年度大和高田市病院事業会計補正予算（第2号）」は、令和8年12月（第5回）定例会の公式審議結果に議第55号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度大和高田市病院事業会計補正予算（第2号）」は、令和8年12月（第5回）定例会の公式審議結果に議第55号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-december-14",
-      "level": "normal",
-      "summary": "「議会の議員その他非常勤の職員の公務災害補償等に関する条例の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に議第56号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「議会の議員その他非常勤の職員の公務災害補償等に関する条例の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に議第56号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-december-15",
-      "level": "normal",
-      "summary": "「一般職の職員の給与等に関する条例及び大和高田市一般職の任期付職員の採用及び給与の特例に関する条例の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に議第57号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「一般職の職員の給与等に関する条例及び大和高田市一般職の任期付職員の採用及び給与の特例に関する条例の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に議第57号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-december-16",
-      "level": "normal",
-      "summary": "「特別職の職員で常勤のものの給与に関する条例の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に議第58号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「特別職の職員で常勤のものの給与に関する条例の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に議第58号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-december-17",
-      "level": "normal",
-      "summary": "「大和高田市立総合体育館条例の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に議第59号として掲載されています。結果は「否決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「大和高田市立総合体育館条例の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に議第59号として掲載されています。結果は「否決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-december-18",
-      "level": "normal",
-      "summary": "「大和高田市保育所条例の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に議第60号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「大和高田市保育所条例の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に議第60号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-december-19",
-      "level": "normal",
-      "summary": "「大和高田市子ども医療費助成条例等の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に議第61号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「大和高田市子ども医療費助成条例等の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に議第61号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-december-20",
-      "level": "normal",
-      "summary": "「大和高田市子どものための教育・保育に関する利用者負担等を定める条例の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に議第62号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「大和高田市子どものための教育・保育に関する利用者負担等を定める条例の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に議第62号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-december-21",
-      "level": "normal",
-      "summary": "「大和高田市下水道条例の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に議第63号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「大和高田市下水道条例の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に議第63号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-december-22",
-      "level": "normal",
-      "summary": "「権利の放棄について」は、令和8年12月（第5回）定例会の公式審議結果に議第64号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「権利の放棄について」は、令和8年12月（第5回）定例会の公式審議結果に議第64号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-december-23",
-      "level": "normal",
-      "summary": "「公の施設の区域外設置及び行政区域を異にする施設利用に関する協議について」は、令和8年12月（第5回）定例会の公式審議結果に議第65号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「公の施設の区域外設置及び行政区域を異にする施設利用に関する協議について」は、令和8年12月（第5回）定例会の公式審議結果に議第65号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-december-24",
-      "level": "normal",
-      "summary": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年12月（第5回）定例会の公式審議結果に議第66号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年12月（第5回）定例会の公式審議結果に議第66号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-december-25",
-      "level": "normal",
-      "summary": "「令和8年度大和高田市一般会計補正予算（第6号）」は、令和8年12月（第5回）定例会の公式審議結果に議第67号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度大和高田市一般会計補正予算（第6号）」は、令和8年12月（第5回）定例会の公式審議結果に議第67号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-december-26",
-      "level": "normal",
-      "summary": "「大和高田市議会の個人情報の保護に関する条例の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に発議第12号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「大和高田市議会の個人情報の保護に関する条例の一部改正について」は、令和8年12月（第5回）定例会の公式審議結果に発議第12号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-december-27",
-      "level": "normal",
-      "summary": "「障害厚生年金における「初診日」要件の運用見直しを求める意見書について」は、令和8年12月（第5回）定例会の公式審議結果に発議第13号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「障害厚生年金における「初診日」要件の運用見直しを求める意見書について」は、令和8年12月（第5回）定例会の公式審議結果に発議第13号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-december-28",
-      "level": "normal",
-      "summary": "「堀内大造市長の大和高田市政治倫理条例違反の疑いに対する調査特別委員会の廃止に関する決議」は、令和8年12月（第5回）定例会の公式審議結果に発議第14号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「堀内大造市長の大和高田市政治倫理条例違反の疑いに対する調査特別委員会の廃止に関する決議」は、令和8年12月（第5回）定例会の公式審議結果に発議第14号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
-    },
-    {
-      "bill_id": "yamatotakada-r8-december-29",
-      "level": "normal",
-      "summary": "「堀内大造市長に対する問責決議」は、令和8年12月（第5回）定例会の公式審議結果に発議第15号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「堀内大造市長に対する問責決議」は、令和8年12月（第5回）定例会の公式審議結果に発議第15号として掲載されています。結果は「原案可決」でした。公式資料（大和高田市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R081211.pdf"
+      "summary": "「地方公共団体の情報システム標準化に伴うセキュリティ対策の強化を求める意見書（案）について」は、令和8年第4回市議会定例会の公式資料に意見書案第17号として掲載されています。結果は「原案可決 (賛成全員）」でした。公式資料の説明: 意見書案第17号 地方公共団体の情報システム標準化に伴うセキュリティ対策の強化を求める意見書（案）について 意見書詳細(PDFファイル:155.5KB)公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "body": "「地方公共団体の情報システム標準化に伴うセキュリティ対策の強化を求める意見書（案）について」は、令和8年第4回市議会定例会の公式資料に意見書案第17号として掲載されています。結果は「原案可決 (賛成全員）」でした。公式資料の説明: 意見書案第17号 地方公共団体の情報システム標準化に伴うセキュリティ対策の強化を求める意見書（案）について 意見書詳細(PDFファイル:155.5KB)公式資料（大和郡山市公式ウェブサイト市議会ページ）に基づきます。",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/kekka/r08/17328.html"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-june",
-      "member_name": "戸谷仁史",
-      "faction": "あたらしい風",
+      "member_name": "河田和美",
+      "faction": "公明党",
       "topics": [
-        "大和高田市病院事業会計について",
-        "災害に対する準備について"
+        "子育て応援とICT活用について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0806.pdf",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/1/tsunagari2608_gikai.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-june",
-      "member_name": "植田龍一",
-      "faction": "あたらしい風",
+      "member_name": "德野衆",
+      "faction": "日本共産党議員団",
       "topics": [
-        "市長の政治姿勢について",
-        "道路・歩道の安全について"
+        "水対策について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0806.pdf",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/1/tsunagari2608_gikai.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-june",
-      "member_name": "堀口由美",
-      "faction": "絆",
+      "member_name": "堀川力",
+      "faction": "政友会",
       "topics": [
-        "子育て支援アプリの活用と母子手帳のデジタル化について",
-        "高田千本桜を未来へつなぐ取り組みについて"
+        "史跡郡山城跡及び郡山城跡公園について",
+        "分教室「ASU」について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0806.pdf",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/1/tsunagari2608_gikai.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-june",
-      "member_name": "沢田洋子",
-      "faction": "日本共産党",
+      "member_name": "乾充徳",
+      "faction": "豊政・日本維新の会",
       "topics": [
-        "学童ホームの業務委託について",
-        "補正予算の編成について"
+        "子どもの交通安全、指導について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0806.pdf",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/1/tsunagari2608_gikai.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-june",
-      "member_name": "所進",
-      "faction": "日本共産党",
+      "member_name": "冨野孝之",
+      "faction": "政和会",
       "topics": [
-        "部活動地域移行の影響について",
-        "第10期介護保険計画について"
+        "業務改善の取組について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0806.pdf",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/1/tsunagari2608_gikai.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-june",
-      "member_name": "向川征秀",
-      "faction": "日本共産党",
+      "member_name": "下地敦志",
+      "faction": "豊政・日本維新の会",
       "topics": [
-        "桜並木の保全について",
-        "物価高騰対策について",
-        "外国人住民への日本語コミュニケーション支援について",
-        "成年後見制度の利用支援について"
+        "待機児童と公園について",
+        "学校と幼稚園について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0806.pdf",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/1/tsunagari2608_gikai.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-june",
-      "member_name": "米田昌玄",
-      "faction": "公明党",
+      "member_name": "林浩史",
+      "faction": "政友会",
       "topics": [
-        "市立病院の建て替えについて"
+        "少子化対策について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0806.pdf",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/1/tsunagari2608_gikai.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-june",
-      "member_name": "砂原弘治",
+      "member_name": "村田俊太郎",
       "faction": "公明党",
       "topics": [
-        "大字（町・自治会）防犯灯維持費助成について",
-        "児童ホーム待機児童対策について"
+        "地域通貨について",
+        "市民サービスについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0806.pdf",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/1/tsunagari2608_gikai.pdf",
       "sort_order": 8
     },
     {
       "session_id": "r8-june",
-      "member_name": "弓場義文",
-      "faction": "改新高田",
+      "member_name": "丸谷利一",
+      "faction": "豊政・日本維新の会",
       "topics": [
-        "市民サービス向上に向けたWi-Fi環境整備について",
-        "匿名・流動型犯罪グループ（トクリュウ）対策について",
-        "さざんかホールの有効活用について"
+        "高齢者福祉について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0806.pdf",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/1/tsunagari2608_gikai.pdf",
       "sort_order": 9
     },
     {
       "session_id": "r8-june",
-      "member_name": "橋本俊哉",
-      "faction": "改新高田",
+      "member_name": "西村千鶴子",
+      "faction": "政友会",
       "topics": [
-        "行政における生成ＡＩ活用について",
-        "高田商業高校の魅力向上について"
+        "コミュニティ・スクールの推進について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0806.pdf",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/1/tsunagari2608_gikai.pdf",
       "sort_order": 10
     },
     {
       "session_id": "r8-june",
-      "member_name": "南幾一郎",
-      "faction": "改新高田",
+      "member_name": "福田浩実",
+      "faction": "公明党",
       "topics": [
-        "教育問題について"
+        "観光施策について",
+        "孫育てについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0806.pdf",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/1/tsunagari2608_gikai.pdf",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "鈴木健嗣",
+      "faction": "政和会",
+      "topics": [
+        "本市の防災への取組について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/1/tsunagari2608_gikai.pdf",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "中村尊裕",
+      "faction": "豊政・日本維新の会",
+      "topics": [
+        "障害福祉サービス事業所の適正運営と利用者保護について",
+        "不登校児童生徒への支援について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/1/tsunagari2608_gikai.pdf",
+      "sort_order": 13
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "北野伊津子",
+      "faction": "日本共産党議員団",
+      "topics": [
+        "自主防災組織活動について",
+        "生活保護行政について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/1/tsunagari2608_gikai.pdf",
+      "sort_order": 14
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "上田健二",
+      "faction": "日本共産党議員団",
+      "topics": [
+        "在留外国人について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/1/tsunagari2608_gikai.pdf",
+      "sort_order": 15
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "中村尊裕",
+      "faction": "豊政・日本維新の会",
+      "topics": [
+        "「選ばれる大和郡山市」への転換について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/1/2611_gikai.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "冨野孝之",
+      "faction": "政和会",
+      "topics": [
+        "酷暑について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/1/2611_gikai.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "下地敦志",
+      "faction": "豊政・日本維新の会",
+      "topics": [
+        "高さ規制の緩和について",
+        "広域行政の推進について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/1/2611_gikai.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "北野伊津子",
+      "faction": "日本共産党議員団",
+      "topics": [
+        "クビアカツヤカミキリ対策について",
+        "子どもの医療費助成について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/1/2611_gikai.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "河田和美",
+      "faction": "公明党",
+      "topics": [
+        "実効性のある災害対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/1/2611_gikai.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "丸谷利一",
+      "faction": "豊政・日本維新の会",
+      "topics": [
+        "外出支援策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/1/2611_gikai.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "鈴木健嗣",
+      "faction": "政和会",
+      "topics": [
+        "リノベーションまちづくりの取組みについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/1/2611_gikai.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "林浩史",
+      "faction": "政友会",
+      "topics": [
+        "蟹川の治水対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/1/2611_gikai.pdf",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "上田健二",
+      "faction": "日本共産党議員団",
+      "topics": [
+        "障害施策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/1/2611_gikai.pdf",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "福田浩実",
+      "faction": "公明党",
+      "topics": [
+        "学校における働き方改革について",
+        "健康管理について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/1/2611_gikai.pdf",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "德野衆",
+      "faction": "日本共産党議員団",
+      "topics": [
+        "介護保険について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/1/2611_gikai.pdf",
       "sort_order": 11
     },
     {
       "session_id": "r8-september",
-      "member_name": "堀口由美",
-      "faction": "絆",
+      "member_name": "堀川力",
+      "faction": "政友会",
       "topics": [
-        "災害発生時における実効性のある防災体制について",
-        "幼保再編の今後の方向性について"
+        "学童保育について",
+        "災害発生時の対応について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0809.pdf",
-      "sort_order": 1
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/1/2611_gikai.pdf",
+      "sort_order": 12
     },
     {
       "session_id": "r8-september",
-      "member_name": "向川征秀",
-      "faction": "日本共産党",
-      "topics": [
-        "改良住宅について",
-        "五歳児健診の実施について",
-        "福祉医療費助成制度について",
-        "熱中症対策について",
-        "市長の政治倫理について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0809.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "所進",
-      "faction": "日本共産党",
-      "topics": [
-        "浸水対策について",
-        "防災対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0809.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "沢田洋子",
-      "faction": "日本共産党",
-      "topics": [
-        "奈良県水道企業団について",
-        "聴覚障がい者・児への支援について",
-        "不登校児童への支援と対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0809.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "米田昌玄",
+      "member_name": "村田俊太郎",
       "faction": "公明党",
       "topics": [
-        "市立病院の建替について"
+        "終活支援について",
+        "加齢性難聴について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0809.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "砂原弘治",
-      "faction": "公明党",
-      "topics": [
-        "ごみ収集車について",
-        "ごみ分別収集カレンダーについて",
-        "防災減災について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0809.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "弓場義文",
-      "faction": "改新高田",
-      "topics": [
-        "市内県管理河川の適正な維持管理について",
-        "市内アンダーパスの冠水対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0809.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "植田龍一",
-      "faction": "あたらしい風",
-      "topics": [
-        "市長の政治姿勢について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0809.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "戸谷仁史",
-      "faction": "あたらしい風",
-      "topics": [
-        "堀内大造氏の７年半の実績について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0809.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "島田宗彦",
-      "faction": null,
-      "topics": [
-        "市役所窓口における各種申請書類等においての押印廃止の運用状況について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R0809.pdf",
-      "sort_order": 10
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/1/2611_gikai.pdf",
+      "sort_order": 13
     },
     {
       "session_id": "r8-december",
-      "member_name": "所進",
-      "faction": "日本共産党",
+      "member_name": "西村千鶴子",
+      "faction": "政友会",
       "topics": [
-        "中央公民館について",
-        "桜華殿について"
+        "リサイクルと温室効果ガス（CO₂）排出削減について",
+        "自治振興について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R812.pdf",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/situmon1214.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-december",
-      "member_name": "沢田洋子",
-      "faction": "日本共産党",
+      "member_name": "林浩史",
+      "faction": "政友会",
       "topics": [
-        "大和高田市こども計画について",
-        "公共施設の利用基準について",
-        "児童ホームの運営委託について"
+        "高齢者福祉について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R812.pdf",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/situmon1214.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-december",
-      "member_name": "向川征秀",
-      "faction": "日本共産党",
+      "member_name": "鈴木健嗣",
+      "faction": "政和会",
       "topics": [
-        "青少年会館について",
-        "都市公園について",
-        "特別支援学級について"
+        "大河ドラマ放送終了後の観光振興と地域活性化について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R812.pdf",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/situmon1214.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-december",
-      "member_name": "砂原弘治",
-      "faction": "公明党",
+      "member_name": "乾充徳",
+      "faction": "豊政・日本維新の会",
       "topics": [
-        "ＲＳウイルス感染症について",
-        "市立病院駐車場について"
+        "リニア中央新幹線中間駅を見据えたまちづくりについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R812.pdf",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/situmon1214.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-december",
-      "member_name": "弓場義文",
-      "faction": "改新高田",
+      "member_name": "冨野孝之",
+      "faction": "政和会",
       "topics": [
-        "ふるさと教育の推進と郷土愛の醸成について",
-        "公共下水道の整備状況と今後の整備方針について"
+        "外国人との共生について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R812.pdf",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/situmon1214.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-december",
-      "member_name": "橋本俊哉",
-      "faction": "改新高田",
+      "member_name": "北野伊津子",
+      "faction": "日本共産党議員団",
       "topics": [
-        "行政ＤＸの推進とＡＩ活用について",
-        "総合体育館の今後のあり方について"
+        "通学路の安全確保について",
+        "就労継続支援事業について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R812.pdf",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/situmon1214.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-december",
-      "member_name": "南幾一郎",
-      "faction": "改新高田",
+      "member_name": "中村尊裕",
+      "faction": "豊政・日本維新の会",
       "topics": [
-        "中期財政見通しの問題について"
+        "市民の命と暮らしを守る行政のあり方について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R812.pdf",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/situmon1214.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-december",
-      "member_name": "植田龍一",
-      "faction": "あたらしい風",
+      "member_name": "上田健二",
+      "faction": "日本共産党議員団",
       "topics": [
-        "スポーツの振興について",
-        "中学校部活動の地域移行について",
-        "下水道行政について"
+        "補聴器について",
+        "外出支援について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R812.pdf",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/situmon1214.pdf",
       "sort_order": 8
     },
     {
       "session_id": "r8-december",
-      "member_name": "戸谷仁史",
-      "faction": "あたらしい風",
+      "member_name": "河田和美",
+      "faction": "公明党",
       "topics": [
-        "学校内外での子供たちへの対応について",
-        "中期財政見通しとＦＭについて"
+        "市民に届く情報発信と地域情報の見える化について",
+        "学校図書館への新聞配備について",
+        "5歳児健康診査について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R812.pdf",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/situmon1214.pdf",
       "sort_order": 9
     },
     {
       "session_id": "r8-december",
-      "member_name": "森本尚順",
-      "faction": "絆",
+      "member_name": "下地敦志",
+      "faction": "豊政・日本維新の会",
       "topics": [
-        "今後の市政について"
+        "里山の駅風とんぼについて",
+        "医療崩壊対策と健康維持について",
+        "市長の投資商品の中立性について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R812.pdf",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/situmon1214.pdf",
       "sort_order": 10
     },
     {
       "session_id": "r8-december",
-      "member_name": "堀口由美",
-      "faction": "絆",
+      "member_name": "堀川力",
+      "faction": "政友会",
       "topics": [
-        "幼保再編計画（案）について",
-        "中期財政見通しを踏まえた今後の市政運営について"
+        "集中改革プラン「リメイク大和郡山」について",
+        "学校体育館への空調整備について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.yamatotakada.nara.jp/material/files/group/48/R812.pdf",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/situmon1214.pdf",
       "sort_order": 11
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "村田俊太郎",
+      "faction": "公明党",
+      "topics": [
+        "就労支援について",
+        "パーキング・パーミット制度について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/situmon1214.pdf",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "德野衆",
+      "faction": "日本共産党議員団",
+      "topics": [
+        "避難所について",
+        "介護相談について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/situmon1214.pdf",
+      "sort_order": 13
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "福田浩実",
+      "faction": "公明党",
+      "topics": [
+        "保健センターと健康について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/situmon1214.pdf",
+      "sort_order": 14
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "萬津力則",
-      "role": "議長",
-      "faction": "絆",
-      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
+      "name": "福田浩実",
+      "role": null,
+      "faction": "公明党",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/kaiha0609.pdf"
     },
     {
       "seat_number": 2,
-      "name": "森本尚順",
+      "name": "村田俊太郎",
       "role": null,
-      "faction": "絆",
-      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
+      "faction": "公明党",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/kaiha0609.pdf"
     },
     {
       "seat_number": 3,
-      "name": "弓場義文",
+      "name": "北野伊津子",
       "role": null,
-      "faction": "改新高田",
-      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
+      "faction": "日本共産党議員団",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/kaiha0609.pdf"
     },
     {
       "seat_number": 4,
-      "name": "南幾一郎",
+      "name": "上田健二",
       "role": null,
-      "faction": "改新高田",
-      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
+      "faction": "日本共産党議員団",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/kaiha0609.pdf"
     },
     {
       "seat_number": 5,
-      "name": "堀口由美",
+      "name": "金銅成悟",
       "role": null,
-      "faction": "絆",
-      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
+      "faction": "政友会",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/kaiha0609.pdf"
     },
     {
       "seat_number": 6,
-      "name": "米田昌玄",
+      "name": "中村尊裕",
       "role": null,
-      "faction": "公明党",
-      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
+      "faction": "豊政・日本維新の会",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/kaiha0609.pdf"
     },
     {
       "seat_number": 7,
-      "name": "横田誠治",
-      "role": "副議長",
+      "name": "河田和美",
+      "role": null,
       "faction": "公明党",
-      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/kaiha0609.pdf"
     },
     {
       "seat_number": 8,
-      "name": "砂原弘治",
+      "name": "堀川力",
       "role": null,
-      "faction": "公明党",
-      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
+      "faction": "政友会",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/kaiha0609.pdf"
     },
     {
       "seat_number": 9,
-      "name": "橋本俊哉",
+      "name": "乾充徳",
       "role": null,
-      "faction": "改新高田",
-      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
+      "faction": "豊政・日本維新の会",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/kaiha0609.pdf"
     },
     {
       "seat_number": 10,
-      "name": "島田宗彦",
+      "name": "德野衆",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
+      "faction": "日本共産党議員団",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/kaiha0609.pdf"
     },
     {
       "seat_number": 11,
-      "name": "仲本博文",
+      "name": "丸谷利一",
       "role": null,
-      "faction": "絆",
-      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
+      "faction": "豊政・日本維新の会",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/kaiha0609.pdf"
     },
     {
       "seat_number": 12,
-      "name": "西川繁和",
+      "name": "下地敦志",
       "role": null,
-      "faction": "あたらしい風",
-      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
+      "faction": "豊政・日本維新の会",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/kaiha0609.pdf"
     },
     {
       "seat_number": 13,
-      "name": "向川征秀",
+      "name": "遊田直秋",
       "role": null,
-      "faction": "日本共産党",
-      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
+      "faction": "豊政・日本維新の会",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/kaiha0609.pdf"
     },
     {
       "seat_number": 14,
-      "name": "所進",
-      "role": null,
-      "faction": "日本共産党",
-      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
+      "name": "東川勇夫",
+      "role": "議長",
+      "faction": "政友会",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/kaiha0609.pdf"
     },
     {
       "seat_number": 15,
-      "name": "沢田洋子",
+      "name": "西村千鶴子",
       "role": null,
-      "faction": "日本共産党",
-      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
+      "faction": "政友会",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/kaiha0609.pdf"
     },
     {
       "seat_number": 16,
-      "name": "戸谷仁史",
+      "name": "林浩史",
       "role": null,
-      "faction": "あたらしい風",
-      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
+      "faction": "政友会",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/kaiha0609.pdf"
     },
     {
       "seat_number": 17,
-      "name": "植田龍一",
+      "name": "鈴木健嗣",
       "role": null,
-      "faction": "あたらしい風",
-      "source_url": "https://www.city.yamatotakada.nara.jp/soshikikarasagasu/gikaijimukyoku/yamatotakadashigikai/6/5581.html"
+      "faction": "政和会",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/kaiha0609.pdf"
+    },
+    {
+      "seat_number": 18,
+      "name": "冨野孝之",
+      "role": null,
+      "faction": "政和会",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/kaiha0609.pdf"
+    },
+    {
+      "seat_number": 19,
+      "name": "吉川幸喜",
+      "role": "副議長",
+      "faction": null,
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/kaiha0609.pdf"
+    },
+    {
+      "seat_number": 20,
+      "name": "西川貴雄",
+      "role": null,
+      "faction": "政和会",
+      "source_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/46/kaiha0609.pdf"
     }
   ]
 }
