@@ -1,59 +1,37 @@
 {
   "sessions": [
     {
-      "id": "r8-may-extra",
-      "name": "令和8年第1回臨時会",
-      "kind": "臨時会",
-      "starts_on": "2026-05-08",
-      "ends_on": "2026-05-08",
-      "status": "held",
-      "sort_order": 1,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/6.pdf",
-      "summary": "副議長の選出、議会運営委員会委員の選任、監査委員の選任同意、専決処分の承認5件、契約1件、その他3件の計12件を収録（村報とつかわ2026年6月号議会だより）。議案番号は公式掲載がなく種別のみ記録。"
-    },
-    {
       "id": "r8-june",
-      "name": "令和8年第2回定例会",
+      "name": "令和8年第2回下北山村議会定例会（6月）",
       "kind": "定例会",
-      "starts_on": "2026-06-11",
-      "ends_on": "2026-06-12",
+      "starts_on": "2026-06-08",
+      "ends_on": "2026-06-08",
       "status": "held",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/c85af6047d35ac805c5a241723a33df262edbbde.pdf",
+      "sort_order": 1,
+      "summary": "6月8日の1日間。議案14件（専決処分の承認7件・条例の改正2件・人事2件・補正予算3件）が上程され、全議案が承認及び原案どおり同意、並びに原案どおり可決決定されました。一般質問は議員2名。その他報告関係事項23件の報告がありました（広報下北山2026年7月号）。"
+    },
+    {
+      "id": "r8-sept",
+      "name": "令和8年第3回下北山村議会定例会（9月）",
+      "kind": "定例会",
+      "starts_on": "2026-09-04",
+      "ends_on": "2026-09-09",
+      "status": "held",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf",
       "sort_order": 2,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/9.pdf",
-      "summary": "報告1件・補正予算4件・条例1件・契約1件の計7件と一般質問5人を収録（村報とつかわ2026年9月号議会だより）。"
+      "summary": "9月4日から9月9日までの6日間（休日含む）。議案17件（専決処分の承認1件・計画の策定1件・計画の変更1件・条例の改正6件・条例の制定1件・債権の放棄1件・補正予算6件）と決算認定9件が上程され、すべて原案通り可決・認定されました。一般質問は議員2名。その他報告関係13件の報告がありました（広報下北山2026年10月号）。"
     },
     {
-      "id": "r8-july-extra",
-      "name": "令和8年第2回臨時会",
-      "kind": "臨時会",
-      "starts_on": "2026-07-27",
-      "ends_on": "2026-07-27",
+      "id": "r8-dec",
+      "name": "令和8年第4回下北山村議会定例会（12月）",
+      "kind": "定例会",
+      "starts_on": "2026-12-11",
+      "ends_on": "2026-12-11",
       "status": "held",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/e7fdcb39fd40d68d8c12146b183c2f7d3fbbc0ef.pdf",
       "sort_order": 3,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/9.pdf",
-      "summary": "専決処分の承認1件・補正予算1件・契約1件の計3件を収録（村報とつかわ2026年9月号議会だより）。"
-    },
-    {
-      "id": "r8-september",
-      "name": "令和8年第3回定例会",
-      "kind": "定例会",
-      "starts_on": "2026-09-14",
-      "ends_on": "2026-09-17",
-      "status": "held",
-      "sort_order": 4,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf",
-      "summary": "報告2件・決算認定2件・補正予算5件・条例7件・人事1件・契約2件の計19件と一般質問6人を収録（村報とつかわ2026年11月号議会だより）。"
-    },
-    {
-      "id": "r8-december",
-      "name": "令和8年12月定例会",
-      "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
-      "status": "held",
-      "sort_order": 5,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/",
-      "summary": "議案一覧・審議結果・一般質問は公式サイトで未公表のため0件収録（村報とつかわ最新2026年12月号に議会だより掲載なし）。"
+      "summary": "12月11日の1日間。議案15件（条例の一部改正6件・条例の制定1件・規約の変更1件・補正予算6件・議会より発議1件）が上程され、すべての議案が原案どおり可決決定されました。一般質問は議員2名。執行部より17件の報告の他、議会より議会会議規則の一部を改正する規則についての報告が1件ありました（広報下北山2027年1月号）。"
     },
     {
       "id": "r9-march",
@@ -62,943 +40,1117 @@
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "sort_order": 6,
-      "source_url": "https://www.vill.totsukawa.lg.jp/administration/gikai/index.html",
-      "summary": "開催予定（定例会は年4回、3月・6月・9月・12月）。日程・議案は公式未公表。"
+      "source_url": "https://www.vill.shimokitayama.nara.jp/yakuba/yakuba3.html",
+      "sort_order": 4,
+      "summary": "開催予定です。日程・議案は公式サイトで未公表です。"
     }
   ],
   "bills": [
     {
-      "id": "totsukawa-r8-may-extra-01",
-      "session_id": "r8-may-extra",
-      "kind": "選挙",
-      "number_label": "選挙",
-      "title": "副議長の選出について",
-      "result": "選出",
-      "sort_order": 1,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/6.pdf",
-      "source_is_pdf": true
+      "id": "shimokitayama-r8-june-01",
+      "session_id": "r8-june",
+      "number_label": "承認",
+      "kind": "承認",
+      "title": "下北山村税条例の一部を改正する条例について",
+      "result": "承認",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/c85af6047d35ac805c5a241723a33df262edbbde.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
     },
     {
-      "id": "totsukawa-r8-may-extra-02",
-      "session_id": "r8-may-extra",
-      "kind": "選任",
-      "number_label": "選任",
-      "title": "議会運営委員会委員の選任について",
-      "result": "選任",
-      "sort_order": 2,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/6.pdf",
-      "source_is_pdf": true
+      "id": "shimokitayama-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "承認",
+      "kind": "承認",
+      "title": "下北山村国民健康保険税条例の一部を改正する条例について",
+      "result": "承認",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/c85af6047d35ac805c5a241723a33df262edbbde.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
     },
     {
-      "id": "totsukawa-r8-may-extra-03",
-      "session_id": "r8-may-extra",
-      "kind": "同意",
+      "id": "shimokitayama-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "承認",
+      "kind": "承認",
+      "title": "令和7年度下北山村一般会計補正予算（第8号）",
+      "result": "承認",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/c85af6047d35ac805c5a241723a33df262edbbde.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "shimokitayama-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "承認",
+      "kind": "承認",
+      "title": "令和7年度下北山村国民健康保険特別会計補正予算（第4号）",
+      "result": "承認",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/c85af6047d35ac805c5a241723a33df262edbbde.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "shimokitayama-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "承認",
+      "kind": "承認",
+      "title": "令和7年度下北山村国民健康保険特別会計補正予算（第5号）",
+      "result": "承認",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/c85af6047d35ac805c5a241723a33df262edbbde.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "shimokitayama-r8-june-06",
+      "session_id": "r8-june",
+      "number_label": "承認",
+      "kind": "承認",
+      "title": "令和7年度下北山村国民健康保険診療所特別会計補正予算（第5号）",
+      "result": "承認",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/c85af6047d35ac805c5a241723a33df262edbbde.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "shimokitayama-r8-june-07",
+      "session_id": "r8-june",
+      "number_label": "承認",
+      "kind": "承認",
+      "title": "令和7年度下北山村後期高齢者医療特別会計補正予算（第4号）",
+      "result": "承認",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/c85af6047d35ac805c5a241723a33df262edbbde.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "shimokitayama-r8-june-08",
+      "session_id": "r8-june",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "下北山村過疎地域における固定資産税の課税免除に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/c85af6047d35ac805c5a241723a33df262edbbde.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "shimokitayama-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "下北山村消防団員等公務災害補償条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/c85af6047d35ac805c5a241723a33df262edbbde.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "shimokitayama-r8-june-10",
+      "session_id": "r8-june",
       "number_label": "同意",
-      "title": "監査委員の選任について",
-      "result": "同意",
-      "sort_order": 3,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/6.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-may-extra-04",
-      "session_id": "r8-may-extra",
-      "kind": "承認",
-      "number_label": "承認",
-      "title": "令和7年度十津川村一般会計補正予算（第9号）の専決処分の承認について",
-      "result": "承認",
-      "sort_order": 4,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/6.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-may-extra-05",
-      "session_id": "r8-may-extra",
-      "kind": "承認",
-      "number_label": "承認",
-      "title": "十津川村税条例の一部を改正する条例の専決処分の承認について",
-      "result": "承認",
-      "sort_order": 5,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/6.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-may-extra-06",
-      "session_id": "r8-may-extra",
-      "kind": "承認",
-      "number_label": "承認",
-      "title": "十津川村国民健康保険税条例の一部を改正する条例の専決処分の承認について",
-      "result": "承認",
-      "sort_order": 6,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/6.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-may-extra-07",
-      "session_id": "r8-may-extra",
-      "kind": "承認",
-      "number_label": "承認",
-      "title": "令和8年度十津川村一般会計補正予算（第1号）の専決処分の承認について",
-      "result": "承認",
-      "sort_order": 7,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/6.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-may-extra-08",
-      "session_id": "r8-may-extra",
-      "kind": "承認",
-      "number_label": "承認",
-      "title": "十津川村介護保険条例の一部を改正する条例の専決処分の承認について",
-      "result": "承認",
-      "sort_order": 8,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/6.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-may-extra-09",
-      "session_id": "r8-may-extra",
-      "kind": "契約",
-      "number_label": "契約",
-      "title": "工事変更請負契約の締結について（旧西川第二小学校解体工事）",
-      "result": "可決",
-      "sort_order": 9,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/6.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-may-extra-10",
-      "session_id": "r8-may-extra",
-      "kind": "その他",
-      "number_label": "その他",
-      "title": "消防団車両の購入について",
-      "result": "可決",
-      "sort_order": 10,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/6.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-may-extra-11",
-      "session_id": "r8-may-extra",
-      "kind": "その他",
-      "number_label": "その他",
-      "title": "し尿車（3トン）の購入について",
-      "result": "可決",
-      "sort_order": 11,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/6.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-may-extra-12",
-      "session_id": "r8-may-extra",
-      "kind": "その他",
-      "number_label": "その他",
-      "title": "損害賠償の額の決定について",
-      "result": "決定",
-      "sort_order": 12,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/6.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-june-01",
-      "session_id": "r8-june",
-      "kind": "報告",
-      "number_label": "報告",
-      "title": "繰越明許費繰越計算書について",
-      "result": "報告受理",
-      "sort_order": 1,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/9.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-june-02",
-      "session_id": "r8-june",
-      "kind": "議案",
-      "number_label": "議案",
-      "title": "令和8年度十津川村一般会計補正予算（第2号）",
-      "result": "可決",
-      "sort_order": 2,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/9.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-june-03",
-      "session_id": "r8-june",
-      "kind": "議案",
-      "number_label": "議案",
-      "title": "令和8年度十津川村国民健康保険診療所事業特別会計補正予算（第1号）",
-      "result": "可決",
-      "sort_order": 3,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/9.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-june-04",
-      "session_id": "r8-june",
-      "kind": "議案",
-      "number_label": "議案",
-      "title": "令和8年度十津川村介護保険事業特別会計補正予算（第1号）",
-      "result": "可決",
-      "sort_order": 4,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/9.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-june-05",
-      "session_id": "r8-june",
-      "kind": "議案",
-      "number_label": "議案",
-      "title": "令和8年度十津川村貯木場等維持管理事業特別会計補正予算（第1号）",
-      "result": "可決",
-      "sort_order": 5,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/9.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-june-06",
-      "session_id": "r8-june",
-      "kind": "議案",
-      "number_label": "議案",
-      "title": "職員の特殊勤務手当に関する条例の一部を改正する条例",
-      "result": "可決",
-      "sort_order": 6,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/9.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-june-07",
-      "session_id": "r8-june",
-      "kind": "契約",
-      "number_label": "契約",
-      "title": "電子カルテシステム一式の購入について",
-      "result": "可決",
-      "sort_order": 7,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/9.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-july-extra-01",
-      "session_id": "r8-july-extra",
-      "kind": "承認",
-      "number_label": "承認",
-      "title": "十津川村消防団員等公務災害補償条例の一部を改正する条例の専決処分の承認について",
-      "result": "承認",
-      "sort_order": 1,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/9.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-july-extra-02",
-      "session_id": "r8-july-extra",
-      "kind": "議案",
-      "number_label": "議案",
-      "title": "令和8年度十津川村一般会計補正予算（第3号）",
-      "result": "可決",
-      "sort_order": 2,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/9.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-july-extra-03",
-      "session_id": "r8-july-extra",
-      "kind": "契約",
-      "number_label": "契約",
-      "title": "工事請負契約の締結について（谷瀬の吊り橋周辺整備工事）",
-      "result": "可決",
-      "sort_order": 3,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/9.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-september-01",
-      "session_id": "r8-september",
-      "kind": "報告",
-      "number_label": "報告",
-      "title": "令和7年度十津川観光開発株式会社経営状況の報告について",
-      "result": "報告受理",
-      "sort_order": 1,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-september-02",
-      "session_id": "r8-september",
-      "kind": "報告",
-      "number_label": "報告",
-      "title": "令和7年度健全化判断比率等について",
-      "result": "報告受理",
-      "sort_order": 2,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-september-03",
-      "session_id": "r8-september",
-      "kind": "認定",
-      "number_label": "認定",
-      "title": "令和7年度十津川村各会計歳入歳出決算認定について",
-      "result": "認定",
-      "sort_order": 3,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-september-04",
-      "session_id": "r8-september",
-      "kind": "認定",
-      "number_label": "認定",
-      "title": "令和7年度十津川村簡易水道事業会計剰余金の処分及び決算認定について",
-      "result": "認定",
-      "sort_order": 4,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-september-05",
-      "session_id": "r8-september",
-      "kind": "議案",
-      "number_label": "議案",
-      "title": "令和8年度十津川村一般会計補正予算（第4号）",
-      "result": "可決",
-      "sort_order": 5,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-september-06",
-      "session_id": "r8-september",
-      "kind": "議案",
-      "number_label": "議案",
-      "title": "令和8年度十津川村国民健康保険事業特別会計補正予算（第1号）",
-      "result": "可決",
-      "sort_order": 6,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-september-07",
-      "session_id": "r8-september",
-      "kind": "議案",
-      "number_label": "議案",
-      "title": "令和8年度十津川村後期高齢者医療特別会計補正予算（第1号）",
-      "result": "可決",
-      "sort_order": 7,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-september-08",
-      "session_id": "r8-september",
-      "kind": "議案",
-      "number_label": "議案",
-      "title": "令和8年度十津川村介護保険事業特別会計補正予算（第2号）",
-      "result": "可決",
-      "sort_order": 8,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-september-09",
-      "session_id": "r8-september",
-      "kind": "議案",
-      "number_label": "議案",
-      "title": "令和8年度十津川村簡易水道事業会計補正予算（第1号）",
-      "result": "可決",
-      "sort_order": 9,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-september-10",
-      "session_id": "r8-september",
-      "kind": "議案",
-      "number_label": "議案",
-      "title": "十津川村監査委員に関する条例の一部を改正する条例",
-      "result": "可決",
-      "sort_order": 10,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-september-11",
-      "session_id": "r8-september",
-      "kind": "議案",
-      "number_label": "議案",
-      "title": "十津川村村営バス利用料金徴収条例の一部を改正する条例",
-      "result": "可決",
-      "sort_order": 11,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-september-12",
-      "session_id": "r8-september",
-      "kind": "議案",
-      "number_label": "議案",
-      "title": "十津川村デマンド型乗合タクシーの運行に関する条例の一部を改正する条例",
-      "result": "可決",
-      "sort_order": 12,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-september-13",
-      "session_id": "r8-september",
-      "kind": "議案",
-      "number_label": "議案",
-      "title": "十津川村子ども医療費助成条例等の一部を改正する条例",
-      "result": "可決",
-      "sort_order": 13,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-september-14",
-      "session_id": "r8-september",
-      "kind": "議案",
-      "number_label": "議案",
-      "title": "十津川村簡易水道事業の設置等に関する条例の一部を改正する条例",
-      "result": "可決",
-      "sort_order": 14,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-september-15",
-      "session_id": "r8-september",
-      "kind": "議案",
-      "number_label": "議案",
-      "title": "十津川村簡易水道事業の剰余金の処分等に関する条例",
-      "result": "可決",
-      "sort_order": 15,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-september-16",
-      "session_id": "r8-september",
-      "kind": "議案",
-      "number_label": "議案",
-      "title": "十津川村消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例",
-      "result": "可決",
-      "sort_order": 16,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf",
-      "source_is_pdf": true
-    },
-    {
-      "id": "totsukawa-r8-september-17",
-      "session_id": "r8-september",
       "kind": "同意",
-      "number_label": "同意",
-      "title": "教育委員会の委員の任命について",
+      "title": "下北山村固定資産評価員の選任について",
       "result": "同意",
-      "sort_order": 17,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf",
-      "source_is_pdf": true
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/c85af6047d35ac805c5a241723a33df262edbbde.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
     },
     {
-      "id": "totsukawa-r8-september-18",
-      "session_id": "r8-september",
-      "kind": "契約",
-      "number_label": "契約",
-      "title": "衛星携帯電話（ワイドスターIII）の購入について",
-      "result": "可決",
-      "sort_order": 18,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf",
-      "source_is_pdf": true
+      "id": "shimokitayama-r8-june-11",
+      "session_id": "r8-june",
+      "number_label": "同意",
+      "kind": "同意",
+      "title": "下北山村農業委員会委員の選任について",
+      "result": "同意",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/c85af6047d35ac805c5a241723a33df262edbbde.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
     },
     {
-      "id": "totsukawa-r8-september-19",
-      "session_id": "r8-september",
-      "kind": "契約",
-      "number_label": "契約",
-      "title": "工事請負契約の締結について（十津川中学校屋内運動場空調設備設置工事）",
-      "result": "可決",
-      "sort_order": 19,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf",
-      "source_is_pdf": true
+      "id": "shimokitayama-r8-june-12",
+      "session_id": "r8-june",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "令和8年度下北山村一般会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/c85af6047d35ac805c5a241723a33df262edbbde.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "shimokitayama-r8-june-13",
+      "session_id": "r8-june",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "令和8年度下北山村国民健康保険特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/c85af6047d35ac805c5a241723a33df262edbbde.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "shimokitayama-r8-june-14",
+      "session_id": "r8-june",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "令和8年度下北山村介護保険特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/c85af6047d35ac805c5a241723a33df262edbbde.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "shimokitayama-r8-sept-01",
+      "session_id": "r8-sept",
+      "number_label": "承認",
+      "kind": "承認",
+      "title": "令和8年度下北山村一般会計補正予算（第2号）",
+      "result": "承認",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "shimokitayama-r8-sept-02",
+      "session_id": "r8-sept",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "下北山村辺地総合整備計画の策定について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "shimokitayama-r8-sept-03",
+      "session_id": "r8-sept",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "下北山村過疎地域持続的発展計画の変更について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "shimokitayama-r8-sept-04",
+      "session_id": "r8-sept",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "下北山村コワーキングスペースBIYORIの設置及び管理に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "shimokitayama-r8-sept-05",
+      "session_id": "r8-sept",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "下北山村認可地縁団体印鑑条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "shimokitayama-r8-sept-06",
+      "session_id": "r8-sept",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "下北山村ひとり親家庭等医療費助成条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "shimokitayama-r8-sept-07",
+      "session_id": "r8-sept",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "下北山村子ども医療費助成条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "shimokitayama-r8-sept-08",
+      "session_id": "r8-sept",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "下北山村心身障害者医療費助成条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "shimokitayama-r8-sept-09",
+      "session_id": "r8-sept",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "下北山村簡易水道給水条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "shimokitayama-r8-sept-10",
+      "session_id": "r8-sept",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "下北山村乳児等通園支援事業に関する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "shimokitayama-r8-sept-11",
+      "session_id": "r8-sept",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "破産手続きの決定により、水道使用料の回収が見込めなくなったため債権を放棄することについて",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "shimokitayama-r8-sept-12",
+      "session_id": "r8-sept",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "令和8年度下北山村一般会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "shimokitayama-r8-sept-13",
+      "session_id": "r8-sept",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "令和8年度下北山村国民健康保険診療所特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "shimokitayama-r8-sept-14",
+      "session_id": "r8-sept",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "令和8年度下北山村スポーツ公園管理運営特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "shimokitayama-r8-sept-15",
+      "session_id": "r8-sept",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "令和8年度下北山村介護保険特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "shimokitayama-r8-sept-16",
+      "session_id": "r8-sept",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "令和8年度下北山村後期高齢者医療特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "shimokitayama-r8-sept-17",
+      "session_id": "r8-sept",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "令和8年度下北山村簡易水道事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "shimokitayama-r8-sept-18",
+      "session_id": "r8-sept",
+      "number_label": "認定",
+      "kind": "認定",
+      "title": "令和7年度下北山村一般会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "shimokitayama-r8-sept-19",
+      "session_id": "r8-sept",
+      "number_label": "認定",
+      "kind": "認定",
+      "title": "令和7年度下北山村国民健康保険特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "shimokitayama-r8-sept-20",
+      "session_id": "r8-sept",
+      "number_label": "認定",
+      "kind": "認定",
+      "title": "令和7年度下北山村国民健康保険診療所特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "shimokitayama-r8-sept-21",
+      "session_id": "r8-sept",
+      "number_label": "認定",
+      "kind": "認定",
+      "title": "令和7年度下北山村池の平公園管理運営特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "shimokitayama-r8-sept-22",
+      "session_id": "r8-sept",
+      "number_label": "認定",
+      "kind": "認定",
+      "title": "令和7年度下北山村スポーツ公園管理運営特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "shimokitayama-r8-sept-23",
+      "session_id": "r8-sept",
+      "number_label": "認定",
+      "kind": "認定",
+      "title": "令和7年度下北山村介護保険特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "shimokitayama-r8-sept-24",
+      "session_id": "r8-sept",
+      "number_label": "認定",
+      "kind": "認定",
+      "title": "令和7年度下北山村後期高齢者医療特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "shimokitayama-r8-sept-25",
+      "session_id": "r8-sept",
+      "number_label": "認定",
+      "kind": "認定",
+      "title": "令和7年度下北山村簡易水道事業会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "shimokitayama-r8-sept-26",
+      "session_id": "r8-sept",
+      "number_label": "認定",
+      "kind": "認定",
+      "title": "令和7年度下北山村基金の運用状況認定について",
+      "result": "認定",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "shimokitayama-r8-dec-01",
+      "session_id": "r8-dec",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "下北山村コワーキングスペースBIYORIの設置及び管理に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/e7fdcb39fd40d68d8c12146b183c2f7d3fbbc0ef.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "shimokitayama-r8-dec-02",
+      "session_id": "r8-dec",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "下北山村議会議員の議員報酬等に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/e7fdcb39fd40d68d8c12146b183c2f7d3fbbc0ef.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "shimokitayama-r8-dec-03",
+      "session_id": "r8-dec",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "下北山村特別職の職員で常勤のものの給与および旅費に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/e7fdcb39fd40d68d8c12146b183c2f7d3fbbc0ef.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "shimokitayama-r8-dec-04",
+      "session_id": "r8-dec",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/e7fdcb39fd40d68d8c12146b183c2f7d3fbbc0ef.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "shimokitayama-r8-dec-05",
+      "session_id": "r8-dec",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "下北山村一般職の職員の給与に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/e7fdcb39fd40d68d8c12146b183c2f7d3fbbc0ef.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "shimokitayama-r8-dec-06",
+      "session_id": "r8-dec",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "下北山村文化財保護審議会条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/e7fdcb39fd40d68d8c12146b183c2f7d3fbbc0ef.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "shimokitayama-r8-dec-07",
+      "session_id": "r8-dec",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "下北山村史跡大峯奥駈道の歴史的景観及び文化的景観保全条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/e7fdcb39fd40d68d8c12146b183c2f7d3fbbc0ef.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "shimokitayama-r8-dec-08",
+      "session_id": "r8-dec",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/e7fdcb39fd40d68d8c12146b183c2f7d3fbbc0ef.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "shimokitayama-r8-dec-09",
+      "session_id": "r8-dec",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "令和8年度下北山村一般会計補正予算（第4号）",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/e7fdcb39fd40d68d8c12146b183c2f7d3fbbc0ef.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "shimokitayama-r8-dec-10",
+      "session_id": "r8-dec",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "令和8年度下北山村国民健康保険特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/e7fdcb39fd40d68d8c12146b183c2f7d3fbbc0ef.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "shimokitayama-r8-dec-11",
+      "session_id": "r8-dec",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "令和8年度下北山村池の平公園管理運営特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/e7fdcb39fd40d68d8c12146b183c2f7d3fbbc0ef.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "shimokitayama-r8-dec-12",
+      "session_id": "r8-dec",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "令和8年度下北山村介護保険特別会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/e7fdcb39fd40d68d8c12146b183c2f7d3fbbc0ef.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "shimokitayama-r8-dec-13",
+      "session_id": "r8-dec",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "令和8年度下北山村簡易水道事業会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/e7fdcb39fd40d68d8c12146b183c2f7d3fbbc0ef.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "shimokitayama-r8-dec-14",
+      "session_id": "r8-dec",
+      "number_label": "議案",
+      "kind": "議案",
+      "title": "令和8年度下北山村国民健康保険診療所特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/e7fdcb39fd40d68d8c12146b183c2f7d3fbbc0ef.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "shimokitayama-r8-dec-15",
+      "session_id": "r8-dec",
+      "number_label": "発議",
+      "kind": "発議",
+      "title": "下北山村議会の個人情報の保護に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/e7fdcb39fd40d68d8c12146b183c2f7d3fbbc0ef.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "totsukawa-r8-may-extra-01",
+      "bill_id": "shimokitayama-r8-june-01",
       "level": "normal",
-      "summary": "「副議長の選出について」は、令和8年第1回臨時会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「選出」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「副議長の選出について」は、令和8年第1回臨時会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「選出」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/6.pdf"
+      "summary": "「下北山村税条例の一部を改正する条例について」は、令和8年第2回下北山村議会定例会（6月）に承認として掲載されています。結果は「承認」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「下北山村税条例の一部を改正する条例について」は、令和8年第2回下北山村議会定例会（6月）に承認として掲載されています。結果は「承認」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/c85af6047d35ac805c5a241723a33df262edbbde.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-may-extra-02",
+      "bill_id": "shimokitayama-r8-june-02",
       "level": "normal",
-      "summary": "「議会運営委員会委員の選任について」は、令和8年第1回臨時会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「選任」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「議会運営委員会委員の選任について」は、令和8年第1回臨時会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「選任」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/6.pdf"
+      "summary": "「下北山村国民健康保険税条例の一部を改正する条例について」は、令和8年第2回下北山村議会定例会（6月）に承認として掲載されています。結果は「承認」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「下北山村国民健康保険税条例の一部を改正する条例について」は、令和8年第2回下北山村議会定例会（6月）に承認として掲載されています。結果は「承認」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/c85af6047d35ac805c5a241723a33df262edbbde.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-may-extra-03",
+      "bill_id": "shimokitayama-r8-june-03",
       "level": "normal",
-      "summary": "「監査委員の選任について」は、令和8年第1回臨時会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「同意」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「監査委員の選任について」は、令和8年第1回臨時会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「同意」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/6.pdf"
+      "summary": "「令和7年度下北山村一般会計補正予算（第8号）」は、令和8年第2回下北山村議会定例会（6月）に承認として掲載されています。結果は「承認」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「令和7年度下北山村一般会計補正予算（第8号）」は、令和8年第2回下北山村議会定例会（6月）に承認として掲載されています。結果は「承認」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/c85af6047d35ac805c5a241723a33df262edbbde.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-may-extra-04",
+      "bill_id": "shimokitayama-r8-june-04",
       "level": "normal",
-      "summary": "「令和7年度十津川村一般会計補正予算（第9号）の専決処分の承認について」は、令和8年第1回臨時会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「承認」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「令和7年度十津川村一般会計補正予算（第9号）の専決処分の承認について」は、令和8年第1回臨時会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「承認」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/6.pdf"
+      "summary": "「令和7年度下北山村国民健康保険特別会計補正予算（第4号）」は、令和8年第2回下北山村議会定例会（6月）に承認として掲載されています。結果は「承認」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「令和7年度下北山村国民健康保険特別会計補正予算（第4号）」は、令和8年第2回下北山村議会定例会（6月）に承認として掲載されています。結果は「承認」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/c85af6047d35ac805c5a241723a33df262edbbde.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-may-extra-05",
+      "bill_id": "shimokitayama-r8-june-05",
       "level": "normal",
-      "summary": "「十津川村税条例の一部を改正する条例の専決処分の承認について」は、令和8年第1回臨時会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「承認」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「十津川村税条例の一部を改正する条例の専決処分の承認について」は、令和8年第1回臨時会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「承認」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/6.pdf"
+      "summary": "「令和7年度下北山村国民健康保険特別会計補正予算（第5号）」は、令和8年第2回下北山村議会定例会（6月）に承認として掲載されています。結果は「承認」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「令和7年度下北山村国民健康保険特別会計補正予算（第5号）」は、令和8年第2回下北山村議会定例会（6月）に承認として掲載されています。結果は「承認」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/c85af6047d35ac805c5a241723a33df262edbbde.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-may-extra-06",
+      "bill_id": "shimokitayama-r8-june-06",
       "level": "normal",
-      "summary": "「十津川村国民健康保険税条例の一部を改正する条例の専決処分の承認について」は、令和8年第1回臨時会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「承認」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「十津川村国民健康保険税条例の一部を改正する条例の専決処分の承認について」は、令和8年第1回臨時会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「承認」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/6.pdf"
+      "summary": "「令和7年度下北山村国民健康保険診療所特別会計補正予算（第5号）」は、令和8年第2回下北山村議会定例会（6月）に承認として掲載されています。結果は「承認」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「令和7年度下北山村国民健康保険診療所特別会計補正予算（第5号）」は、令和8年第2回下北山村議会定例会（6月）に承認として掲載されています。結果は「承認」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/c85af6047d35ac805c5a241723a33df262edbbde.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-may-extra-07",
+      "bill_id": "shimokitayama-r8-june-07",
       "level": "normal",
-      "summary": "「令和8年度十津川村一般会計補正予算（第1号）の専決処分の承認について」は、令和8年第1回臨時会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「承認」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「令和8年度十津川村一般会計補正予算（第1号）の専決処分の承認について」は、令和8年第1回臨時会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「承認」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/6.pdf"
+      "summary": "「令和7年度下北山村後期高齢者医療特別会計補正予算（第4号）」は、令和8年第2回下北山村議会定例会（6月）に承認として掲載されています。結果は「承認」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「令和7年度下北山村後期高齢者医療特別会計補正予算（第4号）」は、令和8年第2回下北山村議会定例会（6月）に承認として掲載されています。結果は「承認」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/c85af6047d35ac805c5a241723a33df262edbbde.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-may-extra-08",
+      "bill_id": "shimokitayama-r8-june-08",
       "level": "normal",
-      "summary": "「十津川村介護保険条例の一部を改正する条例の専決処分の承認について」は、令和8年第1回臨時会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「承認」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「十津川村介護保険条例の一部を改正する条例の専決処分の承認について」は、令和8年第1回臨時会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「承認」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/6.pdf"
+      "summary": "「下北山村過疎地域における固定資産税の課税免除に関する条例の一部を改正する条例について」は、令和8年第2回下北山村議会定例会（6月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「下北山村過疎地域における固定資産税の課税免除に関する条例の一部を改正する条例について」は、令和8年第2回下北山村議会定例会（6月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/c85af6047d35ac805c5a241723a33df262edbbde.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-may-extra-09",
+      "bill_id": "shimokitayama-r8-june-09",
       "level": "normal",
-      "summary": "「工事変更請負契約の締結について（旧西川第二小学校解体工事）」は、令和8年第1回臨時会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「工事変更請負契約の締結について（旧西川第二小学校解体工事）」は、令和8年第1回臨時会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/6.pdf"
+      "summary": "「下北山村消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第2回下北山村議会定例会（6月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「下北山村消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第2回下北山村議会定例会（6月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/c85af6047d35ac805c5a241723a33df262edbbde.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-may-extra-10",
+      "bill_id": "shimokitayama-r8-june-10",
       "level": "normal",
-      "summary": "「消防団車両の購入について」は、令和8年第1回臨時会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「消防団車両の購入について」は、令和8年第1回臨時会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/6.pdf"
+      "summary": "「下北山村固定資産評価員の選任について」は、令和8年第2回下北山村議会定例会（6月）に同意として掲載されています。結果は「同意」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「下北山村固定資産評価員の選任について」は、令和8年第2回下北山村議会定例会（6月）に同意として掲載されています。結果は「同意」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/c85af6047d35ac805c5a241723a33df262edbbde.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-may-extra-11",
+      "bill_id": "shimokitayama-r8-june-11",
       "level": "normal",
-      "summary": "「し尿車（3トン）の購入について」は、令和8年第1回臨時会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「し尿車（3トン）の購入について」は、令和8年第1回臨時会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/6.pdf"
+      "summary": "「下北山村農業委員会委員の選任について」は、令和8年第2回下北山村議会定例会（6月）に同意として掲載されています。結果は「同意」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「下北山村農業委員会委員の選任について」は、令和8年第2回下北山村議会定例会（6月）に同意として掲載されています。結果は「同意」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/c85af6047d35ac805c5a241723a33df262edbbde.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-may-extra-12",
+      "bill_id": "shimokitayama-r8-june-12",
       "level": "normal",
-      "summary": "「損害賠償の額の決定について」は、令和8年第1回臨時会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「決定」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「損害賠償の額の決定について」は、令和8年第1回臨時会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「決定」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/6.pdf"
+      "summary": "「令和8年度下北山村一般会計補正予算（第1号）」は、令和8年第2回下北山村議会定例会（6月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「令和8年度下北山村一般会計補正予算（第1号）」は、令和8年第2回下北山村議会定例会（6月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/c85af6047d35ac805c5a241723a33df262edbbde.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-june-01",
+      "bill_id": "shimokitayama-r8-june-13",
       "level": "normal",
-      "summary": "「繰越明許費繰越計算書について」は、令和8年第2回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「報告受理」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「繰越明許費繰越計算書について」は、令和8年第2回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「報告受理」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/9.pdf"
+      "summary": "「令和8年度下北山村国民健康保険特別会計補正予算（第1号）」は、令和8年第2回下北山村議会定例会（6月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「令和8年度下北山村国民健康保険特別会計補正予算（第1号）」は、令和8年第2回下北山村議会定例会（6月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/c85af6047d35ac805c5a241723a33df262edbbde.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-june-02",
+      "bill_id": "shimokitayama-r8-june-14",
       "level": "normal",
-      "summary": "「令和8年度十津川村一般会計補正予算（第2号）」は、令和8年第2回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「令和8年度十津川村一般会計補正予算（第2号）」は、令和8年第2回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/9.pdf"
+      "summary": "「令和8年度下北山村介護保険特別会計補正予算（第1号）」は、令和8年第2回下北山村議会定例会（6月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「令和8年度下北山村介護保険特別会計補正予算（第1号）」は、令和8年第2回下北山村議会定例会（6月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/c85af6047d35ac805c5a241723a33df262edbbde.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-june-03",
+      "bill_id": "shimokitayama-r8-sept-01",
       "level": "normal",
-      "summary": "「令和8年度十津川村国民健康保険診療所事業特別会計補正予算（第1号）」は、令和8年第2回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「令和8年度十津川村国民健康保険診療所事業特別会計補正予算（第1号）」は、令和8年第2回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/9.pdf"
+      "summary": "「令和8年度下北山村一般会計補正予算（第2号）」は、令和8年第3回下北山村議会定例会（9月）に承認として掲載されています。結果は「承認」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「令和8年度下北山村一般会計補正予算（第2号）」は、令和8年第3回下北山村議会定例会（9月）に承認として掲載されています。結果は「承認」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-june-04",
+      "bill_id": "shimokitayama-r8-sept-02",
       "level": "normal",
-      "summary": "「令和8年度十津川村介護保険事業特別会計補正予算（第1号）」は、令和8年第2回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「令和8年度十津川村介護保険事業特別会計補正予算（第1号）」は、令和8年第2回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/9.pdf"
+      "summary": "「下北山村辺地総合整備計画の策定について」は、令和8年第3回下北山村議会定例会（9月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「下北山村辺地総合整備計画の策定について」は、令和8年第3回下北山村議会定例会（9月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-june-05",
+      "bill_id": "shimokitayama-r8-sept-03",
       "level": "normal",
-      "summary": "「令和8年度十津川村貯木場等維持管理事業特別会計補正予算（第1号）」は、令和8年第2回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「令和8年度十津川村貯木場等維持管理事業特別会計補正予算（第1号）」は、令和8年第2回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/9.pdf"
+      "summary": "「下北山村過疎地域持続的発展計画の変更について」は、令和8年第3回下北山村議会定例会（9月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「下北山村過疎地域持続的発展計画の変更について」は、令和8年第3回下北山村議会定例会（9月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-june-06",
+      "bill_id": "shimokitayama-r8-sept-04",
       "level": "normal",
-      "summary": "「職員の特殊勤務手当に関する条例の一部を改正する条例」は、令和8年第2回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「職員の特殊勤務手当に関する条例の一部を改正する条例」は、令和8年第2回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/9.pdf"
+      "summary": "「下北山村コワーキングスペースBIYORIの設置及び管理に関する条例の一部を改正する条例について」は、令和8年第3回下北山村議会定例会（9月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「下北山村コワーキングスペースBIYORIの設置及び管理に関する条例の一部を改正する条例について」は、令和8年第3回下北山村議会定例会（9月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-june-07",
+      "bill_id": "shimokitayama-r8-sept-05",
       "level": "normal",
-      "summary": "「電子カルテシステム一式の購入について」は、令和8年第2回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「電子カルテシステム一式の購入について」は、令和8年第2回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/9.pdf"
+      "summary": "「下北山村認可地縁団体印鑑条例の一部を改正する条例について」は、令和8年第3回下北山村議会定例会（9月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「下北山村認可地縁団体印鑑条例の一部を改正する条例について」は、令和8年第3回下北山村議会定例会（9月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-july-extra-01",
+      "bill_id": "shimokitayama-r8-sept-06",
       "level": "normal",
-      "summary": "「十津川村消防団員等公務災害補償条例の一部を改正する条例の専決処分の承認について」は、令和8年第2回臨時会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「承認」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「十津川村消防団員等公務災害補償条例の一部を改正する条例の専決処分の承認について」は、令和8年第2回臨時会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「承認」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/9.pdf"
+      "summary": "「下北山村ひとり親家庭等医療費助成条例の一部を改正する条例について」は、令和8年第3回下北山村議会定例会（9月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「下北山村ひとり親家庭等医療費助成条例の一部を改正する条例について」は、令和8年第3回下北山村議会定例会（9月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-july-extra-02",
+      "bill_id": "shimokitayama-r8-sept-07",
       "level": "normal",
-      "summary": "「令和8年度十津川村一般会計補正予算（第3号）」は、令和8年第2回臨時会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「令和8年度十津川村一般会計補正予算（第3号）」は、令和8年第2回臨時会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/9.pdf"
+      "summary": "「下北山村子ども医療費助成条例の一部を改正する条例について」は、令和8年第3回下北山村議会定例会（9月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「下北山村子ども医療費助成条例の一部を改正する条例について」は、令和8年第3回下北山村議会定例会（9月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-july-extra-03",
+      "bill_id": "shimokitayama-r8-sept-08",
       "level": "normal",
-      "summary": "「工事請負契約の締結について（谷瀬の吊り橋周辺整備工事）」は、令和8年第2回臨時会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「工事請負契約の締結について（谷瀬の吊り橋周辺整備工事）」は、令和8年第2回臨時会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/9.pdf"
+      "summary": "「下北山村心身障害者医療費助成条例の一部を改正する条例について」は、令和8年第3回下北山村議会定例会（9月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「下北山村心身障害者医療費助成条例の一部を改正する条例について」は、令和8年第3回下北山村議会定例会（9月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-september-01",
+      "bill_id": "shimokitayama-r8-sept-09",
       "level": "normal",
-      "summary": "「令和7年度十津川観光開発株式会社経営状況の報告について」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「報告受理」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「令和7年度十津川観光開発株式会社経営状況の報告について」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「報告受理」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf"
+      "summary": "「下北山村簡易水道給水条例の一部を改正する条例について」は、令和8年第3回下北山村議会定例会（9月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「下北山村簡易水道給水条例の一部を改正する条例について」は、令和8年第3回下北山村議会定例会（9月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-september-02",
+      "bill_id": "shimokitayama-r8-sept-10",
       "level": "normal",
-      "summary": "「令和7年度健全化判断比率等について」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「報告受理」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「令和7年度健全化判断比率等について」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「報告受理」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf"
+      "summary": "「下北山村乳児等通園支援事業に関する条例の制定について」は、令和8年第3回下北山村議会定例会（9月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「下北山村乳児等通園支援事業に関する条例の制定について」は、令和8年第3回下北山村議会定例会（9月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-september-03",
+      "bill_id": "shimokitayama-r8-sept-11",
       "level": "normal",
-      "summary": "「令和7年度十津川村各会計歳入歳出決算認定について」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「認定」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「令和7年度十津川村各会計歳入歳出決算認定について」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「認定」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf"
+      "summary": "「破産手続きの決定により、水道使用料の回収が見込めなくなったため債権を放棄することについて」は、令和8年第3回下北山村議会定例会（9月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「破産手続きの決定により、水道使用料の回収が見込めなくなったため債権を放棄することについて」は、令和8年第3回下北山村議会定例会（9月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-september-04",
+      "bill_id": "shimokitayama-r8-sept-12",
       "level": "normal",
-      "summary": "「令和7年度十津川村簡易水道事業会計剰余金の処分及び決算認定について」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「認定」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「令和7年度十津川村簡易水道事業会計剰余金の処分及び決算認定について」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「認定」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf"
+      "summary": "「令和8年度下北山村一般会計補正予算（第3号）」は、令和8年第3回下北山村議会定例会（9月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「令和8年度下北山村一般会計補正予算（第3号）」は、令和8年第3回下北山村議会定例会（9月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-september-05",
+      "bill_id": "shimokitayama-r8-sept-13",
       "level": "normal",
-      "summary": "「令和8年度十津川村一般会計補正予算（第4号）」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「令和8年度十津川村一般会計補正予算（第4号）」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf"
+      "summary": "「令和8年度下北山村国民健康保険診療所特別会計補正予算（第1号）」は、令和8年第3回下北山村議会定例会（9月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「令和8年度下北山村国民健康保険診療所特別会計補正予算（第1号）」は、令和8年第3回下北山村議会定例会（9月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-september-06",
+      "bill_id": "shimokitayama-r8-sept-14",
       "level": "normal",
-      "summary": "「令和8年度十津川村国民健康保険事業特別会計補正予算（第1号）」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「令和8年度十津川村国民健康保険事業特別会計補正予算（第1号）」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf"
+      "summary": "「令和8年度下北山村スポーツ公園管理運営特別会計補正予算（第1号）」は、令和8年第3回下北山村議会定例会（9月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「令和8年度下北山村スポーツ公園管理運営特別会計補正予算（第1号）」は、令和8年第3回下北山村議会定例会（9月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-september-07",
+      "bill_id": "shimokitayama-r8-sept-15",
       "level": "normal",
-      "summary": "「令和8年度十津川村後期高齢者医療特別会計補正予算（第1号）」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「令和8年度十津川村後期高齢者医療特別会計補正予算（第1号）」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf"
+      "summary": "「令和8年度下北山村介護保険特別会計補正予算（第2号）」は、令和8年第3回下北山村議会定例会（9月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「令和8年度下北山村介護保険特別会計補正予算（第2号）」は、令和8年第3回下北山村議会定例会（9月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-september-08",
+      "bill_id": "shimokitayama-r8-sept-16",
       "level": "normal",
-      "summary": "「令和8年度十津川村介護保険事業特別会計補正予算（第2号）」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「令和8年度十津川村介護保険事業特別会計補正予算（第2号）」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf"
+      "summary": "「令和8年度下北山村後期高齢者医療特別会計補正予算（第1号）」は、令和8年第3回下北山村議会定例会（9月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「令和8年度下北山村後期高齢者医療特別会計補正予算（第1号）」は、令和8年第3回下北山村議会定例会（9月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-september-09",
+      "bill_id": "shimokitayama-r8-sept-17",
       "level": "normal",
-      "summary": "「令和8年度十津川村簡易水道事業会計補正予算（第1号）」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「令和8年度十津川村簡易水道事業会計補正予算（第1号）」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf"
+      "summary": "「令和8年度下北山村簡易水道事業会計補正予算（第1号）」は、令和8年第3回下北山村議会定例会（9月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「令和8年度下北山村簡易水道事業会計補正予算（第1号）」は、令和8年第3回下北山村議会定例会（9月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-september-10",
+      "bill_id": "shimokitayama-r8-sept-18",
       "level": "normal",
-      "summary": "「十津川村監査委員に関する条例の一部を改正する条例」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「十津川村監査委員に関する条例の一部を改正する条例」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf"
+      "summary": "「令和7年度下北山村一般会計歳入歳出決算認定について」は、令和8年第3回下北山村議会定例会（9月）に認定として掲載されています。結果は「認定」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「令和7年度下北山村一般会計歳入歳出決算認定について」は、令和8年第3回下北山村議会定例会（9月）に認定として掲載されています。結果は「認定」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-september-11",
+      "bill_id": "shimokitayama-r8-sept-19",
       "level": "normal",
-      "summary": "「十津川村村営バス利用料金徴収条例の一部を改正する条例」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「十津川村村営バス利用料金徴収条例の一部を改正する条例」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf"
+      "summary": "「令和7年度下北山村国民健康保険特別会計歳入歳出決算認定について」は、令和8年第3回下北山村議会定例会（9月）に認定として掲載されています。結果は「認定」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「令和7年度下北山村国民健康保険特別会計歳入歳出決算認定について」は、令和8年第3回下北山村議会定例会（9月）に認定として掲載されています。結果は「認定」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-september-12",
+      "bill_id": "shimokitayama-r8-sept-20",
       "level": "normal",
-      "summary": "「十津川村デマンド型乗合タクシーの運行に関する条例の一部を改正する条例」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「十津川村デマンド型乗合タクシーの運行に関する条例の一部を改正する条例」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf"
+      "summary": "「令和7年度下北山村国民健康保険診療所特別会計歳入歳出決算認定について」は、令和8年第3回下北山村議会定例会（9月）に認定として掲載されています。結果は「認定」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「令和7年度下北山村国民健康保険診療所特別会計歳入歳出決算認定について」は、令和8年第3回下北山村議会定例会（9月）に認定として掲載されています。結果は「認定」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-september-13",
+      "bill_id": "shimokitayama-r8-sept-21",
       "level": "normal",
-      "summary": "「十津川村子ども医療費助成条例等の一部を改正する条例」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「十津川村子ども医療費助成条例等の一部を改正する条例」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf"
+      "summary": "「令和7年度下北山村池の平公園管理運営特別会計歳入歳出決算認定について」は、令和8年第3回下北山村議会定例会（9月）に認定として掲載されています。結果は「認定」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「令和7年度下北山村池の平公園管理運営特別会計歳入歳出決算認定について」は、令和8年第3回下北山村議会定例会（9月）に認定として掲載されています。結果は「認定」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-september-14",
+      "bill_id": "shimokitayama-r8-sept-22",
       "level": "normal",
-      "summary": "「十津川村簡易水道事業の設置等に関する条例の一部を改正する条例」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「十津川村簡易水道事業の設置等に関する条例の一部を改正する条例」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf"
+      "summary": "「令和7年度下北山村スポーツ公園管理運営特別会計歳入歳出決算認定について」は、令和8年第3回下北山村議会定例会（9月）に認定として掲載されています。結果は「認定」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「令和7年度下北山村スポーツ公園管理運営特別会計歳入歳出決算認定について」は、令和8年第3回下北山村議会定例会（9月）に認定として掲載されています。結果は「認定」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-september-15",
+      "bill_id": "shimokitayama-r8-sept-23",
       "level": "normal",
-      "summary": "「十津川村簡易水道事業の剰余金の処分等に関する条例」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「十津川村簡易水道事業の剰余金の処分等に関する条例」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf"
+      "summary": "「令和7年度下北山村介護保険特別会計歳入歳出決算認定について」は、令和8年第3回下北山村議会定例会（9月）に認定として掲載されています。結果は「認定」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「令和7年度下北山村介護保険特別会計歳入歳出決算認定について」は、令和8年第3回下北山村議会定例会（9月）に認定として掲載されています。結果は「認定」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-september-16",
+      "bill_id": "shimokitayama-r8-sept-24",
       "level": "normal",
-      "summary": "「十津川村消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「十津川村消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf"
+      "summary": "「令和7年度下北山村後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年第3回下北山村議会定例会（9月）に認定として掲載されています。結果は「認定」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「令和7年度下北山村後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年第3回下北山村議会定例会（9月）に認定として掲載されています。結果は「認定」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-september-17",
+      "bill_id": "shimokitayama-r8-sept-25",
       "level": "normal",
-      "summary": "「教育委員会の委員の任命について」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「同意」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「教育委員会の委員の任命について」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「同意」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf"
+      "summary": "「令和7年度下北山村簡易水道事業会計歳入歳出決算認定について」は、令和8年第3回下北山村議会定例会（9月）に認定として掲載されています。結果は「認定」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「令和7年度下北山村簡易水道事業会計歳入歳出決算認定について」は、令和8年第3回下北山村議会定例会（9月）に認定として掲載されています。結果は「認定」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-september-18",
+      "bill_id": "shimokitayama-r8-sept-26",
       "level": "normal",
-      "summary": "「衛星携帯電話（ワイドスターIII）の購入について」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「衛星携帯電話（ワイドスターIII）の購入について」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf"
+      "summary": "「令和7年度下北山村基金の運用状況認定について」は、令和8年第3回下北山村議会定例会（9月）に認定として掲載されています。結果は「認定」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「令和7年度下北山村基金の運用状況認定について」は、令和8年第3回下北山村議会定例会（9月）に認定として掲載されています。結果は「認定」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/40d19eb3feac174386c32da33de2ca848ec83a08.pdf"
     },
     {
-      "bill_id": "totsukawa-r8-september-19",
+      "bill_id": "shimokitayama-r8-dec-01",
       "level": "normal",
-      "summary": "「工事請負契約の締結について（十津川中学校屋内運動場空調設備設置工事）」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "body": "「工事請負契約の締結について（十津川中学校屋内運動場空調設備設置工事）」は、令和8年第3回定例会の公式資料（村報とつかわ議会だより）に掲載されています。結果は「可決」です。議案番号・議員別賛否は公式掲載がありません。",
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf"
+      "summary": "「下北山村コワーキングスペースBIYORIの設置及び管理に関する条例の一部を改正する条例について」は、令和8年第4回下北山村議会定例会（12月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「下北山村コワーキングスペースBIYORIの設置及び管理に関する条例の一部を改正する条例について」は、令和8年第4回下北山村議会定例会（12月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/e7fdcb39fd40d68d8c12146b183c2f7d3fbbc0ef.pdf"
+    },
+    {
+      "bill_id": "shimokitayama-r8-dec-02",
+      "level": "normal",
+      "summary": "「下北山村議会議員の議員報酬等に関する条例の一部を改正する条例について」は、令和8年第4回下北山村議会定例会（12月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「下北山村議会議員の議員報酬等に関する条例の一部を改正する条例について」は、令和8年第4回下北山村議会定例会（12月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/e7fdcb39fd40d68d8c12146b183c2f7d3fbbc0ef.pdf"
+    },
+    {
+      "bill_id": "shimokitayama-r8-dec-03",
+      "level": "normal",
+      "summary": "「下北山村特別職の職員で常勤のものの給与および旅費に関する条例の一部を改正する条例について」は、令和8年第4回下北山村議会定例会（12月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「下北山村特別職の職員で常勤のものの給与および旅費に関する条例の一部を改正する条例について」は、令和8年第4回下北山村議会定例会（12月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/e7fdcb39fd40d68d8c12146b183c2f7d3fbbc0ef.pdf"
+    },
+    {
+      "bill_id": "shimokitayama-r8-dec-04",
+      "level": "normal",
+      "summary": "「教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正する条例について」は、令和8年第4回下北山村議会定例会（12月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正する条例について」は、令和8年第4回下北山村議会定例会（12月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/e7fdcb39fd40d68d8c12146b183c2f7d3fbbc0ef.pdf"
+    },
+    {
+      "bill_id": "shimokitayama-r8-dec-05",
+      "level": "normal",
+      "summary": "「下北山村一般職の職員の給与に関する条例の一部を改正する条例について」は、令和8年第4回下北山村議会定例会（12月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「下北山村一般職の職員の給与に関する条例の一部を改正する条例について」は、令和8年第4回下北山村議会定例会（12月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/e7fdcb39fd40d68d8c12146b183c2f7d3fbbc0ef.pdf"
+    },
+    {
+      "bill_id": "shimokitayama-r8-dec-06",
+      "level": "normal",
+      "summary": "「下北山村文化財保護審議会条例の一部を改正する条例について」は、令和8年第4回下北山村議会定例会（12月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「下北山村文化財保護審議会条例の一部を改正する条例について」は、令和8年第4回下北山村議会定例会（12月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/e7fdcb39fd40d68d8c12146b183c2f7d3fbbc0ef.pdf"
+    },
+    {
+      "bill_id": "shimokitayama-r8-dec-07",
+      "level": "normal",
+      "summary": "「下北山村史跡大峯奥駈道の歴史的景観及び文化的景観保全条例の制定について」は、令和8年第4回下北山村議会定例会（12月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「下北山村史跡大峯奥駈道の歴史的景観及び文化的景観保全条例の制定について」は、令和8年第4回下北山村議会定例会（12月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/e7fdcb39fd40d68d8c12146b183c2f7d3fbbc0ef.pdf"
+    },
+    {
+      "bill_id": "shimokitayama-r8-dec-08",
+      "level": "normal",
+      "summary": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回下北山村議会定例会（12月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回下北山村議会定例会（12月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/e7fdcb39fd40d68d8c12146b183c2f7d3fbbc0ef.pdf"
+    },
+    {
+      "bill_id": "shimokitayama-r8-dec-09",
+      "level": "normal",
+      "summary": "「令和8年度下北山村一般会計補正予算（第4号）」は、令和8年第4回下北山村議会定例会（12月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「令和8年度下北山村一般会計補正予算（第4号）」は、令和8年第4回下北山村議会定例会（12月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/e7fdcb39fd40d68d8c12146b183c2f7d3fbbc0ef.pdf"
+    },
+    {
+      "bill_id": "shimokitayama-r8-dec-10",
+      "level": "normal",
+      "summary": "「令和8年度下北山村国民健康保険特別会計補正予算（第2号）」は、令和8年第4回下北山村議会定例会（12月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「令和8年度下北山村国民健康保険特別会計補正予算（第2号）」は、令和8年第4回下北山村議会定例会（12月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/e7fdcb39fd40d68d8c12146b183c2f7d3fbbc0ef.pdf"
+    },
+    {
+      "bill_id": "shimokitayama-r8-dec-11",
+      "level": "normal",
+      "summary": "「令和8年度下北山村池の平公園管理運営特別会計補正予算（第1号）」は、令和8年第4回下北山村議会定例会（12月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「令和8年度下北山村池の平公園管理運営特別会計補正予算（第1号）」は、令和8年第4回下北山村議会定例会（12月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/e7fdcb39fd40d68d8c12146b183c2f7d3fbbc0ef.pdf"
+    },
+    {
+      "bill_id": "shimokitayama-r8-dec-12",
+      "level": "normal",
+      "summary": "「令和8年度下北山村介護保険特別会計補正予算（第3号）」は、令和8年第4回下北山村議会定例会（12月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「令和8年度下北山村介護保険特別会計補正予算（第3号）」は、令和8年第4回下北山村議会定例会（12月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/e7fdcb39fd40d68d8c12146b183c2f7d3fbbc0ef.pdf"
+    },
+    {
+      "bill_id": "shimokitayama-r8-dec-13",
+      "level": "normal",
+      "summary": "「令和8年度下北山村簡易水道事業会計補正予算（第2号）」は、令和8年第4回下北山村議会定例会（12月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「令和8年度下北山村簡易水道事業会計補正予算（第2号）」は、令和8年第4回下北山村議会定例会（12月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/e7fdcb39fd40d68d8c12146b183c2f7d3fbbc0ef.pdf"
+    },
+    {
+      "bill_id": "shimokitayama-r8-dec-14",
+      "level": "normal",
+      "summary": "「令和8年度下北山村国民健康保険診療所特別会計補正予算（第2号）」は、令和8年第4回下北山村議会定例会（12月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「令和8年度下北山村国民健康保険診療所特別会計補正予算（第2号）」は、令和8年第4回下北山村議会定例会（12月）に議案として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/e7fdcb39fd40d68d8c12146b183c2f7d3fbbc0ef.pdf"
+    },
+    {
+      "bill_id": "shimokitayama-r8-dec-15",
+      "level": "normal",
+      "summary": "「下北山村議会の個人情報の保護に関する条例の一部を改正する条例について」は、令和8年第4回下北山村議会定例会（12月）に発議として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "body": "「下北山村議会の個人情報の保護に関する条例の一部を改正する条例について」は、令和8年第4回下北山村議会定例会（12月）に発議として掲載されています。結果は「原案可決」でした。議案番号は広報下北山に掲載がありません。公式資料（下北山村公式ホームページ掲載の広報下北山）に基づきます。",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/e7fdcb39fd40d68d8c12146b183c2f7d3fbbc0ef.pdf"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-june",
-      "member_name": "玉置公三",
+      "member_name": "和田晃裕",
       "faction": null,
       "topics": [
-        "林業振興について、次世代の林業担い手の確保について"
+        "自伐型林業について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/9.pdf",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/7bd2fc5b5264218239a224748374f1db082b15f0.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-june",
-      "member_name": "中拓也",
+      "member_name": "北德次",
       "faction": null,
       "topics": [
-        "地震などに関する住民や職員を対象にした訓練について"
+        "移住者に対しての農業用機械の助成について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/9.pdf",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/7bd2fc5b5264218239a224748374f1db082b15f0.pdf",
       "sort_order": 2
     },
     {
-      "session_id": "r8-june",
-      "member_name": "中嶋大樹",
+      "session_id": "r8-sept",
+      "member_name": "北德次",
       "faction": null,
       "topics": [
-        "村内企業・小規模事業者へのセーフティーネット（業績悪化企業支援）、金融伴走支援について"
+        "国道425号池原坂の道路整備における進捗状況について",
+        "役場職員の早期退職における現状や方策について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/9.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "植村京平",
-      "faction": null,
-      "topics": [
-        "昨年6月定例会で質問した「企業誘致」について、その後の進捗状況について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/9.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "千葉浩一",
-      "faction": null,
-      "topics": [
-        "村史編さん事業の進捗状況について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/9.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "中嶋大樹",
-      "faction": null,
-      "topics": [
-        "住宅政策について、民間主導から村主導への転換と月額2万円・3万円の住宅への取り組みについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/558b64d66188047fd9c07ae123081a1696174925.pdf",
       "sort_order": 1
     },
     {
-      "session_id": "r8-september",
-      "member_name": "古泉一真",
+      "session_id": "r8-sept",
+      "member_name": "和田晃裕",
       "faction": null,
       "topics": [
-        "観光、宿泊業等について、今後どのような方向性で進めていくか"
+        "下北山村民体育館へのエアコン設置について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf",
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/558b64d66188047fd9c07ae123081a1696174925.pdf",
       "sort_order": 2
     },
     {
-      "session_id": "r8-september",
-      "member_name": "中拓也",
+      "session_id": "r8-dec",
+      "member_name": "和田晃裕",
       "faction": null,
       "topics": [
-        "墓地が不便な場所にあり、個人が新たに墓地を設置しやすくなるよう村の許可基準を見直すこと、村有施設跡地を利用して共同墓地を設置する意向について"
+        "空き家対策について",
+        "若者が移住しやすい村について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf",
-      "sort_order": 3
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/e7fdcb39fd40d68d8c12146b183c2f7d3fbbc0ef.pdf",
+      "sort_order": 1
     },
     {
-      "session_id": "r8-september",
-      "member_name": "玉置公三",
+      "session_id": "r8-dec",
+      "member_name": "北德次",
       "faction": null,
       "topics": [
-        "災害時の迂回路として、村道・林道も含めたすべての道路の必要性を国へ訴えていくことについて"
+        "熊対策について",
+        "次期村長選挙への対応について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "松葉正久",
-      "faction": null,
-      "topics": [
-        "大字単位で設置されている自主防災組織への支援、村内に設置されている防災倉庫と備蓄品の管理状況について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "植村京平",
-      "faction": null,
-      "topics": [
-        "重里地区・中串防災公園の整備と、令和13年に行われる国民スポーツ大会を契機とした村の魅力発信、その後の公園の活用について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.totsukawa.lg.jp/sonpo/pdf/r8/11.pdf",
-      "sort_order": 6
+      "source_url": "https://www.vill.shimokitayama.nara.jp/kurashi/file/e7fdcb39fd40d68d8c12146b183c2f7d3fbbc0ef.pdf",
+      "sort_order": 2
     }
   ],
   "councilors": [
     {
-      "name": "温井利一",
+      "seat_number": 1,
+      "name": "松本良三",
       "role": "議長",
       "faction": null,
-      "seat_number": 1,
-      "source_url": "https://www.vill.totsukawa.lg.jp/administration/gikai/index.html"
+      "source_url": "https://www.vill.shimokitayama.nara.jp/yakuba/yakuba3.html"
     },
     {
-      "name": "中拓也",
+      "seat_number": 2,
+      "name": "和田晃裕",
       "role": "副議長",
       "faction": null,
-      "seat_number": 2,
-      "source_url": "https://www.vill.totsukawa.lg.jp/administration/gikai/index.html"
+      "source_url": "https://www.vill.shimokitayama.nara.jp/yakuba/yakuba3.html"
     },
     {
-      "name": "千葉浩一",
-      "role": null,
-      "faction": null,
       "seat_number": 3,
-      "source_url": "https://www.vill.totsukawa.lg.jp/administration/gikai/index.html"
-    },
-    {
-      "name": "中嶋大樹",
+      "name": "平井清",
       "role": null,
       "faction": null,
+      "source_url": "https://www.vill.shimokitayama.nara.jp/yakuba/yakuba3.html"
+    },
+    {
       "seat_number": 4,
-      "source_url": "https://www.vill.totsukawa.lg.jp/administration/gikai/index.html"
-    },
-    {
-      "name": "玉置公三",
+      "name": "辻之内勇",
       "role": null,
       "faction": null,
+      "source_url": "https://www.vill.shimokitayama.nara.jp/yakuba/yakuba3.html"
+    },
+    {
       "seat_number": 5,
-      "source_url": "https://www.vill.totsukawa.lg.jp/administration/gikai/index.html"
-    },
-    {
-      "name": "松葉正久",
+      "name": "北德次",
       "role": null,
       "faction": null,
-      "seat_number": 6,
-      "source_url": "https://www.vill.totsukawa.lg.jp/administration/gikai/index.html"
-    },
-    {
-      "name": "古泉一真",
-      "role": null,
-      "faction": null,
-      "seat_number": 7,
-      "source_url": "https://www.vill.totsukawa.lg.jp/administration/gikai/index.html"
-    },
-    {
-      "name": "植村京平",
-      "role": null,
-      "faction": null,
-      "seat_number": 8,
-      "source_url": "https://www.vill.totsukawa.lg.jp/administration/gikai/index.html"
+      "source_url": "https://www.vill.shimokitayama.nara.jp/yakuba/yakuba3.html"
     }
   ]
 }
