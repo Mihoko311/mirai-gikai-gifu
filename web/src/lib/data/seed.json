@@ -1,1845 +1,1526 @@
 {
- "sessions": [
-  {
-   "id": "r8-may-extra",
-   "name": "令和8年第2回上牧町議会臨時会",
-   "kind": "臨時会",
-   "starts_on": "2026-05-18",
-   "ends_on": "2026-05-18",
-   "status": "held",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_rinji.pdf",
-   "sort_order": 1,
-   "summary": "2026年5月18日に開かれ、専決処分報告2件と契約案件1件の計3件を収録。いずれも原案承認・原案可決でした。"
-  },
-  {
-   "id": "r8-june",
-   "name": "令和8年第2回上牧町議会定例会",
-   "kind": "定例会",
-   "starts_on": "2026-06-05",
-   "ends_on": "2026-06-16",
-   "status": "held",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
-   "sort_order": 2,
-   "summary": "2026年6月5日から16日まで開かれ、町長提出議案21件を収録。一般質問は10名でした。農業委員会委員の選任同意12件を含み、否決・不認定・不採択はありませんでした。"
-  },
-  {
-   "id": "r8-september",
-   "name": "令和8年第3回上牧町議会定例会",
-   "kind": "定例会",
-   "starts_on": "2026-09-04",
-   "ends_on": "2026-09-18",
-   "status": "held",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "sort_order": 3,
-   "summary": "2026年9月4日から18日まで開かれ、町長提出議案31件、議員提出の意見書案1件、陳情1件の計33件を収録。一般質問は11名。令和7年度決算認定6件は原案認定、非核三原則の堅持を求める意見書は原案可決、高齢者の買い物支援に関する陳情は不採択でした。"
-  },
-  {
-   "id": "r8-december",
-   "name": "令和8年第4回上牧町議会定例会",
-   "kind": "定例会",
-   "starts_on": "2026-12-04",
-   "ends_on": "2026-12-14",
-   "status": "held",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf",
-   "sort_order": 4,
-   "summary": "2026年12月4日から14日まで開かれ、町長提出議案13件と議員提出議案1件の計14件を収録。一般質問は10名。否決・不認定・不採択はありませんでした。"
-  },
-  {
-   "id": "r9-march",
-   "name": "令和9年3月定例会（予定）",
-   "kind": "定例会",
-   "starts_on": null,
-   "ends_on": null,
-   "status": "scheduled",
-   "source_url": "https://www.town.kanmaki.nara.jp/soshiki/gikaijimu/gyomu/gikai/gikainittei/index.html",
-   "sort_order": 5,
-   "summary": "定例会は条例により3月・6月・9月・12月の年4回開かれます。令和9年3月定例会は開催予定としてのみ表示し、資料は入れていません。"
-  }
- ],
- "bills": [
-  {
-   "id": "kanmaki-r8-may-extra-01",
-   "session_id": "r8-may-extra",
-   "number_label": "報第1号",
-   "kind": "報告",
-   "title": "専決処分報告について（上牧町国民健康保険税条例の一部を改正する条例について）",
-   "result": "原案承認",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_rinji.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "kanmaki-r8-may-extra-02",
-   "session_id": "r8-may-extra",
-   "number_label": "報第2号",
-   "kind": "報告",
-   "title": "専決処分報告について（上牧町税条例の一部を改正する条例について）",
-   "result": "原案承認",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_rinji.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "kanmaki-r8-may-extra-03",
-   "session_id": "r8-may-extra",
-   "number_label": "議第1号",
-   "kind": "議案",
-   "title": "ペガサスホール空調機更新工事請負契約の締結について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_rinji.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "kanmaki-r8-june-01",
-   "session_id": "r8-june",
-   "number_label": "報第1号",
-   "kind": "報告",
-   "title": "令和7年度上牧町一般会計繰越明許費繰越計算書の報告について",
-   "result": "報告",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "kanmaki-r8-june-02",
-   "session_id": "r8-june",
-   "number_label": "議第1号",
-   "kind": "議案",
-   "title": "上牧町議会議員及び上牧町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "kanmaki-r8-june-03",
-   "session_id": "r8-june",
-   "number_label": "議第2号",
-   "kind": "議案",
-   "title": "令和8年度上牧町一般会計補正予算（第1回）について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "kanmaki-r8-june-04",
-   "session_id": "r8-june",
-   "number_label": "議第3号",
-   "kind": "議案",
-   "title": "令和8年度上牧町介護保険特別会計補正予算（第1回）について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "kanmaki-r8-june-05",
-   "session_id": "r8-june",
-   "number_label": "議第4号",
-   "kind": "議案",
-   "title": "上牧町共同浴場解体撤去工事請負契約の締結について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "kanmaki-r8-june-06",
-   "session_id": "r8-june",
-   "number_label": "議第5号",
-   "kind": "議案",
-   "title": "上牧町営第6住宅外部改修工事（1号棟）請負契約の締結について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "kanmaki-r8-june-07",
-   "session_id": "r8-june",
-   "number_label": "議第6号",
-   "kind": "議案",
-   "title": "旧上牧第二中学校舎等解体工事請負契約の締結について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "kanmaki-r8-june-08",
-   "session_id": "r8-june",
-   "number_label": "議第7号",
-   "kind": "議案",
-   "title": "（仮称）新上牧中学校舎新築工事請負変更契約の締結について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "kanmaki-r8-june-09",
-   "session_id": "r8-june",
-   "number_label": "議第8号",
-   "kind": "議案",
-   "title": "上牧町固定資産評価審査委員会委員の選任について",
-   "result": "原案同意",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "kanmaki-r8-june-10",
-   "session_id": "r8-june",
-   "number_label": "議第9号",
-   "kind": "議案",
-   "title": "上牧町農業委員会委員の選任について",
-   "result": "原案同意",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "kanmaki-r8-june-11",
-   "session_id": "r8-june",
-   "number_label": "議第10号",
-   "kind": "議案",
-   "title": "上牧町農業委員会委員の選任について",
-   "result": "原案同意",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "kanmaki-r8-june-12",
-   "session_id": "r8-june",
-   "number_label": "議第11号",
-   "kind": "議案",
-   "title": "上牧町農業委員会委員の選任について",
-   "result": "原案同意",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "kanmaki-r8-june-13",
-   "session_id": "r8-june",
-   "number_label": "議第12号",
-   "kind": "議案",
-   "title": "上牧町農業委員会委員の選任について",
-   "result": "原案同意",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "kanmaki-r8-june-14",
-   "session_id": "r8-june",
-   "number_label": "議第13号",
-   "kind": "議案",
-   "title": "上牧町農業委員会委員の選任について",
-   "result": "原案同意",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "kanmaki-r8-june-15",
-   "session_id": "r8-june",
-   "number_label": "議第14号",
-   "kind": "議案",
-   "title": "上牧町農業委員会委員の選任について",
-   "result": "原案同意",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "kanmaki-r8-june-16",
-   "session_id": "r8-june",
-   "number_label": "議第15号",
-   "kind": "議案",
-   "title": "上牧町農業委員会委員の選任について",
-   "result": "原案同意",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "kanmaki-r8-june-17",
-   "session_id": "r8-june",
-   "number_label": "議第16号",
-   "kind": "議案",
-   "title": "上牧町農業委員会委員の選任について",
-   "result": "原案同意",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "kanmaki-r8-june-18",
-   "session_id": "r8-june",
-   "number_label": "議第17号",
-   "kind": "議案",
-   "title": "上牧町農業委員会委員の選任について",
-   "result": "原案同意",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "kanmaki-r8-june-19",
-   "session_id": "r8-june",
-   "number_label": "議第18号",
-   "kind": "議案",
-   "title": "上牧町農業委員会委員の選任について",
-   "result": "原案同意",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "kanmaki-r8-june-20",
-   "session_id": "r8-june",
-   "number_label": "議第19号",
-   "kind": "議案",
-   "title": "上牧町農業委員会委員の選任について",
-   "result": "原案同意",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "kanmaki-r8-june-21",
-   "session_id": "r8-june",
-   "number_label": "議第20号",
-   "kind": "議案",
-   "title": "上牧町農業委員会委員の選任について",
-   "result": "原案同意",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "kanmaki-r8-september-01",
-   "session_id": "r8-september",
-   "number_label": "報第1号",
-   "kind": "報告",
-   "title": "専決処分の報告について（物損事故による損害賠償額の決定及び和解について）",
-   "result": "報告",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "kanmaki-r8-september-02",
-   "session_id": "r8-september",
-   "number_label": "報第2号",
-   "kind": "報告",
-   "title": "専決処分の報告について（令和8年度上牧町一般会計補正予算（第2回）について）",
-   "result": "原案承認",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "kanmaki-r8-september-03",
-   "session_id": "r8-september",
-   "number_label": "認第1号",
-   "kind": "認定",
-   "title": "令和7年度上牧町一般会計歳入歳出決算認定について",
-   "result": "原案認定",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "kanmaki-r8-september-04",
-   "session_id": "r8-september",
-   "number_label": "認第2号",
-   "kind": "認定",
-   "title": "令和7年度上牧町国民健康保険特別会計歳入歳出決算認定について",
-   "result": "原案認定",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "kanmaki-r8-september-05",
-   "session_id": "r8-september",
-   "number_label": "認第3号",
-   "kind": "認定",
-   "title": "令和7年度上牧町後期高齢者医療特別会計歳入歳出決算認定について",
-   "result": "原案認定",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "kanmaki-r8-september-06",
-   "session_id": "r8-september",
-   "number_label": "認第4号",
-   "kind": "認定",
-   "title": "令和7年度上牧町住宅新築資金等貸付事業特別会計歳入歳出決算認定について",
-   "result": "原案認定",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "kanmaki-r8-september-07",
-   "session_id": "r8-september",
-   "number_label": "認第5号",
-   "kind": "認定",
-   "title": "令和7年度上牧町介護保険特別会計歳入歳出決算認定について",
-   "result": "原案認定",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "kanmaki-r8-september-08",
-   "session_id": "r8-september",
-   "number_label": "認第6号",
-   "kind": "認定",
-   "title": "令和7年度上牧町下水道事業会計決算認定について",
-   "result": "原案認定",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "kanmaki-r8-september-09",
-   "session_id": "r8-september",
-   "number_label": "議第1号",
-   "kind": "議案",
-   "title": "医療法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例について",
-   "result": "原案認定",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "kanmaki-r8-september-10",
-   "session_id": "r8-september",
-   "number_label": "議第2号",
-   "kind": "議案",
-   "title": "上牧町認可地縁団体印鑑条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "kanmaki-r8-september-11",
-   "session_id": "r8-september",
-   "number_label": "議第3号",
-   "kind": "議案",
-   "title": "上牧町税条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "kanmaki-r8-september-12",
-   "session_id": "r8-september",
-   "number_label": "議第4号",
-   "kind": "議案",
-   "title": "上牧町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "kanmaki-r8-september-13",
-   "session_id": "r8-september",
-   "number_label": "議第5号",
-   "kind": "議案",
-   "title": "上牧町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "kanmaki-r8-september-14",
-   "session_id": "r8-september",
-   "number_label": "議第6号",
-   "kind": "議案",
-   "title": "上牧町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "kanmaki-r8-september-15",
-   "session_id": "r8-september",
-   "number_label": "議第7号",
-   "kind": "議案",
-   "title": "上牧町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "kanmaki-r8-september-16",
-   "session_id": "r8-september",
-   "number_label": "議第8号",
-   "kind": "議案",
-   "title": "令和8年度上牧町一般会計補正予算（第3回）について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "kanmaki-r8-september-17",
-   "session_id": "r8-september",
-   "number_label": "議第9号",
-   "kind": "議案",
-   "title": "令和8年度上牧町国民健康保険特別会計補正予算（第1回）について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "kanmaki-r8-september-18",
-   "session_id": "r8-september",
-   "number_label": "議第10号",
-   "kind": "議案",
-   "title": "令和8年度上牧町後期高齢者医療特別会計補正予算（第1回）について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "kanmaki-r8-september-19",
-   "session_id": "r8-september",
-   "number_label": "議第11号",
-   "kind": "議案",
-   "title": "令和8年度上牧町介護保険特別会計補正予算（第2回）について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "kanmaki-r8-september-20",
-   "session_id": "r8-september",
-   "number_label": "議第12号",
-   "kind": "議案",
-   "title": "令和8年度上牧町住宅新築資金等貸付事業特別会計補正予算（第1回）について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "kanmaki-r8-september-21",
-   "session_id": "r8-september",
-   "number_label": "議第13号",
-   "kind": "議案",
-   "title": "令和8年度上牧町下水道事業会計補正予算（第1回）について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "kanmaki-r8-september-22",
-   "session_id": "r8-september",
-   "number_label": "議第14号",
-   "kind": "議案",
-   "title": "上牧第二小学校南側水路改修工事請負契約の締結について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "kanmaki-r8-september-23",
-   "session_id": "r8-september",
-   "number_label": "議第15号",
-   "kind": "議案",
-   "title": "上牧中学校旧校舎解体及び外構整備工事請負契約の締結について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "kanmaki-r8-september-24",
-   "session_id": "r8-september",
-   "number_label": "議第16号",
-   "kind": "議案",
-   "title": "塵芥焼却場跡地汚染土撤去工事請負変更契約の締結について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
-  },
-  {
-   "id": "kanmaki-r8-september-25",
-   "session_id": "r8-september",
-   "number_label": "議第17号",
-   "kind": "議案",
-   "title": "上牧町固定資産評価審査委員会委員の選任について",
-   "result": "原案同意",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 25
-  },
-  {
-   "id": "kanmaki-r8-september-26",
-   "session_id": "r8-september",
-   "number_label": "議第18号",
-   "kind": "議案",
-   "title": "教育委員会委員の任命について",
-   "result": "原案同意",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 26
-  },
-  {
-   "id": "kanmaki-r8-september-27",
-   "session_id": "r8-september",
-   "number_label": "議第19号",
-   "kind": "議案",
-   "title": "教育委員会委員の任命について",
-   "result": "原案同意",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 27
-  },
-  {
-   "id": "kanmaki-r8-september-28",
-   "session_id": "r8-september",
-   "number_label": "議第20号",
-   "kind": "議案",
-   "title": "上牧町監査委員に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 28
-  },
-  {
-   "id": "kanmaki-r8-september-29",
-   "session_id": "r8-september",
-   "number_label": "議第21号",
-   "kind": "議案",
-   "title": "上牧町公営企業の設置等に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 29
-  },
-  {
-   "id": "kanmaki-r8-september-30",
-   "session_id": "r8-september",
-   "number_label": "諮問第1号",
-   "kind": "諮問",
-   "title": "人権擁護委員候補者の推薦について",
-   "result": "適任",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 30
-  },
-  {
-   "id": "kanmaki-r8-september-31",
-   "session_id": "r8-september",
-   "number_label": "諮問第2号",
-   "kind": "諮問",
-   "title": "人権擁護委員候補者の推薦について",
-   "result": "適任",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 31
-  },
-  {
-   "id": "kanmaki-r8-september-32",
-   "session_id": "r8-september",
-   "number_label": "意見書案第1号",
-   "kind": "意見書",
-   "title": "非核三原則の堅持を求める意見書（案）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 32
-  },
-  {
-   "id": "kanmaki-r8-september-33",
-   "session_id": "r8-september",
-   "number_label": "陳情第1号",
-   "kind": "陳情",
-   "title": "高齢者の買い物支援に関する「買い物くん方式」試行実施を求める陳情書",
-   "result": "不採択",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 33
-  },
-  {
-   "id": "kanmaki-r8-december-01",
-   "session_id": "r8-december",
-   "number_label": "報第1号",
-   "kind": "報告",
-   "title": "専決処分の報告について（上牧町廃棄物の処理及び再利用の促進に関する条例の一部を改正する条例について）",
-   "result": "原案承認",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "kanmaki-r8-december-02",
-   "session_id": "r8-december",
-   "number_label": "報第2号",
-   "kind": "報告",
-   "title": "専決処分の報告について（物損事故による損害賠償額の決定及び和解について）",
-   "result": "報告",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "kanmaki-r8-december-03",
-   "session_id": "r8-december",
-   "number_label": "議第1号",
-   "kind": "議案",
-   "title": "上牧町議会議員の議員報酬等に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "kanmaki-r8-december-04",
-   "session_id": "r8-december",
-   "number_label": "議第2号",
-   "kind": "議案",
-   "title": "特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "kanmaki-r8-december-05",
-   "session_id": "r8-december",
-   "number_label": "議第3号",
-   "kind": "議案",
-   "title": "一般職の職員の給与に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "kanmaki-r8-december-06",
-   "session_id": "r8-december",
-   "number_label": "議第4号",
-   "kind": "議案",
-   "title": "一般職の任期付職員の採用等に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "kanmaki-r8-december-07",
-   "session_id": "r8-december",
-   "number_label": "議第5号",
-   "kind": "議案",
-   "title": "上牧町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "kanmaki-r8-december-08",
-   "session_id": "r8-december",
-   "number_label": "議第6号",
-   "kind": "議案",
-   "title": "上牧町消防団員等公務災害補償条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "kanmaki-r8-december-09",
-   "session_id": "r8-december",
-   "number_label": "議第7号",
-   "kind": "議案",
-   "title": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "kanmaki-r8-december-10",
-   "session_id": "r8-december",
-   "number_label": "議第8号",
-   "kind": "議案",
-   "title": "令和8年度上牧町一般会計補正予算（第4回）について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "kanmaki-r8-december-11",
-   "session_id": "r8-december",
-   "number_label": "議第9号",
-   "kind": "議案",
-   "title": "令和8年度上牧町国民健康保険特別会計補正予算（第2回）について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "kanmaki-r8-december-12",
-   "session_id": "r8-december",
-   "number_label": "議第10号",
-   "kind": "議案",
-   "title": "令和8年度上牧町介護保険特別会計補正予算（第3回）について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "kanmaki-r8-december-13",
-   "session_id": "r8-december",
-   "number_label": "議第11号",
-   "kind": "議案",
-   "title": "令和8年度上牧町下水道事業会計補正予算（第2回）について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "kanmaki-r8-december-14",
-   "session_id": "r8-december",
-   "number_label": "議員提出議案第1号",
-   "kind": "議案",
-   "title": "上牧町議会の個人情報の保護に関する条例の一部を改正する条例（案）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  }
- ],
- "bill_contents": [
-  {
-   "bill_id": "kanmaki-r8-may-extra-01",
-   "level": "normal",
-   "summary": "「専決処分報告について（上牧町国民健康保険税条例の一部を改正する条例について）」は、令和8年第2回上牧町議会臨時会の公式資料（提出議案・審議結果一覧）に報第1号として掲載されています。結果は「原案承認」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分報告について（上牧町国民健康保険税条例の一部を改正する条例について）」は、令和8年第2回上牧町議会臨時会の公式資料（提出議案・審議結果一覧）に報第1号として掲載されています。結果は「原案承認」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_rinji.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-may-extra-02",
-   "level": "normal",
-   "summary": "「専決処分報告について（上牧町税条例の一部を改正する条例について）」は、令和8年第2回上牧町議会臨時会の公式資料（提出議案・審議結果一覧）に報第2号として掲載されています。結果は「原案承認」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分報告について（上牧町税条例の一部を改正する条例について）」は、令和8年第2回上牧町議会臨時会の公式資料（提出議案・審議結果一覧）に報第2号として掲載されています。結果は「原案承認」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_rinji.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-may-extra-03",
-   "level": "normal",
-   "summary": "「ペガサスホール空調機更新工事請負契約の締結について」は、令和8年第2回上牧町議会臨時会の公式資料（提出議案・審議結果一覧）に議第1号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「ペガサスホール空調機更新工事請負契約の締結について」は、令和8年第2回上牧町議会臨時会の公式資料（提出議案・審議結果一覧）に議第1号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_rinji.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-june-01",
-   "level": "normal",
-   "summary": "「令和7年度上牧町一般会計繰越明許費繰越計算書の報告について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に報第1号として掲載されています。結果は「報告」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度上牧町一般会計繰越明許費繰越計算書の報告について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に報第1号として掲載されています。結果は「報告」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-june-02",
-   "level": "normal",
-   "summary": "「上牧町議会議員及び上牧町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第1号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「上牧町議会議員及び上牧町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第1号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-june-03",
-   "level": "normal",
-   "summary": "「令和8年度上牧町一般会計補正予算（第1回）について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第2号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度上牧町一般会計補正予算（第1回）について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第2号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-june-04",
-   "level": "normal",
-   "summary": "「令和8年度上牧町介護保険特別会計補正予算（第1回）について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第3号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度上牧町介護保険特別会計補正予算（第1回）について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第3号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-june-05",
-   "level": "normal",
-   "summary": "「上牧町共同浴場解体撤去工事請負契約の締結について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第4号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「上牧町共同浴場解体撤去工事請負契約の締結について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第4号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-june-06",
-   "level": "normal",
-   "summary": "「上牧町営第6住宅外部改修工事（1号棟）請負契約の締結について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第5号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「上牧町営第6住宅外部改修工事（1号棟）請負契約の締結について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第5号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-june-07",
-   "level": "normal",
-   "summary": "「旧上牧第二中学校舎等解体工事請負契約の締結について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第6号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「旧上牧第二中学校舎等解体工事請負契約の締結について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第6号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-june-08",
-   "level": "normal",
-   "summary": "「（仮称）新上牧中学校舎新築工事請負変更契約の締結について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第7号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「（仮称）新上牧中学校舎新築工事請負変更契約の締結について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第7号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-june-09",
-   "level": "normal",
-   "summary": "「上牧町固定資産評価審査委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第8号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「上牧町固定資産評価審査委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第8号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-june-10",
-   "level": "normal",
-   "summary": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第9号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第9号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-june-11",
-   "level": "normal",
-   "summary": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第10号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第10号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-june-12",
-   "level": "normal",
-   "summary": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第11号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第11号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-june-13",
-   "level": "normal",
-   "summary": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第12号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第12号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-june-14",
-   "level": "normal",
-   "summary": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第13号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第13号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-june-15",
-   "level": "normal",
-   "summary": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第14号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第14号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-june-16",
-   "level": "normal",
-   "summary": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第15号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第15号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-june-17",
-   "level": "normal",
-   "summary": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第16号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第16号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-june-18",
-   "level": "normal",
-   "summary": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第17号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第17号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-june-19",
-   "level": "normal",
-   "summary": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第18号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第18号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-june-20",
-   "level": "normal",
-   "summary": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第19号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第19号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-june-21",
-   "level": "normal",
-   "summary": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第20号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「上牧町農業委員会委員の選任について」は、令和8年第2回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第20号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_2_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-september-01",
-   "level": "normal",
-   "summary": "「専決処分の報告について（物損事故による損害賠償額の決定及び和解について）」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に報第1号として掲載されています。結果は「報告」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分の報告について（物損事故による損害賠償額の決定及び和解について）」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に報第1号として掲載されています。結果は「報告」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-september-02",
-   "level": "normal",
-   "summary": "「専決処分の報告について（令和8年度上牧町一般会計補正予算（第2回）について）」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に報第2号として掲載されています。結果は「原案承認」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分の報告について（令和8年度上牧町一般会計補正予算（第2回）について）」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に報第2号として掲載されています。結果は「原案承認」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-september-03",
-   "level": "normal",
-   "summary": "「令和7年度上牧町一般会計歳入歳出決算認定について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に認第1号として掲載されています。結果は「原案認定」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度上牧町一般会計歳入歳出決算認定について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に認第1号として掲載されています。結果は「原案認定」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-september-04",
-   "level": "normal",
-   "summary": "「令和7年度上牧町国民健康保険特別会計歳入歳出決算認定について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に認第2号として掲載されています。結果は「原案認定」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度上牧町国民健康保険特別会計歳入歳出決算認定について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に認第2号として掲載されています。結果は「原案認定」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-september-05",
-   "level": "normal",
-   "summary": "「令和7年度上牧町後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に認第3号として掲載されています。結果は「原案認定」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度上牧町後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に認第3号として掲載されています。結果は「原案認定」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-september-06",
-   "level": "normal",
-   "summary": "「令和7年度上牧町住宅新築資金等貸付事業特別会計歳入歳出決算認定について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に認第4号として掲載されています。結果は「原案認定」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度上牧町住宅新築資金等貸付事業特別会計歳入歳出決算認定について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に認第4号として掲載されています。結果は「原案認定」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-september-07",
-   "level": "normal",
-   "summary": "「令和7年度上牧町介護保険特別会計歳入歳出決算認定について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に認第5号として掲載されています。結果は「原案認定」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度上牧町介護保険特別会計歳入歳出決算認定について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に認第5号として掲載されています。結果は「原案認定」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-september-08",
-   "level": "normal",
-   "summary": "「令和7年度上牧町下水道事業会計決算認定について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に認第6号として掲載されています。結果は「原案認定」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度上牧町下水道事業会計決算認定について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に認第6号として掲載されています。結果は「原案認定」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-september-09",
-   "level": "normal",
-   "summary": "「医療法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第1号として掲載されています。結果は「原案認定」です。公式一覧の審議結果欄は「原案認定」と表示されています（条例案件）。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「医療法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第1号として掲載されています。結果は「原案認定」です。公式一覧の審議結果欄は「原案認定」と表示されています（条例案件）。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-september-10",
-   "level": "normal",
-   "summary": "「上牧町認可地縁団体印鑑条例の一部を改正する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第2号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「上牧町認可地縁団体印鑑条例の一部を改正する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第2号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-september-11",
-   "level": "normal",
-   "summary": "「上牧町税条例の一部を改正する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第3号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「上牧町税条例の一部を改正する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第3号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-september-12",
-   "level": "normal",
-   "summary": "「上牧町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第4号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「上牧町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第4号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-september-13",
-   "level": "normal",
-   "summary": "「上牧町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第5号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「上牧町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第5号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-september-14",
-   "level": "normal",
-   "summary": "「上牧町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第6号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「上牧町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第6号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-september-15",
-   "level": "normal",
-   "summary": "「上牧町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第7号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「上牧町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第7号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-september-16",
-   "level": "normal",
-   "summary": "「令和8年度上牧町一般会計補正予算（第3回）について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第8号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度上牧町一般会計補正予算（第3回）について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第8号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-september-17",
-   "level": "normal",
-   "summary": "「令和8年度上牧町国民健康保険特別会計補正予算（第1回）について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第9号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度上牧町国民健康保険特別会計補正予算（第1回）について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第9号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-september-18",
-   "level": "normal",
-   "summary": "「令和8年度上牧町後期高齢者医療特別会計補正予算（第1回）について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第10号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度上牧町後期高齢者医療特別会計補正予算（第1回）について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第10号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-september-19",
-   "level": "normal",
-   "summary": "「令和8年度上牧町介護保険特別会計補正予算（第2回）について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第11号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度上牧町介護保険特別会計補正予算（第2回）について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第11号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-september-20",
-   "level": "normal",
-   "summary": "「令和8年度上牧町住宅新築資金等貸付事業特別会計補正予算（第1回）について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第12号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度上牧町住宅新築資金等貸付事業特別会計補正予算（第1回）について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第12号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-september-21",
-   "level": "normal",
-   "summary": "「令和8年度上牧町下水道事業会計補正予算（第1回）について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第13号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度上牧町下水道事業会計補正予算（第1回）について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第13号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-september-22",
-   "level": "normal",
-   "summary": "「上牧第二小学校南側水路改修工事請負契約の締結について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第14号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「上牧第二小学校南側水路改修工事請負契約の締結について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第14号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-september-23",
-   "level": "normal",
-   "summary": "「上牧中学校旧校舎解体及び外構整備工事請負契約の締結について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第15号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「上牧中学校旧校舎解体及び外構整備工事請負契約の締結について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第15号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-september-24",
-   "level": "normal",
-   "summary": "「塵芥焼却場跡地汚染土撤去工事請負変更契約の締結について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第16号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「塵芥焼却場跡地汚染土撤去工事請負変更契約の締結について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第16号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-september-25",
-   "level": "normal",
-   "summary": "「上牧町固定資産評価審査委員会委員の選任について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第17号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「上牧町固定資産評価審査委員会委員の選任について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第17号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-september-26",
-   "level": "normal",
-   "summary": "「教育委員会委員の任命について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第18号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「教育委員会委員の任命について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第18号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-september-27",
-   "level": "normal",
-   "summary": "「教育委員会委員の任命について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第19号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「教育委員会委員の任命について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第19号として掲載されています。結果は「原案同意」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-september-28",
-   "level": "normal",
-   "summary": "「上牧町監査委員に関する条例の一部を改正する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第20号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「上牧町監査委員に関する条例の一部を改正する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第20号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-september-29",
-   "level": "normal",
-   "summary": "「上牧町公営企業の設置等に関する条例の一部を改正する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第21号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「上牧町公営企業の設置等に関する条例の一部を改正する条例について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第21号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-september-30",
-   "level": "normal",
-   "summary": "「人権擁護委員候補者の推薦について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に諮問第1号として掲載されています。結果は「適任」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「人権擁護委員候補者の推薦について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に諮問第1号として掲載されています。結果は「適任」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-september-31",
-   "level": "normal",
-   "summary": "「人権擁護委員候補者の推薦について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に諮問第2号として掲載されています。結果は「適任」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「人権擁護委員候補者の推薦について」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に諮問第2号として掲載されています。結果は「適任」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-september-32",
-   "level": "normal",
-   "summary": "「非核三原則の堅持を求める意見書（案）」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に意見書案第1号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「非核三原則の堅持を求める意見書（案）」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に意見書案第1号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-september-33",
-   "level": "normal",
-   "summary": "「高齢者の買い物支援に関する「買い物くん方式」試行実施を求める陳情書」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に陳情第1号として掲載されています。結果は「不採択」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「高齢者の買い物支援に関する「買い物くん方式」試行実施を求める陳情書」は、令和8年第3回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に陳情第1号として掲載されています。結果は「不採択」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_3_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-december-01",
-   "level": "normal",
-   "summary": "「専決処分の報告について（上牧町廃棄物の処理及び再利用の促進に関する条例の一部を改正する条例について）」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に報第1号として掲載されています。結果は「原案承認」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分の報告について（上牧町廃棄物の処理及び再利用の促進に関する条例の一部を改正する条例について）」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に報第1号として掲載されています。結果は「原案承認」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-december-02",
-   "level": "normal",
-   "summary": "「専決処分の報告について（物損事故による損害賠償額の決定及び和解について）」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に報第2号として掲載されています。結果は「報告」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分の報告について（物損事故による損害賠償額の決定及び和解について）」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に報第2号として掲載されています。結果は「報告」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-december-03",
-   "level": "normal",
-   "summary": "「上牧町議会議員の議員報酬等に関する条例の一部を改正する条例について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第1号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「上牧町議会議員の議員報酬等に関する条例の一部を改正する条例について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第1号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-december-04",
-   "level": "normal",
-   "summary": "「特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第2号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第2号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-december-05",
-   "level": "normal",
-   "summary": "「一般職の職員の給与に関する条例の一部を改正する条例について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第3号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「一般職の職員の給与に関する条例の一部を改正する条例について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第3号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-december-06",
-   "level": "normal",
-   "summary": "「一般職の任期付職員の採用等に関する条例の一部を改正する条例について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第4号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「一般職の任期付職員の採用等に関する条例の一部を改正する条例について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第4号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-december-07",
-   "level": "normal",
-   "summary": "「上牧町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第5号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「上牧町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第5号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-december-08",
-   "level": "normal",
-   "summary": "「上牧町消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第6号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「上牧町消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第6号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-december-09",
-   "level": "normal",
-   "summary": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第7号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第7号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-december-10",
-   "level": "normal",
-   "summary": "「令和8年度上牧町一般会計補正予算（第4回）について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第8号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度上牧町一般会計補正予算（第4回）について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第8号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-december-11",
-   "level": "normal",
-   "summary": "「令和8年度上牧町国民健康保険特別会計補正予算（第2回）について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第9号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度上牧町国民健康保険特別会計補正予算（第2回）について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第9号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-december-12",
-   "level": "normal",
-   "summary": "「令和8年度上牧町介護保険特別会計補正予算（第3回）について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第10号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度上牧町介護保険特別会計補正予算（第3回）について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第10号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-december-13",
-   "level": "normal",
-   "summary": "「令和8年度上牧町下水道事業会計補正予算（第2回）について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第11号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度上牧町下水道事業会計補正予算（第2回）について」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議第11号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf"
-  },
-  {
-   "bill_id": "kanmaki-r8-december-14",
-   "level": "normal",
-   "summary": "「上牧町議会の個人情報の保護に関する条例の一部を改正する条例（案）」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議員提出議案第1号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「上牧町議会の個人情報の保護に関する条例の一部を改正する条例（案）」は、令和8年第4回上牧町議会定例会の公式資料（提出議案・審議結果一覧）に議員提出議案第1号として掲載されています。結果は「原案可決」です。公式資料（上牧町公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/R8_4_teirei.pdf"
-  }
- ],
- "general_questions": [
-  {
-   "session_id": "r8-june",
-   "member_name": "竹中亮造",
-   "faction": null,
-   "topics": [
-    "1. 片岡城跡と周辺里山の魅力創出について",
-    "2. 町内独居高齢者の現状と課題について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR806.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "牧浦秀俊",
-   "faction": null,
-   "topics": [
-    "地域消防団と昨今の山火事防止対策について",
-    "上牧町の防災士活用について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR806.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "服部公英",
-   "faction": null,
-   "topics": [
-    "環境衛生について",
-    "子ども・子育て支援事業計画について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR806.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "安中和",
-   "faction": null,
-   "topics": [
-    "子ども110番の家について",
-    "上牧音頭について",
-    "地域おこし協力隊について",
-    "上牧町の学校部活動の送迎について",
-    "ペガサスホール横の子ども広場について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR806.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "康村昌史",
-   "faction": null,
-   "topics": [
-    "学校適正化協議会の答申書について",
-    "特定外来生物 オオキンケイギクの駆除について",
-    "防災カマドベンチについて"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR806.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "氏原賢一",
-   "faction": null,
-   "topics": [
-    "地域生活支援事業について",
-    "電子投票の導入について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR806.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "東初子",
-   "faction": null,
-   "topics": [
-    "1. 独居高齢者の把握と支援体制について",
-    "2. 奈良県「思いやり駐車場利用証制度」の申請支援について",
-    "3. 桜ヶ丘二丁目東公園の暑さ対策と休憩環境整備について",
-    "4. 陣痛タクシー及び福祉タクシー利用券の活用について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR806.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "石丸典子",
-   "faction": null,
-   "topics": [
-    "1. 滝川沿い芝桜の維持管理について",
-    "2. スマートホンやパソコンを使用しない住民への対応について",
-    "3. 暑熱対策について",
-    "4. 幼稚園・中学校給食費の支援について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR806.pdf",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "竹之内剛",
-   "faction": null,
-   "topics": [
-    "放課後と夏休みにおける小学生の「遊び場・居場所」の拡充について",
-    "水害対策について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR806.pdf",
-   "sort_order": 9
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "木内利雄",
-   "faction": null,
-   "topics": [
-    "地元企業の育成について",
-    "財政指標について",
-    "町立小中学校のSPS認証取得について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR806.pdf",
-   "sort_order": 10
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "牧浦秀俊",
-   "faction": null,
-   "topics": [
-    "災害時における行政力の不足を補う地域防災体制の強化について",
-    "学校給食を核とした地産地消について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR809.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "竹中亮造",
-   "faction": null,
-   "topics": [
-    "1. ふるさと納税の現状と課題について",
-    "2. こども議会と主権者教育の重要性について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR809.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "服部公英",
-   "faction": null,
-   "topics": [
-    "防災対策について",
-    "教育環境整備について",
-    "地籍調査について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR809.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "安中和",
-   "faction": null,
-   "topics": [
-    "感震ブレーカーの購入設置について",
-    "災害時のペットの同伴避難場所及び関連事項について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR809.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "康村昌史",
-   "faction": null,
-   "topics": [
-    "上牧町公民館等集会施設補修補助金交付要綱について",
-    "上牧町の朝市について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR809.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "上村哲也",
-   "faction": null,
-   "topics": [
-    "住民参加型による「もっと住みよい上牧町」を実現するための仕組みづくりについて。",
-    "職員の夏季休暇の拡充について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR809.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "氏原賢一",
-   "faction": null,
-   "topics": [
-    "災害時における応援職員の受入れ体制について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR809.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "東初子",
-   "faction": null,
-   "topics": [
-    "1. 「けんしんGO！ポイント」を活用した健康づくりの推進について",
-    "2. 母子手帳アプリを活用した子育て支援の充実について",
-    "3. 自立支援医療（精神通院医療）の更新手続きの負担軽減について",
-    "4. 桜ヶ丘2丁目32番付近の歩道の安全確保について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR809.pdf",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "石丸典子",
-   "faction": null,
-   "topics": [
-    "1. 馬見丘陵公園駐車場の有料化について",
-    "2. 感震ブレーカー設置支援について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR809.pdf",
-   "sort_order": 9
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "竹之内剛",
-   "faction": null,
-   "topics": [
-    "本町における学校の水泳授業の在り方について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR809.pdf",
-   "sort_order": 10
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "木内利雄",
-   "faction": null,
-   "topics": [
-    "全国学力テストの成績とアンケート調査の分析結果について",
-    "障がい者の雇用状況について",
-    "金利上昇が財政に与える影響について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR809.pdf",
-   "sort_order": 11
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "牧浦秀俊",
-   "faction": null,
-   "topics": [
-    "小学校の教育環境の充実と学校間交流"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR812.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "安中和",
-   "faction": null,
-   "topics": [
-    "中学生の自転車登校について",
-    "草刈り機の貸し出しについて",
-    "町や自治会等にある看板について",
-    "公民館の今後について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR812.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "竹中亮造",
-   "faction": null,
-   "topics": [
-    "1. 有害鳥獣被害防除対策について",
-    "2. ペガサスホール西側広場整備事業について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR812.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "服部公英",
-   "faction": null,
-   "topics": [
-    "防災対策について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR812.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "康村昌史",
-   "faction": null,
-   "topics": [
-    "上牧町が実施する「特定健康診査（特定健診）」について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR812.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "東初子",
-   "faction": null,
-   "topics": [
-    "1. 桜ヶ丘老人憩の家の施設整備について",
-    "2. 桜ヶ丘2丁目の歩道の安全対策及び早急な改修について",
-    "3. 子どもたちを「闇バイト」などの犯罪から守るための取り組みについて"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR812.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "氏原賢一",
-   "faction": null,
-   "topics": [
-    "RSウイルス感染症について",
-    "こども性暴力防止法について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR812.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "石丸典子",
-   "faction": null,
-   "topics": [
-    "1. 災害対策費について",
-    "2. 令和9年度の公共料金の改定について",
-    "3. 生活道路・歩道整備計画の公表について",
-    "4. 「ペガサスホール西側広場整備事業」について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR812.pdf",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "竹之内剛",
-   "faction": null,
-   "topics": [
-    "外国人住民の日本語学習支援と地域交流の推進について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR812.pdf",
-   "sort_order": 9
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "木内利雄",
-   "faction": null,
-   "topics": [
-    "学校教育について",
-    "児童虐待の現状と対応について",
-    "県との協定締結について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanmaki.nara.jp/material/files/group/17/tuukokusyoR812.pdf",
-   "sort_order": 10
-  }
- ],
- "councilors": [
-  {
-   "seat_number": 1,
-   "name": "上村哲也",
-   "role": "副議長",
-   "faction": null,
-   "source_url": "https://www.town.kanmaki.nara.jp/soshiki/gikaijimu/gyomu/gikai/about_gikai/354.html"
-  },
-  {
-   "seat_number": 2,
-   "name": "氏原賢一",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.kanmaki.nara.jp/soshiki/gikaijimu/gyomu/gikai/about_gikai/354.html"
-  },
-  {
-   "seat_number": 3,
-   "name": "竹中亮造",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.kanmaki.nara.jp/soshiki/gikaijimu/gyomu/gikai/about_gikai/354.html"
-  },
-  {
-   "seat_number": 4,
-   "name": "安中和",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.kanmaki.nara.jp/soshiki/gikaijimu/gyomu/gikai/about_gikai/354.html"
-  },
-  {
-   "seat_number": 5,
-   "name": "東初子",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.kanmaki.nara.jp/soshiki/gikaijimu/gyomu/gikai/about_gikai/354.html"
-  },
-  {
-   "seat_number": 6,
-   "name": "牧浦秀俊",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.kanmaki.nara.jp/soshiki/gikaijimu/gyomu/gikai/about_gikai/354.html"
-  },
-  {
-   "seat_number": 7,
-   "name": "服部公英",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.kanmaki.nara.jp/soshiki/gikaijimu/gyomu/gikai/about_gikai/354.html"
-  },
-  {
-   "seat_number": 8,
-   "name": "竹之内剛",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.kanmaki.nara.jp/soshiki/gikaijimu/gyomu/gikai/about_gikai/354.html"
-  },
-  {
-   "seat_number": 9,
-   "name": "石丸典子",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.kanmaki.nara.jp/soshiki/gikaijimu/gyomu/gikai/about_gikai/354.html"
-  },
-  {
-   "seat_number": 10,
-   "name": "康村昌史",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.kanmaki.nara.jp/soshiki/gikaijimu/gyomu/gikai/about_gikai/354.html"
-  },
-  {
-   "seat_number": 11,
-   "name": "木内利雄",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.kanmaki.nara.jp/soshiki/gikaijimu/gyomu/gikai/about_gikai/354.html"
-  },
-  {
-   "seat_number": 12,
-   "name": "遠山健太郎",
-   "role": "議長",
-   "faction": null,
-   "source_url": "https://www.town.kanmaki.nara.jp/soshiki/gikaijimu/gyomu/gikai/about_gikai/354.html"
-  }
- ]
+  "sessions": [
+    {
+      "id": "r8-april-extra",
+      "name": "令和8年第2回臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-04-09",
+      "ends_on": "2026-04-09",
+      "status": "held",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html",
+      "sort_order": 1,
+      "summary": "議長・副議長選挙など12件を収録。議長に中川義弘議員、副議長に坂下早苗議員が選ばれました（令和8年4月9日改選）。"
+    },
+    {
+      "id": "r8-june",
+      "name": "令和8年第2回定例会（6月）",
+      "kind": "定例会",
+      "starts_on": "2026-06-08",
+      "ends_on": "2026-06-17",
+      "status": "held",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html",
+      "sort_order": 2,
+      "summary": "16件、一般質問7名を収録。否決・不認定・不採択はありませんでした。"
+    },
+    {
+      "id": "r8-september",
+      "name": "令和8年第3回定例会（9月）",
+      "kind": "定例会",
+      "starts_on": "2026-09-04",
+      "ends_on": "2026-09-17",
+      "status": "held",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html",
+      "sort_order": 3,
+      "summary": "22件、一般質問9名を収録。令和7年度各会計決算5件は原案認定されました。否決・不認定・不採択はありませんでした。"
+    },
+    {
+      "id": "r8-december",
+      "name": "令和8年第4回定例会（12月）",
+      "kind": "定例会",
+      "starts_on": "2026-12-09",
+      "ends_on": "2026-12-18",
+      "status": "held",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12845.html",
+      "sort_order": 4,
+      "summary": "11件、一般質問7名を収録。審議結果は公式公表済みです。否決・不認定・不採択はありませんでした。"
+    },
+    {
+      "id": "r9-march",
+      "name": "令和9年3月定例会",
+      "kind": "定例会",
+      "starts_on": null,
+      "ends_on": null,
+      "status": "scheduled",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/kaiginittei/index.html",
+      "sort_order": 5,
+      "summary": "開催予定です。日程・議案は公式サイトで未公表です。"
+    }
+  ],
+  "bills": [
+    {
+      "id": "oji-r8-april-extra-01",
+      "session_id": "r8-april-extra",
+      "number_label": "議第26号",
+      "kind": "議",
+      "title": "王寺町監査委員の選任について",
+      "result": "原案可決",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "oji-r8-april-extra-02",
+      "session_id": "r8-april-extra",
+      "number_label": "選挙第1号",
+      "kind": "選挙",
+      "title": "王寺町議会議長の選挙について",
+      "result": "投票選挙",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "oji-r8-april-extra-03",
+      "session_id": "r8-april-extra",
+      "number_label": "選挙第2号",
+      "kind": "選挙",
+      "title": "王寺町議会副議長の選挙について",
+      "result": "投票選挙",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "oji-r8-april-extra-04",
+      "session_id": "r8-april-extra",
+      "number_label": "発議第3号",
+      "kind": "発議",
+      "title": "王寺町議会常任委員会の委員の選任について",
+      "result": "原案選任",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "oji-r8-april-extra-05",
+      "session_id": "r8-april-extra",
+      "number_label": "発議第4号",
+      "kind": "発議",
+      "title": "王寺町議会運営委員会の委員の選任について",
+      "result": "原案選任",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "oji-r8-april-extra-06",
+      "session_id": "r8-april-extra",
+      "number_label": "発議第5号",
+      "kind": "発議",
+      "title": "議会改革特別委員会の委員の選任について",
+      "result": "原案選任",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "oji-r8-april-extra-07",
+      "session_id": "r8-april-extra",
+      "number_label": "発議第6号",
+      "kind": "発議",
+      "title": "義務教育学校特別委員会の委員の選任について",
+      "result": "原案選任",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "oji-r8-april-extra-08",
+      "session_id": "r8-april-extra",
+      "number_label": "発議第7号",
+      "kind": "発議",
+      "title": "静香苑環境施設組合議会の議員の選挙について",
+      "result": "指名推薦",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "oji-r8-april-extra-09",
+      "session_id": "r8-april-extra",
+      "number_label": "発議第8号",
+      "kind": "発議",
+      "title": "香芝・王寺環境施設組合議会の議員の選出について",
+      "result": "原案選出",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "oji-r8-april-extra-10",
+      "session_id": "r8-april-extra",
+      "number_label": "発議第9号",
+      "kind": "発議",
+      "title": "奈良県葛城地区清掃事務組合議会の議員の選出について",
+      "result": "原案選出",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "oji-r8-april-extra-11",
+      "session_id": "r8-april-extra",
+      "number_label": "発議第10号",
+      "kind": "発議",
+      "title": "奈良県広域水道企業団議会議員の選挙について",
+      "result": "指名推薦",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "oji-r8-april-extra-12",
+      "session_id": "r8-april-extra",
+      "number_label": "議第27号",
+      "kind": "議",
+      "title": "王寺町消防委員会の委員の選出について",
+      "result": "原案選出",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "oji-r8-june-01",
+      "session_id": "r8-june",
+      "number_label": "報第3号",
+      "kind": "報告",
+      "title": "専決処分事項の報告について （王寺町税条例の一部を改正する条例について）",
+      "result": "承認",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "oji-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "報第4号",
+      "kind": "報告",
+      "title": "専決処分事項の報告について （王寺町都市計画税条例の一部を改正する条例について）",
+      "result": "承認",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "oji-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "報第5号",
+      "kind": "報告",
+      "title": "専決処分事項の報告について （王寺町国民健康保険税条例等の一部を改正する条例について）",
+      "result": "承認",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "oji-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "報第6号",
+      "kind": "報告",
+      "title": "令和7年度王寺町一般会計予算繰越明許費繰越計算書について",
+      "result": "報告受理",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "oji-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "報第7号",
+      "kind": "報告",
+      "title": "令和7年度王寺町下水道事業会計予算繰越明許費繰越計算書について",
+      "result": "報告受理",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "oji-r8-june-06",
+      "session_id": "r8-june",
+      "number_label": "議第28号",
+      "kind": "議",
+      "title": "王寺町功労者表彰の同意について",
+      "result": "原案同意",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "oji-r8-june-07",
+      "session_id": "r8-june",
+      "number_label": "議第29号",
+      "kind": "議",
+      "title": "王寺町農業委員会委員の任命同意について",
+      "result": "原案同意",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "oji-r8-june-08",
+      "session_id": "r8-june",
+      "number_label": "議第36号",
+      "kind": "議",
+      "title": "マイクロバスの購入契約について",
+      "result": "原案可決",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "oji-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "議第30号",
+      "kind": "議",
+      "title": "令和8年度王寺町一般会計補正予算（第1号）について",
+      "result": "原案可決",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11726.html",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "oji-r8-june-10",
+      "session_id": "r8-june",
+      "number_label": "議第31号",
+      "kind": "議",
+      "title": "令和8年度王寺町下水道事業会計補正予算（第1号）について",
+      "result": "原案可決",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11726.html",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "oji-r8-june-11",
+      "session_id": "r8-june",
+      "number_label": "議第32号",
+      "kind": "議",
+      "title": "職員の特殊勤務手当に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11726.html",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "oji-r8-june-12",
+      "session_id": "r8-june",
+      "number_label": "議第33号",
+      "kind": "議",
+      "title": "王寺町職員の旅費に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11726.html",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "oji-r8-june-13",
+      "session_id": "r8-june",
+      "number_label": "議第34号",
+      "kind": "議",
+      "title": "王寺町税条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11726.html",
+      "source_is_pdf": false,
+      "sort_order": 13
+    },
+    {
+      "id": "oji-r8-june-14",
+      "session_id": "r8-june",
+      "number_label": "議第35号",
+      "kind": "議",
+      "title": "王寺町学童保育所条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11726.html",
+      "source_is_pdf": false,
+      "sort_order": 14
+    },
+    {
+      "id": "oji-r8-june-15",
+      "session_id": "r8-june",
+      "number_label": "議第37号",
+      "kind": "議",
+      "title": "久度中央広場整備工事（R8-3期工事）の請負契約について",
+      "result": "原案可決",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11726.html",
+      "source_is_pdf": false,
+      "sort_order": 15
+    },
+    {
+      "id": "oji-r8-june-16",
+      "session_id": "r8-june",
+      "number_label": "発議第11号",
+      "kind": "発議",
+      "title": "特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11726.html",
+      "source_is_pdf": false,
+      "sort_order": 16
+    },
+    {
+      "id": "oji-r8-september-01",
+      "session_id": "r8-september",
+      "number_label": "報第8号",
+      "kind": "報告",
+      "title": "議会の委任による専決処分事項の報告 （王寺町認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について）",
+      "result": "報告受理",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "oji-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "報第9号",
+      "kind": "報告",
+      "title": "議会の委任による専決処分事項の報告 （王寺町子ども医療費助成条例等の一部を改正する条例について）",
+      "result": "報告受理",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "oji-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "議第38号",
+      "kind": "議",
+      "title": "人権擁護委員の推薦について",
+      "result": "原案同意",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "oji-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "議第39号",
+      "kind": "議",
+      "title": "王寺町固定資産評価審査委員会の委員の専任同意について",
+      "result": "原案同意",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "oji-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "発議第12号",
+      "kind": "発議",
+      "title": "令和7年度王寺町決算特別委員会の設置について",
+      "result": "原案可決",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "oji-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "発議第13号",
+      "kind": "発議",
+      "title": "令和7年度王寺町決算特別委員会の委員の選任について",
+      "result": "原案可決",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "oji-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "議第53号",
+      "kind": "議",
+      "title": "王寺町道路線の変更について",
+      "result": "原案可決",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "oji-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "議第54号",
+      "kind": "議",
+      "title": "王寺町やわらぎ会館改修工事の請負契約について",
+      "result": "原案可決",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "oji-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "議第55号",
+      "kind": "議",
+      "title": "業務用パソコンの購入契約について",
+      "result": "原案可決",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "oji-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "議第40号",
+      "kind": "議",
+      "title": "令和7年度王寺町一般会計歳入歳出決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "oji-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "議第41号",
+      "kind": "議",
+      "title": "令和7年度王寺町国民健康保険特別会計歳入歳出決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "oji-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "議第42号",
+      "kind": "議",
+      "title": "令和7年度王寺町後期高齢者医療特別会計歳入歳出決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "oji-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "議第43号",
+      "kind": "議",
+      "title": "令和7年度王寺町介護保険特別会計歳入歳出決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html",
+      "source_is_pdf": false,
+      "sort_order": 13
+    },
+    {
+      "id": "oji-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "議第44号",
+      "kind": "議",
+      "title": "令和7年度王寺町下水道事業会計利益の処分及び決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html",
+      "source_is_pdf": false,
+      "sort_order": 14
+    },
+    {
+      "id": "oji-r8-september-15",
+      "session_id": "r8-september",
+      "number_label": "議第45号",
+      "kind": "議",
+      "title": "令和8年度王寺町一般会計補正予算(第2号)について",
+      "result": "原案可決",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html",
+      "source_is_pdf": false,
+      "sort_order": 15
+    },
+    {
+      "id": "oji-r8-september-16",
+      "session_id": "r8-september",
+      "number_label": "議第46号",
+      "kind": "議",
+      "title": "令和8年度王寺町国民健康保険特別会計補正予算(第1号)について",
+      "result": "原案可決",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html",
+      "source_is_pdf": false,
+      "sort_order": 16
+    },
+    {
+      "id": "oji-r8-september-17",
+      "session_id": "r8-september",
+      "number_label": "議第47号",
+      "kind": "議",
+      "title": "令和8年度王寺町後期高齢者医療特別会計補正予算(第1号)について",
+      "result": "原案可決",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html",
+      "source_is_pdf": false,
+      "sort_order": 17
+    },
+    {
+      "id": "oji-r8-september-18",
+      "session_id": "r8-september",
+      "number_label": "議第48号",
+      "kind": "議",
+      "title": "令和8年度王寺町介護保険特別会計補正予算(第1号)について",
+      "result": "原案可決",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html",
+      "source_is_pdf": false,
+      "sort_order": 18
+    },
+    {
+      "id": "oji-r8-september-19",
+      "session_id": "r8-september",
+      "number_label": "議第49号",
+      "kind": "議",
+      "title": "令和8年度王寺町下水道事業会計補正予算(第2号)について",
+      "result": "原案可決",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html",
+      "source_is_pdf": false,
+      "sort_order": 19
+    },
+    {
+      "id": "oji-r8-september-20",
+      "session_id": "r8-september",
+      "number_label": "議第50号",
+      "kind": "議",
+      "title": "王寺町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html",
+      "source_is_pdf": false,
+      "sort_order": 20
+    },
+    {
+      "id": "oji-r8-september-21",
+      "session_id": "r8-september",
+      "number_label": "議第51号",
+      "kind": "議",
+      "title": "王寺町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html",
+      "source_is_pdf": false,
+      "sort_order": 21
+    },
+    {
+      "id": "oji-r8-september-22",
+      "session_id": "r8-september",
+      "number_label": "議第52号",
+      "kind": "議",
+      "title": "王寺町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html",
+      "source_is_pdf": false,
+      "sort_order": 22
+    },
+    {
+      "id": "oji-r8-december-01",
+      "session_id": "r8-december",
+      "number_label": "議第56号",
+      "kind": "議",
+      "title": "王寺町固定資産評価審査委員会の委員の選任同意について",
+      "result": "原案同意",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12845.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "oji-r8-december-02",
+      "session_id": "r8-december",
+      "number_label": "議第64号",
+      "kind": "議",
+      "title": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について",
+      "result": "原案可決",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12845.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "oji-r8-december-03",
+      "session_id": "r8-december",
+      "number_label": "発議第14号",
+      "kind": "発議",
+      "title": "王寺町議会の個人情報の保護に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12845.html",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "oji-r8-december-04",
+      "session_id": "r8-december",
+      "number_label": "議第57号",
+      "kind": "議",
+      "title": "令和8年度王寺町一般会計補正予算（第3号）について",
+      "result": "原案可決",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12846.html",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "oji-r8-december-05",
+      "session_id": "r8-december",
+      "number_label": "議第58号",
+      "kind": "議",
+      "title": "令和8年度王寺町下水道事業会計補正予算（第3号）について",
+      "result": "原案可決",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12846.html",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "oji-r8-december-06",
+      "session_id": "r8-december",
+      "number_label": "議第59号",
+      "kind": "議",
+      "title": "王寺町教育職員の給与等に関する特別措置に関する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12846.html",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "oji-r8-december-07",
+      "session_id": "r8-december",
+      "number_label": "議第60号",
+      "kind": "議",
+      "title": "王寺町議会議員の議員報酬等に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12846.html",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "oji-r8-december-08",
+      "session_id": "r8-december",
+      "number_label": "議第61号",
+      "kind": "議",
+      "title": "特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12846.html",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "oji-r8-december-09",
+      "session_id": "r8-december",
+      "number_label": "議第62号",
+      "kind": "議",
+      "title": "一般職の職員の給与に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12846.html",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "oji-r8-december-10",
+      "session_id": "r8-december",
+      "number_label": "議第63号",
+      "kind": "議",
+      "title": "王寺町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12846.html",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "oji-r8-december-11",
+      "session_id": "r8-december",
+      "number_label": "発議第15号",
+      "kind": "発議",
+      "title": "王寺町議会基本条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12846.html",
+      "source_is_pdf": false,
+      "sort_order": 11
+    }
+  ],
+  "bill_contents": [
+    {
+      "bill_id": "oji-r8-april-extra-01",
+      "level": "normal",
+      "summary": "「王寺町監査委員の選任について」は、令和8年第2回臨時会の公式議決結果一覧に議第26号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「王寺町監査委員の選任について」は、令和8年第2回臨時会の公式議決結果一覧に議第26号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html"
+    },
+    {
+      "bill_id": "oji-r8-april-extra-02",
+      "level": "normal",
+      "summary": "「王寺町議会議長の選挙について」は、令和8年第2回臨時会の公式議決結果一覧に選挙第1号として掲載されています。結果は「投票選挙」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「王寺町議会議長の選挙について」は、令和8年第2回臨時会の公式議決結果一覧に選挙第1号として掲載されています。結果は「投票選挙」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html"
+    },
+    {
+      "bill_id": "oji-r8-april-extra-03",
+      "level": "normal",
+      "summary": "「王寺町議会副議長の選挙について」は、令和8年第2回臨時会の公式議決結果一覧に選挙第2号として掲載されています。結果は「投票選挙」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「王寺町議会副議長の選挙について」は、令和8年第2回臨時会の公式議決結果一覧に選挙第2号として掲載されています。結果は「投票選挙」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html"
+    },
+    {
+      "bill_id": "oji-r8-april-extra-04",
+      "level": "normal",
+      "summary": "「王寺町議会常任委員会の委員の選任について」は、令和8年第2回臨時会の公式議決結果一覧に発議第3号として掲載されています。結果は「原案選任」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「王寺町議会常任委員会の委員の選任について」は、令和8年第2回臨時会の公式議決結果一覧に発議第3号として掲載されています。結果は「原案選任」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html"
+    },
+    {
+      "bill_id": "oji-r8-april-extra-05",
+      "level": "normal",
+      "summary": "「王寺町議会運営委員会の委員の選任について」は、令和8年第2回臨時会の公式議決結果一覧に発議第4号として掲載されています。結果は「原案選任」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「王寺町議会運営委員会の委員の選任について」は、令和8年第2回臨時会の公式議決結果一覧に発議第4号として掲載されています。結果は「原案選任」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html"
+    },
+    {
+      "bill_id": "oji-r8-april-extra-06",
+      "level": "normal",
+      "summary": "「議会改革特別委員会の委員の選任について」は、令和8年第2回臨時会の公式議決結果一覧に発議第5号として掲載されています。結果は「原案選任」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「議会改革特別委員会の委員の選任について」は、令和8年第2回臨時会の公式議決結果一覧に発議第5号として掲載されています。結果は「原案選任」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html"
+    },
+    {
+      "bill_id": "oji-r8-april-extra-07",
+      "level": "normal",
+      "summary": "「義務教育学校特別委員会の委員の選任について」は、令和8年第2回臨時会の公式議決結果一覧に発議第6号として掲載されています。結果は「原案選任」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「義務教育学校特別委員会の委員の選任について」は、令和8年第2回臨時会の公式議決結果一覧に発議第6号として掲載されています。結果は「原案選任」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html"
+    },
+    {
+      "bill_id": "oji-r8-april-extra-08",
+      "level": "normal",
+      "summary": "「静香苑環境施設組合議会の議員の選挙について」は、令和8年第2回臨時会の公式議決結果一覧に発議第7号として掲載されています。結果は「指名推薦」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「静香苑環境施設組合議会の議員の選挙について」は、令和8年第2回臨時会の公式議決結果一覧に発議第7号として掲載されています。結果は「指名推薦」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html"
+    },
+    {
+      "bill_id": "oji-r8-april-extra-09",
+      "level": "normal",
+      "summary": "「香芝・王寺環境施設組合議会の議員の選出について」は、令和8年第2回臨時会の公式議決結果一覧に発議第8号として掲載されています。結果は「原案選出」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「香芝・王寺環境施設組合議会の議員の選出について」は、令和8年第2回臨時会の公式議決結果一覧に発議第8号として掲載されています。結果は「原案選出」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html"
+    },
+    {
+      "bill_id": "oji-r8-april-extra-10",
+      "level": "normal",
+      "summary": "「奈良県葛城地区清掃事務組合議会の議員の選出について」は、令和8年第2回臨時会の公式議決結果一覧に発議第9号として掲載されています。結果は「原案選出」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「奈良県葛城地区清掃事務組合議会の議員の選出について」は、令和8年第2回臨時会の公式議決結果一覧に発議第9号として掲載されています。結果は「原案選出」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html"
+    },
+    {
+      "bill_id": "oji-r8-april-extra-11",
+      "level": "normal",
+      "summary": "「奈良県広域水道企業団議会議員の選挙について」は、令和8年第2回臨時会の公式議決結果一覧に発議第10号として掲載されています。結果は「指名推薦」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「奈良県広域水道企業団議会議員の選挙について」は、令和8年第2回臨時会の公式議決結果一覧に発議第10号として掲載されています。結果は「指名推薦」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html"
+    },
+    {
+      "bill_id": "oji-r8-april-extra-12",
+      "level": "normal",
+      "summary": "「王寺町消防委員会の委員の選出について」は、令和8年第2回臨時会の公式議決結果一覧に議第27号として掲載されています。結果は「原案選出」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「王寺町消防委員会の委員の選出について」は、令和8年第2回臨時会の公式議決結果一覧に議第27号として掲載されています。結果は「原案選出」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/rinnjikai/11488.html"
+    },
+    {
+      "bill_id": "oji-r8-june-01",
+      "level": "normal",
+      "summary": "「専決処分事項の報告について （王寺町税条例の一部を改正する条例について）」は、令和8年第2回定例会（6月）の公式議決結果一覧に報第3号として掲載されています。結果は「承認」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分事項の報告について （王寺町税条例の一部を改正する条例について）」は、令和8年第2回定例会（6月）の公式議決結果一覧に報第3号として掲載されています。結果は「承認」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html"
+    },
+    {
+      "bill_id": "oji-r8-june-02",
+      "level": "normal",
+      "summary": "「専決処分事項の報告について （王寺町都市計画税条例の一部を改正する条例について）」は、令和8年第2回定例会（6月）の公式議決結果一覧に報第4号として掲載されています。結果は「承認」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分事項の報告について （王寺町都市計画税条例の一部を改正する条例について）」は、令和8年第2回定例会（6月）の公式議決結果一覧に報第4号として掲載されています。結果は「承認」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html"
+    },
+    {
+      "bill_id": "oji-r8-june-03",
+      "level": "normal",
+      "summary": "「専決処分事項の報告について （王寺町国民健康保険税条例等の一部を改正する条例について）」は、令和8年第2回定例会（6月）の公式議決結果一覧に報第5号として掲載されています。結果は「承認」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分事項の報告について （王寺町国民健康保険税条例等の一部を改正する条例について）」は、令和8年第2回定例会（6月）の公式議決結果一覧に報第5号として掲載されています。結果は「承認」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html"
+    },
+    {
+      "bill_id": "oji-r8-june-04",
+      "level": "normal",
+      "summary": "「令和7年度王寺町一般会計予算繰越明許費繰越計算書について」は、令和8年第2回定例会（6月）の公式議決結果一覧に報第6号として掲載されています。結果は「報告受理」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度王寺町一般会計予算繰越明許費繰越計算書について」は、令和8年第2回定例会（6月）の公式議決結果一覧に報第6号として掲載されています。結果は「報告受理」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html"
+    },
+    {
+      "bill_id": "oji-r8-june-05",
+      "level": "normal",
+      "summary": "「令和7年度王寺町下水道事業会計予算繰越明許費繰越計算書について」は、令和8年第2回定例会（6月）の公式議決結果一覧に報第7号として掲載されています。結果は「報告受理」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度王寺町下水道事業会計予算繰越明許費繰越計算書について」は、令和8年第2回定例会（6月）の公式議決結果一覧に報第7号として掲載されています。結果は「報告受理」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html"
+    },
+    {
+      "bill_id": "oji-r8-june-06",
+      "level": "normal",
+      "summary": "「王寺町功労者表彰の同意について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第28号として掲載されています。結果は「原案同意」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「王寺町功労者表彰の同意について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第28号として掲載されています。結果は「原案同意」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html"
+    },
+    {
+      "bill_id": "oji-r8-june-07",
+      "level": "normal",
+      "summary": "「王寺町農業委員会委員の任命同意について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第29号として掲載されています。結果は「原案同意」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「王寺町農業委員会委員の任命同意について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第29号として掲載されています。結果は「原案同意」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html"
+    },
+    {
+      "bill_id": "oji-r8-june-08",
+      "level": "normal",
+      "summary": "「マイクロバスの購入契約について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第36号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「マイクロバスの購入契約について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第36号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11707.html"
+    },
+    {
+      "bill_id": "oji-r8-june-09",
+      "level": "normal",
+      "summary": "「令和8年度王寺町一般会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第30号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度王寺町一般会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第30号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11726.html"
+    },
+    {
+      "bill_id": "oji-r8-june-10",
+      "level": "normal",
+      "summary": "「令和8年度王寺町下水道事業会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第31号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度王寺町下水道事業会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第31号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11726.html"
+    },
+    {
+      "bill_id": "oji-r8-june-11",
+      "level": "normal",
+      "summary": "「職員の特殊勤務手当に関する条例の一部を改正する条例について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第32号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「職員の特殊勤務手当に関する条例の一部を改正する条例について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第32号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11726.html"
+    },
+    {
+      "bill_id": "oji-r8-june-12",
+      "level": "normal",
+      "summary": "「王寺町職員の旅費に関する条例の一部を改正する条例について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第33号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「王寺町職員の旅費に関する条例の一部を改正する条例について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第33号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11726.html"
+    },
+    {
+      "bill_id": "oji-r8-june-13",
+      "level": "normal",
+      "summary": "「王寺町税条例の一部を改正する条例について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第34号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「王寺町税条例の一部を改正する条例について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第34号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11726.html"
+    },
+    {
+      "bill_id": "oji-r8-june-14",
+      "level": "normal",
+      "summary": "「王寺町学童保育所条例の一部を改正する条例について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第35号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「王寺町学童保育所条例の一部を改正する条例について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第35号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11726.html"
+    },
+    {
+      "bill_id": "oji-r8-june-15",
+      "level": "normal",
+      "summary": "「久度中央広場整備工事（R8-3期工事）の請負契約について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第37号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「久度中央広場整備工事（R8-3期工事）の請負契約について」は、令和8年第2回定例会（6月）の公式議決結果一覧に議第37号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11726.html"
+    },
+    {
+      "bill_id": "oji-r8-june-16",
+      "level": "normal",
+      "summary": "「特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例について」は、令和8年第2回定例会（6月）の公式議決結果一覧に発議第11号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例について」は、令和8年第2回定例会（6月）の公式議決結果一覧に発議第11号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/11726.html"
+    },
+    {
+      "bill_id": "oji-r8-september-01",
+      "level": "normal",
+      "summary": "「議会の委任による専決処分事項の報告 （王寺町認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について）」は、令和8年第3回定例会（9月）の公式議決結果一覧に報第8号として掲載されています。結果は「報告受理」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「議会の委任による専決処分事項の報告 （王寺町認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について）」は、令和8年第3回定例会（9月）の公式議決結果一覧に報第8号として掲載されています。結果は「報告受理」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html"
+    },
+    {
+      "bill_id": "oji-r8-september-02",
+      "level": "normal",
+      "summary": "「議会の委任による専決処分事項の報告 （王寺町子ども医療費助成条例等の一部を改正する条例について）」は、令和8年第3回定例会（9月）の公式議決結果一覧に報第9号として掲載されています。結果は「報告受理」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「議会の委任による専決処分事項の報告 （王寺町子ども医療費助成条例等の一部を改正する条例について）」は、令和8年第3回定例会（9月）の公式議決結果一覧に報第9号として掲載されています。結果は「報告受理」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html"
+    },
+    {
+      "bill_id": "oji-r8-september-03",
+      "level": "normal",
+      "summary": "「人権擁護委員の推薦について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第38号として掲載されています。結果は「原案同意」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「人権擁護委員の推薦について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第38号として掲載されています。結果は「原案同意」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html"
+    },
+    {
+      "bill_id": "oji-r8-september-04",
+      "level": "normal",
+      "summary": "「王寺町固定資産評価審査委員会の委員の専任同意について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第39号として掲載されています。結果は「原案同意」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「王寺町固定資産評価審査委員会の委員の専任同意について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第39号として掲載されています。結果は「原案同意」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html"
+    },
+    {
+      "bill_id": "oji-r8-september-05",
+      "level": "normal",
+      "summary": "「令和7年度王寺町決算特別委員会の設置について」は、令和8年第3回定例会（9月）の公式議決結果一覧に発議第12号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度王寺町決算特別委員会の設置について」は、令和8年第3回定例会（9月）の公式議決結果一覧に発議第12号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html"
+    },
+    {
+      "bill_id": "oji-r8-september-06",
+      "level": "normal",
+      "summary": "「令和7年度王寺町決算特別委員会の委員の選任について」は、令和8年第3回定例会（9月）の公式議決結果一覧に発議第13号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度王寺町決算特別委員会の委員の選任について」は、令和8年第3回定例会（9月）の公式議決結果一覧に発議第13号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html"
+    },
+    {
+      "bill_id": "oji-r8-september-07",
+      "level": "normal",
+      "summary": "「王寺町道路線の変更について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第53号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「王寺町道路線の変更について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第53号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html"
+    },
+    {
+      "bill_id": "oji-r8-september-08",
+      "level": "normal",
+      "summary": "「王寺町やわらぎ会館改修工事の請負契約について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第54号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「王寺町やわらぎ会館改修工事の請負契約について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第54号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html"
+    },
+    {
+      "bill_id": "oji-r8-september-09",
+      "level": "normal",
+      "summary": "「業務用パソコンの購入契約について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第55号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「業務用パソコンの購入契約について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第55号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12226.html"
+    },
+    {
+      "bill_id": "oji-r8-september-10",
+      "level": "normal",
+      "summary": "「令和7年度王寺町一般会計歳入歳出決算の認定について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第40号として掲載されています。結果は「原案認定」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度王寺町一般会計歳入歳出決算の認定について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第40号として掲載されています。結果は「原案認定」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html"
+    },
+    {
+      "bill_id": "oji-r8-september-11",
+      "level": "normal",
+      "summary": "「令和7年度王寺町国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第41号として掲載されています。結果は「原案認定」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度王寺町国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第41号として掲載されています。結果は「原案認定」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html"
+    },
+    {
+      "bill_id": "oji-r8-september-12",
+      "level": "normal",
+      "summary": "「令和7年度王寺町後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第42号として掲載されています。結果は「原案認定」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度王寺町後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第42号として掲載されています。結果は「原案認定」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html"
+    },
+    {
+      "bill_id": "oji-r8-september-13",
+      "level": "normal",
+      "summary": "「令和7年度王寺町介護保険特別会計歳入歳出決算の認定について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第43号として掲載されています。結果は「原案認定」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度王寺町介護保険特別会計歳入歳出決算の認定について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第43号として掲載されています。結果は「原案認定」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html"
+    },
+    {
+      "bill_id": "oji-r8-september-14",
+      "level": "normal",
+      "summary": "「令和7年度王寺町下水道事業会計利益の処分及び決算の認定について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第44号として掲載されています。結果は「原案認定」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度王寺町下水道事業会計利益の処分及び決算の認定について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第44号として掲載されています。結果は「原案認定」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html"
+    },
+    {
+      "bill_id": "oji-r8-september-15",
+      "level": "normal",
+      "summary": "「令和8年度王寺町一般会計補正予算(第2号)について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第45号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度王寺町一般会計補正予算(第2号)について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第45号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html"
+    },
+    {
+      "bill_id": "oji-r8-september-16",
+      "level": "normal",
+      "summary": "「令和8年度王寺町国民健康保険特別会計補正予算(第1号)について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第46号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度王寺町国民健康保険特別会計補正予算(第1号)について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第46号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html"
+    },
+    {
+      "bill_id": "oji-r8-september-17",
+      "level": "normal",
+      "summary": "「令和8年度王寺町後期高齢者医療特別会計補正予算(第1号)について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第47号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度王寺町後期高齢者医療特別会計補正予算(第1号)について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第47号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html"
+    },
+    {
+      "bill_id": "oji-r8-september-18",
+      "level": "normal",
+      "summary": "「令和8年度王寺町介護保険特別会計補正予算(第1号)について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第48号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度王寺町介護保険特別会計補正予算(第1号)について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第48号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html"
+    },
+    {
+      "bill_id": "oji-r8-september-19",
+      "level": "normal",
+      "summary": "「令和8年度王寺町下水道事業会計補正予算(第2号)について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第49号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度王寺町下水道事業会計補正予算(第2号)について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第49号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html"
+    },
+    {
+      "bill_id": "oji-r8-september-20",
+      "level": "normal",
+      "summary": "「王寺町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第50号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「王寺町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第50号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html"
+    },
+    {
+      "bill_id": "oji-r8-september-21",
+      "level": "normal",
+      "summary": "「王寺町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第51号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「王寺町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第51号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html"
+    },
+    {
+      "bill_id": "oji-r8-september-22",
+      "level": "normal",
+      "summary": "「王寺町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第52号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「王寺町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第3回定例会（9月）の公式議決結果一覧に議第52号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12374.html"
+    },
+    {
+      "bill_id": "oji-r8-december-01",
+      "level": "normal",
+      "summary": "「王寺町固定資産評価審査委員会の委員の選任同意について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第56号として掲載されています。結果は「原案同意」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「王寺町固定資産評価審査委員会の委員の選任同意について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第56号として掲載されています。結果は「原案同意」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12845.html"
+    },
+    {
+      "bill_id": "oji-r8-december-02",
+      "level": "normal",
+      "summary": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第64号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第64号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12845.html"
+    },
+    {
+      "bill_id": "oji-r8-december-03",
+      "level": "normal",
+      "summary": "「王寺町議会の個人情報の保護に関する条例の一部を改正する条例について」は、令和8年第4回定例会（12月）の公式議決結果一覧に発議第14号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「王寺町議会の個人情報の保護に関する条例の一部を改正する条例について」は、令和8年第4回定例会（12月）の公式議決結果一覧に発議第14号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12845.html"
+    },
+    {
+      "bill_id": "oji-r8-december-04",
+      "level": "normal",
+      "summary": "「令和8年度王寺町一般会計補正予算（第3号）について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第57号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度王寺町一般会計補正予算（第3号）について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第57号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12846.html"
+    },
+    {
+      "bill_id": "oji-r8-december-05",
+      "level": "normal",
+      "summary": "「令和8年度王寺町下水道事業会計補正予算（第3号）について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第58号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度王寺町下水道事業会計補正予算（第3号）について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第58号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12846.html"
+    },
+    {
+      "bill_id": "oji-r8-december-06",
+      "level": "normal",
+      "summary": "「王寺町教育職員の給与等に関する特別措置に関する条例の制定について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第59号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「王寺町教育職員の給与等に関する特別措置に関する条例の制定について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第59号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12846.html"
+    },
+    {
+      "bill_id": "oji-r8-december-07",
+      "level": "normal",
+      "summary": "「王寺町議会議員の議員報酬等に関する条例の一部を改正する条例について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第60号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「王寺町議会議員の議員報酬等に関する条例の一部を改正する条例について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第60号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12846.html"
+    },
+    {
+      "bill_id": "oji-r8-december-08",
+      "level": "normal",
+      "summary": "「特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第61号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第61号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12846.html"
+    },
+    {
+      "bill_id": "oji-r8-december-09",
+      "level": "normal",
+      "summary": "「一般職の職員の給与に関する条例の一部を改正する条例について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第62号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「一般職の職員の給与に関する条例の一部を改正する条例について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第62号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12846.html"
+    },
+    {
+      "bill_id": "oji-r8-december-10",
+      "level": "normal",
+      "summary": "「王寺町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第63号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「王寺町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について」は、令和8年第4回定例会（12月）の公式議決結果一覧に議第63号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12846.html"
+    },
+    {
+      "bill_id": "oji-r8-december-11",
+      "level": "normal",
+      "summary": "「王寺町議会基本条例の一部を改正する条例について」は、令和8年第4回定例会（12月）の公式議決結果一覧に発議第15号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「王寺町議会基本条例の一部を改正する条例について」は、令和8年第4回定例会（12月）の公式議決結果一覧に発議第15号として掲載されています。結果は「原案可決」です。公式資料（王寺町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/kaigi/teireikaigiketsukekka/r08/teirei/12846.html"
+    }
+  ],
+  "general_questions": [
+    {
+      "session_id": "r8-june",
+      "member_name": "中井一喜",
+      "faction": null,
+      "topics": [
+        "男性のヒトパピローマウイルス(HPV)ワクチンの予防接種費用の助成について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/202606gikaiippansitumon02.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "山本恵美",
+      "faction": null,
+      "topics": [
+        "思春期の子どもたちにプレコンセプションケアの周知と若い世代へAMH検査の助成を！"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/202606gikaiippansitumon02.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "丹下豪",
+      "faction": null,
+      "topics": [
+        "SFTS感染症予防対策の啓発について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/202606gikaiippansitumon02.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "坂下早苗",
+      "faction": null,
+      "topics": [
+        "子どもを性被害から守るための「生命の安全教育」について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/202606gikaiippansitumon02.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "桝田佳宏",
+      "faction": null,
+      "topics": [
+        "災害時における通信・情報伝達体制の整備について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/202606gikaiippansitumon02.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "小山郁子",
+      "faction": null,
+      "topics": [
+        "男女共同参画社会の実現に向けた王寺町の取り組みと継続について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/202606gikaiippansitumon02.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "幡野美智子",
+      "faction": null,
+      "topics": [
+        "(1)王寺町における「生命（いのち）の安全教育」の実施状況と社会環境の変化に対応した「包括的性教育」の取り組みについて",
+        "(2)下水道ウォーターPPPの問題点と町の検討状況について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/202606gikaiippansitumon02.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "中井一喜",
+      "faction": null,
+      "topics": [
+        "子どもインフルエンザ予防接種費用助成の拡充について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/2609ippansitsumon.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "沖優子",
+      "faction": null,
+      "topics": [
+        "町内の公園の樹木管理と今後の緑のあり方について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/2609ippansitsumon.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "丹下豪",
+      "faction": null,
+      "topics": [
+        "日本版DBS制度への対応"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/2609ippansitsumon.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "坂下早苗",
+      "faction": null,
+      "topics": [
+        "(1)町が管理する道路の大木・高木等の安全管理について",
+        "(2)家庭から出る廃食油の回収とSAFへの再資源化について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/2609ippansitsumon.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "小山郁子",
+      "faction": null,
+      "topics": [
+        "自衛隊への紙媒体での名簿提供について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/2609ippansitsumon.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "幡野美智子",
+      "faction": null,
+      "topics": [
+        "(1)財政調整基金の活用について",
+        "(2)再生可能エネルギー、省エネの加速を"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/2609ippansitsumon.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "桝田佳宏",
+      "faction": null,
+      "topics": [
+        "義務教育学校の不登校児童生徒の状況および支援体制について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/2609ippansitsumon.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "山本恵美",
+      "faction": null,
+      "topics": [
+        "(1)葛下内水対策貯留地事業における事業計画・危機管理体制と、葛下テニスパーク整備事業における意思決定プロセス・事業計画・仕様選定の妥当性について",
+        "(2)「和の鐘」リニューアル事業に係る専決処分の是非、仕様選定・災害リスク管理及び町民ニーズとの整合性について",
+        "(3)想定を超える気象災害に備える治水施設の機能維持と外水・内水複合リスクへの危機管理・減災検証体制について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/2609ippansitsumon.pdf",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "松岡成行",
+      "faction": null,
+      "topics": [
+        "千葉県豪雨を教訓とした対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/2609ippansitsumon.pdf",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "中井一喜",
+      "faction": null,
+      "topics": [
+        "(1)公共施設の包括管理業務委託の導入について",
+        "(2)トイレカーの購入について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/20261209150318.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "山本恵美",
+      "faction": null,
+      "topics": [
+        "(1)家庭系生ごみの減量化に向けた生ごみ処理機購入補助制度の導入について",
+        "(2)公共空間における受動喫煙防止と、双方に配慮した分煙環境の推進について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/20261209150318.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "小山郁子",
+      "faction": null,
+      "topics": [
+        "災害時のハード面の対策・整備の状況"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/20261209150318.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "幡野美智子",
+      "faction": null,
+      "topics": [
+        "(1)デジタル教育のあり方について",
+        "(2)王寺町地球温暖化対策ビジョンについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/20261209150318.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "坂下早苗",
+      "faction": null,
+      "topics": [
+        "119番通報時における映像通報システム「Live119」の周知について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/20261209150318.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "桝田佳宏",
+      "faction": null,
+      "topics": [
+        "町営駐輪場の月極料金体系および管理運営の効率化について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/20261209150318.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "丹下豪",
+      "faction": null,
+      "topics": [
+        "太子1丁目バスロータリー前幹線道路の側溝蓋の安全対策"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.oji.nara.jp/material/files/group/3/20261209150318.pdf",
+      "sort_order": 7
+    }
+  ],
+  "councilors": [
+    {
+      "seat_number": 1,
+      "name": "楠本勝",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/gikai_syoukai/8267.html"
+    },
+    {
+      "seat_number": 2,
+      "name": "丹下豪",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/gikai_syoukai/8267.html"
+    },
+    {
+      "seat_number": 3,
+      "name": "山本恵美",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/gikai_syoukai/8267.html"
+    },
+    {
+      "seat_number": 4,
+      "name": "中井一喜",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/gikai_syoukai/8267.html"
+    },
+    {
+      "seat_number": 5,
+      "name": "坂下早苗",
+      "role": "副議長",
+      "faction": null,
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/gikai_syoukai/8267.html"
+    },
+    {
+      "seat_number": 6,
+      "name": "小山郁子",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/gikai_syoukai/8267.html"
+    },
+    {
+      "seat_number": 8,
+      "name": "沖優子",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/gikai_syoukai/8267.html"
+    },
+    {
+      "seat_number": 9,
+      "name": "松岡成行",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/gikai_syoukai/8267.html"
+    },
+    {
+      "seat_number": 10,
+      "name": "中川義弘",
+      "role": "議長",
+      "faction": null,
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/gikai_syoukai/8267.html"
+    },
+    {
+      "seat_number": 11,
+      "name": "桝田佳宏",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/gikai_syoukai/8267.html"
+    },
+    {
+      "seat_number": 12,
+      "name": "幡野美智子",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.oji.nara.jp/kakuka/gikai/gikaijimukyoku/ojicyogikai/gikai_syoukai/8267.html"
+    }
+  ]
 }
