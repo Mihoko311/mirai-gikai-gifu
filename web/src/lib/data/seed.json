@@ -2,36 +2,36 @@
   "sessions": [
     {
       "id": "r8-june",
-      "name": "令和8年第2回（6月）定例会",
+      "name": "令和8年第2回定例会（6月）",
       "kind": "定例会",
-      "starts_on": "2026-06-09",
-      "ends_on": "2026-06-17",
+      "starts_on": "2026-06-15",
+      "ends_on": "2026-07-02",
       "status": "held",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html",
       "sort_order": 1,
-      "summary": "村長提出議案19件（承認1・条例1・契約2・予算3・同意10・報告2）と委員会2件の計21件を収録。一般質問2人。いずれも原案どおり承認・可決・同意され、報告は報告済みとなりました。"
+      "summary": "議決結果一覧の13件（報告1・承認3・議案5・同意4）と、会議録に記録された追加日程6件（議長・副議長の辞職と選挙、常任委員・議会運営委員の選任）の計19件を収録。一般質問8人。承認第3号は賛成多数、その他は全会一致でした。議長選挙は尾﨑久泰議員4票・小西章裕議員3票・無効2票、副議長選挙は吉川磨佐弘議員4票・森本唯史議員1票・小西章裕議員1票・無効3票でした。"
     },
     {
       "id": "r8-sept",
-      "name": "令和8年第3回（9月）定例会",
+      "name": "令和8年第3回定例会（9月）",
       "kind": "定例会",
-      "starts_on": "2026-09-08",
-      "ends_on": "2026-09-16",
+      "starts_on": "2026-09-03",
+      "ends_on": "2026-09-18",
       "status": "held",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
       "sort_order": 2,
-      "summary": "村長提出議案15件（条例2・規約1・財産貸付1・財産取得1・予算4・決算5・報告1）と陳情1件・委員会2件の計18件を収録。一般質問4人。令和7年度決算5件は原案認定。陳情第1号は結論を得ずとなりました。"
+      "summary": "24件（報告4・承認1・認定8・議案6・同意2・諮問4）を収録。令和7年度決算認定8件はすべて原案認定（全会一致）。一般質問は9月8日に実施されましたが、質問者・質問項目は会議録・議会だよりが未公表・未確認のため収録できていません。"
     },
     {
       "id": "r8-dec",
-      "name": "令和8年第4回（12月）定例会",
+      "name": "令和8年第4回定例会（12月）",
       "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-18",
       "status": "held",
-      "source_url": "https://www.vill.mitsue.nara.jp/kurashi/gyosei/gikai/887.html",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html",
       "sort_order": 3,
-      "summary": "議案一覧・審議結果・一般質問は公式サイトで未公表のため、収録済み分はありません。本会議の記録ページの最新は9月定例会分です。"
+      "summary": "15件（発委1・議案14）を収録。議案第36号・第37号の補正予算は賛成多数、その他は全会一致で原案可決されました。一般質問は12月8日に実施されましたが、質問者・質問項目は公式資料で未公表・未確認のため収録できていません。"
     },
     {
       "id": "r9-march",
@@ -40,840 +40,1235 @@
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.vill.mitsue.nara.jp/kurashi/gyosei/gikai/887.html",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_honkaigi.html",
       "sort_order": 4,
       "summary": "開催予定です。日程・議案は公式サイトで未公表です。"
     }
   ],
   "bills": [
     {
-      "id": "mitsue-r8-june-01",
-      "session_id": "r8-june",
-      "number_label": "承認第4号",
-      "kind": "承認",
-      "title": "専決処分の承認を求めることについて（御杖村税条例の一部を改正する条例の制定について）",
-      "result": "原案承認",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "mitsue-r8-june-02",
-      "session_id": "r8-june",
-      "number_label": "議案第25号",
-      "kind": "議案",
-      "title": "御杖村消防団員等公務災害補償条例の一部を改正する条例の制定について",
-      "result": "原案可決",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "mitsue-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "議案第26号",
-      "kind": "議案",
-      "title": "財産の取得について",
-      "result": "原案可決",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "mitsue-r8-june-04",
-      "session_id": "r8-june",
-      "number_label": "議案第27号",
-      "kind": "議案",
-      "title": "みつえ青少年旅行村新規サイト敷地整備工事請負契約の締結について",
-      "result": "原案可決",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "mitsue-r8-june-05",
-      "session_id": "r8-june",
-      "number_label": "議案第28号",
-      "kind": "議案",
-      "title": "令和8年度御杖村一般会計補正予算(第1号)の議定について",
-      "result": "原案可決",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "mitsue-r8-june-06",
-      "session_id": "r8-june",
-      "number_label": "議案第29号",
-      "kind": "議案",
-      "title": "令和8年度御杖村国民健康保険特別会計補正予算(第1号）の議定について",
-      "result": "原案可決",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "mitsue-r8-june-07",
-      "session_id": "r8-june",
-      "number_label": "議案第30号",
-      "kind": "議案",
-      "title": "令和8年度御杖村介護保険特別会計補正予算（第1号）の議定について",
-      "result": "原案可決",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "mitsue-r8-june-08",
-      "session_id": "r8-june",
-      "number_label": "同意第1号",
-      "kind": "同意",
-      "title": "御杖村公平委員会の委員選任につき同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "mitsue-r8-june-09",
-      "session_id": "r8-june",
-      "number_label": "同意第2号",
-      "kind": "同意",
-      "title": "御杖村農業委員会委員の任命につき同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "mitsue-r8-june-10",
-      "session_id": "r8-june",
-      "number_label": "同意第3号",
-      "kind": "同意",
-      "title": "御杖村農業委員会委員の任命につき同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "mitsue-r8-june-11",
-      "session_id": "r8-june",
-      "number_label": "同意第4号",
-      "kind": "同意",
-      "title": "御杖村農業委員会委員の任命につき同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "mitsue-r8-june-12",
-      "session_id": "r8-june",
-      "number_label": "同意第5号",
-      "kind": "同意",
-      "title": "御杖村農業委員会委員の任命につき同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "mitsue-r8-june-13",
-      "session_id": "r8-june",
-      "number_label": "同意第6号",
-      "kind": "同意",
-      "title": "御杖村農業委員会委員の任命につき同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "mitsue-r8-june-14",
-      "session_id": "r8-june",
-      "number_label": "同意第7号",
-      "kind": "同意",
-      "title": "御杖村農業委員会委員の任命につき同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "mitsue-r8-june-15",
-      "session_id": "r8-june",
-      "number_label": "同意第8号",
-      "kind": "同意",
-      "title": "御杖村農業委員会委員の任命につき同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "mitsue-r8-june-16",
-      "session_id": "r8-june",
-      "number_label": "同意第9号",
-      "kind": "同意",
-      "title": "御杖村農業委員会委員の任命につき同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "mitsue-r8-june-17",
-      "session_id": "r8-june",
-      "number_label": "同意第10号",
-      "kind": "同意",
-      "title": "御杖村農業委員会委員の任命につき同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "mitsue-r8-june-18",
+      "id": "asuka-r8-june-01",
       "session_id": "r8-june",
       "number_label": "報告第1号",
       "kind": "報告",
-      "title": "御杖村新型インフルエンザ等対策行動計画の改定に関する報告について",
-      "result": "報告済",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "mitsue-r8-june-19",
-      "session_id": "r8-june",
-      "number_label": "報告第2号",
-      "kind": "報告",
-      "title": "令和7年度御杖村一般会計繰越明許費繰越計算書の報告について",
-      "result": "報告済",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "mitsue-r8-june-20",
-      "session_id": "r8-june",
-      "number_label": "発委第3号",
-      "kind": "発委",
-      "title": "閉会中の継続調査申出について（議会運営委員会）",
-      "result": "決定",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "mitsue-r8-june-21",
-      "session_id": "r8-june",
-      "number_label": "発委第4号",
-      "kind": "発委",
-      "title": "閉会中の継続調査申出について（むらづくり委員会）",
-      "result": "決定",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "mitsue-r8-sept-01",
-      "session_id": "r8-sept",
-      "number_label": "議案第31号",
-      "kind": "議案",
-      "title": "御杖村子ども医療費助成条例等の一部を改正する条例の制定について",
-      "result": "原案可決",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf",
-      "source_is_pdf": true,
+      "title": "令和7年度明日香村一般会計繰越明許費繰越計算書の報告について",
+      "result": "報告受理",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html",
+      "source_is_pdf": false,
       "sort_order": 1
     },
     {
-      "id": "mitsue-r8-sept-02",
-      "session_id": "r8-sept",
-      "number_label": "議案第32号",
-      "kind": "議案",
-      "title": "財産の貸付けについて",
-      "result": "原案可決",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf",
-      "source_is_pdf": true,
+      "id": "asuka-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "承認第2号",
+      "kind": "承認",
+      "title": "明日香村税条例の一部を改正する条例の専決処分の報告について",
+      "result": "原案承認",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html",
+      "source_is_pdf": false,
       "sort_order": 2
     },
     {
-      "id": "mitsue-r8-sept-03",
-      "session_id": "r8-sept",
-      "number_label": "議案第33号",
-      "kind": "議案",
-      "title": "財産の取得について",
-      "result": "原案可決",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf",
-      "source_is_pdf": true,
+      "id": "asuka-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "承認第3号",
+      "kind": "承認",
+      "title": "明日香村国民健康保険税条例の一部を改正する条例の専決処分の報告について",
+      "result": "原案承認",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html",
+      "source_is_pdf": false,
       "sort_order": 3
     },
     {
-      "id": "mitsue-r8-sept-04",
-      "session_id": "r8-sept",
-      "number_label": "議案第34号",
-      "kind": "議案",
-      "title": "東宇陀環境衛生組合規約の一部を変更する規約について",
-      "result": "原案可決",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf",
-      "source_is_pdf": true,
+      "id": "asuka-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "承認第4号",
+      "kind": "承認",
+      "title": "令和8年度明日香村一般会計補正予算（第1号）の専決処分の報告について",
+      "result": "原案承認",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html",
+      "source_is_pdf": false,
       "sort_order": 4
     },
     {
-      "id": "mitsue-r8-sept-05",
-      "session_id": "r8-sept",
-      "number_label": "議案第35号",
+      "id": "asuka-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "議案第19号",
       "kind": "議案",
-      "title": "令和8年度御杖村一般会計補正予算(第2号)の議定について",
+      "title": "明日香村消防団員等公務災害補償条例の一部を改正する条例案について",
       "result": "原案可決",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf",
-      "source_is_pdf": true,
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html",
+      "source_is_pdf": false,
       "sort_order": 5
     },
     {
-      "id": "mitsue-r8-sept-06",
-      "session_id": "r8-sept",
-      "number_label": "議案第36号",
+      "id": "asuka-r8-june-06",
+      "session_id": "r8-june",
+      "number_label": "議案第20号",
       "kind": "議案",
-      "title": "令和8年度御杖村国民健康保険特別会計補正予算(第2号)の議定について",
+      "title": "明日香村立認定こども園設置条例の制定について",
       "result": "原案可決",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf",
-      "source_is_pdf": true,
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html",
+      "source_is_pdf": false,
       "sort_order": 6
     },
     {
-      "id": "mitsue-r8-sept-07",
-      "session_id": "r8-sept",
-      "number_label": "議案第37号",
+      "id": "asuka-r8-june-07",
+      "session_id": "r8-june",
+      "number_label": "議案第21号",
       "kind": "議案",
-      "title": "令和8年度御杖村介護保険特別会計補正予算（第2号）の議定について",
+      "title": "令和8年度明日香村一般会計補正予算（第2号）について",
       "result": "原案可決",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf",
-      "source_is_pdf": true,
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html",
+      "source_is_pdf": false,
       "sort_order": 7
     },
     {
-      "id": "mitsue-r8-sept-08",
-      "session_id": "r8-sept",
-      "number_label": "議案第38号",
+      "id": "asuka-r8-june-08",
+      "session_id": "r8-june",
+      "number_label": "議案第22号",
       "kind": "議案",
-      "title": "令和8年度御杖村簡易水道事業会計補正予算（第1号）の議定について",
+      "title": "令和8年度明日香村国民健康保険特別会計補正予算（第1号）について",
       "result": "原案可決",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf",
-      "source_is_pdf": true,
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html",
+      "source_is_pdf": false,
       "sort_order": 8
     },
     {
-      "id": "mitsue-r8-sept-09",
-      "session_id": "r8-sept",
-      "number_label": "議案第39号",
+      "id": "asuka-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "議案第23号",
       "kind": "議案",
-      "title": "御杖村認可地縁団体印鑑登録及び証明に関する条例の一部を改正する条例の制定について",
+      "title": "令和8年度明日香村介護保険特別会計補正予算（第1号）について",
       "result": "原案可決",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf",
-      "source_is_pdf": true,
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html",
+      "source_is_pdf": false,
       "sort_order": 9
     },
     {
-      "id": "mitsue-r8-sept-10",
-      "session_id": "r8-sept",
-      "number_label": "認定第1号",
-      "kind": "認定",
-      "title": "令和7年度御杖村一般会計歳入歳出決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf",
-      "source_is_pdf": true,
+      "id": "asuka-r8-june-10",
+      "session_id": "r8-june",
+      "number_label": "同意第7号",
+      "kind": "同意",
+      "title": "明日香村農業委員会委員の任命同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html",
+      "source_is_pdf": false,
       "sort_order": 10
     },
     {
-      "id": "mitsue-r8-sept-11",
-      "session_id": "r8-sept",
-      "number_label": "認定第2号",
-      "kind": "認定",
-      "title": "令和7年度御杖村国民健康保険特別会計歳入歳出決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf",
-      "source_is_pdf": true,
+      "id": "asuka-r8-june-11",
+      "session_id": "r8-june",
+      "number_label": "同意第8号",
+      "kind": "同意",
+      "title": "明日香村教育委員会委員の任命同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html",
+      "source_is_pdf": false,
       "sort_order": 11
     },
     {
-      "id": "mitsue-r8-sept-12",
-      "session_id": "r8-sept",
-      "number_label": "認定第3号",
-      "kind": "認定",
-      "title": "令和7年度御杖村介護保険特別会計歳入歳出決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf",
-      "source_is_pdf": true,
+      "id": "asuka-r8-june-12",
+      "session_id": "r8-june",
+      "number_label": "同意第9号",
+      "kind": "同意",
+      "title": "明日香村名誉村民の顕彰につき同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html",
+      "source_is_pdf": false,
       "sort_order": 12
     },
     {
-      "id": "mitsue-r8-sept-13",
-      "session_id": "r8-sept",
-      "number_label": "認定第4号",
-      "kind": "認定",
-      "title": "令和7年度御杖村後期高齢者医療特別会計歳入歳出決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf",
+      "id": "asuka-r8-june-13",
+      "session_id": "r8-june",
+      "number_label": "議長辞職の件",
+      "kind": "辞職",
+      "title": "議長辞職の件（石田雅則議員）",
+      "result": "辞職を許可",
+      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "mitsue-r8-sept-14",
-      "session_id": "r8-sept",
-      "number_label": "認定第5号",
-      "kind": "認定",
-      "title": "令和7年度御杖村簡易水道事業会計歳入歳出決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf",
+      "id": "asuka-r8-june-14",
+      "session_id": "r8-june",
+      "number_label": "議長の選挙",
+      "kind": "選挙",
+      "title": "議長の選挙",
+      "result": "尾﨑久泰議員が当選",
+      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "mitsue-r8-sept-15",
-      "session_id": "r8-sept",
-      "number_label": "報告第3号",
-      "kind": "報告",
-      "title": "令和7年度御杖村教育委員会の権限に属する事務の管理及び執行の状況に関する点検・評価の報告について",
-      "result": "報告済",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf",
+      "id": "asuka-r8-june-15",
+      "session_id": "r8-june",
+      "number_label": "副議長辞職の件",
+      "kind": "辞職",
+      "title": "副議長辞職の件（吉川磨佐弘議員）",
+      "result": "辞職を許可",
+      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "mitsue-r8-sept-16",
-      "session_id": "r8-sept",
-      "number_label": "陳情第1号",
-      "kind": "陳情",
-      "title": "旧御杖小学校利活用事業に係る賃貸借契約の議決に先立つ慎重な審査を求める陳情書",
-      "result": "結論を得ず",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf",
+      "id": "asuka-r8-june-16",
+      "session_id": "r8-june",
+      "number_label": "副議長の選挙",
+      "kind": "選挙",
+      "title": "副議長の選挙",
+      "result": "吉川磨佐弘議員が当選",
+      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "mitsue-r8-sept-17",
-      "session_id": "r8-sept",
-      "number_label": "発委第5号",
-      "kind": "発委",
-      "title": "閉会中の継続調査申出について（議会運営委員会）",
-      "result": "原案決定",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf",
+      "id": "asuka-r8-june-17",
+      "session_id": "r8-june",
+      "number_label": "常任委員の選任",
+      "kind": "選任",
+      "title": "常任委員の選任",
+      "result": "指名のとおり選任",
+      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "mitsue-r8-sept-18",
-      "session_id": "r8-sept",
-      "number_label": "発委第6号",
-      "kind": "発委",
-      "title": "閉会中の継続調査申出について（むらづくり委員会）",
-      "result": "原案決定",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf",
+      "id": "asuka-r8-june-18",
+      "session_id": "r8-june",
+      "number_label": "議会運営委員の選任",
+      "kind": "選任",
+      "title": "議会運営委員の選任",
+      "result": "指名のとおり選任",
+      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf",
       "source_is_pdf": true,
       "sort_order": 18
+    },
+    {
+      "id": "asuka-r8-june-19",
+      "session_id": "r8-june",
+      "number_label": "同意第10号",
+      "kind": "同意",
+      "title": "明日香村監査委員の選任同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html",
+      "source_is_pdf": false,
+      "sort_order": 19
+    },
+    {
+      "id": "asuka-r8-sept-01",
+      "session_id": "r8-sept",
+      "number_label": "報告第2号",
+      "kind": "報告",
+      "title": "明日香村教育委員会事務事業点検評価報告",
+      "result": "報告受理",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "asuka-r8-sept-02",
+      "session_id": "r8-sept",
+      "number_label": "承認第5号",
+      "kind": "承認",
+      "title": "明日香村介護保険条例の一部を改正する条例の専決処分の報告について",
+      "result": "原案承認",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "asuka-r8-sept-03",
+      "session_id": "r8-sept",
+      "number_label": "認定第1号",
+      "kind": "認定",
+      "title": "令和7年度明日香村一般会計決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "asuka-r8-sept-04",
+      "session_id": "r8-sept",
+      "number_label": "認定第2号",
+      "kind": "認定",
+      "title": "令和7年度明日香村整備基金特別会計決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "asuka-r8-sept-05",
+      "session_id": "r8-sept",
+      "number_label": "認定第3号",
+      "kind": "認定",
+      "title": "令和7年度明日香村国民健康保険特別会計決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "asuka-r8-sept-06",
+      "session_id": "r8-sept",
+      "number_label": "認定第4号",
+      "kind": "認定",
+      "title": "令和7年度明日香村後期高齢者医療特別会計決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "asuka-r8-sept-07",
+      "session_id": "r8-sept",
+      "number_label": "認定第5号",
+      "kind": "認定",
+      "title": "令和7年度明日香村介護保険特別会計決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "asuka-r8-sept-08",
+      "session_id": "r8-sept",
+      "number_label": "認定第6号",
+      "kind": "認定",
+      "title": "令和7年度明日香村飲料水供給施設事業特別会計決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "asuka-r8-sept-09",
+      "session_id": "r8-sept",
+      "number_label": "認定第7号",
+      "kind": "認定",
+      "title": "令和7年度明日香村公有地等住宅開発事業特別会計決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "asuka-r8-sept-10",
+      "session_id": "r8-sept",
+      "number_label": "認定第8号",
+      "kind": "認定",
+      "title": "令和7年度明日香村下水道事業会計決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "asuka-r8-sept-11",
+      "session_id": "r8-sept",
+      "number_label": "報告第3号",
+      "kind": "報告",
+      "title": "令和7年度明日香村健全化判断比率及び資金不足比率の報告",
+      "result": "報告受理",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "asuka-r8-sept-12",
+      "session_id": "r8-sept",
+      "number_label": "報告第4号",
+      "kind": "報告",
+      "title": "令和7年度明日香村土地開発公社事業報告",
+      "result": "報告受理",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "asuka-r8-sept-13",
+      "session_id": "r8-sept",
+      "number_label": "報告第5号",
+      "kind": "報告",
+      "title": "令和7事業年度一般財団法人明日香村地域振興公社事業報告",
+      "result": "報告受理",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
+      "source_is_pdf": false,
+      "sort_order": 13
+    },
+    {
+      "id": "asuka-r8-sept-14",
+      "session_id": "r8-sept",
+      "number_label": "議案第24号",
+      "kind": "議案",
+      "title": "明日香村税条例の一部を改正する条例案について",
+      "result": "原案可決",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
+      "source_is_pdf": false,
+      "sort_order": 14
+    },
+    {
+      "id": "asuka-r8-sept-15",
+      "session_id": "r8-sept",
+      "number_label": "議案第25号",
+      "kind": "議案",
+      "title": "明日香村立認定こども園延長保育事業等の実施に関する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
+      "source_is_pdf": false,
+      "sort_order": 15
+    },
+    {
+      "id": "asuka-r8-sept-16",
+      "session_id": "r8-sept",
+      "number_label": "議案第26号",
+      "kind": "議案",
+      "title": "令和8年度明日香村一般会計補正予算（第3号）について",
+      "result": "原案可決",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
+      "source_is_pdf": false,
+      "sort_order": 16
+    },
+    {
+      "id": "asuka-r8-sept-17",
+      "session_id": "r8-sept",
+      "number_label": "議案第27号",
+      "kind": "議案",
+      "title": "令和8年度明日香村国民健康保険特別会計補正予算（第2号）について",
+      "result": "原案可決",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
+      "source_is_pdf": false,
+      "sort_order": 17
+    },
+    {
+      "id": "asuka-r8-sept-18",
+      "session_id": "r8-sept",
+      "number_label": "議案第28号",
+      "kind": "議案",
+      "title": "令和8年度明日香村介護保険特別会計補正予算（第2号）について",
+      "result": "原案可決",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
+      "source_is_pdf": false,
+      "sort_order": 18
+    },
+    {
+      "id": "asuka-r8-sept-19",
+      "session_id": "r8-sept",
+      "number_label": "議案第29号",
+      "kind": "議案",
+      "title": "塵芥収集車の取得について",
+      "result": "原案可決",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
+      "source_is_pdf": false,
+      "sort_order": 19
+    },
+    {
+      "id": "asuka-r8-sept-20",
+      "session_id": "r8-sept",
+      "number_label": "同意第11号",
+      "kind": "同意",
+      "title": "明日香村監査委員の選任同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
+      "source_is_pdf": false,
+      "sort_order": 20
+    },
+    {
+      "id": "asuka-r8-sept-21",
+      "session_id": "r8-sept",
+      "number_label": "同意第12号",
+      "kind": "同意",
+      "title": "明日香村固定資産評価審査委員会委員の選任同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
+      "source_is_pdf": false,
+      "sort_order": 21
+    },
+    {
+      "id": "asuka-r8-sept-22",
+      "session_id": "r8-sept",
+      "number_label": "諮問第2号",
+      "kind": "諮問",
+      "title": "人権擁護委員の推薦につき意見を求めることについて",
+      "result": "適任答申",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
+      "source_is_pdf": false,
+      "sort_order": 22
+    },
+    {
+      "id": "asuka-r8-sept-23",
+      "session_id": "r8-sept",
+      "number_label": "諮問第3号",
+      "kind": "諮問",
+      "title": "人権擁護委員の推薦につき意見を求めることについて",
+      "result": "適任答申",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
+      "source_is_pdf": false,
+      "sort_order": 23
+    },
+    {
+      "id": "asuka-r8-sept-24",
+      "session_id": "r8-sept",
+      "number_label": "諮問第4号",
+      "kind": "諮問",
+      "title": "人権擁護委員の推薦につき意見を求めることについて",
+      "result": "適任答申",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html",
+      "source_is_pdf": false,
+      "sort_order": 24
+    },
+    {
+      "id": "asuka-r8-dec-01",
+      "session_id": "r8-dec",
+      "number_label": "発委第1号",
+      "kind": "発委",
+      "title": "明日香村議会の個人情報の保護に関する条例の一部を改正する条例案について",
+      "result": "原案可決",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "asuka-r8-dec-02",
+      "session_id": "r8-dec",
+      "number_label": "議案第30号",
+      "kind": "議案",
+      "title": "明日香村個人情報保護法施行条例の一部を改正する条例案について",
+      "result": "原案可決",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "asuka-r8-dec-03",
+      "session_id": "r8-dec",
+      "number_label": "議案第31号",
+      "kind": "議案",
+      "title": "明日香村の一般職の職員の給与に関する条例等の一部を改正する条例案について",
+      "result": "原案可決",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "asuka-r8-dec-04",
+      "session_id": "r8-dec",
+      "number_label": "議案第32号",
+      "kind": "議案",
+      "title": "財政状況の公表に関する条例の一部を改正する条例案について",
+      "result": "原案可決",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "asuka-r8-dec-05",
+      "session_id": "r8-dec",
+      "number_label": "議案第33号",
+      "kind": "議案",
+      "title": "明日香村健康福祉センター設置及び管理条例の一部を改正する条例案について",
+      "result": "原案可決",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "asuka-r8-dec-06",
+      "session_id": "r8-dec",
+      "number_label": "議案第34号",
+      "kind": "議案",
+      "title": "明日香村下水道事業の設置等に関する条例の一部を改正する条例案について",
+      "result": "原案可決",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "asuka-r8-dec-07",
+      "session_id": "r8-dec",
+      "number_label": "議案第35号",
+      "kind": "議案",
+      "title": "明日香村消防団員の定員・任免・給与・服務等に関する条例の一部を改正する条例案について",
+      "result": "原案可決",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "asuka-r8-dec-08",
+      "session_id": "r8-dec",
+      "number_label": "議案第36号",
+      "kind": "議案",
+      "title": "令和8年度明日香村一般会計補正予算（第4号）について",
+      "result": "原案可決",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "asuka-r8-dec-09",
+      "session_id": "r8-dec",
+      "number_label": "議案第37号",
+      "kind": "議案",
+      "title": "令和8年度明日香村整備基金特別会計補正予算（第1号）について",
+      "result": "原案可決",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "asuka-r8-dec-10",
+      "session_id": "r8-dec",
+      "number_label": "議案第38号",
+      "kind": "議案",
+      "title": "令和8年度明日香村国民健康保険特別会計補正予算（第3号）について",
+      "result": "原案可決",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "asuka-r8-dec-11",
+      "session_id": "r8-dec",
+      "number_label": "議案第39号",
+      "kind": "議案",
+      "title": "令和8年度明日香村介護保険特別会計補正予算（第3号）について",
+      "result": "原案可決",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "asuka-r8-dec-12",
+      "session_id": "r8-dec",
+      "number_label": "議案第40号",
+      "kind": "議案",
+      "title": "令和8年度明日香村下水道事業会計補正予算（第1号）について",
+      "result": "原案可決",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "asuka-r8-dec-13",
+      "session_id": "r8-dec",
+      "number_label": "議案第41号",
+      "kind": "議案",
+      "title": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について",
+      "result": "原案可決",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html",
+      "source_is_pdf": false,
+      "sort_order": 13
+    },
+    {
+      "id": "asuka-r8-dec-14",
+      "session_id": "r8-dec",
+      "number_label": "議案第42号",
+      "kind": "議案",
+      "title": "明日香村健康福祉センター指定管理者の指定について",
+      "result": "原案可決",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html",
+      "source_is_pdf": false,
+      "sort_order": 14
+    },
+    {
+      "id": "asuka-r8-dec-15",
+      "session_id": "r8-dec",
+      "number_label": "議案第43号",
+      "kind": "議案",
+      "title": "明日香村幼保連携型認定こども園整備工事変更請負契約の締結について",
+      "result": "原案可決",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html",
+      "source_is_pdf": false,
+      "sort_order": 15
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "mitsue-r8-june-01",
+      "bill_id": "asuka-r8-june-01",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（御杖村税条例の一部を改正する条例の制定について）」は、令和8年第2回（6月）定例会の公式議決結果に承認第4号として掲載されています。結果は「原案承認」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認を求めることについて（御杖村税条例の一部を改正する条例の制定について）」は、令和8年第2回（6月）定例会の公式議決結果に承認第4号として掲載されています。結果は「原案承認」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf"
+      "summary": "「令和7年度明日香村一般会計繰越明許費繰越計算書の報告について」は、令和8年第2回定例会（6月）の公式資料に報告第1号として掲載されています。結果は「報告受理」です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度明日香村一般会計繰越明許費繰越計算書の報告について」は、令和8年第2回定例会（6月）の公式資料に報告第1号として掲載されています。結果は「報告受理」です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html"
     },
     {
-      "bill_id": "mitsue-r8-june-02",
+      "bill_id": "asuka-r8-june-02",
       "level": "normal",
-      "summary": "「御杖村消防団員等公務災害補償条例の一部を改正する条例の制定について」は、令和8年第2回（6月）定例会の公式議決結果に議案第25号として掲載されています。結果は「原案可決」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御杖村消防団員等公務災害補償条例の一部を改正する条例の制定について」は、令和8年第2回（6月）定例会の公式議決結果に議案第25号として掲載されています。結果は「原案可決」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf"
+      "summary": "「明日香村税条例の一部を改正する条例の専決処分の報告について」は、令和8年第2回定例会（6月）の公式資料に承認第2号として掲載されています。結果は「原案承認」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「明日香村税条例の一部を改正する条例の専決処分の報告について」は、令和8年第2回定例会（6月）の公式資料に承認第2号として掲載されています。結果は「原案承認」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html"
     },
     {
-      "bill_id": "mitsue-r8-june-03",
+      "bill_id": "asuka-r8-june-03",
       "level": "normal",
-      "summary": "「財産の取得について」は、令和8年第2回（6月）定例会の公式議決結果に議案第26号として掲載されています。結果は「原案可決」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「財産の取得について」は、令和8年第2回（6月）定例会の公式議決結果に議案第26号として掲載されています。結果は「原案可決」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf"
+      "summary": "「明日香村国民健康保険税条例の一部を改正する条例の専決処分の報告について」は、令和8年第2回定例会（6月）の公式資料に承認第3号として掲載されています。結果は「原案承認」（賛成多数）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「明日香村国民健康保険税条例の一部を改正する条例の専決処分の報告について」は、令和8年第2回定例会（6月）の公式資料に承認第3号として掲載されています。結果は「原案承認」（賛成多数）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html"
     },
     {
-      "bill_id": "mitsue-r8-june-04",
+      "bill_id": "asuka-r8-june-04",
       "level": "normal",
-      "summary": "「みつえ青少年旅行村新規サイト敷地整備工事請負契約の締結について」は、令和8年第2回（6月）定例会の公式議決結果に議案第27号として掲載されています。結果は「原案可決」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「みつえ青少年旅行村新規サイト敷地整備工事請負契約の締結について」は、令和8年第2回（6月）定例会の公式議決結果に議案第27号として掲載されています。結果は「原案可決」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf"
+      "summary": "「令和8年度明日香村一般会計補正予算（第1号）の専決処分の報告について」は、令和8年第2回定例会（6月）の公式資料に承認第4号として掲載されています。結果は「原案承認」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度明日香村一般会計補正予算（第1号）の専決処分の報告について」は、令和8年第2回定例会（6月）の公式資料に承認第4号として掲載されています。結果は「原案承認」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html"
     },
     {
-      "bill_id": "mitsue-r8-june-05",
+      "bill_id": "asuka-r8-june-05",
       "level": "normal",
-      "summary": "「令和8年度御杖村一般会計補正予算(第1号)の議定について」は、令和8年第2回（6月）定例会の公式議決結果に議案第28号として掲載されています。結果は「原案可決」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度御杖村一般会計補正予算(第1号)の議定について」は、令和8年第2回（6月）定例会の公式議決結果に議案第28号として掲載されています。結果は「原案可決」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf"
+      "summary": "「明日香村消防団員等公務災害補償条例の一部を改正する条例案について」は、令和8年第2回定例会（6月）の公式資料に議案第19号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「明日香村消防団員等公務災害補償条例の一部を改正する条例案について」は、令和8年第2回定例会（6月）の公式資料に議案第19号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html"
     },
     {
-      "bill_id": "mitsue-r8-june-06",
+      "bill_id": "asuka-r8-june-06",
       "level": "normal",
-      "summary": "「令和8年度御杖村国民健康保険特別会計補正予算(第1号）の議定について」は、令和8年第2回（6月）定例会の公式議決結果に議案第29号として掲載されています。結果は「原案可決」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度御杖村国民健康保険特別会計補正予算(第1号）の議定について」は、令和8年第2回（6月）定例会の公式議決結果に議案第29号として掲載されています。結果は「原案可決」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf"
+      "summary": "「明日香村立認定こども園設置条例の制定について」は、令和8年第2回定例会（6月）の公式資料に議案第20号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「明日香村立認定こども園設置条例の制定について」は、令和8年第2回定例会（6月）の公式資料に議案第20号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html"
     },
     {
-      "bill_id": "mitsue-r8-june-07",
+      "bill_id": "asuka-r8-june-07",
       "level": "normal",
-      "summary": "「令和8年度御杖村介護保険特別会計補正予算（第1号）の議定について」は、令和8年第2回（6月）定例会の公式議決結果に議案第30号として掲載されています。結果は「原案可決」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度御杖村介護保険特別会計補正予算（第1号）の議定について」は、令和8年第2回（6月）定例会の公式議決結果に議案第30号として掲載されています。結果は「原案可決」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf"
+      "summary": "「令和8年度明日香村一般会計補正予算（第2号）について」は、令和8年第2回定例会（6月）の公式資料に議案第21号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度明日香村一般会計補正予算（第2号）について」は、令和8年第2回定例会（6月）の公式資料に議案第21号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html"
     },
     {
-      "bill_id": "mitsue-r8-june-08",
+      "bill_id": "asuka-r8-june-08",
       "level": "normal",
-      "summary": "「御杖村公平委員会の委員選任につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果に同意第1号として掲載されています。結果は「原案同意」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御杖村公平委員会の委員選任につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果に同意第1号として掲載されています。結果は「原案同意」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf"
+      "summary": "「令和8年度明日香村国民健康保険特別会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式資料に議案第22号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度明日香村国民健康保険特別会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式資料に議案第22号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html"
     },
     {
-      "bill_id": "mitsue-r8-june-09",
+      "bill_id": "asuka-r8-june-09",
       "level": "normal",
-      "summary": "「御杖村農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果に同意第2号として掲載されています。結果は「原案同意」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御杖村農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果に同意第2号として掲載されています。結果は「原案同意」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf"
+      "summary": "「令和8年度明日香村介護保険特別会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式資料に議案第23号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度明日香村介護保険特別会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式資料に議案第23号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html"
     },
     {
-      "bill_id": "mitsue-r8-june-10",
+      "bill_id": "asuka-r8-june-10",
       "level": "normal",
-      "summary": "「御杖村農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果に同意第3号として掲載されています。結果は「原案同意」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御杖村農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果に同意第3号として掲載されています。結果は「原案同意」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf"
+      "summary": "「明日香村農業委員会委員の任命同意を求めることについて」は、令和8年第2回定例会（6月）の公式資料に同意第7号として掲載されています。結果は「原案同意」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「明日香村農業委員会委員の任命同意を求めることについて」は、令和8年第2回定例会（6月）の公式資料に同意第7号として掲載されています。結果は「原案同意」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html"
     },
     {
-      "bill_id": "mitsue-r8-june-11",
+      "bill_id": "asuka-r8-june-11",
       "level": "normal",
-      "summary": "「御杖村農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果に同意第4号として掲載されています。結果は「原案同意」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御杖村農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果に同意第4号として掲載されています。結果は「原案同意」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf"
+      "summary": "「明日香村教育委員会委員の任命同意を求めることについて」は、令和8年第2回定例会（6月）の公式資料に同意第8号として掲載されています。結果は「原案同意」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「明日香村教育委員会委員の任命同意を求めることについて」は、令和8年第2回定例会（6月）の公式資料に同意第8号として掲載されています。結果は「原案同意」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html"
     },
     {
-      "bill_id": "mitsue-r8-june-12",
+      "bill_id": "asuka-r8-june-12",
       "level": "normal",
-      "summary": "「御杖村農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果に同意第5号として掲載されています。結果は「原案同意」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御杖村農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果に同意第5号として掲載されています。結果は「原案同意」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf"
+      "summary": "「明日香村名誉村民の顕彰につき同意を求めることについて」は、令和8年第2回定例会（6月）の公式資料に同意第9号として掲載されています。結果は「原案同意」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「明日香村名誉村民の顕彰につき同意を求めることについて」は、令和8年第2回定例会（6月）の公式資料に同意第9号として掲載されています。結果は「原案同意」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html"
     },
     {
-      "bill_id": "mitsue-r8-june-13",
+      "bill_id": "asuka-r8-june-13",
       "level": "normal",
-      "summary": "「御杖村農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果に同意第6号として掲載されています。結果は「原案同意」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御杖村農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果に同意第6号として掲載されています。結果は「原案同意」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf"
+      "summary": "「議長辞職の件（石田雅則議員）」は、令和8年第2回定例会（6月）の公式資料に議長辞職の件として掲載されています。結果は「辞職を許可」（異議なし）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「議長辞職の件（石田雅則議員）」は、令和8年第2回定例会（6月）の公式資料に議長辞職の件として掲載されています。結果は「辞職を許可」（異議なし）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf"
     },
     {
-      "bill_id": "mitsue-r8-june-14",
+      "bill_id": "asuka-r8-june-14",
       "level": "normal",
-      "summary": "「御杖村農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果に同意第7号として掲載されています。結果は「原案同意」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御杖村農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果に同意第7号として掲載されています。結果は「原案同意」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf"
+      "summary": "「議長の選挙」は、令和8年第2回定例会（6月）の公式資料に議長の選挙として掲載されています。結果は「尾﨑久泰議員が当選」（投票総数9票・有効7票（尾﨑久泰議員4票、小西章裕議員3票）・無効2票）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「議長の選挙」は、令和8年第2回定例会（6月）の公式資料に議長の選挙として掲載されています。結果は「尾﨑久泰議員が当選」（投票総数9票・有効7票（尾﨑久泰議員4票、小西章裕議員3票）・無効2票）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf"
     },
     {
-      "bill_id": "mitsue-r8-june-15",
+      "bill_id": "asuka-r8-june-15",
       "level": "normal",
-      "summary": "「御杖村農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果に同意第8号として掲載されています。結果は「原案同意」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御杖村農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果に同意第8号として掲載されています。結果は「原案同意」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf"
+      "summary": "「副議長辞職の件（吉川磨佐弘議員）」は、令和8年第2回定例会（6月）の公式資料に副議長辞職の件として掲載されています。結果は「辞職を許可」（異議なし）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「副議長辞職の件（吉川磨佐弘議員）」は、令和8年第2回定例会（6月）の公式資料に副議長辞職の件として掲載されています。結果は「辞職を許可」（異議なし）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf"
     },
     {
-      "bill_id": "mitsue-r8-june-16",
+      "bill_id": "asuka-r8-june-16",
       "level": "normal",
-      "summary": "「御杖村農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果に同意第9号として掲載されています。結果は「原案同意」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御杖村農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果に同意第9号として掲載されています。結果は「原案同意」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf"
+      "summary": "「副議長の選挙」は、令和8年第2回定例会（6月）の公式資料に副議長の選挙として掲載されています。結果は「吉川磨佐弘議員が当選」（投票総数9票・有効6票（吉川磨佐弘議員4票、森本唯史議員1票、小西章裕議員1票）・無効3票）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「副議長の選挙」は、令和8年第2回定例会（6月）の公式資料に副議長の選挙として掲載されています。結果は「吉川磨佐弘議員が当選」（投票総数9票・有効6票（吉川磨佐弘議員4票、森本唯史議員1票、小西章裕議員1票）・無効3票）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf"
     },
     {
-      "bill_id": "mitsue-r8-june-17",
+      "bill_id": "asuka-r8-june-17",
       "level": "normal",
-      "summary": "「御杖村農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果に同意第10号として掲載されています。結果は「原案同意」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御杖村農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回（6月）定例会の公式議決結果に同意第10号として掲載されています。結果は「原案同意」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf"
+      "summary": "「常任委員の選任」は、令和8年第2回定例会（6月）の公式資料に常任委員の選任として掲載されています。結果は「指名のとおり選任」（異議なし）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「常任委員の選任」は、令和8年第2回定例会（6月）の公式資料に常任委員の選任として掲載されています。結果は「指名のとおり選任」（異議なし）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf"
     },
     {
-      "bill_id": "mitsue-r8-june-18",
+      "bill_id": "asuka-r8-june-18",
       "level": "normal",
-      "summary": "「御杖村新型インフルエンザ等対策行動計画の改定に関する報告について」は、令和8年第2回（6月）定例会の公式議決結果に報告第1号として掲載されています。結果は「報告済」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御杖村新型インフルエンザ等対策行動計画の改定に関する報告について」は、令和8年第2回（6月）定例会の公式議決結果に報告第1号として掲載されています。結果は「報告済」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf"
+      "summary": "「議会運営委員の選任」は、令和8年第2回定例会（6月）の公式資料に議会運営委員の選任として掲載されています。結果は「指名のとおり選任」（異議なし）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「議会運営委員の選任」は、令和8年第2回定例会（6月）の公式資料に議会運営委員の選任として掲載されています。結果は「指名のとおり選任」（異議なし）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf"
     },
     {
-      "bill_id": "mitsue-r8-june-19",
+      "bill_id": "asuka-r8-june-19",
       "level": "normal",
-      "summary": "「令和7年度御杖村一般会計繰越明許費繰越計算書の報告について」は、令和8年第2回（6月）定例会の公式議決結果に報告第2号として掲載されています。結果は「報告済」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度御杖村一般会計繰越明許費繰越計算書の報告について」は、令和8年第2回（6月）定例会の公式議決結果に報告第2号として掲載されています。結果は「報告済」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf"
+      "summary": "「明日香村監査委員の選任同意を求めることについて」は、令和8年第2回定例会（6月）の公式資料に同意第10号として掲載されています。結果は「原案同意」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「明日香村監査委員の選任同意を求めることについて」は、令和8年第2回定例会（6月）の公式資料に同意第10号として掲載されています。結果は「原案同意」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_2.html"
     },
     {
-      "bill_id": "mitsue-r8-june-20",
+      "bill_id": "asuka-r8-sept-01",
       "level": "normal",
-      "summary": "「閉会中の継続調査申出について（議会運営委員会）」は、令和8年第2回（6月）定例会の公式議決結果に発委第3号として掲載されています。結果は「決定」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「閉会中の継続調査申出について（議会運営委員会）」は、令和8年第2回（6月）定例会の公式議決結果に発委第3号として掲載されています。結果は「決定」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf"
+      "summary": "「明日香村教育委員会事務事業点検評価報告」は、令和8年第3回定例会（9月）の公式資料に報告第2号として掲載されています。結果は「報告受理」です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「明日香村教育委員会事務事業点検評価報告」は、令和8年第3回定例会（9月）の公式資料に報告第2号として掲載されています。結果は「報告受理」です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
     },
     {
-      "bill_id": "mitsue-r8-june-21",
+      "bill_id": "asuka-r8-sept-02",
       "level": "normal",
-      "summary": "「閉会中の継続調査申出について（むらづくり委員会）」は、令和8年第2回（6月）定例会の公式議決結果に発委第4号として掲載されています。結果は「決定」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「閉会中の継続調査申出について（むらづくり委員会）」は、令和8年第2回（6月）定例会の公式議決結果に発委第4号として掲載されています。結果は「決定」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigiketsukekka.pdf"
+      "summary": "「明日香村介護保険条例の一部を改正する条例の専決処分の報告について」は、令和8年第3回定例会（9月）の公式資料に承認第5号として掲載されています。結果は「原案承認」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「明日香村介護保険条例の一部を改正する条例の専決処分の報告について」は、令和8年第3回定例会（9月）の公式資料に承認第5号として掲載されています。結果は「原案承認」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
     },
     {
-      "bill_id": "mitsue-r8-sept-01",
+      "bill_id": "asuka-r8-sept-03",
       "level": "normal",
-      "summary": "「御杖村子ども医療費助成条例等の一部を改正する条例の制定について」は、令和8年第3回（9月）定例会の公式議決結果に議案第31号として掲載されています。結果は「原案可決」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御杖村子ども医療費助成条例等の一部を改正する条例の制定について」は、令和8年第3回（9月）定例会の公式議決結果に議案第31号として掲載されています。結果は「原案可決」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf"
+      "summary": "「令和7年度明日香村一般会計決算認定について」は、令和8年第3回定例会（9月）の公式資料に認定第1号として掲載されています。結果は「原案認定」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度明日香村一般会計決算認定について」は、令和8年第3回定例会（9月）の公式資料に認定第1号として掲載されています。結果は「原案認定」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
     },
     {
-      "bill_id": "mitsue-r8-sept-02",
+      "bill_id": "asuka-r8-sept-04",
       "level": "normal",
-      "summary": "「財産の貸付けについて」は、令和8年第3回（9月）定例会の公式議決結果に議案第32号として掲載されています。結果は「原案可決」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「財産の貸付けについて」は、令和8年第3回（9月）定例会の公式議決結果に議案第32号として掲載されています。結果は「原案可決」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf"
+      "summary": "「令和7年度明日香村整備基金特別会計決算認定について」は、令和8年第3回定例会（9月）の公式資料に認定第2号として掲載されています。結果は「原案認定」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度明日香村整備基金特別会計決算認定について」は、令和8年第3回定例会（9月）の公式資料に認定第2号として掲載されています。結果は「原案認定」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
     },
     {
-      "bill_id": "mitsue-r8-sept-03",
+      "bill_id": "asuka-r8-sept-05",
       "level": "normal",
-      "summary": "「財産の取得について」は、令和8年第3回（9月）定例会の公式議決結果に議案第33号として掲載されています。結果は「原案可決」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「財産の取得について」は、令和8年第3回（9月）定例会の公式議決結果に議案第33号として掲載されています。結果は「原案可決」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf"
+      "summary": "「令和7年度明日香村国民健康保険特別会計決算認定について」は、令和8年第3回定例会（9月）の公式資料に認定第3号として掲載されています。結果は「原案認定」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度明日香村国民健康保険特別会計決算認定について」は、令和8年第3回定例会（9月）の公式資料に認定第3号として掲載されています。結果は「原案認定」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
     },
     {
-      "bill_id": "mitsue-r8-sept-04",
+      "bill_id": "asuka-r8-sept-06",
       "level": "normal",
-      "summary": "「東宇陀環境衛生組合規約の一部を変更する規約について」は、令和8年第3回（9月）定例会の公式議決結果に議案第34号として掲載されています。結果は「原案可決」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「東宇陀環境衛生組合規約の一部を変更する規約について」は、令和8年第3回（9月）定例会の公式議決結果に議案第34号として掲載されています。結果は「原案可決」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf"
+      "summary": "「令和7年度明日香村後期高齢者医療特別会計決算認定について」は、令和8年第3回定例会（9月）の公式資料に認定第4号として掲載されています。結果は「原案認定」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度明日香村後期高齢者医療特別会計決算認定について」は、令和8年第3回定例会（9月）の公式資料に認定第4号として掲載されています。結果は「原案認定」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
     },
     {
-      "bill_id": "mitsue-r8-sept-05",
+      "bill_id": "asuka-r8-sept-07",
       "level": "normal",
-      "summary": "「令和8年度御杖村一般会計補正予算(第2号)の議定について」は、令和8年第3回（9月）定例会の公式議決結果に議案第35号として掲載されています。結果は「原案可決」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度御杖村一般会計補正予算(第2号)の議定について」は、令和8年第3回（9月）定例会の公式議決結果に議案第35号として掲載されています。結果は「原案可決」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf"
+      "summary": "「令和7年度明日香村介護保険特別会計決算認定について」は、令和8年第3回定例会（9月）の公式資料に認定第5号として掲載されています。結果は「原案認定」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度明日香村介護保険特別会計決算認定について」は、令和8年第3回定例会（9月）の公式資料に認定第5号として掲載されています。結果は「原案認定」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
     },
     {
-      "bill_id": "mitsue-r8-sept-06",
+      "bill_id": "asuka-r8-sept-08",
       "level": "normal",
-      "summary": "「令和8年度御杖村国民健康保険特別会計補正予算(第2号)の議定について」は、令和8年第3回（9月）定例会の公式議決結果に議案第36号として掲載されています。結果は「原案可決」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度御杖村国民健康保険特別会計補正予算(第2号)の議定について」は、令和8年第3回（9月）定例会の公式議決結果に議案第36号として掲載されています。結果は「原案可決」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf"
+      "summary": "「令和7年度明日香村飲料水供給施設事業特別会計決算認定について」は、令和8年第3回定例会（9月）の公式資料に認定第6号として掲載されています。結果は「原案認定」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度明日香村飲料水供給施設事業特別会計決算認定について」は、令和8年第3回定例会（9月）の公式資料に認定第6号として掲載されています。結果は「原案認定」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
     },
     {
-      "bill_id": "mitsue-r8-sept-07",
+      "bill_id": "asuka-r8-sept-09",
       "level": "normal",
-      "summary": "「令和8年度御杖村介護保険特別会計補正予算（第2号）の議定について」は、令和8年第3回（9月）定例会の公式議決結果に議案第37号として掲載されています。結果は「原案可決」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度御杖村介護保険特別会計補正予算（第2号）の議定について」は、令和8年第3回（9月）定例会の公式議決結果に議案第37号として掲載されています。結果は「原案可決」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf"
+      "summary": "「令和7年度明日香村公有地等住宅開発事業特別会計決算認定について」は、令和8年第3回定例会（9月）の公式資料に認定第7号として掲載されています。結果は「原案認定」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度明日香村公有地等住宅開発事業特別会計決算認定について」は、令和8年第3回定例会（9月）の公式資料に認定第7号として掲載されています。結果は「原案認定」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
     },
     {
-      "bill_id": "mitsue-r8-sept-08",
+      "bill_id": "asuka-r8-sept-10",
       "level": "normal",
-      "summary": "「令和8年度御杖村簡易水道事業会計補正予算（第1号）の議定について」は、令和8年第3回（9月）定例会の公式議決結果に議案第38号として掲載されています。結果は「原案可決」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度御杖村簡易水道事業会計補正予算（第1号）の議定について」は、令和8年第3回（9月）定例会の公式議決結果に議案第38号として掲載されています。結果は「原案可決」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf"
+      "summary": "「令和7年度明日香村下水道事業会計決算認定について」は、令和8年第3回定例会（9月）の公式資料に認定第8号として掲載されています。結果は「原案認定」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度明日香村下水道事業会計決算認定について」は、令和8年第3回定例会（9月）の公式資料に認定第8号として掲載されています。結果は「原案認定」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
     },
     {
-      "bill_id": "mitsue-r8-sept-09",
+      "bill_id": "asuka-r8-sept-11",
       "level": "normal",
-      "summary": "「御杖村認可地縁団体印鑑登録及び証明に関する条例の一部を改正する条例の制定について」は、令和8年第3回（9月）定例会の公式議決結果に議案第39号として掲載されています。結果は「原案可決」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御杖村認可地縁団体印鑑登録及び証明に関する条例の一部を改正する条例の制定について」は、令和8年第3回（9月）定例会の公式議決結果に議案第39号として掲載されています。結果は「原案可決」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf"
+      "summary": "「令和7年度明日香村健全化判断比率及び資金不足比率の報告」は、令和8年第3回定例会（9月）の公式資料に報告第3号として掲載されています。結果は「報告受理」です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度明日香村健全化判断比率及び資金不足比率の報告」は、令和8年第3回定例会（9月）の公式資料に報告第3号として掲載されています。結果は「報告受理」です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
     },
     {
-      "bill_id": "mitsue-r8-sept-10",
+      "bill_id": "asuka-r8-sept-12",
       "level": "normal",
-      "summary": "「令和7年度御杖村一般会計歳入歳出決算の認定について」は、令和8年第3回（9月）定例会の公式議決結果に認定第1号として掲載されています。結果は「原案認定」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度御杖村一般会計歳入歳出決算の認定について」は、令和8年第3回（9月）定例会の公式議決結果に認定第1号として掲載されています。結果は「原案認定」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf"
+      "summary": "「令和7年度明日香村土地開発公社事業報告」は、令和8年第3回定例会（9月）の公式資料に報告第4号として掲載されています。結果は「報告受理」です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度明日香村土地開発公社事業報告」は、令和8年第3回定例会（9月）の公式資料に報告第4号として掲載されています。結果は「報告受理」です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
     },
     {
-      "bill_id": "mitsue-r8-sept-11",
+      "bill_id": "asuka-r8-sept-13",
       "level": "normal",
-      "summary": "「令和7年度御杖村国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第3回（9月）定例会の公式議決結果に認定第2号として掲載されています。結果は「原案認定」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度御杖村国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第3回（9月）定例会の公式議決結果に認定第2号として掲載されています。結果は「原案認定」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf"
+      "summary": "「令和7事業年度一般財団法人明日香村地域振興公社事業報告」は、令和8年第3回定例会（9月）の公式資料に報告第5号として掲載されています。結果は「報告受理」です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7事業年度一般財団法人明日香村地域振興公社事業報告」は、令和8年第3回定例会（9月）の公式資料に報告第5号として掲載されています。結果は「報告受理」です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
     },
     {
-      "bill_id": "mitsue-r8-sept-12",
+      "bill_id": "asuka-r8-sept-14",
       "level": "normal",
-      "summary": "「令和7年度御杖村介護保険特別会計歳入歳出決算の認定について」は、令和8年第3回（9月）定例会の公式議決結果に認定第3号として掲載されています。結果は「原案認定」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度御杖村介護保険特別会計歳入歳出決算の認定について」は、令和8年第3回（9月）定例会の公式議決結果に認定第3号として掲載されています。結果は「原案認定」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf"
+      "summary": "「明日香村税条例の一部を改正する条例案について」は、令和8年第3回定例会（9月）の公式資料に議案第24号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「明日香村税条例の一部を改正する条例案について」は、令和8年第3回定例会（9月）の公式資料に議案第24号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
     },
     {
-      "bill_id": "mitsue-r8-sept-13",
+      "bill_id": "asuka-r8-sept-15",
       "level": "normal",
-      "summary": "「令和7年度御杖村後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第3回（9月）定例会の公式議決結果に認定第4号として掲載されています。結果は「原案認定」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度御杖村後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第3回（9月）定例会の公式議決結果に認定第4号として掲載されています。結果は「原案認定」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf"
+      "summary": "「明日香村立認定こども園延長保育事業等の実施に関する条例の制定について」は、令和8年第3回定例会（9月）の公式資料に議案第25号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「明日香村立認定こども園延長保育事業等の実施に関する条例の制定について」は、令和8年第3回定例会（9月）の公式資料に議案第25号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
     },
     {
-      "bill_id": "mitsue-r8-sept-14",
+      "bill_id": "asuka-r8-sept-16",
       "level": "normal",
-      "summary": "「令和7年度御杖村簡易水道事業会計歳入歳出決算の認定について」は、令和8年第3回（9月）定例会の公式議決結果に認定第5号として掲載されています。結果は「原案認定」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度御杖村簡易水道事業会計歳入歳出決算の認定について」は、令和8年第3回（9月）定例会の公式議決結果に認定第5号として掲載されています。結果は「原案認定」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf"
+      "summary": "「令和8年度明日香村一般会計補正予算（第3号）について」は、令和8年第3回定例会（9月）の公式資料に議案第26号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度明日香村一般会計補正予算（第3号）について」は、令和8年第3回定例会（9月）の公式資料に議案第26号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
     },
     {
-      "bill_id": "mitsue-r8-sept-15",
+      "bill_id": "asuka-r8-sept-17",
       "level": "normal",
-      "summary": "「令和7年度御杖村教育委員会の権限に属する事務の管理及び執行の状況に関する点検・評価の報告について」は、令和8年第3回（9月）定例会の公式議決結果に報告第3号として掲載されています。結果は「報告済」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度御杖村教育委員会の権限に属する事務の管理及び執行の状況に関する点検・評価の報告について」は、令和8年第3回（9月）定例会の公式議決結果に報告第3号として掲載されています。結果は「報告済」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf"
+      "summary": "「令和8年度明日香村国民健康保険特別会計補正予算（第2号）について」は、令和8年第3回定例会（9月）の公式資料に議案第27号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度明日香村国民健康保険特別会計補正予算（第2号）について」は、令和8年第3回定例会（9月）の公式資料に議案第27号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
     },
     {
-      "bill_id": "mitsue-r8-sept-16",
+      "bill_id": "asuka-r8-sept-18",
       "level": "normal",
-      "summary": "「旧御杖小学校利活用事業に係る賃貸借契約の議決に先立つ慎重な審査を求める陳情書」は、令和8年第3回（9月）定例会の公式議決結果に陳情第1号として掲載されています。結果は「結論を得ず」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「旧御杖小学校利活用事業に係る賃貸借契約の議決に先立つ慎重な審査を求める陳情書」は、令和8年第3回（9月）定例会の公式議決結果に陳情第1号として掲載されています。結果は「結論を得ず」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf"
+      "summary": "「令和8年度明日香村介護保険特別会計補正予算（第2号）について」は、令和8年第3回定例会（9月）の公式資料に議案第28号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度明日香村介護保険特別会計補正予算（第2号）について」は、令和8年第3回定例会（9月）の公式資料に議案第28号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
     },
     {
-      "bill_id": "mitsue-r8-sept-17",
+      "bill_id": "asuka-r8-sept-19",
       "level": "normal",
-      "summary": "「閉会中の継続調査申出について（議会運営委員会）」は、令和8年第3回（9月）定例会の公式議決結果に発委第5号として掲載されています。結果は「原案決定」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「閉会中の継続調査申出について（議会運営委員会）」は、令和8年第3回（9月）定例会の公式議決結果に発委第5号として掲載されています。結果は「原案決定」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf"
+      "summary": "「塵芥収集車の取得について」は、令和8年第3回定例会（9月）の公式資料に議案第29号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「塵芥収集車の取得について」は、令和8年第3回定例会（9月）の公式資料に議案第29号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
     },
     {
-      "bill_id": "mitsue-r8-sept-18",
+      "bill_id": "asuka-r8-sept-20",
       "level": "normal",
-      "summary": "「閉会中の継続調査申出について（むらづくり委員会）」は、令和8年第3回（9月）定例会の公式議決結果に発委第6号として掲載されています。結果は「原案決定」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「閉会中の継続調査申出について（むらづくり委員会）」は、令和8年第3回（9月）定例会の公式議決結果に発委第6号として掲載されています。結果は「原案決定」です。公式資料（御杖村公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireigikaigiketsukekka2.pdf"
+      "summary": "「明日香村監査委員の選任同意を求めることについて」は、令和8年第3回定例会（9月）の公式資料に同意第11号として掲載されています。結果は「原案同意」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「明日香村監査委員の選任同意を求めることについて」は、令和8年第3回定例会（9月）の公式資料に同意第11号として掲載されています。結果は「原案同意」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
+    },
+    {
+      "bill_id": "asuka-r8-sept-21",
+      "level": "normal",
+      "summary": "「明日香村固定資産評価審査委員会委員の選任同意を求めることについて」は、令和8年第3回定例会（9月）の公式資料に同意第12号として掲載されています。結果は「原案同意」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「明日香村固定資産評価審査委員会委員の選任同意を求めることについて」は、令和8年第3回定例会（9月）の公式資料に同意第12号として掲載されています。結果は「原案同意」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
+    },
+    {
+      "bill_id": "asuka-r8-sept-22",
+      "level": "normal",
+      "summary": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第3回定例会（9月）の公式資料に諮問第2号として掲載されています。結果は「適任答申」です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第3回定例会（9月）の公式資料に諮問第2号として掲載されています。結果は「適任答申」です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
+    },
+    {
+      "bill_id": "asuka-r8-sept-23",
+      "level": "normal",
+      "summary": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第3回定例会（9月）の公式資料に諮問第3号として掲載されています。結果は「適任答申」です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第3回定例会（9月）の公式資料に諮問第3号として掲載されています。結果は「適任答申」です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
+    },
+    {
+      "bill_id": "asuka-r8-sept-24",
+      "level": "normal",
+      "summary": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第3回定例会（9月）の公式資料に諮問第4号として掲載されています。結果は「適任答申」です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第3回定例会（9月）の公式資料に諮問第4号として掲載されています。結果は「適任答申」です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_3.html"
+    },
+    {
+      "bill_id": "asuka-r8-dec-01",
+      "level": "normal",
+      "summary": "「明日香村議会の個人情報の保護に関する条例の一部を改正する条例案について」は、令和8年第4回定例会（12月）の公式資料に発委第1号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「明日香村議会の個人情報の保護に関する条例の一部を改正する条例案について」は、令和8年第4回定例会（12月）の公式資料に発委第1号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html"
+    },
+    {
+      "bill_id": "asuka-r8-dec-02",
+      "level": "normal",
+      "summary": "「明日香村個人情報保護法施行条例の一部を改正する条例案について」は、令和8年第4回定例会（12月）の公式資料に議案第30号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「明日香村個人情報保護法施行条例の一部を改正する条例案について」は、令和8年第4回定例会（12月）の公式資料に議案第30号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html"
+    },
+    {
+      "bill_id": "asuka-r8-dec-03",
+      "level": "normal",
+      "summary": "「明日香村の一般職の職員の給与に関する条例等の一部を改正する条例案について」は、令和8年第4回定例会（12月）の公式資料に議案第31号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「明日香村の一般職の職員の給与に関する条例等の一部を改正する条例案について」は、令和8年第4回定例会（12月）の公式資料に議案第31号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html"
+    },
+    {
+      "bill_id": "asuka-r8-dec-04",
+      "level": "normal",
+      "summary": "「財政状況の公表に関する条例の一部を改正する条例案について」は、令和8年第4回定例会（12月）の公式資料に議案第32号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「財政状況の公表に関する条例の一部を改正する条例案について」は、令和8年第4回定例会（12月）の公式資料に議案第32号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html"
+    },
+    {
+      "bill_id": "asuka-r8-dec-05",
+      "level": "normal",
+      "summary": "「明日香村健康福祉センター設置及び管理条例の一部を改正する条例案について」は、令和8年第4回定例会（12月）の公式資料に議案第33号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「明日香村健康福祉センター設置及び管理条例の一部を改正する条例案について」は、令和8年第4回定例会（12月）の公式資料に議案第33号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html"
+    },
+    {
+      "bill_id": "asuka-r8-dec-06",
+      "level": "normal",
+      "summary": "「明日香村下水道事業の設置等に関する条例の一部を改正する条例案について」は、令和8年第4回定例会（12月）の公式資料に議案第34号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「明日香村下水道事業の設置等に関する条例の一部を改正する条例案について」は、令和8年第4回定例会（12月）の公式資料に議案第34号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html"
+    },
+    {
+      "bill_id": "asuka-r8-dec-07",
+      "level": "normal",
+      "summary": "「明日香村消防団員の定員・任免・給与・服務等に関する条例の一部を改正する条例案について」は、令和8年第4回定例会（12月）の公式資料に議案第35号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「明日香村消防団員の定員・任免・給与・服務等に関する条例の一部を改正する条例案について」は、令和8年第4回定例会（12月）の公式資料に議案第35号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html"
+    },
+    {
+      "bill_id": "asuka-r8-dec-08",
+      "level": "normal",
+      "summary": "「令和8年度明日香村一般会計補正予算（第4号）について」は、令和8年第4回定例会（12月）の公式資料に議案第36号として掲載されています。結果は「原案可決」（賛成多数）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度明日香村一般会計補正予算（第4号）について」は、令和8年第4回定例会（12月）の公式資料に議案第36号として掲載されています。結果は「原案可決」（賛成多数）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html"
+    },
+    {
+      "bill_id": "asuka-r8-dec-09",
+      "level": "normal",
+      "summary": "「令和8年度明日香村整備基金特別会計補正予算（第1号）について」は、令和8年第4回定例会（12月）の公式資料に議案第37号として掲載されています。結果は「原案可決」（賛成多数）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度明日香村整備基金特別会計補正予算（第1号）について」は、令和8年第4回定例会（12月）の公式資料に議案第37号として掲載されています。結果は「原案可決」（賛成多数）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html"
+    },
+    {
+      "bill_id": "asuka-r8-dec-10",
+      "level": "normal",
+      "summary": "「令和8年度明日香村国民健康保険特別会計補正予算（第3号）について」は、令和8年第4回定例会（12月）の公式資料に議案第38号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度明日香村国民健康保険特別会計補正予算（第3号）について」は、令和8年第4回定例会（12月）の公式資料に議案第38号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html"
+    },
+    {
+      "bill_id": "asuka-r8-dec-11",
+      "level": "normal",
+      "summary": "「令和8年度明日香村介護保険特別会計補正予算（第3号）について」は、令和8年第4回定例会（12月）の公式資料に議案第39号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度明日香村介護保険特別会計補正予算（第3号）について」は、令和8年第4回定例会（12月）の公式資料に議案第39号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html"
+    },
+    {
+      "bill_id": "asuka-r8-dec-12",
+      "level": "normal",
+      "summary": "「令和8年度明日香村下水道事業会計補正予算（第1号）について」は、令和8年第4回定例会（12月）の公式資料に議案第40号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度明日香村下水道事業会計補正予算（第1号）について」は、令和8年第4回定例会（12月）の公式資料に議案第40号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html"
+    },
+    {
+      "bill_id": "asuka-r8-dec-13",
+      "level": "normal",
+      "summary": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回定例会（12月）の公式資料に議案第41号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回定例会（12月）の公式資料に議案第41号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html"
+    },
+    {
+      "bill_id": "asuka-r8-dec-14",
+      "level": "normal",
+      "summary": "「明日香村健康福祉センター指定管理者の指定について」は、令和8年第4回定例会（12月）の公式資料に議案第42号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「明日香村健康福祉センター指定管理者の指定について」は、令和8年第4回定例会（12月）の公式資料に議案第42号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html"
+    },
+    {
+      "bill_id": "asuka-r8-dec-15",
+      "level": "normal",
+      "summary": "「明日香村幼保連携型認定こども園整備工事変更請負契約の締結について」は、令和8年第4回定例会（12月）の公式資料に議案第43号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「明日香村幼保連携型認定こども園整備工事変更請負契約の締結について」は、令和8年第4回定例会（12月）の公式資料に議案第43号として掲載されています。結果は「原案可決」（全会一致）です。公式資料（明日香村公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_nittei_r8_4.html"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-june",
-      "member_name": "影山英章",
+      "member_name": "森本唯史",
       "faction": null,
       "topics": [
-        "地域の人材確保への取り組みについて"
+        "新体制における各課の課題認識と今後の方向性について",
+        "世界遺産登録後の村民生活との調和について",
+        "複雑化する住民課題への対応について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigijiroku.pdf",
+      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-june",
-      "member_name": "森源五",
+      "member_name": "小西章裕",
       "faction": null,
       "topics": [
-        "株式会社みつえの今後の運営体制について"
+        "世界遺産登録を目前にして、オーバーツーリズム対策",
+        "明日香村来訪地醸成計画について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R86teireigikaigijiroku.pdf",
+      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf",
       "sort_order": 2
     },
     {
-      "session_id": "r8-sept",
-      "member_name": "福田麻衣子",
+      "session_id": "r8-june",
+      "member_name": "森川昌彦",
       "faction": null,
       "topics": [
-        "公共施設の空調設備について"
+        "村内にある駐車場の有料化（庁舎も含む）",
+        "小学校のランチルームのところから庁舎の駐車場の間の横断歩道をつけられないものか",
+        "子ども見守りシステムの導入はできないものか",
+        "県道桜井・明日香・吉野線の二輪車の日曜・祝日の通行止め解除はできないものか",
+        "公共工事（建築・土木）についてインフレスライドの対応はできているのか"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireikaigijiroku.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "影山英章",
-      "faction": null,
-      "topics": [
-        "三峰山登山道の環境整備について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireikaigijiroku.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "小田靜男",
-      "faction": null,
-      "topics": [
-        "補聴器の購入助成について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireikaigijiroku.pdf",
+      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf",
       "sort_order": 3
     },
     {
-      "session_id": "r8-sept",
-      "member_name": "山岡隆良",
+      "session_id": "r8-june",
+      "member_name": "吉川磨佐弘",
       "faction": null,
       "topics": [
-        "基金の運用と各種施策について"
+        "オーバーツーリズム対策",
+        "世界遺産登録後の明日香村が抱えている問題",
+        "明日香村から日本を取り戻す明日香モデル"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.vill.mitsue.nara.jp/material/files/group/16/R89teireikaigijiroku.pdf",
+      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf",
       "sort_order": 4
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "柳谷信子",
+      "faction": null,
+      "topics": [
+        "子どもたちの安全について",
+        "クビアカツヤカミキリについて",
+        "世界遺産登録を見据えて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "尾﨑久泰",
+      "faction": null,
+      "topics": [
+        "3月議会で要望させていただいた事項についてのその後の行政側のご対応について",
+        "世界遺産登録に関する事項全般について",
+        "村の公共施設の効率的な管理・運営いわゆるファシリティマネジメントと本村におけるLED化への対応、そして村民さんへのLED化の補助について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "森本吉秀",
+      "faction": null,
+      "topics": [
+        "「飛鳥・藤原の宮都」のイコモス評価結果と勧告について",
+        "世界遺産登録を機会に明日香法の見直しと整備計画事業の総括を",
+        "世界遺産登録にふさわしい村づくりを"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "松本年史",
+      "faction": null,
+      "topics": [
+        "世界遺産について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.asukamura.jp/files/gikai/kaigiroku_r8_2.pdf",
+      "sort_order": 8
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "影山英章",
+      "name": "森本唯史",
       "role": null,
       "faction": null,
-      "source_url": "https://www.vill.mitsue.nara.jp/kurashi/gyosei/gikai/890.html"
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_meibo.html"
     },
     {
       "seat_number": 2,
-      "name": "小田靜男",
+      "name": "小西章裕",
       "role": null,
       "faction": null,
-      "source_url": "https://www.vill.mitsue.nara.jp/kurashi/gyosei/gikai/890.html"
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_meibo.html"
     },
     {
       "seat_number": 3,
-      "name": "森源五",
+      "name": "森川昌彦",
       "role": null,
       "faction": null,
-      "source_url": "https://www.vill.mitsue.nara.jp/kurashi/gyosei/gikai/890.html"
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_meibo.html"
     },
     {
       "seat_number": 4,
-      "name": "福田麻衣子",
-      "role": null,
+      "name": "吉川磨佐弘",
+      "role": "副議長",
       "faction": null,
-      "source_url": "https://www.vill.mitsue.nara.jp/kurashi/gyosei/gikai/890.html"
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_meibo.html"
     },
     {
       "seat_number": 5,
-      "name": "寺前伊平",
-      "role": "議長",
+      "name": "柳谷信子",
+      "role": null,
       "faction": null,
-      "source_url": "https://www.vill.mitsue.nara.jp/kurashi/gyosei/gikai/890.html"
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_meibo.html"
     },
     {
       "seat_number": 6,
-      "name": "山岡隆良",
-      "role": "副議長",
+      "name": "尾﨑久泰",
+      "role": "議長",
       "faction": null,
-      "source_url": "https://www.vill.mitsue.nara.jp/kurashi/gyosei/gikai/890.html"
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_meibo.html"
     },
     {
       "seat_number": 7,
-      "name": "盛岡英成",
+      "name": "石田雅則",
       "role": null,
       "faction": null,
-      "source_url": "https://www.vill.mitsue.nara.jp/kurashi/gyosei/gikai/890.html"
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_meibo.html"
+    },
+    {
+      "seat_number": 8,
+      "name": "松本年史",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_meibo.html"
+    },
+    {
+      "seat_number": 9,
+      "name": "森本吉秀",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.asukamura.jp/gyosei_gikai_meibo.html"
     }
   ]
 }
