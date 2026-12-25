@@ -1,2311 +1,1794 @@
 {
   "sessions": [
     {
-      "id": "r8-april-extra",
-      "name": "令和8年第2回臨時会",
+      "id": "r8-may-extra",
+      "name": "令和8年第2回（5月）臨時会",
       "kind": "臨時会",
-      "starts_on": "2026-04-15",
-      "ends_on": "2026-04-15",
+      "starts_on": "2026-05-08",
+      "ends_on": "2026-05-08",
       "status": "held",
-      "source_url": "https://www.town.koryo.nara.jp/0000007875.html",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/rinnjigogatu.pdf",
       "sort_order": 1,
-      "summary": "同意2件と議員提出の意見書1件の計3件を収録。いずれも全員一致でした（議会だより第134号別冊）。"
+      "summary": "議案等6件を収録。専決処分の承認4件、条例改正1件、米国・イスラエルによるイランへの先制攻撃を非難する意見書（議員発議第2号）が可決されました。議決結果PDFの見出しは「定例会」と表示されていますが、公式サイトでは臨時会の議会報告一覧・会議録に掲載されています。"
     },
     {
       "id": "r8-june",
-      "name": "令和8年第2回定例会",
+      "name": "令和8年第2回（6月）定例会",
       "kind": "定例会",
-      "starts_on": "2026-06-15",
-      "ends_on": "2026-06-26",
+      "starts_on": "2026-06-05",
+      "ends_on": "2026-06-17",
       "status": "held",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf",
       "sort_order": 2,
-      "summary": "報告5件、農業委員会委員の同意14件を含む議案20件、議員提出議案3件の計28件と、一般質問13人を収録。報告は全員一致で承認され、その他も全員一致でした（議会だより第134号別冊）。"
+      "summary": "議案等25件、一般質問10名を収録。農業委員会委員の任命同意11件、個別外部監査契約に基づく監査請求に関する決議（議員発議第4号）、議会基本条例の一部改正が可決されました。"
     },
     {
-      "id": "r8-august-extra",
-      "name": "令和8年第3回臨時会",
+      "id": "r8-july-extra",
+      "name": "令和8年第3回（7月）臨時会",
       "kind": "臨時会",
-      "starts_on": "2026-08-24",
-      "ends_on": "2026-08-24",
+      "starts_on": "2026-07-31",
+      "ends_on": "2026-07-31",
       "status": "held",
-      "source_url": "https://www.town.koryo.nara.jp/0000008082.html",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/rinnjikettka7.pdf",
       "sort_order": 3,
-      "summary": "契約案件1件を収録。全員一致で可決されました（議会だより第135号別冊）。"
+      "summary": "一般会計補正予算と工事の請負契約の2件を収録。いずれも可決されました。"
     },
     {
-      "id": "r8-september",
-      "name": "令和8年第3回定例会",
+      "id": "r8-sept",
+      "name": "令和8年第3回（9月）定例会",
       "kind": "定例会",
-      "starts_on": "2026-09-04",
-      "ends_on": "2026-09-25",
+      "starts_on": null,
+      "ends_on": "2026-09-18",
       "status": "held",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf",
       "sort_order": 4,
-      "summary": "報告6件、議案18件、請願1件、議員提出議案2件の計27件と、一般質問13人を収録。令和7年度決算の認定5件（議案第68号〜第71号・第74号）は賛成多数で認定され、請願第1号は採択されました（議会だより第135号別冊）。"
+      "summary": "議案等22件、一般質問11名を収録。令和7年度決算認定6件は認定、女性差別撤廃条約選択議定書の批准を求める意見書が可決されました。議員定数を12人から10人に削減する条例改正（議員発議第7号）は賛成4・反対7で否決されました。開会日は公式資料で未確認です。"
     },
     {
-      "id": "r8-october-extra",
-      "name": "令和8年第4回臨時会",
-      "kind": "臨時会",
-      "starts_on": "2026-10-09",
-      "ends_on": "2026-10-09",
-      "status": "held",
-      "source_url": "https://www.town.koryo.nara.jp/0000008156.html",
-      "sort_order": 5,
-      "summary": "契約案件2件を収録。いずれも全員一致で可決されました（議会だより第135号別冊）。"
-    },
-    {
-      "id": "r8-december",
-      "name": "令和8年第4回定例会",
+      "id": "r8-dec",
+      "name": "令和8年第4回（12月）定例会",
       "kind": "定例会",
-      "starts_on": "2026-12-08",
-      "ends_on": "2026-12-21",
+      "starts_on": "2026-12-04",
+      "ends_on": "2026-12-16",
       "status": "held",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
-      "sort_order": 6,
-      "summary": "報告3件、議案23件、議員提出議案2件の計28件と、一般質問13人を収録。審議結果は公式公表済みです。答弁要旨は議会だより未発行のため未公表です。"
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka1216.pdf",
+      "sort_order": 5,
+      "summary": "議案等13件、一般質問9名を収録。個別外部監査契約の締結（議案第61号）が可決されました。議案第60号は公式の議決結果一覧に掲載がなく、所在は未確認です。"
     },
     {
       "id": "r9-march",
-      "name": "令和9年第1回定例会",
+      "name": "令和9年3月定例会",
       "kind": "定例会",
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.town.koryo.nara.jp/0000003243.html",
-      "sort_order": 7,
-      "summary": "3月定例会として開催予定です。日程・議案・一般質問は公式未公表です。"
+      "source_url": "https://www.town.kawai.nara.jp/10/1034.html",
+      "sort_order": 6,
+      "summary": "定例会は3月・6月・9月・12月の年4回開かれます。令和9年3月定例会は開催予定で、日程・議案は公式未公表です。"
     }
   ],
   "bills": [
     {
-      "id": "koryo-r8-april-extra-01",
-      "session_id": "r8-april-extra",
-      "number_label": "議案第36号",
-      "kind": "同意",
-      "title": "広陵町固定資産評価審査委員会委員の選任につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.town.koryo.nara.jp/0000007875.html",
-      "source_is_pdf": false,
+      "id": "kawai-r8-may-extra-01",
+      "session_id": "r8-may-extra",
+      "number_label": "議案第26号",
+      "kind": "議案",
+      "title": "職員の旅費に関する条例の一部改正について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/rinnjigogatu.pdf",
+      "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "koryo-r8-april-extra-02",
-      "session_id": "r8-april-extra",
-      "number_label": "議案第37号",
-      "kind": "同意",
-      "title": "広陵町監査委員の選任につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.town.koryo.nara.jp/0000007875.html",
-      "source_is_pdf": false,
+      "id": "kawai-r8-may-extra-02",
+      "session_id": "r8-may-extra",
+      "number_label": "承認第2号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（令和7年度河合町一般会計補正予算）",
+      "result": "承認",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/rinnjigogatu.pdf",
+      "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "koryo-r8-april-extra-03",
-      "session_id": "r8-april-extra",
-      "number_label": "議員提出議案第3号",
-      "kind": "意見書",
-      "title": "米国・イスラエルによるイランへの先制攻撃を非難し、武力行使の即時中止を求め、イランを含む関係各国に対し、対話のテーブルへの復帰を働きかける外交努力に、全力を尽くすことを求める意見書について",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000007875.html",
-      "source_is_pdf": false,
+      "id": "kawai-r8-may-extra-03",
+      "session_id": "r8-may-extra",
+      "number_label": "承認第3号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（河合町企業版ふるさと納税基金条例の制定）",
+      "result": "承認",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/rinnjigogatu.pdf",
+      "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "koryo-r8-june-01",
-      "session_id": "r8-june",
-      "number_label": "報告第3号",
-      "kind": "報告",
-      "title": "広陵町税条例等の一部を改正する条例の専決処分の報告について",
+      "id": "kawai-r8-may-extra-04",
+      "session_id": "r8-may-extra",
+      "number_label": "承認第4号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（河合町国民健康保険税条例の一部改正）",
       "result": "承認",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "koryo-r8-june-02",
-      "session_id": "r8-june",
-      "number_label": "報告第4号",
-      "kind": "報告",
-      "title": "広陵町国民健康保険税条例の一部を改正する条例の専決処分の報告について",
-      "result": "承認",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "koryo-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "報告第5号",
-      "kind": "報告",
-      "title": "令和7年度広陵町一般会計予算繰越明許費繰越計算書の報告について",
-      "result": "報告",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "koryo-r8-june-04",
-      "session_id": "r8-june",
-      "number_label": "報告第6号",
-      "kind": "報告",
-      "title": "令和7年度広陵町介護保険特別会計予算繰越明許費繰越計算書の報告について",
-      "result": "報告",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
-      "source_is_pdf": false,
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/rinnjigogatu.pdf",
+      "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "koryo-r8-june-05",
-      "session_id": "r8-june",
-      "number_label": "報告第7号",
-      "kind": "報告",
-      "title": "令和7年度広陵町下水道事業会計予算繰越計算書の報告について",
-      "result": "報告",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
-      "source_is_pdf": false,
+      "id": "kawai-r8-may-extra-05",
+      "session_id": "r8-may-extra",
+      "number_label": "承認第5号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（河合町税条例の一部改正）",
+      "result": "承認",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/rinnjigogatu.pdf",
+      "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "koryo-r8-june-06",
-      "session_id": "r8-june",
-      "number_label": "議案第38号",
-      "kind": "同意",
-      "title": "広陵町農業委員会委員の選任につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
-      "source_is_pdf": false,
+      "id": "kawai-r8-may-extra-06",
+      "session_id": "r8-may-extra",
+      "number_label": "議員発議第2号",
+      "kind": "議員発議",
+      "title": "米国・イスラエルによるイランへの先制攻撃を非難し、武力行使の即時中止を求め、外交努力を強めることを求める意見書",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/rinnjigogatu.pdf",
+      "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "koryo-r8-june-07",
+      "id": "kawai-r8-june-01",
       "session_id": "r8-june",
-      "number_label": "議案第39号",
-      "kind": "同意",
-      "title": "広陵町農業委員会委員の選任につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
-      "source_is_pdf": false,
+      "number_label": "議案第34号",
+      "kind": "議案",
+      "title": "工事の請負契約について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "kawai-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "議案第35号",
+      "kind": "議案",
+      "title": "工事の請負契約について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "kawai-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "報告第1号",
+      "kind": "報告",
+      "title": "令和7年度河合町一般会計予算繰越明許費繰越計算書の報告について",
+      "result": "了承",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "kawai-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "議案第27号",
+      "kind": "議案",
+      "title": "令和8年度河合町一般会計補正予算について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "kawai-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "議案第28号",
+      "kind": "議案",
+      "title": "令和8年度河合町介護保険特別会計補正予算について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "kawai-r8-june-06",
+      "session_id": "r8-june",
+      "number_label": "議案第29号",
+      "kind": "議案",
+      "title": "令和8年度河合町下水道事業会計補正予算について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "kawai-r8-june-07",
+      "session_id": "r8-june",
+      "number_label": "議案第30号",
+      "kind": "議案",
+      "title": "河合町地域経済牽引事業の促進に係る固定資産税の課税免除に関する条例の制定について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf",
+      "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "koryo-r8-june-08",
+      "id": "kawai-r8-june-08",
       "session_id": "r8-june",
-      "number_label": "議案第40号",
-      "kind": "同意",
-      "title": "広陵町農業委員会委員の選任につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
-      "source_is_pdf": false,
+      "number_label": "議案第31号",
+      "kind": "議案",
+      "title": "河合町議会議員及び河合町長の選挙における選挙運動の公費負担に関する条例の一部改正について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf",
+      "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "koryo-r8-june-09",
+      "id": "kawai-r8-june-09",
       "session_id": "r8-june",
-      "number_label": "議案第41号",
-      "kind": "同意",
-      "title": "広陵町農業委員会委員の選任につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
-      "source_is_pdf": false,
+      "number_label": "議案第32号",
+      "kind": "議案",
+      "title": "河合町消防団員等公務災害補償条例の一部改正について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf",
+      "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "koryo-r8-june-10",
+      "id": "kawai-r8-june-10",
       "session_id": "r8-june",
-      "number_label": "議案第42号",
-      "kind": "同意",
-      "title": "広陵町農業委員会委員の選任につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
-      "source_is_pdf": false,
+      "number_label": "議案第33号",
+      "kind": "議案",
+      "title": "河合町料理教室棟設置条例の廃止について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf",
+      "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "koryo-r8-june-11",
+      "id": "kawai-r8-june-11",
       "session_id": "r8-june",
-      "number_label": "議案第43号",
-      "kind": "同意",
-      "title": "広陵町農業委員会委員の選任につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
-      "source_is_pdf": false,
+      "number_label": "議案第36号",
+      "kind": "議案",
+      "title": "財産の取得について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf",
+      "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "koryo-r8-june-12",
+      "id": "kawai-r8-june-12",
       "session_id": "r8-june",
-      "number_label": "議案第44号",
+      "number_label": "同意第4号",
       "kind": "同意",
-      "title": "広陵町農業委員会委員の選任につき同意を求めることについて",
+      "title": "農業委員会委員の任命について",
       "result": "同意",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
-      "source_is_pdf": false,
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf",
+      "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "koryo-r8-june-13",
+      "id": "kawai-r8-june-13",
       "session_id": "r8-june",
-      "number_label": "議案第45号",
+      "number_label": "同意第5号",
       "kind": "同意",
-      "title": "広陵町農業委員会委員の選任につき同意を求めることについて",
+      "title": "農業委員会委員の任命について",
       "result": "同意",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
-      "source_is_pdf": false,
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf",
+      "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "koryo-r8-june-14",
+      "id": "kawai-r8-june-14",
       "session_id": "r8-june",
-      "number_label": "議案第46号",
+      "number_label": "同意第6号",
       "kind": "同意",
-      "title": "広陵町農業委員会委員の選任につき同意を求めることについて",
+      "title": "農業委員会委員の任命について",
       "result": "同意",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
-      "source_is_pdf": false,
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf",
+      "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "koryo-r8-june-15",
+      "id": "kawai-r8-june-15",
       "session_id": "r8-june",
-      "number_label": "議案第47号",
+      "number_label": "同意第7号",
       "kind": "同意",
-      "title": "広陵町農業委員会委員の選任につき同意を求めることについて",
+      "title": "農業委員会委員の任命について",
       "result": "同意",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
-      "source_is_pdf": false,
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf",
+      "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "koryo-r8-june-16",
+      "id": "kawai-r8-june-16",
       "session_id": "r8-june",
-      "number_label": "議案第48号",
+      "number_label": "同意第8号",
       "kind": "同意",
-      "title": "広陵町農業委員会委員の選任につき同意を求めることについて",
+      "title": "農業委員会委員の任命について",
       "result": "同意",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
-      "source_is_pdf": false,
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf",
+      "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "koryo-r8-june-17",
+      "id": "kawai-r8-june-17",
       "session_id": "r8-june",
-      "number_label": "議案第49号",
+      "number_label": "同意第9号",
       "kind": "同意",
-      "title": "広陵町農業委員会委員の選任につき同意を求めることについて",
+      "title": "農業委員会委員の任命について",
       "result": "同意",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
-      "source_is_pdf": false,
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf",
+      "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "koryo-r8-june-18",
+      "id": "kawai-r8-june-18",
       "session_id": "r8-june",
-      "number_label": "議案第50号",
+      "number_label": "同意第10号",
       "kind": "同意",
-      "title": "広陵町農業委員会委員の選任につき同意を求めることについて",
+      "title": "農業委員会委員の任命について",
       "result": "同意",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
-      "source_is_pdf": false,
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf",
+      "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "koryo-r8-june-19",
+      "id": "kawai-r8-june-19",
       "session_id": "r8-june",
-      "number_label": "議案第51号",
+      "number_label": "同意第11号",
       "kind": "同意",
-      "title": "広陵町農業委員会委員の選任につき同意を求めることについて",
+      "title": "農業委員会委員の任命について",
       "result": "同意",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
-      "source_is_pdf": false,
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf",
+      "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "koryo-r8-june-20",
+      "id": "kawai-r8-june-20",
       "session_id": "r8-june",
+      "number_label": "同意第12号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "kawai-r8-june-21",
+      "session_id": "r8-june",
+      "number_label": "同意第13号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "kawai-r8-june-22",
+      "session_id": "r8-june",
+      "number_label": "同意第14号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "kawai-r8-june-23",
+      "session_id": "r8-june",
+      "number_label": "議員発議第3号",
+      "kind": "議員発議",
+      "title": "河合町議会基本条例の一部改正について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "kawai-r8-june-24",
+      "session_id": "r8-june",
+      "number_label": "議員発議第4号",
+      "kind": "議員発議",
+      "title": "個別外部監査契約に基づく監査請求に関する決議",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "kawai-r8-june-25",
+      "session_id": "r8-june",
+      "number_label": "議員発議第5号",
+      "kind": "議員発議",
+      "title": "河合町議会議員の議員報酬等に関する条例の一部を改正する条例について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "kawai-r8-july-extra-01",
+      "session_id": "r8-july-extra",
+      "number_label": "議案第37号",
+      "kind": "議案",
+      "title": "令和8年度河合町一般会計補正予算について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/rinnjikettka7.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "kawai-r8-july-extra-02",
+      "session_id": "r8-july-extra",
+      "number_label": "議案第38号",
+      "kind": "議案",
+      "title": "工事の請負契約について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/rinnjikettka7.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "kawai-r8-sept-01",
+      "session_id": "r8-sept",
+      "number_label": "議案第39号",
+      "kind": "議案",
+      "title": "令和8年度河合町一般会計補正予算について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "kawai-r8-sept-02",
+      "session_id": "r8-sept",
+      "number_label": "議案第40号",
+      "kind": "議案",
+      "title": "令和8年度河合町国民健康保険特別会計補正予算について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "kawai-r8-sept-03",
+      "session_id": "r8-sept",
+      "number_label": "議案第41号",
+      "kind": "議案",
+      "title": "令和8年度河合町住宅新築資金等貸付事業特別会計補正予算について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "kawai-r8-sept-04",
+      "session_id": "r8-sept",
+      "number_label": "議案第42号",
+      "kind": "議案",
+      "title": "令和8年度河合町介護保険特別会計補正予算について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "kawai-r8-sept-05",
+      "session_id": "r8-sept",
+      "number_label": "議案第43号",
+      "kind": "議案",
+      "title": "令和8年度河合町後期高齢者医療制度特別会計補正予算について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "kawai-r8-sept-06",
+      "session_id": "r8-sept",
+      "number_label": "議案第44号",
+      "kind": "議案",
+      "title": "河合町認可地縁団体印鑑条例の一部改正について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "kawai-r8-sept-07",
+      "session_id": "r8-sept",
+      "number_label": "議案第45号",
+      "kind": "議案",
+      "title": "河合町税条例の一部改正について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "kawai-r8-sept-08",
+      "session_id": "r8-sept",
+      "number_label": "議案第46号",
+      "kind": "議案",
+      "title": "河合町家庭的保育事業等の設備及び運営に関する基準を定める条例及び河合町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "kawai-r8-sept-09",
+      "session_id": "r8-sept",
+      "number_label": "議案第47号",
+      "kind": "議案",
+      "title": "河合町心身障害者医療費助成条例等の一部改正について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "kawai-r8-sept-10",
+      "session_id": "r8-sept",
+      "number_label": "議案第48号",
+      "kind": "議案",
+      "title": "工事の請負契約について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "kawai-r8-sept-11",
+      "session_id": "r8-sept",
+      "number_label": "議案第49号",
+      "kind": "議案",
+      "title": "工事の請負契約について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "kawai-r8-sept-12",
+      "session_id": "r8-sept",
+      "number_label": "諮問第1号",
+      "kind": "諮問",
+      "title": "人権擁護委員の推薦につき意見を求めることについて",
+      "result": "適任",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "kawai-r8-sept-13",
+      "session_id": "r8-sept",
+      "number_label": "同意第15号",
+      "kind": "同意",
+      "title": "固定資産評価審査委員会委員の選任について",
+      "result": "同意",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "kawai-r8-sept-14",
+      "session_id": "r8-sept",
+      "number_label": "同意第16号",
+      "kind": "同意",
+      "title": "教育委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "kawai-r8-sept-15",
+      "session_id": "r8-sept",
+      "number_label": "認定第1号",
+      "kind": "認定",
+      "title": "令和7年度河合町一般会計歳入歳出決算認定について（別冊）",
+      "result": "認定",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "kawai-r8-sept-16",
+      "session_id": "r8-sept",
+      "number_label": "認定第2号",
+      "kind": "認定",
+      "title": "令和7年度河合町国民健康保険特別会計歳入歳出決算認定について（別冊）",
+      "result": "認定",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "kawai-r8-sept-17",
+      "session_id": "r8-sept",
+      "number_label": "認定第3号",
+      "kind": "認定",
+      "title": "令和7年度河合町住宅新築資金等貸付事業特別会計歳入歳出決算認定について（別冊）",
+      "result": "認定",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "kawai-r8-sept-18",
+      "session_id": "r8-sept",
+      "number_label": "認定第4号",
+      "kind": "認定",
+      "title": "令和7年度河合町介護保険特別会計歳入歳出決算認定ついて（別冊）",
+      "result": "認定",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "kawai-r8-sept-19",
+      "session_id": "r8-sept",
+      "number_label": "認定第5号",
+      "kind": "認定",
+      "title": "令和7年度河合町後期高齢者医療制度特別会計歳入歳出決算認定について（別冊）",
+      "result": "認定",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "kawai-r8-sept-20",
+      "session_id": "r8-sept",
+      "number_label": "認定第6号",
+      "kind": "認定",
+      "title": "令和7年度河合町下水道事業会計決算認定について（別冊）",
+      "result": "認定",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "kawai-r8-sept-21",
+      "session_id": "r8-sept",
+      "number_label": "議員発議第6号",
+      "kind": "議員発議",
+      "title": "女性差別撤廃条約選択議定書の速やかな批准を求める意見書",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "kawai-r8-sept-22",
+      "session_id": "r8-sept",
+      "number_label": "議員発議第7号",
+      "kind": "議員発議",
+      "title": "河合町議会の議員の定数を定める条例の一部を改正する条例について",
+      "result": "否決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "kawai-r8-dec-01",
+      "session_id": "r8-dec",
+      "number_label": "議案第50号",
+      "kind": "議案",
+      "title": "令和8年度河合町一般会計補正予算について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka1216.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "kawai-r8-dec-02",
+      "session_id": "r8-dec",
+      "number_label": "議案第51号",
+      "kind": "議案",
+      "title": "令和8年度河合町下水道事業会計補正予算について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka1216.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "kawai-r8-dec-03",
+      "session_id": "r8-dec",
       "number_label": "議案第52号",
       "kind": "議案",
-      "title": "職員の旅費に関する条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
-      "source_is_pdf": false,
-      "sort_order": 20
+      "title": "河合町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka1216.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
     },
     {
-      "id": "koryo-r8-june-21",
-      "session_id": "r8-june",
+      "id": "kawai-r8-dec-04",
+      "session_id": "r8-dec",
       "number_label": "議案第53号",
       "kind": "議案",
-      "title": "広陵町財政調整基金の設置、管理及び処分に関する条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
-      "source_is_pdf": false,
-      "sort_order": 21
+      "title": "一般職の職員の給与に関する条例の一部改正について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka1216.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
     },
     {
-      "id": "koryo-r8-june-22",
-      "session_id": "r8-june",
+      "id": "kawai-r8-dec-05",
+      "session_id": "r8-dec",
       "number_label": "議案第54号",
       "kind": "議案",
-      "title": "令和8年度広陵町一般会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
-      "source_is_pdf": false,
-      "sort_order": 22
+      "title": "特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka1216.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
     },
     {
-      "id": "koryo-r8-june-23",
-      "session_id": "r8-june",
+      "id": "kawai-r8-dec-06",
+      "session_id": "r8-dec",
       "number_label": "議案第55号",
       "kind": "議案",
-      "title": "公共交通用運行車両の買入れについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
-      "source_is_pdf": false,
-      "sort_order": 23
+      "title": "河合町議会議員の議員報酬等に関する条例の一部改正について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka1216.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
     },
     {
-      "id": "koryo-r8-june-24",
-      "session_id": "r8-june",
+      "id": "kawai-r8-dec-07",
+      "session_id": "r8-dec",
       "number_label": "議案第56号",
       "kind": "議案",
-      "title": "中南線整備に伴う函渠設置工事に係る請負契約の締結について",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
-      "source_is_pdf": false,
-      "sort_order": 24
+      "title": "河合町会計年度任用職員の給与及び費用弁償に関する条例の一部改正について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka1216.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
     },
     {
-      "id": "koryo-r8-june-25",
-      "session_id": "r8-june",
+      "id": "kawai-r8-dec-08",
+      "session_id": "r8-dec",
       "number_label": "議案第57号",
       "kind": "議案",
-      "title": "中南線整備に伴う逆流防止樋門設置工事（3工区）に係る請負契約の締結について",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
-      "source_is_pdf": false,
-      "sort_order": 25
+      "title": "河合町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部改正について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka1216.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
     },
     {
-      "id": "koryo-r8-june-26",
-      "session_id": "r8-june",
-      "number_label": "議員提出議案第4号",
-      "kind": "意見書",
-      "title": "就労継続支援A型事業所の経営安定と制度の抜本的見直しを求める意見書について",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
-      "source_is_pdf": false,
-      "sort_order": 26
-    },
-    {
-      "id": "koryo-r8-june-27",
-      "session_id": "r8-june",
-      "number_label": "議員提出議案第5号",
-      "kind": "意見書",
-      "title": "加齢性難聴者の補聴器購入に対する公的補助制度の創設を求める意見書について",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
-      "source_is_pdf": false,
-      "sort_order": 27
-    },
-    {
-      "id": "koryo-r8-june-28",
-      "session_id": "r8-june",
-      "number_label": "議員提出議案第6号",
-      "kind": "意見書",
-      "title": "学校給食用パンへの異物混入事案に係る衛生管理の徹底、迅速な対応及び責任関係の明確化を求める意見書について",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html",
-      "source_is_pdf": false,
-      "sort_order": 28
-    },
-    {
-      "id": "koryo-r8-august-extra-01",
-      "session_id": "r8-august-extra",
+      "id": "kawai-r8-dec-09",
+      "session_id": "r8-dec",
       "number_label": "議案第58号",
       "kind": "議案",
-      "title": "真美北保育園改修工事に係る請負契約の締結について",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008082.html",
-      "source_is_pdf": false,
-      "sort_order": 1
+      "title": "河合町廃棄物の処理及び清掃に関する条例の一部改正について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka1216.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
     },
     {
-      "id": "koryo-r8-september-01",
-      "session_id": "r8-september",
-      "number_label": "報告第8号",
-      "kind": "報告",
-      "title": "公園の管理の瑕疵に基づく損害賠償額の決定に係る専決処分の報告について",
-      "result": "報告",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "koryo-r8-september-02",
-      "session_id": "r8-september",
-      "number_label": "報告第9号",
-      "kind": "報告",
-      "title": "公用車物損事故による損害賠償額の決定に係る専決処分の報告について",
-      "result": "報告",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "koryo-r8-september-03",
-      "session_id": "r8-september",
-      "number_label": "報告第10号",
-      "kind": "報告",
-      "title": "令和7年度決算に基づく健全化判断比率及び資金不足比率の報告について",
-      "result": "報告",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "koryo-r8-september-04",
-      "session_id": "r8-september",
-      "number_label": "報告第11号",
-      "kind": "報告",
-      "title": "令和7年度広陵町土地開発公社の経営状況の報告について",
-      "result": "報告",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "koryo-r8-september-05",
-      "session_id": "r8-september",
-      "number_label": "報告第12号",
-      "kind": "報告",
-      "title": "令和8年度広陵町一般会計補正予算（第2号）の専決処分の報告について",
-      "result": "承認",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "koryo-r8-september-06",
-      "session_id": "r8-september",
-      "number_label": "報告第13号",
-      "kind": "報告",
-      "title": "令和8年度広陵町学校給食特別会計補正予算（第1号）の専決処分の報告について",
-      "result": "承認",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "koryo-r8-september-07",
-      "session_id": "r8-september",
+      "id": "kawai-r8-dec-10",
+      "session_id": "r8-dec",
       "number_label": "議案第59号",
       "kind": "議案",
-      "title": "人権擁護委員の推薦につき意見を求めることについて",
-      "result": "適任",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "koryo-r8-september-08",
-      "session_id": "r8-september",
-      "number_label": "議案第60号",
-      "kind": "議案",
-      "title": "人権擁護委員の推薦につき意見を求めることについて",
-      "result": "適任",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "koryo-r8-september-09",
-      "session_id": "r8-september",
-      "number_label": "議案第61号",
-      "kind": "同意",
-      "title": "教育委員会の委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "koryo-r8-september-10",
-      "session_id": "r8-september",
-      "number_label": "議案第62号",
-      "kind": "議案",
-      "title": "広陵町行政手続条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "koryo-r8-september-11",
-      "session_id": "r8-september",
-      "number_label": "議案第63号",
-      "kind": "議案",
-      "title": "広陵町印鑑条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "koryo-r8-september-12",
-      "session_id": "r8-september",
-      "number_label": "議案第64号",
-      "kind": "議案",
-      "title": "広陵町消防団員等公務災害補償条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
-      "source_is_pdf": false,
-      "sort_order": 12
-    },
-    {
-      "id": "koryo-r8-september-13",
-      "session_id": "r8-september",
-      "number_label": "議案第65号",
-      "kind": "議案",
-      "title": "令和8年度広陵町一般会計補正予算（第3号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
-      "source_is_pdf": false,
-      "sort_order": 13
-    },
-    {
-      "id": "koryo-r8-september-14",
-      "session_id": "r8-september",
-      "number_label": "議案第66号",
-      "kind": "議案",
-      "title": "令和8年度広陵町介護保険特別会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
-      "source_is_pdf": false,
-      "sort_order": 14
-    },
-    {
-      "id": "koryo-r8-september-15",
-      "session_id": "r8-september",
-      "number_label": "議案第67号",
-      "kind": "議案",
-      "title": "令和8年度広陵町下水道事業会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
-      "source_is_pdf": false,
-      "sort_order": 15
-    },
-    {
-      "id": "koryo-r8-september-16",
-      "session_id": "r8-september",
-      "number_label": "議案第68号",
-      "kind": "認定",
-      "title": "令和7年度広陵町一般会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
-      "source_is_pdf": false,
-      "sort_order": 16
-    },
-    {
-      "id": "koryo-r8-september-17",
-      "session_id": "r8-september",
-      "number_label": "議案第69号",
-      "kind": "認定",
-      "title": "令和7年度広陵町国民健康保険特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
-      "source_is_pdf": false,
-      "sort_order": 17
-    },
-    {
-      "id": "koryo-r8-september-18",
-      "session_id": "r8-september",
-      "number_label": "議案第70号",
-      "kind": "認定",
-      "title": "令和7年度広陵町後期高齢者医療特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
-      "source_is_pdf": false,
-      "sort_order": 18
-    },
-    {
-      "id": "koryo-r8-september-19",
-      "session_id": "r8-september",
-      "number_label": "議案第71号",
-      "kind": "認定",
-      "title": "令和7年度広陵町介護保険特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
-      "source_is_pdf": false,
-      "sort_order": 19
-    },
-    {
-      "id": "koryo-r8-september-20",
-      "session_id": "r8-september",
-      "number_label": "議案第72号",
-      "kind": "認定",
-      "title": "令和7年度広陵町墓地事業特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
-      "source_is_pdf": false,
-      "sort_order": 20
-    },
-    {
-      "id": "koryo-r8-september-21",
-      "session_id": "r8-september",
-      "number_label": "議案第73号",
-      "kind": "認定",
-      "title": "令和7年度広陵町学校給食特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
-      "source_is_pdf": false,
-      "sort_order": 21
-    },
-    {
-      "id": "koryo-r8-september-22",
-      "session_id": "r8-september",
-      "number_label": "議案第74号",
-      "kind": "認定",
-      "title": "令和7年度広陵町下水道事業会計剰余金の処分及び決算の認定について",
-      "result": "原案可決及び認定",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
-      "source_is_pdf": false,
-      "sort_order": 22
-    },
-    {
-      "id": "koryo-r8-september-23",
-      "session_id": "r8-september",
-      "number_label": "議案第75号",
-      "kind": "議案",
-      "title": "公用車両（電気自動車）の買入れについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
-      "source_is_pdf": false,
-      "sort_order": 23
-    },
-    {
-      "id": "koryo-r8-september-24",
-      "session_id": "r8-september",
-      "number_label": "議案第76号",
-      "kind": "議案",
-      "title": "電話交換機等の買入れについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
-      "source_is_pdf": false,
-      "sort_order": 24
-    },
-    {
-      "id": "koryo-r8-september-25",
-      "session_id": "r8-september",
-      "number_label": "請願第1号",
-      "kind": "請願",
-      "title": "知的障害者の療育手帳A．A1．A2・B．B1．B2所持者に関する医療費助成の統一化を求める請願について",
-      "result": "採択",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
-      "source_is_pdf": false,
-      "sort_order": 25
-    },
-    {
-      "id": "koryo-r8-september-26",
-      "session_id": "r8-september",
-      "number_label": "議員提出議案第7号",
-      "kind": "決議",
-      "title": "決算審査特別委員会設置に関する決議について",
-      "result": "決議",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
-      "source_is_pdf": false,
-      "sort_order": 26
-    },
-    {
-      "id": "koryo-r8-september-27",
-      "session_id": "r8-september",
-      "number_label": "議員提出議案第8号",
-      "kind": "意見書",
-      "title": "特定外来生物「クビアカツヤカミキリ」の抜本的対策強化を求める意見書について",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html",
-      "source_is_pdf": false,
-      "sort_order": 27
-    },
-    {
-      "id": "koryo-r8-october-extra-01",
-      "session_id": "r8-october-extra",
-      "number_label": "議案第77号",
-      "kind": "議案",
-      "title": "広陵町立小中学校屋内運動場空調設備新設工事（1期工事）に係る請負契約の締結について",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008156.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "koryo-r8-october-extra-02",
-      "session_id": "r8-october-extra",
-      "number_label": "議案第78号",
-      "kind": "議案",
-      "title": "中公民館新築工事に係る請負契約の締結について",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008156.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "koryo-r8-december-01",
-      "session_id": "r8-december",
-      "number_label": "報告第14号",
-      "kind": "報告",
-      "title": "広陵町監査委員条例等の一部を改正する条例の専決処分の報告について",
-      "result": "報告",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "koryo-r8-december-02",
-      "session_id": "r8-december",
-      "number_label": "報告第15号",
-      "kind": "報告",
-      "title": "広陵町認可地縁団体印鑑条例の一部を改正する条例の専決処分の報告について",
-      "result": "報告",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "koryo-r8-december-03",
-      "session_id": "r8-december",
-      "number_label": "報告第16号",
-      "kind": "報告",
-      "title": "広陵町子ども医療費助成条例等の一部を改正する条例の専決処分の報告について",
-      "result": "報告",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "koryo-r8-december-04",
-      "session_id": "r8-december",
-      "number_label": "議案第79号",
-      "kind": "同意",
-      "title": "広陵町固定資産評価審査委員会委員の選任につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "koryo-r8-december-05",
-      "session_id": "r8-december",
-      "number_label": "議案第80号",
-      "kind": "議案",
-      "title": "広陵町情報公開条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "koryo-r8-december-06",
-      "session_id": "r8-december",
-      "number_label": "議案第81号",
-      "kind": "議案",
-      "title": "広陵町議会議員の議員報酬等に関する条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "koryo-r8-december-07",
-      "session_id": "r8-december",
-      "number_label": "議案第82号",
-      "kind": "議案",
-      "title": "特別職の職員で常勤のものの給与に関する条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "koryo-r8-december-08",
-      "session_id": "r8-december",
-      "number_label": "議案第83号",
-      "kind": "議案",
-      "title": "教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "koryo-r8-december-09",
-      "session_id": "r8-december",
-      "number_label": "議案第84号",
-      "kind": "議案",
-      "title": "一般職の職員の給与に関する条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "koryo-r8-december-10",
-      "session_id": "r8-december",
-      "number_label": "議案第85号",
-      "kind": "議案",
-      "title": "一般職の任期付職員の採用に関する条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "koryo-r8-december-11",
-      "session_id": "r8-december",
-      "number_label": "議案第86号",
-      "kind": "議案",
-      "title": "広陵町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "koryo-r8-december-12",
-      "session_id": "r8-december",
-      "number_label": "議案第87号",
-      "kind": "議案",
-      "title": "広陵町税条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
-      "source_is_pdf": false,
-      "sort_order": 12
-    },
-    {
-      "id": "koryo-r8-december-13",
-      "session_id": "r8-december",
-      "number_label": "議案第88号",
-      "kind": "議案",
-      "title": "広陵町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
-      "source_is_pdf": false,
-      "sort_order": 13
-    },
-    {
-      "id": "koryo-r8-december-14",
-      "session_id": "r8-december",
-      "number_label": "議案第89号",
-      "kind": "議案",
-      "title": "広陵町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
-      "source_is_pdf": false,
-      "sort_order": 14
-    },
-    {
-      "id": "koryo-r8-december-15",
-      "session_id": "r8-december",
-      "number_label": "議案第90号",
-      "kind": "議案",
-      "title": "広陵町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
-      "source_is_pdf": false,
-      "sort_order": 15
-    },
-    {
-      "id": "koryo-r8-december-16",
-      "session_id": "r8-december",
-      "number_label": "議案第91号",
-      "kind": "議案",
-      "title": "広陵町立保育所条例等の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
-      "source_is_pdf": false,
-      "sort_order": 16
-    },
-    {
-      "id": "koryo-r8-december-17",
-      "session_id": "r8-december",
-      "number_label": "議案第92号",
-      "kind": "議案",
-      "title": "広陵町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
-      "source_is_pdf": false,
-      "sort_order": 17
-    },
-    {
-      "id": "koryo-r8-december-18",
-      "session_id": "r8-december",
-      "number_label": "議案第93号",
-      "kind": "議案",
-      "title": "広陵町放課後子ども育成教室条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
-      "source_is_pdf": false,
-      "sort_order": 18
-    },
-    {
-      "id": "koryo-r8-december-19",
-      "session_id": "r8-december",
-      "number_label": "議案第94号",
-      "kind": "議案",
-      "title": "広陵グリーンドーム設置条例の廃止について",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
-      "source_is_pdf": false,
-      "sort_order": 19
-    },
-    {
-      "id": "koryo-r8-december-20",
-      "session_id": "r8-december",
-      "number_label": "議案第95号",
-      "kind": "議案",
-      "title": "令和8年度広陵町一般会計補正予算（第4号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
-      "source_is_pdf": false,
-      "sort_order": 20
-    },
-    {
-      "id": "koryo-r8-december-21",
-      "session_id": "r8-december",
-      "number_label": "議案第96号",
-      "kind": "議案",
-      "title": "令和8年度広陵町国民健康保険特別会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
-      "source_is_pdf": false,
-      "sort_order": 21
-    },
-    {
-      "id": "koryo-r8-december-22",
-      "session_id": "r8-december",
-      "number_label": "議案第97号",
-      "kind": "議案",
-      "title": "広陵中央公民館整備事業に係る請負契約の締結について",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
-      "source_is_pdf": false,
-      "sort_order": 22
-    },
-    {
-      "id": "koryo-r8-december-23",
-      "session_id": "r8-december",
-      "number_label": "議案第98号",
-      "kind": "議案",
-      "title": "町道の路線認定及び廃止について",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
-      "source_is_pdf": false,
-      "sort_order": 23
-    },
-    {
-      "id": "koryo-r8-december-24",
-      "session_id": "r8-december",
-      "number_label": "議案第99号",
-      "kind": "議案",
-      "title": "公の施設の区域外設置及び行政区域を異にする施設利用に関する協議について",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
-      "source_is_pdf": false,
-      "sort_order": 24
-    },
-    {
-      "id": "koryo-r8-december-25",
-      "session_id": "r8-december",
-      "number_label": "議案第100号",
-      "kind": "議案",
       "title": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
-      "source_is_pdf": false,
-      "sort_order": 25
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka1216.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
     },
     {
-      "id": "koryo-r8-december-26",
-      "session_id": "r8-december",
-      "number_label": "議案第101号",
+      "id": "kawai-r8-dec-11",
+      "session_id": "r8-dec",
+      "number_label": "議案第61号",
       "kind": "議案",
-      "title": "（仮称）広陵町東部地区防災コミュニティセンター新築工事（広陵町東部地区農業研修センター建替工事）に係る請負契約の締結について",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
-      "source_is_pdf": false,
-      "sort_order": 26
+      "title": "個別外部監査契約の締結について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka1216.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
     },
     {
-      "id": "koryo-r8-december-27",
-      "session_id": "r8-december",
-      "number_label": "議員提出議案第9号",
-      "kind": "議案",
-      "title": "広陵町議会の個人情報の保護に関する条例の一部を改正することについて",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
-      "source_is_pdf": false,
-      "sort_order": 27
+      "id": "kawai-r8-dec-12",
+      "session_id": "r8-dec",
+      "number_label": "議員発議第8号",
+      "kind": "議員発議",
+      "title": "特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka1216.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
     },
     {
-      "id": "koryo-r8-december-28",
-      "session_id": "r8-december",
-      "number_label": "議員提出議案第10号",
-      "kind": "意見書",
-      "title": "非核三原則の堅持を求める意見書について",
-      "result": "原案可決",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html",
-      "source_is_pdf": false,
-      "sort_order": 28
+      "id": "kawai-r8-dec-13",
+      "session_id": "r8-dec",
+      "number_label": "議員発議第9号",
+      "kind": "議員発議",
+      "title": "河合町議会の個人情報の保護に関する条例の一部改正について",
+      "result": "可決",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka1216.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "koryo-r8-april-extra-01",
+      "bill_id": "kawai-r8-may-extra-01",
       "level": "normal",
-      "summary": "「広陵町固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年第2回臨時会の公式議決結果一覧に議案第36号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年第2回臨時会の公式議決結果一覧に議案第36号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000007875.html"
+      "summary": "「職員の旅費に関する条例の一部改正について」は、令和8年第2回（5月）臨時会の公式議決結果一覧に議案第26号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「職員の旅費に関する条例の一部改正について」は、令和8年第2回（5月）臨時会の公式議決結果一覧に議案第26号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/rinnjigogatu.pdf"
     },
     {
-      "bill_id": "koryo-r8-april-extra-02",
+      "bill_id": "kawai-r8-may-extra-02",
       "level": "normal",
-      "summary": "「広陵町監査委員の選任につき同意を求めることについて」は、令和8年第2回臨時会の公式議決結果一覧に議案第37号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町監査委員の選任につき同意を求めることについて」は、令和8年第2回臨時会の公式議決結果一覧に議案第37号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000007875.html"
+      "summary": "「専決処分の承認を求めることについて（令和7年度河合町一般会計補正予算）」は、令和8年第2回（5月）臨時会の公式議決結果一覧に承認第2号として掲載されています。結果は「承認」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の承認を求めることについて（令和7年度河合町一般会計補正予算）」は、令和8年第2回（5月）臨時会の公式議決結果一覧に承認第2号として掲載されています。結果は「承認」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/rinnjigogatu.pdf"
     },
     {
-      "bill_id": "koryo-r8-april-extra-03",
+      "bill_id": "kawai-r8-may-extra-03",
       "level": "normal",
-      "summary": "「米国・イスラエルによるイランへの先制攻撃を非難し、武力行使の即時中止を求め、イランを含む関係各国に対し、対話のテーブルへの復帰を働きかける外交努力に、全力を尽くすことを求める意見書について」は、令和8年第2回臨時会の公式議決結果一覧に議員提出議案第3号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「米国・イスラエルによるイランへの先制攻撃を非難し、武力行使の即時中止を求め、イランを含む関係各国に対し、対話のテーブルへの復帰を働きかける外交努力に、全力を尽くすことを求める意見書について」は、令和8年第2回臨時会の公式議決結果一覧に議員提出議案第3号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000007875.html"
+      "summary": "「専決処分の承認を求めることについて（河合町企業版ふるさと納税基金条例の制定）」は、令和8年第2回（5月）臨時会の公式議決結果一覧に承認第3号として掲載されています。結果は「承認」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の承認を求めることについて（河合町企業版ふるさと納税基金条例の制定）」は、令和8年第2回（5月）臨時会の公式議決結果一覧に承認第3号として掲載されています。結果は「承認」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/rinnjigogatu.pdf"
     },
     {
-      "bill_id": "koryo-r8-june-01",
+      "bill_id": "kawai-r8-may-extra-04",
       "level": "normal",
-      "summary": "「広陵町税条例等の一部を改正する条例の専決処分の報告について」は、令和8年第2回定例会の公式議決結果一覧に報告第3号として掲載されています。結果は「承認」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町税条例等の一部を改正する条例の専決処分の報告について」は、令和8年第2回定例会の公式議決結果一覧に報告第3号として掲載されています。結果は「承認」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
+      "summary": "「専決処分の承認を求めることについて（河合町国民健康保険税条例の一部改正）」は、令和8年第2回（5月）臨時会の公式議決結果一覧に承認第4号として掲載されています。結果は「承認」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の承認を求めることについて（河合町国民健康保険税条例の一部改正）」は、令和8年第2回（5月）臨時会の公式議決結果一覧に承認第4号として掲載されています。結果は「承認」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/rinnjigogatu.pdf"
     },
     {
-      "bill_id": "koryo-r8-june-02",
+      "bill_id": "kawai-r8-may-extra-05",
       "level": "normal",
-      "summary": "「広陵町国民健康保険税条例の一部を改正する条例の専決処分の報告について」は、令和8年第2回定例会の公式議決結果一覧に報告第4号として掲載されています。結果は「承認」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町国民健康保険税条例の一部を改正する条例の専決処分の報告について」は、令和8年第2回定例会の公式議決結果一覧に報告第4号として掲載されています。結果は「承認」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
+      "summary": "「専決処分の承認を求めることについて（河合町税条例の一部改正）」は、令和8年第2回（5月）臨時会の公式議決結果一覧に承認第5号として掲載されています。結果は「承認」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の承認を求めることについて（河合町税条例の一部改正）」は、令和8年第2回（5月）臨時会の公式議決結果一覧に承認第5号として掲載されています。結果は「承認」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/rinnjigogatu.pdf"
     },
     {
-      "bill_id": "koryo-r8-june-03",
+      "bill_id": "kawai-r8-may-extra-06",
       "level": "normal",
-      "summary": "「令和7年度広陵町一般会計予算繰越明許費繰越計算書の報告について」は、令和8年第2回定例会の公式議決結果一覧に報告第5号として掲載されています。結果は「報告」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度広陵町一般会計予算繰越明許費繰越計算書の報告について」は、令和8年第2回定例会の公式議決結果一覧に報告第5号として掲載されています。結果は「報告」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
+      "summary": "「米国・イスラエルによるイランへの先制攻撃を非難し、武力行使の即時中止を求め、外交努力を強めることを求める意見書」は、令和8年第2回（5月）臨時会の公式議決結果一覧に議員発議第2号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「米国・イスラエルによるイランへの先制攻撃を非難し、武力行使の即時中止を求め、外交努力を強めることを求める意見書」は、令和8年第2回（5月）臨時会の公式議決結果一覧に議員発議第2号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/rinnjigogatu.pdf"
     },
     {
-      "bill_id": "koryo-r8-june-04",
+      "bill_id": "kawai-r8-june-01",
       "level": "normal",
-      "summary": "「令和7年度広陵町介護保険特別会計予算繰越明許費繰越計算書の報告について」は、令和8年第2回定例会の公式議決結果一覧に報告第6号として掲載されています。結果は「報告」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度広陵町介護保険特別会計予算繰越明許費繰越計算書の報告について」は、令和8年第2回定例会の公式議決結果一覧に報告第6号として掲載されています。結果は「報告」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
+      "summary": "「工事の請負契約について」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第34号として掲載されています。結果は「可決」でした。6月5日に議決。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「工事の請負契約について」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第34号として掲載されています。結果は「可決」でした。6月5日に議決。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf"
     },
     {
-      "bill_id": "koryo-r8-june-05",
+      "bill_id": "kawai-r8-june-02",
       "level": "normal",
-      "summary": "「令和7年度広陵町下水道事業会計予算繰越計算書の報告について」は、令和8年第2回定例会の公式議決結果一覧に報告第7号として掲載されています。結果は「報告」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度広陵町下水道事業会計予算繰越計算書の報告について」は、令和8年第2回定例会の公式議決結果一覧に報告第7号として掲載されています。結果は「報告」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
+      "summary": "「工事の請負契約について」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第35号として掲載されています。結果は「可決」でした。6月5日に議決。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「工事の請負契約について」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第35号として掲載されています。結果は「可決」でした。6月5日に議決。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf"
     },
     {
-      "bill_id": "koryo-r8-june-06",
+      "bill_id": "kawai-r8-june-03",
       "level": "normal",
-      "summary": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第38号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第38号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
+      "summary": "「令和7年度河合町一般会計予算繰越明許費繰越計算書の報告について」は、令和8年第2回（6月）定例会の公式議決結果一覧に報告第1号として掲載されています。結果は「了承」でした。6月5日に議決。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度河合町一般会計予算繰越明許費繰越計算書の報告について」は、令和8年第2回（6月）定例会の公式議決結果一覧に報告第1号として掲載されています。結果は「了承」でした。6月5日に議決。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf"
     },
     {
-      "bill_id": "koryo-r8-june-07",
+      "bill_id": "kawai-r8-june-04",
       "level": "normal",
-      "summary": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第39号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第39号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
+      "summary": "「令和8年度河合町一般会計補正予算について」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第27号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度河合町一般会計補正予算について」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第27号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf"
     },
     {
-      "bill_id": "koryo-r8-june-08",
+      "bill_id": "kawai-r8-june-05",
       "level": "normal",
-      "summary": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第40号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第40号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
+      "summary": "「令和8年度河合町介護保険特別会計補正予算について」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第28号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度河合町介護保険特別会計補正予算について」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第28号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf"
     },
     {
-      "bill_id": "koryo-r8-june-09",
+      "bill_id": "kawai-r8-june-06",
       "level": "normal",
-      "summary": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第41号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第41号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
+      "summary": "「令和8年度河合町下水道事業会計補正予算について」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第29号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度河合町下水道事業会計補正予算について」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第29号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf"
     },
     {
-      "bill_id": "koryo-r8-june-10",
+      "bill_id": "kawai-r8-june-07",
       "level": "normal",
-      "summary": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第42号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第42号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
+      "summary": "「河合町地域経済牽引事業の促進に係る固定資産税の課税免除に関する条例の制定について」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第30号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「河合町地域経済牽引事業の促進に係る固定資産税の課税免除に関する条例の制定について」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第30号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf"
     },
     {
-      "bill_id": "koryo-r8-june-11",
+      "bill_id": "kawai-r8-june-08",
       "level": "normal",
-      "summary": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第43号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第43号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
+      "summary": "「河合町議会議員及び河合町長の選挙における選挙運動の公費負担に関する条例の一部改正について」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第31号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「河合町議会議員及び河合町長の選挙における選挙運動の公費負担に関する条例の一部改正について」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第31号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf"
     },
     {
-      "bill_id": "koryo-r8-june-12",
+      "bill_id": "kawai-r8-june-09",
       "level": "normal",
-      "summary": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第44号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第44号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
+      "summary": "「河合町消防団員等公務災害補償条例の一部改正について」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第32号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「河合町消防団員等公務災害補償条例の一部改正について」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第32号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf"
     },
     {
-      "bill_id": "koryo-r8-june-13",
+      "bill_id": "kawai-r8-june-10",
       "level": "normal",
-      "summary": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第45号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第45号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
+      "summary": "「河合町料理教室棟設置条例の廃止について」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第33号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「河合町料理教室棟設置条例の廃止について」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第33号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf"
     },
     {
-      "bill_id": "koryo-r8-june-14",
+      "bill_id": "kawai-r8-june-11",
       "level": "normal",
-      "summary": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第46号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第46号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
+      "summary": "「財産の取得について」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第36号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「財産の取得について」は、令和8年第2回（6月）定例会の公式議決結果一覧に議案第36号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf"
     },
     {
-      "bill_id": "koryo-r8-june-15",
+      "bill_id": "kawai-r8-june-12",
       "level": "normal",
-      "summary": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第47号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第47号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
+      "summary": "「農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式議決結果一覧に同意第4号として掲載されています。結果は「同意」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式議決結果一覧に同意第4号として掲載されています。結果は「同意」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf"
     },
     {
-      "bill_id": "koryo-r8-june-16",
+      "bill_id": "kawai-r8-june-13",
       "level": "normal",
-      "summary": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第48号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第48号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
+      "summary": "「農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式議決結果一覧に同意第5号として掲載されています。結果は「同意」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式議決結果一覧に同意第5号として掲載されています。結果は「同意」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf"
     },
     {
-      "bill_id": "koryo-r8-june-17",
+      "bill_id": "kawai-r8-june-14",
       "level": "normal",
-      "summary": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第49号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第49号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
+      "summary": "「農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式議決結果一覧に同意第6号として掲載されています。結果は「同意」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式議決結果一覧に同意第6号として掲載されています。結果は「同意」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf"
     },
     {
-      "bill_id": "koryo-r8-june-18",
+      "bill_id": "kawai-r8-june-15",
       "level": "normal",
-      "summary": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第50号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第50号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
+      "summary": "「農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式議決結果一覧に同意第7号として掲載されています。結果は「同意」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式議決結果一覧に同意第7号として掲載されています。結果は「同意」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf"
     },
     {
-      "bill_id": "koryo-r8-june-19",
+      "bill_id": "kawai-r8-june-16",
       "level": "normal",
-      "summary": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第51号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町農業委員会委員の選任につき同意を求めることについて」は、令和8年第2回定例会の公式議決結果一覧に議案第51号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
+      "summary": "「農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式議決結果一覧に同意第8号として掲載されています。結果は「同意」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式議決結果一覧に同意第8号として掲載されています。結果は「同意」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf"
     },
     {
-      "bill_id": "koryo-r8-june-20",
+      "bill_id": "kawai-r8-june-17",
       "level": "normal",
-      "summary": "「職員の旅費に関する条例の一部を改正することについて」は、令和8年第2回定例会の公式議決結果一覧に議案第52号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「職員の旅費に関する条例の一部を改正することについて」は、令和8年第2回定例会の公式議決結果一覧に議案第52号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
+      "summary": "「農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式議決結果一覧に同意第9号として掲載されています。結果は「同意」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式議決結果一覧に同意第9号として掲載されています。結果は「同意」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf"
     },
     {
-      "bill_id": "koryo-r8-june-21",
+      "bill_id": "kawai-r8-june-18",
       "level": "normal",
-      "summary": "「広陵町財政調整基金の設置、管理及び処分に関する条例の一部を改正することについて」は、令和8年第2回定例会の公式議決結果一覧に議案第53号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町財政調整基金の設置、管理及び処分に関する条例の一部を改正することについて」は、令和8年第2回定例会の公式議決結果一覧に議案第53号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
+      "summary": "「農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式議決結果一覧に同意第10号として掲載されています。結果は「同意」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式議決結果一覧に同意第10号として掲載されています。結果は「同意」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf"
     },
     {
-      "bill_id": "koryo-r8-june-22",
+      "bill_id": "kawai-r8-june-19",
       "level": "normal",
-      "summary": "「令和8年度広陵町一般会計補正予算（第1号）」は、令和8年第2回定例会の公式議決結果一覧に議案第54号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度広陵町一般会計補正予算（第1号）」は、令和8年第2回定例会の公式議決結果一覧に議案第54号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
+      "summary": "「農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式議決結果一覧に同意第11号として掲載されています。結果は「同意」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式議決結果一覧に同意第11号として掲載されています。結果は「同意」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf"
     },
     {
-      "bill_id": "koryo-r8-june-23",
+      "bill_id": "kawai-r8-june-20",
       "level": "normal",
-      "summary": "「公共交通用運行車両の買入れについて」は、令和8年第2回定例会の公式議決結果一覧に議案第55号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「公共交通用運行車両の買入れについて」は、令和8年第2回定例会の公式議決結果一覧に議案第55号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
+      "summary": "「農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式議決結果一覧に同意第12号として掲載されています。結果は「同意」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式議決結果一覧に同意第12号として掲載されています。結果は「同意」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf"
     },
     {
-      "bill_id": "koryo-r8-june-24",
+      "bill_id": "kawai-r8-june-21",
       "level": "normal",
-      "summary": "「中南線整備に伴う函渠設置工事に係る請負契約の締結について」は、令和8年第2回定例会の公式議決結果一覧に議案第56号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「中南線整備に伴う函渠設置工事に係る請負契約の締結について」は、令和8年第2回定例会の公式議決結果一覧に議案第56号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
+      "summary": "「農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式議決結果一覧に同意第13号として掲載されています。結果は「同意」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式議決結果一覧に同意第13号として掲載されています。結果は「同意」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf"
     },
     {
-      "bill_id": "koryo-r8-june-25",
+      "bill_id": "kawai-r8-june-22",
       "level": "normal",
-      "summary": "「中南線整備に伴う逆流防止樋門設置工事（3工区）に係る請負契約の締結について」は、令和8年第2回定例会の公式議決結果一覧に議案第57号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「中南線整備に伴う逆流防止樋門設置工事（3工区）に係る請負契約の締結について」は、令和8年第2回定例会の公式議決結果一覧に議案第57号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
+      "summary": "「農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式議決結果一覧に同意第14号として掲載されています。結果は「同意」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式議決結果一覧に同意第14号として掲載されています。結果は「同意」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf"
     },
     {
-      "bill_id": "koryo-r8-june-26",
+      "bill_id": "kawai-r8-june-23",
       "level": "normal",
-      "summary": "「就労継続支援A型事業所の経営安定と制度の抜本的見直しを求める意見書について」は、令和8年第2回定例会の公式議決結果一覧に議員提出議案第4号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「就労継続支援A型事業所の経営安定と制度の抜本的見直しを求める意見書について」は、令和8年第2回定例会の公式議決結果一覧に議員提出議案第4号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
+      "summary": "「河合町議会基本条例の一部改正について」は、令和8年第2回（6月）定例会の公式議決結果一覧に議員発議第3号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「河合町議会基本条例の一部改正について」は、令和8年第2回（6月）定例会の公式議決結果一覧に議員発議第3号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf"
     },
     {
-      "bill_id": "koryo-r8-june-27",
+      "bill_id": "kawai-r8-june-24",
       "level": "normal",
-      "summary": "「加齢性難聴者の補聴器購入に対する公的補助制度の創設を求める意見書について」は、令和8年第2回定例会の公式議決結果一覧に議員提出議案第5号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「加齢性難聴者の補聴器購入に対する公的補助制度の創設を求める意見書について」は、令和8年第2回定例会の公式議決結果一覧に議員提出議案第5号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
+      "summary": "「個別外部監査契約に基づく監査請求に関する決議」は、令和8年第2回（6月）定例会の公式議決結果一覧に議員発議第4号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「個別外部監査契約に基づく監査請求に関する決議」は、令和8年第2回（6月）定例会の公式議決結果一覧に議員発議第4号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf"
     },
     {
-      "bill_id": "koryo-r8-june-28",
+      "bill_id": "kawai-r8-june-25",
       "level": "normal",
-      "summary": "「学校給食用パンへの異物混入事案に係る衛生管理の徹底、迅速な対応及び責任関係の明確化を求める意見書について」は、令和8年第2回定例会の公式議決結果一覧に議員提出議案第6号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「学校給食用パンへの異物混入事案に係る衛生管理の徹底、迅速な対応及び責任関係の明確化を求める意見書について」は、令和8年第2回定例会の公式議決結果一覧に議員提出議案第6号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000007938.html"
+      "summary": "「河合町議会議員の議員報酬等に関する条例の一部を改正する条例について」は、令和8年第2回（6月）定例会の公式議決結果一覧に議員発議第5号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「河合町議会議員の議員報酬等に関する条例の一部を改正する条例について」は、令和8年第2回（6月）定例会の公式議決結果一覧に議員発議第5号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80617.pdf"
     },
     {
-      "bill_id": "koryo-r8-august-extra-01",
+      "bill_id": "kawai-r8-july-extra-01",
       "level": "normal",
-      "summary": "「真美北保育園改修工事に係る請負契約の締結について」は、令和8年第3回臨時会の公式議決結果一覧に議案第58号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「真美北保育園改修工事に係る請負契約の締結について」は、令和8年第3回臨時会の公式議決結果一覧に議案第58号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008082.html"
+      "summary": "「令和8年度河合町一般会計補正予算について」は、令和8年第3回（7月）臨時会の公式議決結果一覧に議案第37号として掲載されています。結果は「可決」でした。議会だより第18号では全会一致とされています。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度河合町一般会計補正予算について」は、令和8年第3回（7月）臨時会の公式議決結果一覧に議案第37号として掲載されています。結果は「可決」でした。議会だより第18号では全会一致とされています。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/rinnjikettka7.pdf"
     },
     {
-      "bill_id": "koryo-r8-september-01",
+      "bill_id": "kawai-r8-july-extra-02",
       "level": "normal",
-      "summary": "「公園の管理の瑕疵に基づく損害賠償額の決定に係る専決処分の報告について」は、令和8年第3回定例会の公式議決結果一覧に報告第8号として掲載されています。結果は「報告」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「公園の管理の瑕疵に基づく損害賠償額の決定に係る専決処分の報告について」は、令和8年第3回定例会の公式議決結果一覧に報告第8号として掲載されています。結果は「報告」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
+      "summary": "「工事の請負契約について」は、令和8年第3回（7月）臨時会の公式議決結果一覧に議案第38号として掲載されています。結果は「可決」でした。議会だより第18号では全会一致とされています。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「工事の請負契約について」は、令和8年第3回（7月）臨時会の公式議決結果一覧に議案第38号として掲載されています。結果は「可決」でした。議会だより第18号では全会一致とされています。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/rinnjikettka7.pdf"
     },
     {
-      "bill_id": "koryo-r8-september-02",
+      "bill_id": "kawai-r8-sept-01",
       "level": "normal",
-      "summary": "「公用車物損事故による損害賠償額の決定に係る専決処分の報告について」は、令和8年第3回定例会の公式議決結果一覧に報告第9号として掲載されています。結果は「報告」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「公用車物損事故による損害賠償額の決定に係る専決処分の報告について」は、令和8年第3回定例会の公式議決結果一覧に報告第9号として掲載されています。結果は「報告」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
+      "summary": "「令和8年度河合町一般会計補正予算について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第39号として掲載されています。結果は「可決」でした。全会一致（議会だより第18号）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度河合町一般会計補正予算について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第39号として掲載されています。結果は「可決」でした。全会一致（議会だより第18号）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf"
     },
     {
-      "bill_id": "koryo-r8-september-03",
+      "bill_id": "kawai-r8-sept-02",
       "level": "normal",
-      "summary": "「令和7年度決算に基づく健全化判断比率及び資金不足比率の報告について」は、令和8年第3回定例会の公式議決結果一覧に報告第10号として掲載されています。結果は「報告」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度決算に基づく健全化判断比率及び資金不足比率の報告について」は、令和8年第3回定例会の公式議決結果一覧に報告第10号として掲載されています。結果は「報告」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
+      "summary": "「令和8年度河合町国民健康保険特別会計補正予算について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第40号として掲載されています。結果は「可決」でした。全会一致（議会だより第18号）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度河合町国民健康保険特別会計補正予算について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第40号として掲載されています。結果は「可決」でした。全会一致（議会だより第18号）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf"
     },
     {
-      "bill_id": "koryo-r8-september-04",
+      "bill_id": "kawai-r8-sept-03",
       "level": "normal",
-      "summary": "「令和7年度広陵町土地開発公社の経営状況の報告について」は、令和8年第3回定例会の公式議決結果一覧に報告第11号として掲載されています。結果は「報告」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度広陵町土地開発公社の経営状況の報告について」は、令和8年第3回定例会の公式議決結果一覧に報告第11号として掲載されています。結果は「報告」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
+      "summary": "「令和8年度河合町住宅新築資金等貸付事業特別会計補正予算について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第41号として掲載されています。結果は「可決」でした。全会一致（議会だより第18号）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度河合町住宅新築資金等貸付事業特別会計補正予算について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第41号として掲載されています。結果は「可決」でした。全会一致（議会だより第18号）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf"
     },
     {
-      "bill_id": "koryo-r8-september-05",
+      "bill_id": "kawai-r8-sept-04",
       "level": "normal",
-      "summary": "「令和8年度広陵町一般会計補正予算（第2号）の専決処分の報告について」は、令和8年第3回定例会の公式議決結果一覧に報告第12号として掲載されています。結果は「承認」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度広陵町一般会計補正予算（第2号）の専決処分の報告について」は、令和8年第3回定例会の公式議決結果一覧に報告第12号として掲載されています。結果は「承認」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
+      "summary": "「令和8年度河合町介護保険特別会計補正予算について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第42号として掲載されています。結果は「可決」でした。全会一致（議会だより第18号）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度河合町介護保険特別会計補正予算について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第42号として掲載されています。結果は「可決」でした。全会一致（議会だより第18号）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf"
     },
     {
-      "bill_id": "koryo-r8-september-06",
+      "bill_id": "kawai-r8-sept-05",
       "level": "normal",
-      "summary": "「令和8年度広陵町学校給食特別会計補正予算（第1号）の専決処分の報告について」は、令和8年第3回定例会の公式議決結果一覧に報告第13号として掲載されています。結果は「承認」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度広陵町学校給食特別会計補正予算（第1号）の専決処分の報告について」は、令和8年第3回定例会の公式議決結果一覧に報告第13号として掲載されています。結果は「承認」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
+      "summary": "「令和8年度河合町後期高齢者医療制度特別会計補正予算について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第43号として掲載されています。結果は「可決」でした。全会一致（議会だより第18号）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度河合町後期高齢者医療制度特別会計補正予算について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第43号として掲載されています。結果は「可決」でした。全会一致（議会だより第18号）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf"
     },
     {
-      "bill_id": "koryo-r8-september-07",
+      "bill_id": "kawai-r8-sept-06",
       "level": "normal",
-      "summary": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第3回定例会の公式議決結果一覧に議案第59号として掲載されています。結果は「適任」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第3回定例会の公式議決結果一覧に議案第59号として掲載されています。結果は「適任」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
+      "summary": "「河合町認可地縁団体印鑑条例の一部改正について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第44号として掲載されています。結果は「可決」でした。全会一致（議会だより第18号）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「河合町認可地縁団体印鑑条例の一部改正について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第44号として掲載されています。結果は「可決」でした。全会一致（議会だより第18号）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf"
     },
     {
-      "bill_id": "koryo-r8-september-08",
+      "bill_id": "kawai-r8-sept-07",
       "level": "normal",
-      "summary": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第3回定例会の公式議決結果一覧に議案第60号として掲載されています。結果は「適任」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第3回定例会の公式議決結果一覧に議案第60号として掲載されています。結果は「適任」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
+      "summary": "「河合町税条例の一部改正について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第45号として掲載されています。結果は「可決」でした。全会一致（議会だより第18号）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「河合町税条例の一部改正について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第45号として掲載されています。結果は「可決」でした。全会一致（議会だより第18号）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf"
     },
     {
-      "bill_id": "koryo-r8-september-09",
+      "bill_id": "kawai-r8-sept-08",
       "level": "normal",
-      "summary": "「教育委員会の委員の任命につき同意を求めることについて」は、令和8年第3回定例会の公式議決結果一覧に議案第61号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「教育委員会の委員の任命につき同意を求めることについて」は、令和8年第3回定例会の公式議決結果一覧に議案第61号として掲載されています。結果は「同意」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
+      "summary": "「河合町家庭的保育事業等の設備及び運営に関する基準を定める条例及び河合町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第46号として掲載されています。結果は「可決」でした。全会一致（議会だより第18号）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「河合町家庭的保育事業等の設備及び運営に関する基準を定める条例及び河合町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第46号として掲載されています。結果は「可決」でした。全会一致（議会だより第18号）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf"
     },
     {
-      "bill_id": "koryo-r8-september-10",
+      "bill_id": "kawai-r8-sept-09",
       "level": "normal",
-      "summary": "「広陵町行政手続条例の一部を改正することについて」は、令和8年第3回定例会の公式議決結果一覧に議案第62号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町行政手続条例の一部を改正することについて」は、令和8年第3回定例会の公式議決結果一覧に議案第62号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
+      "summary": "「河合町心身障害者医療費助成条例等の一部改正について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第47号として掲載されています。結果は「可決」でした。全会一致（議会だより第18号）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「河合町心身障害者医療費助成条例等の一部改正について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第47号として掲載されています。結果は「可決」でした。全会一致（議会だより第18号）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf"
     },
     {
-      "bill_id": "koryo-r8-september-11",
+      "bill_id": "kawai-r8-sept-10",
       "level": "normal",
-      "summary": "「広陵町印鑑条例の一部を改正することについて」は、令和8年第3回定例会の公式議決結果一覧に議案第63号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町印鑑条例の一部を改正することについて」は、令和8年第3回定例会の公式議決結果一覧に議案第63号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
+      "summary": "「工事の請負契約について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第48号として掲載されています。結果は「可決」でした。全会一致（議会だより第18号）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「工事の請負契約について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第48号として掲載されています。結果は「可決」でした。全会一致（議会だより第18号）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf"
     },
     {
-      "bill_id": "koryo-r8-september-12",
+      "bill_id": "kawai-r8-sept-11",
       "level": "normal",
-      "summary": "「広陵町消防団員等公務災害補償条例の一部を改正することについて」は、令和8年第3回定例会の公式議決結果一覧に議案第64号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町消防団員等公務災害補償条例の一部を改正することについて」は、令和8年第3回定例会の公式議決結果一覧に議案第64号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
+      "summary": "「工事の請負契約について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第49号として掲載されています。結果は「可決」でした。賛成9・反対2（議会だより第18号の賛否一覧、議長は採決に加わりません）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「工事の請負契約について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議案第49号として掲載されています。結果は「可決」でした。賛成9・反対2（議会だより第18号の賛否一覧、議長は採決に加わりません）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf"
     },
     {
-      "bill_id": "koryo-r8-september-13",
+      "bill_id": "kawai-r8-sept-12",
       "level": "normal",
-      "summary": "「令和8年度広陵町一般会計補正予算（第3号）」は、令和8年第3回定例会の公式議決結果一覧に議案第65号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度広陵町一般会計補正予算（第3号）」は、令和8年第3回定例会の公式議決結果一覧に議案第65号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
+      "summary": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第3回（9月）定例会の公式議決結果一覧に諮問第1号として掲載されています。結果は「適任」でした。全会一致（議会だより第18号）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第3回（9月）定例会の公式議決結果一覧に諮問第1号として掲載されています。結果は「適任」でした。全会一致（議会だより第18号）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf"
     },
     {
-      "bill_id": "koryo-r8-september-14",
+      "bill_id": "kawai-r8-sept-13",
       "level": "normal",
-      "summary": "「令和8年度広陵町介護保険特別会計補正予算（第1号）」は、令和8年第3回定例会の公式議決結果一覧に議案第66号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度広陵町介護保険特別会計補正予算（第1号）」は、令和8年第3回定例会の公式議決結果一覧に議案第66号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
+      "summary": "「固定資産評価審査委員会委員の選任について」は、令和8年第3回（9月）定例会の公式議決結果一覧に同意第15号として掲載されています。結果は「同意」でした。全会一致（議会だより第18号）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「固定資産評価審査委員会委員の選任について」は、令和8年第3回（9月）定例会の公式議決結果一覧に同意第15号として掲載されています。結果は「同意」でした。全会一致（議会だより第18号）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf"
     },
     {
-      "bill_id": "koryo-r8-september-15",
+      "bill_id": "kawai-r8-sept-14",
       "level": "normal",
-      "summary": "「令和8年度広陵町下水道事業会計補正予算（第1号）」は、令和8年第3回定例会の公式議決結果一覧に議案第67号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度広陵町下水道事業会計補正予算（第1号）」は、令和8年第3回定例会の公式議決結果一覧に議案第67号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
+      "summary": "「教育委員会委員の任命について」は、令和8年第3回（9月）定例会の公式議決結果一覧に同意第16号として掲載されています。結果は「同意」でした。全会一致（議会だより第18号）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「教育委員会委員の任命について」は、令和8年第3回（9月）定例会の公式議決結果一覧に同意第16号として掲載されています。結果は「同意」でした。全会一致（議会だより第18号）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf"
     },
     {
-      "bill_id": "koryo-r8-september-16",
+      "bill_id": "kawai-r8-sept-15",
       "level": "normal",
-      "summary": "「令和7年度広陵町一般会計歳入歳出決算の認定について」は、令和8年第3回定例会の公式議決結果一覧に議案第68号として掲載されています。結果は「認定」です。賛成多数でした（議会だより第135号別冊の議員別賛否表）。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度広陵町一般会計歳入歳出決算の認定について」は、令和8年第3回定例会の公式議決結果一覧に議案第68号として掲載されています。結果は「認定」です。賛成多数でした（議会だより第135号別冊の議員別賛否表）。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
+      "summary": "「令和7年度河合町一般会計歳入歳出決算認定について（別冊）」は、令和8年第3回（9月）定例会の公式議決結果一覧に認定第1号として掲載されています。結果は「認定」でした。賛成7・反対4（議会だより第18号の賛否一覧）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度河合町一般会計歳入歳出決算認定について（別冊）」は、令和8年第3回（9月）定例会の公式議決結果一覧に認定第1号として掲載されています。結果は「認定」でした。賛成7・反対4（議会だより第18号の賛否一覧）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf"
     },
     {
-      "bill_id": "koryo-r8-september-17",
+      "bill_id": "kawai-r8-sept-16",
       "level": "normal",
-      "summary": "「令和7年度広陵町国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第3回定例会の公式議決結果一覧に議案第69号として掲載されています。結果は「認定」です。賛成多数でした（議会だより第135号別冊の議員別賛否表）。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度広陵町国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第3回定例会の公式議決結果一覧に議案第69号として掲載されています。結果は「認定」です。賛成多数でした（議会だより第135号別冊の議員別賛否表）。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
+      "summary": "「令和7年度河合町国民健康保険特別会計歳入歳出決算認定について（別冊）」は、令和8年第3回（9月）定例会の公式議決結果一覧に認定第2号として掲載されています。結果は「認定」でした。賛成9・反対2（議会だより第18号の賛否一覧）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度河合町国民健康保険特別会計歳入歳出決算認定について（別冊）」は、令和8年第3回（9月）定例会の公式議決結果一覧に認定第2号として掲載されています。結果は「認定」でした。賛成9・反対2（議会だより第18号の賛否一覧）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf"
     },
     {
-      "bill_id": "koryo-r8-september-18",
+      "bill_id": "kawai-r8-sept-17",
       "level": "normal",
-      "summary": "「令和7年度広陵町後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第3回定例会の公式議決結果一覧に議案第70号として掲載されています。結果は「認定」です。賛成多数でした（議会だより第135号別冊の議員別賛否表）。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度広陵町後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第3回定例会の公式議決結果一覧に議案第70号として掲載されています。結果は「認定」です。賛成多数でした（議会だより第135号別冊の議員別賛否表）。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
+      "summary": "「令和7年度河合町住宅新築資金等貸付事業特別会計歳入歳出決算認定について（別冊）」は、令和8年第3回（9月）定例会の公式議決結果一覧に認定第3号として掲載されています。結果は「認定」でした。賛成9・反対2（議会だより第18号の賛否一覧）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度河合町住宅新築資金等貸付事業特別会計歳入歳出決算認定について（別冊）」は、令和8年第3回（9月）定例会の公式議決結果一覧に認定第3号として掲載されています。結果は「認定」でした。賛成9・反対2（議会だより第18号の賛否一覧）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf"
     },
     {
-      "bill_id": "koryo-r8-september-19",
+      "bill_id": "kawai-r8-sept-18",
       "level": "normal",
-      "summary": "「令和7年度広陵町介護保険特別会計歳入歳出決算の認定について」は、令和8年第3回定例会の公式議決結果一覧に議案第71号として掲載されています。結果は「認定」です。賛成多数でした（議会だより第135号別冊の議員別賛否表）。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度広陵町介護保険特別会計歳入歳出決算の認定について」は、令和8年第3回定例会の公式議決結果一覧に議案第71号として掲載されています。結果は「認定」です。賛成多数でした（議会だより第135号別冊の議員別賛否表）。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
+      "summary": "「令和7年度河合町介護保険特別会計歳入歳出決算認定ついて（別冊）」は、令和8年第3回（9月）定例会の公式議決結果一覧に認定第4号として掲載されています。結果は「認定」でした。賛成9・反対2（議会だより第18号の賛否一覧）。件名は公式表示どおりです。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度河合町介護保険特別会計歳入歳出決算認定ついて（別冊）」は、令和8年第3回（9月）定例会の公式議決結果一覧に認定第4号として掲載されています。結果は「認定」でした。賛成9・反対2（議会だより第18号の賛否一覧）。件名は公式表示どおりです。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf"
     },
     {
-      "bill_id": "koryo-r8-september-20",
+      "bill_id": "kawai-r8-sept-19",
       "level": "normal",
-      "summary": "「令和7年度広陵町墓地事業特別会計歳入歳出決算の認定について」は、令和8年第3回定例会の公式議決結果一覧に議案第72号として掲載されています。結果は「認定」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度広陵町墓地事業特別会計歳入歳出決算の認定について」は、令和8年第3回定例会の公式議決結果一覧に議案第72号として掲載されています。結果は「認定」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
+      "summary": "「令和7年度河合町後期高齢者医療制度特別会計歳入歳出決算認定について（別冊）」は、令和8年第3回（9月）定例会の公式議決結果一覧に認定第5号として掲載されています。結果は「認定」でした。賛成9・反対2（議会だより第18号の賛否一覧）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度河合町後期高齢者医療制度特別会計歳入歳出決算認定について（別冊）」は、令和8年第3回（9月）定例会の公式議決結果一覧に認定第5号として掲載されています。結果は「認定」でした。賛成9・反対2（議会だより第18号の賛否一覧）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf"
     },
     {
-      "bill_id": "koryo-r8-september-21",
+      "bill_id": "kawai-r8-sept-20",
       "level": "normal",
-      "summary": "「令和7年度広陵町学校給食特別会計歳入歳出決算の認定について」は、令和8年第3回定例会の公式議決結果一覧に議案第73号として掲載されています。結果は「認定」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度広陵町学校給食特別会計歳入歳出決算の認定について」は、令和8年第3回定例会の公式議決結果一覧に議案第73号として掲載されています。結果は「認定」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
+      "summary": "「令和7年度河合町下水道事業会計決算認定について（別冊）」は、令和8年第3回（9月）定例会の公式議決結果一覧に認定第6号として掲載されています。結果は「認定」でした。賛成9・反対2（議会だより第18号の賛否一覧）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度河合町下水道事業会計決算認定について（別冊）」は、令和8年第3回（9月）定例会の公式議決結果一覧に認定第6号として掲載されています。結果は「認定」でした。賛成9・反対2（議会だより第18号の賛否一覧）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf"
     },
     {
-      "bill_id": "koryo-r8-september-22",
+      "bill_id": "kawai-r8-sept-21",
       "level": "normal",
-      "summary": "「令和7年度広陵町下水道事業会計剰余金の処分及び決算の認定について」は、令和8年第3回定例会の公式議決結果一覧に議案第74号として掲載されています。結果は「原案可決及び認定」です。賛成多数でした（議会だより第135号別冊の議員別賛否表）。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度広陵町下水道事業会計剰余金の処分及び決算の認定について」は、令和8年第3回定例会の公式議決結果一覧に議案第74号として掲載されています。結果は「原案可決及び認定」です。賛成多数でした（議会だより第135号別冊の議員別賛否表）。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
+      "summary": "「女性差別撤廃条約選択議定書の速やかな批准を求める意見書」は、令和8年第3回（9月）定例会の公式議決結果一覧に議員発議第6号として掲載されています。結果は「可決」でした。全会一致（議会だより第18号）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「女性差別撤廃条約選択議定書の速やかな批准を求める意見書」は、令和8年第3回（9月）定例会の公式議決結果一覧に議員発議第6号として掲載されています。結果は「可決」でした。全会一致（議会だより第18号）。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf"
     },
     {
-      "bill_id": "koryo-r8-september-23",
+      "bill_id": "kawai-r8-sept-22",
       "level": "normal",
-      "summary": "「公用車両（電気自動車）の買入れについて」は、令和8年第3回定例会の公式議決結果一覧に議案第75号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「公用車両（電気自動車）の買入れについて」は、令和8年第3回定例会の公式議決結果一覧に議案第75号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
+      "summary": "「河合町議会の議員の定数を定める条例の一部を改正する条例について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議員発議第7号として掲載されています。結果は「否決」でした。賛成4・反対7（議会だより第18号の賛否一覧）。次回選挙から議員定数を12人から10人に削減する内容でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「河合町議会の議員の定数を定める条例の一部を改正する条例について」は、令和8年第3回（9月）定例会の公式議決結果一覧に議員発議第7号として掲載されています。結果は「否決」でした。賛成4・反対7（議会だより第18号の賛否一覧）。次回選挙から議員定数を12人から10人に削減する内容でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka80918.pdf"
     },
     {
-      "bill_id": "koryo-r8-september-24",
+      "bill_id": "kawai-r8-dec-01",
       "level": "normal",
-      "summary": "「電話交換機等の買入れについて」は、令和8年第3回定例会の公式議決結果一覧に議案第76号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「電話交換機等の買入れについて」は、令和8年第3回定例会の公式議決結果一覧に議案第76号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
+      "summary": "「令和8年度河合町一般会計補正予算について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第50号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度河合町一般会計補正予算について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第50号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka1216.pdf"
     },
     {
-      "bill_id": "koryo-r8-september-25",
+      "bill_id": "kawai-r8-dec-02",
       "level": "normal",
-      "summary": "「知的障害者の療育手帳A．A1．A2・B．B1．B2所持者に関する医療費助成の統一化を求める請願について」は、令和8年第3回定例会の公式議決結果一覧に請願第1号として掲載されています。結果は「採択」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「知的障害者の療育手帳A．A1．A2・B．B1．B2所持者に関する医療費助成の統一化を求める請願について」は、令和8年第3回定例会の公式議決結果一覧に請願第1号として掲載されています。結果は「採択」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
+      "summary": "「令和8年度河合町下水道事業会計補正予算について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第51号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度河合町下水道事業会計補正予算について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第51号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka1216.pdf"
     },
     {
-      "bill_id": "koryo-r8-september-26",
+      "bill_id": "kawai-r8-dec-03",
       "level": "normal",
-      "summary": "「決算審査特別委員会設置に関する決議について」は、令和8年第3回定例会の公式議決結果一覧に議員提出議案第7号として掲載されています。結果は「決議」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「決算審査特別委員会設置に関する決議について」は、令和8年第3回定例会の公式議決結果一覧に議員提出議案第7号として掲載されています。結果は「決議」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
+      "summary": "「河合町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第52号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「河合町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第52号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka1216.pdf"
     },
     {
-      "bill_id": "koryo-r8-september-27",
+      "bill_id": "kawai-r8-dec-04",
       "level": "normal",
-      "summary": "「特定外来生物「クビアカツヤカミキリ」の抜本的対策強化を求める意見書について」は、令和8年第3回定例会の公式議決結果一覧に議員提出議案第8号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「特定外来生物「クビアカツヤカミキリ」の抜本的対策強化を求める意見書について」は、令和8年第3回定例会の公式議決結果一覧に議員提出議案第8号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008084.html"
+      "summary": "「一般職の職員の給与に関する条例の一部改正について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第53号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「一般職の職員の給与に関する条例の一部改正について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第53号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka1216.pdf"
     },
     {
-      "bill_id": "koryo-r8-october-extra-01",
+      "bill_id": "kawai-r8-dec-05",
       "level": "normal",
-      "summary": "「広陵町立小中学校屋内運動場空調設備新設工事（1期工事）に係る請負契約の締結について」は、令和8年第4回臨時会の公式議決結果一覧に議案第77号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町立小中学校屋内運動場空調設備新設工事（1期工事）に係る請負契約の締結について」は、令和8年第4回臨時会の公式議決結果一覧に議案第77号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008156.html"
+      "summary": "「特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第54号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第54号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka1216.pdf"
     },
     {
-      "bill_id": "koryo-r8-october-extra-02",
+      "bill_id": "kawai-r8-dec-06",
       "level": "normal",
-      "summary": "「中公民館新築工事に係る請負契約の締結について」は、令和8年第4回臨時会の公式議決結果一覧に議案第78号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「中公民館新築工事に係る請負契約の締結について」は、令和8年第4回臨時会の公式議決結果一覧に議案第78号として掲載されています。結果は「原案可決」です。全員一致でした。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008156.html"
+      "summary": "「河合町議会議員の議員報酬等に関する条例の一部改正について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第55号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「河合町議会議員の議員報酬等に関する条例の一部改正について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第55号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka1216.pdf"
     },
     {
-      "bill_id": "koryo-r8-december-01",
+      "bill_id": "kawai-r8-dec-07",
       "level": "normal",
-      "summary": "「広陵町監査委員条例等の一部を改正する条例の専決処分の報告について」は、令和8年第4回定例会の公式議決結果一覧に報告第14号として掲載されています。結果は「報告」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町監査委員条例等の一部を改正する条例の専決処分の報告について」は、令和8年第4回定例会の公式議決結果一覧に報告第14号として掲載されています。結果は「報告」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+      "summary": "「河合町会計年度任用職員の給与及び費用弁償に関する条例の一部改正について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第56号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「河合町会計年度任用職員の給与及び費用弁償に関する条例の一部改正について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第56号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka1216.pdf"
     },
     {
-      "bill_id": "koryo-r8-december-02",
+      "bill_id": "kawai-r8-dec-08",
       "level": "normal",
-      "summary": "「広陵町認可地縁団体印鑑条例の一部を改正する条例の専決処分の報告について」は、令和8年第4回定例会の公式議決結果一覧に報告第15号として掲載されています。結果は「報告」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町認可地縁団体印鑑条例の一部を改正する条例の専決処分の報告について」は、令和8年第4回定例会の公式議決結果一覧に報告第15号として掲載されています。結果は「報告」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+      "summary": "「河合町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第57号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「河合町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第57号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka1216.pdf"
     },
     {
-      "bill_id": "koryo-r8-december-03",
+      "bill_id": "kawai-r8-dec-09",
       "level": "normal",
-      "summary": "「広陵町子ども医療費助成条例等の一部を改正する条例の専決処分の報告について」は、令和8年第4回定例会の公式議決結果一覧に報告第16号として掲載されています。結果は「報告」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町子ども医療費助成条例等の一部を改正する条例の専決処分の報告について」は、令和8年第4回定例会の公式議決結果一覧に報告第16号として掲載されています。結果は「報告」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+      "summary": "「河合町廃棄物の処理及び清掃に関する条例の一部改正について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第58号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「河合町廃棄物の処理及び清掃に関する条例の一部改正について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第58号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka1216.pdf"
     },
     {
-      "bill_id": "koryo-r8-december-04",
+      "bill_id": "kawai-r8-dec-10",
       "level": "normal",
-      "summary": "「広陵町固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年第4回定例会の公式議決結果一覧に議案第79号として掲載されています。結果は「同意」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年第4回定例会の公式議決結果一覧に議案第79号として掲載されています。結果は「同意」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+      "summary": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第59号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第59号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka1216.pdf"
     },
     {
-      "bill_id": "koryo-r8-december-05",
+      "bill_id": "kawai-r8-dec-11",
       "level": "normal",
-      "summary": "「広陵町情報公開条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第80号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町情報公開条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第80号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+      "summary": "「個別外部監査契約の締結について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第61号として掲載されています。結果は「可決」でした。議案第60号は公式の議決結果一覧に掲載がなく、所在は未確認です。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「個別外部監査契約の締結について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議案第61号として掲載されています。結果は「可決」でした。議案第60号は公式の議決結果一覧に掲載がなく、所在は未確認です。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka1216.pdf"
     },
     {
-      "bill_id": "koryo-r8-december-06",
+      "bill_id": "kawai-r8-dec-12",
       "level": "normal",
-      "summary": "「広陵町議会議員の議員報酬等に関する条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第81号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町議会議員の議員報酬等に関する条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第81号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+      "summary": "「特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例」は、令和8年第4回（12月）定例会の公式議決結果一覧に議員発議第8号として掲載されています。結果は「可決」でした。12月4日に議決。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例」は、令和8年第4回（12月）定例会の公式議決結果一覧に議員発議第8号として掲載されています。結果は「可決」でした。12月4日に議決。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka1216.pdf"
     },
     {
-      "bill_id": "koryo-r8-december-07",
+      "bill_id": "kawai-r8-dec-13",
       "level": "normal",
-      "summary": "「特別職の職員で常勤のものの給与に関する条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第82号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「特別職の職員で常勤のものの給与に関する条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第82号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
-    },
-    {
-      "bill_id": "koryo-r8-december-08",
-      "level": "normal",
-      "summary": "「教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第83号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第83号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
-    },
-    {
-      "bill_id": "koryo-r8-december-09",
-      "level": "normal",
-      "summary": "「一般職の職員の給与に関する条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第84号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「一般職の職員の給与に関する条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第84号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
-    },
-    {
-      "bill_id": "koryo-r8-december-10",
-      "level": "normal",
-      "summary": "「一般職の任期付職員の採用に関する条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第85号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「一般職の任期付職員の採用に関する条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第85号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
-    },
-    {
-      "bill_id": "koryo-r8-december-11",
-      "level": "normal",
-      "summary": "「広陵町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第86号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第86号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
-    },
-    {
-      "bill_id": "koryo-r8-december-12",
-      "level": "normal",
-      "summary": "「広陵町税条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第87号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町税条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第87号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
-    },
-    {
-      "bill_id": "koryo-r8-december-13",
-      "level": "normal",
-      "summary": "「広陵町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第88号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第88号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
-    },
-    {
-      "bill_id": "koryo-r8-december-14",
-      "level": "normal",
-      "summary": "「広陵町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第89号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第89号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
-    },
-    {
-      "bill_id": "koryo-r8-december-15",
-      "level": "normal",
-      "summary": "「広陵町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第90号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第90号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
-    },
-    {
-      "bill_id": "koryo-r8-december-16",
-      "level": "normal",
-      "summary": "「広陵町立保育所条例等の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第91号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町立保育所条例等の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第91号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
-    },
-    {
-      "bill_id": "koryo-r8-december-17",
-      "level": "normal",
-      "summary": "「広陵町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第92号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第92号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
-    },
-    {
-      "bill_id": "koryo-r8-december-18",
-      "level": "normal",
-      "summary": "「広陵町放課後子ども育成教室条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第93号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町放課後子ども育成教室条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議案第93号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
-    },
-    {
-      "bill_id": "koryo-r8-december-19",
-      "level": "normal",
-      "summary": "「広陵グリーンドーム設置条例の廃止について」は、令和8年第4回定例会の公式議決結果一覧に議案第94号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵グリーンドーム設置条例の廃止について」は、令和8年第4回定例会の公式議決結果一覧に議案第94号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
-    },
-    {
-      "bill_id": "koryo-r8-december-20",
-      "level": "normal",
-      "summary": "「令和8年度広陵町一般会計補正予算（第4号）」は、令和8年第4回定例会の公式議決結果一覧に議案第95号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度広陵町一般会計補正予算（第4号）」は、令和8年第4回定例会の公式議決結果一覧に議案第95号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
-    },
-    {
-      "bill_id": "koryo-r8-december-21",
-      "level": "normal",
-      "summary": "「令和8年度広陵町国民健康保険特別会計補正予算（第1号）」は、令和8年第4回定例会の公式議決結果一覧に議案第96号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度広陵町国民健康保険特別会計補正予算（第1号）」は、令和8年第4回定例会の公式議決結果一覧に議案第96号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
-    },
-    {
-      "bill_id": "koryo-r8-december-22",
-      "level": "normal",
-      "summary": "「広陵中央公民館整備事業に係る請負契約の締結について」は、令和8年第4回定例会の公式議決結果一覧に議案第97号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵中央公民館整備事業に係る請負契約の締結について」は、令和8年第4回定例会の公式議決結果一覧に議案第97号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
-    },
-    {
-      "bill_id": "koryo-r8-december-23",
-      "level": "normal",
-      "summary": "「町道の路線認定及び廃止について」は、令和8年第4回定例会の公式議決結果一覧に議案第98号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「町道の路線認定及び廃止について」は、令和8年第4回定例会の公式議決結果一覧に議案第98号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
-    },
-    {
-      "bill_id": "koryo-r8-december-24",
-      "level": "normal",
-      "summary": "「公の施設の区域外設置及び行政区域を異にする施設利用に関する協議について」は、令和8年第4回定例会の公式議決結果一覧に議案第99号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「公の施設の区域外設置及び行政区域を異にする施設利用に関する協議について」は、令和8年第4回定例会の公式議決結果一覧に議案第99号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
-    },
-    {
-      "bill_id": "koryo-r8-december-25",
-      "level": "normal",
-      "summary": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回定例会の公式議決結果一覧に議案第100号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回定例会の公式議決結果一覧に議案第100号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
-    },
-    {
-      "bill_id": "koryo-r8-december-26",
-      "level": "normal",
-      "summary": "「（仮称）広陵町東部地区防災コミュニティセンター新築工事（広陵町東部地区農業研修センター建替工事）に係る請負契約の締結について」は、令和8年第4回定例会の公式議決結果一覧に議案第101号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「（仮称）広陵町東部地区防災コミュニティセンター新築工事（広陵町東部地区農業研修センター建替工事）に係る請負契約の締結について」は、令和8年第4回定例会の公式議決結果一覧に議案第101号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
-    },
-    {
-      "bill_id": "koryo-r8-december-27",
-      "level": "normal",
-      "summary": "「広陵町議会の個人情報の保護に関する条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議員提出議案第9号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「広陵町議会の個人情報の保護に関する条例の一部を改正することについて」は、令和8年第4回定例会の公式議決結果一覧に議員提出議案第9号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
-    },
-    {
-      "bill_id": "koryo-r8-december-28",
-      "level": "normal",
-      "summary": "「非核三原則の堅持を求める意見書について」は、令和8年第4回定例会の公式議決結果一覧に議員提出議案第10号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「非核三原則の堅持を求める意見書について」は、令和8年第4回定例会の公式議決結果一覧に議員提出議案第10号として掲載されています。結果は「原案可決」です。公式資料（広陵町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.koryo.nara.jp/0000008221.html"
+      "summary": "「河合町議会の個人情報の保護に関する条例の一部改正について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議員発議第9号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「河合町議会の個人情報の保護に関する条例の一部改正について」は、令和8年第4回（12月）定例会の公式議決結果一覧に議員発議第9号として掲載されています。結果は「可決」でした。公式資料（河合町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/kettka1216.pdf"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-june",
-      "member_name": "坂口友良",
+      "member_name": "中山義英",
       "faction": null,
       "topics": [
-        "高齢者の生活困窮者の実態と対策は出来ているか？",
-        "不登校親の会が運営するフリースクール2校が広陵町認定フリースクールとなり、定期的な運営協議など計画が必要だが？",
-        "不登校生徒の次の進路先も決まらずこの3月に卒業した生徒のこれからのフォロー体制は？"
+        "リーガルサポーターズ制度について",
+        "開発行為に対する開発指導について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000007/7947/8-2.pdf",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/tuukoku6.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-june",
-      "member_name": "小原薫",
+      "member_name": "杦本貴司",
       "faction": null,
       "topics": [
-        "中央公民館の機能移転とグリーンパレスの今後について",
-        "職員の人事異動について"
+        "企業版ふるさと納税を活用したマラソン大会（Kawaiフラワーマラソンin馬見丘陵公園）について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000007/7947/8-2.pdf",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/tuukoku6.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-june",
-      "member_name": "八尾春雄",
+      "member_name": "大西孝幸",
       "faction": null,
       "topics": [
-        "「部活動の地域移行」について",
-        "「公務員の兼業」について",
-        "自転車走行の法改定について"
+        "心の交流センターの外壁について",
+        "佐味田川駅に隣接する駐輪場のトイレについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000007/7947/8-2.pdf",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/tuukoku6.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-june",
-      "member_name": "谷内和昭",
+      "member_name": "坂本博道",
       "faction": null,
       "topics": [
-        "福祉事業所におけるゴミ処理手数料の減免措置について",
-        "福祉事業所の活動に関わる公共施設（体育館等）利用料の無料化（減免）について",
-        "「かぐや姫まつり」等の地域イベントにおける福祉啓発・販売ブースの出店料無料化について"
+        "総合計画と子育て支援について",
+        "文化会館の早期再開について",
+        "財政運営について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000007/7947/8-2.pdf",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/tuukoku6.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-june",
-      "member_name": "笹井由明",
+      "member_name": "梅野美智代",
       "faction": null,
       "topics": [
-        "空家対策について"
+        "家庭ごみ分別変更後の対応と持続可能なごみ行政の構築について",
+        "空き家対策について",
+        "高齢者の熱中症対策について",
+        "デジタル弱者支援について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000007/7947/8-2.pdf",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/tuukoku6.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-june",
-      "member_name": "河野伊津美",
+      "member_name": "佐藤利治",
       "faction": null,
       "topics": [
-        "平時の暮らしを支え、災害時にも機能する防災インフラ整備について",
-        "災害時・平時における、誰にでも届く情報伝達体制の整備について"
+        "小学校での水泳授業について",
+        "災害時のライフライン、水について",
+        "町有施設へのネーミングライツ（命名権）、広告について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000007/7947/8-2.pdf",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/tuukoku6.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-june",
-      "member_name": "吉村眞弓美",
+      "member_name": "杦本光清",
       "faction": null,
       "topics": [
-        "広陵町における「生命の安全教育」と「プレコンセプションケア」の融合による『いのちの教育』の推進、および専門職連携体制の構築について",
-        "要配慮者・妊産婦の命を守る避難体制の実効性向上について",
-        "広陵中学校区の再編スケジュールと西小学校の老朽化対策"
+        "本町の下水道施設について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000007/7947/8-2.pdf",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/tuukoku6.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-june",
-      "member_name": "岡本晃隆",
+      "member_name": "馬場千惠子",
       "faction": null,
       "topics": [
-        "クビアカツヤカミキリ対策について",
-        "避難情報に関するガイドラインについて"
+        "熱中症対策について",
+        "サポートブックの活用について",
+        "大和の礎について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000007/7947/8-2.pdf",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/tuukoku6.pdf",
       "sort_order": 8
     },
     {
       "session_id": "r8-june",
-      "member_name": "小西栄枝",
+      "member_name": "長谷川伸一",
       "faction": null,
       "topics": [
-        "不登校支援の更なる充実",
-        "中高生の多様な居場所づくり"
+        "固定資産税の課税漏れ調査について",
+        "ため池耐震化整備事業について",
+        "不毛田川内水対策事業について",
+        "入札契約の競争性、透明性公正性の確保について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000007/7947/8-2.pdf",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/tuukoku6.pdf",
       "sort_order": 9
     },
     {
       "session_id": "r8-june",
-      "member_name": "谷禎一",
+      "member_name": "常盤繁範",
       "faction": null,
       "topics": [
-        "吉村町政と「役場の体質」について",
-        "中和幹線沿いの製造工場誘致について"
+        "河合町地域防災計画の改訂を",
+        "河合町立文化会館(まほろばホール)を休止するなら、そのケアを",
+        "行政政策全般の一次情報と二次情報の取扱いについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000007/7947/8-2.pdf",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/tuukoku6.pdf",
       "sort_order": 10
     },
     {
-      "session_id": "r8-june",
-      "member_name": "坂野佳宏",
+      "session_id": "r8-sept",
+      "member_name": "梅野美智代",
       "faction": null,
       "topics": [
-        "自転車の歩道通行について",
-        "築山大塚線の交差点の安全対策について"
+        "災害から町民の命と暮らしを守る防災・減災対策について",
+        "子どもの声を生かした安全・安心な学校施設整備について",
+        "子育て家庭の孤立を防ぎ、安心して子育てできる支援体制について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000007/7947/8-2.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "山田美津代",
-      "faction": null,
-      "topics": [
-        "夏休みの子ども達への昼食支援や給食無償化実施でも支援されていない不登校の子ども達への昼食支援も検討を。",
-        "外国人と相互理解を深める意味で町内で働いている外国人と町民との懇談会を各大字や自治会ごとに開催することを町として進めていかれては？",
-        "のるーとをもっといろいろな方が利用しやすいように改善してください。",
-        "救急キッドを広報で周知してください。"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000007/7947/8-2.pdf",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "吉川司",
-      "faction": null,
-      "topics": [
-        "交通事故防止に向けた啓発活動の検証と継続について",
-        "クビアカツヤカミキリ対策の進捗と桜景観保全について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000007/7947/8-2.pdf",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "八尾春雄",
-      "faction": null,
-      "topics": [
-        "県広域水道一体化について 安心・安全の「水」を供給できるのか"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8093/8-3.pdf",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/tuukoku9.pdf",
       "sort_order": 1
     },
     {
-      "session_id": "r8-september",
-      "member_name": "小原薫",
+      "session_id": "r8-sept",
+      "member_name": "中山義英",
       "faction": null,
       "topics": [
-        "過去の質問に対する答弁後の進捗状況について"
+        "(旧)佐味田保育所の利活用に関連して",
+        "消滅可能性都市に関連して"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8093/8-3.pdf",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/tuukoku9.pdf",
       "sort_order": 2
     },
     {
-      "session_id": "r8-september",
-      "member_name": "坂口友良",
+      "session_id": "r8-sept",
+      "member_name": "岡田康則",
       "faction": null,
       "topics": [
-        "高齢・障害福祉で市民後見人制度の準備を",
-        "親の会フリースクールと学校不登校担当部門との協力体制の構築",
-        "全国学力・学習状況調査の生徒質問と先生への質問から見えた本町中学の現状は？"
+        "第2小危険個所除去",
+        "生活道路30キロ規制について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8093/8-3.pdf",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/tuukoku9.pdf",
       "sort_order": 3
     },
     {
-      "session_id": "r8-september",
-      "member_name": "谷禎一",
+      "session_id": "r8-sept",
+      "member_name": "長谷川伸一",
       "faction": null,
       "topics": [
-        "児童に「安心安全な給食」の提供を求める",
-        "自転車走行と町の自歩道の現状改善について",
-        "異常気象による災害対応について"
+        "町立小中学校再編計画について",
+        "入札契約について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8093/8-3.pdf",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/tuukoku9.pdf",
       "sort_order": 4
     },
     {
-      "session_id": "r8-september",
-      "member_name": "谷内和昭",
+      "session_id": "r8-sept",
+      "member_name": "杦本光清",
       "faction": null,
       "topics": [
-        "通学路の安全確保と防犯カメラ設置の拡充について",
-        "災害時におけるマイナンバーカードの活用による被災者支援手続きの迅速化について",
-        "6月議会に引き続き、障がい児・者福祉施設の負担軽減について"
+        "本町の子育て支援事業について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8093/8-3.pdf",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/tuukoku9.pdf",
       "sort_order": 5
     },
     {
-      "session_id": "r8-september",
-      "member_name": "吉村眞弓美",
+      "session_id": "r8-sept",
+      "member_name": "馬場千惠子",
       "faction": null,
       "topics": [
-        "聴覚障がい者等への情報保障の充実について（「手話リンク」の導入提案）",
-        "誰も取り残さない重層的支援体制の構築に向けた「入り口」と「受け皿」の拡充について",
-        "いじめ防止対策のアップデートと被害児童生徒を徹底して守り抜く体制づくりについて"
+        "ごみ収集について",
+        "女性の健康と生理用品",
+        "河合町町有財産等売却処分審査委員会について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8093/8-3.pdf",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/tuukoku9.pdf",
       "sort_order": 6
     },
     {
-      "session_id": "r8-september",
-      "member_name": "河野伊津美",
+      "session_id": "r8-sept",
+      "member_name": "常盤繁範",
       "faction": null,
       "topics": [
-        "靴下を作り続けられる産地へ",
-        "地域とのつながりを生み出す情報共有のあり方について"
+        "西之岡集会所を指定避難所へ",
+        "不登校児童・生徒の学業支援へオンラインフリースクールの活用を",
+        "公選職の地域貢献に対する倫理",
+        "文化会館の存続について、定量指標と定性指標の概念を",
+        "児童生徒の感染症事案の取扱いについて",
+        "旧清掃工場除却工事予算確保について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8093/8-3.pdf",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/tuukoku9.pdf",
       "sort_order": 7
     },
     {
-      "session_id": "r8-september",
-      "member_name": "岡本晃隆",
+      "session_id": "r8-sept",
+      "member_name": "坂本博道",
       "faction": null,
       "topics": [
-        "桜の木を守る取組について",
-        "団体補助金の見直しについて"
+        "教育問題について",
+        "防災問題について",
+        "身近な住環境整備について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8093/8-3.pdf",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/tuukoku9.pdf",
       "sort_order": 8
     },
     {
-      "session_id": "r8-september",
-      "member_name": "笹井由明",
+      "session_id": "r8-sept",
+      "member_name": "杦本貴司",
       "faction": null,
       "topics": [
-        "認知症になっても自分らしく暮らせる地域づくりについて",
-        "重層的支援の構築から見る、社会福祉協議会のあり方について"
+        "各種検診・がん検診の受診促進と健康寿命の延伸について",
+        "KAWAI BLACKを活用した食育と地域活性化について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8093/8-3.pdf",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/tuukoku9.pdf",
       "sort_order": 9
     },
     {
-      "session_id": "r8-september",
-      "member_name": "坂野佳宏",
+      "session_id": "r8-sept",
+      "member_name": "佐藤利治",
       "faction": null,
       "topics": [
-        "ドッグラン施設の広域連携について"
+        "園児のおむつの定額制（サブスクリプション）について",
+        "リチウムイオン電池やニカド電池などの回収について",
+        "持続可能な行政サービスを実施へ"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8093/8-3.pdf",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/tuukoku9.pdf",
       "sort_order": 10
     },
     {
-      "session_id": "r8-september",
-      "member_name": "小西栄枝",
+      "session_id": "r8-sept",
+      "member_name": "大西孝幸",
       "faction": null,
       "topics": [
-        "「まちのこと」を自分ごとに。住民がともに考えるまちづくりについて",
-        "SRHR、性と生殖に関する健康と権利の視点から、子どもたちが性や身体について学び、必要なときに安心して相談できる環境づくりについて質問いたします。"
+        "第二期調整池について",
+        "河合町教育大綱について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8093/8-3.pdf",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/tuukoku9.pdf",
       "sort_order": 11
     },
     {
-      "session_id": "r8-september",
-      "member_name": "山田美津代",
+      "session_id": "r8-dec",
+      "member_name": "大西孝幸",
       "faction": null,
       "topics": [
-        "町長公約の「住民対話で良いまちづくり」について",
-        "広陵中央公民館再整備について",
-        "高齢者へ補聴器の支援を",
-        "町内避難所の見直し"
+        "昨年の12月議会にて質問したその後について",
+        "不毛田川の嵩上げについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8093/8-3.pdf",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "吉川司",
-      "faction": null,
-      "topics": [
-        "病児・病後児保育を「必要なときに使える制度」とするための体制整備について",
-        "高齢者の生きがい就労と地域を支えるシルバー人材センターの持続可能な運営について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8093/8-3.pdf",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "谷内和昭",
-      "faction": null,
-      "topics": [
-        "改正医療的ケア児支援法の施行と次期障害福祉計画を見据えた支援体制の強化について",
-        "「災害時における障害者・要配慮者への避難所等での合理的配慮と情報・コミュニケーション支援の強化について」"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8218/8-4.pdf",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/tuukoku12.pdf",
       "sort_order": 1
     },
     {
-      "session_id": "r8-december",
-      "member_name": "坂口友良",
+      "session_id": "r8-dec",
+      "member_name": "中山義英",
       "faction": null,
       "topics": [
-        "市民後見人活動の具体化に向け、長期の養成体制が必要であるがどうですか？",
-        "家庭的保育条例の実現化に向けて準備を願う",
-        "子育て支援策で、地域子育て支援拠点事業があるが、全町的にもいるのでは？"
+        "「かわい空家等流通促進プラットフォーム」について",
+        "河合第1小学校の体育館の雨漏れについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8218/8-4.pdf",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/tuukoku12.pdf",
       "sort_order": 2
     },
     {
-      "session_id": "r8-december",
-      "member_name": "小原薫",
+      "session_id": "r8-dec",
+      "member_name": "坂本博道",
       "faction": null,
       "topics": [
-        "多子世帯の保育料無償化について",
-        "のるーと広陵元気号の予約状況の確認方法について",
-        "かぐや姫ホール解体後における新たな文化ホールの設置について",
-        "中央体育館等の空調設備の設置について",
-        "かぐや姫まつりの今後のあり方について"
+        "行政運営に関する継続課題について",
+        "企業誘致について",
+        "介護保険事業について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8218/8-4.pdf",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/tuukoku12.pdf",
       "sort_order": 3
     },
     {
-      "session_id": "r8-december",
-      "member_name": "河野伊津美",
+      "session_id": "r8-dec",
+      "member_name": "杦本貴司",
       "faction": null,
       "topics": [
-        "水害リスクの見える化とリアルタイム情報の活用について"
+        "主要施策の成果について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8218/8-4.pdf",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/tuukoku12.pdf",
       "sort_order": 4
     },
     {
-      "session_id": "r8-december",
-      "member_name": "吉村眞弓美",
+      "session_id": "r8-dec",
+      "member_name": "佐藤利治",
       "faction": null,
       "topics": [
-        "子どもたちの健やかな育ちを支える教育環境と、地域に開かれた学校施設の充実について",
-        "物価高騰対策としての地域振興券の利用方法の改善と商品券方式への見直しについて",
-        "自治体DX推進に伴う「業務委託先を含めた情報セキュリティ監査体制の強化」について",
-        "広陵町における狭隘道路整備および防災100年計画の取り組みについて"
+        "事前防災の徹底と住民支援について（防災は想像力から）",
+        "子ども達の安全安心な通学の見守りについて",
+        "町有施設へのネーミングライツ（命名権）、また企業広告について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8218/8-4.pdf",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/tuukoku12.pdf",
       "sort_order": 5
     },
     {
-      "session_id": "r8-december",
-      "member_name": "笹井由明",
+      "session_id": "r8-dec",
+      "member_name": "常盤繁範",
       "faction": null,
       "topics": [
-        "公民館分館・集会所の再編計画について"
+        "河合町空き地に繁茂した雑草等の除去に関する条例について",
+        "空家等対策の推進について",
+        "大城橋（潜水橋）について",
+        "防犯対策予算について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8218/8-4.pdf",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/tuukoku12.pdf",
       "sort_order": 6
     },
     {
-      "session_id": "r8-december",
-      "member_name": "岡本晃隆",
+      "session_id": "r8-dec",
+      "member_name": "馬場千惠子",
       "faction": null,
       "topics": [
-        "本町の里道及び水路の管理について",
-        "TNR活動の現状と課題について"
+        "高齢者福祉の充実について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8218/8-4.pdf",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/tuukoku12.pdf",
       "sort_order": 7
     },
     {
-      "session_id": "r8-december",
-      "member_name": "坂野佳宏",
+      "session_id": "r8-dec",
+      "member_name": "長谷川伸一",
       "faction": null,
       "topics": [
-        "町有地の有効利用について",
-        "町職員の採用計画について"
+        "入札契約について",
+        "教育行政について",
+        "町財政健全化について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8218/8-4.pdf",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/tuukoku12.pdf",
       "sort_order": 8
     },
     {
-      "session_id": "r8-december",
-      "member_name": "八尾春雄",
+      "session_id": "r8-dec",
+      "member_name": "梅野美智代",
       "faction": null,
       "topics": [
-        "10月20日の議員懇談会で「公共施設再配置（再編）について」が町から説明されたが、私は「決定機関に住民の位置づけがなく了解できない」と指摘している。",
-        "奈良県知事に下記の3点を要望してほしい",
-        "自治基本条例推進会議にオブザーバー参加して"
+        "ふるさと納税について",
+        "旧第3小学校跡地の第三期計画について",
+        "一人ひとりの命を守る防災教育と安心して避難できる体制づくりについて",
+        "子育て家庭の孤立を防ぐ切れ目のない支援体制の充実について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8218/8-4.pdf",
+      "source_url": "https://www.town.kawai.nara.jp/material/files/group/9/tuukoku12.pdf",
       "sort_order": 9
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "山田美津代",
-      "faction": null,
-      "topics": [
-        "安全安心な給食を提供できる体制づくりを。",
-        "就学援助費などの拡充で保護者の教育への負担軽減を",
-        "虐待防止月間に行われたセミナーを受けて防止対策を"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8218/8-4.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "小西栄枝",
-      "faction": null,
-      "topics": [
-        "子育てをひとりで抱え込まないための子育て世帯訪問支援事業について",
-        "保育料の多子軽減におけるきょうだいの数え方について",
-        "町の広報戦略について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8218/8-4.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "谷禎一",
-      "faction": null,
-      "topics": [
-        "「町の体質」もそのまま継承しているが改善しないのか、できないのか",
-        "水道料金早くも値上げか？",
-        "庁舎、中央公民館、かぐや姫ホールはどうなるの"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8218/8-4.pdf",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "吉川司",
-      "faction": null,
-      "topics": [
-        "広陵町の賑わいづくりについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.koryo.nara.jp/cmsfiles/contents/0000008/8218/8-4.pdf",
-      "sort_order": 13
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "河野伊津美",
-      "role": "副議長",
+      "name": "杦本貴司",
+      "role": null,
       "faction": null,
-      "source_url": "https://www.town.koryo.nara.jp/0000003242.html"
+      "source_url": "https://www.town.kawai.nara.jp/10/1035.html"
     },
     {
       "seat_number": 2,
-      "name": "八尾春雄",
+      "name": "常盤繁範",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.koryo.nara.jp/0000003242.html"
+      "source_url": "https://www.town.kawai.nara.jp/10/1035.html"
     },
     {
       "seat_number": 3,
-      "name": "谷内和昭",
+      "name": "梅野美智代",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.koryo.nara.jp/0000003242.html"
+      "source_url": "https://www.town.kawai.nara.jp/10/1035.html"
     },
     {
       "seat_number": 4,
-      "name": "小原薫",
+      "name": "佐藤利治",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.koryo.nara.jp/0000003242.html"
+      "source_url": "https://www.town.kawai.nara.jp/10/1035.html"
     },
     {
       "seat_number": 5,
-      "name": "坂口友良",
+      "name": "中山義英",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.koryo.nara.jp/0000003242.html"
+      "source_url": "https://www.town.kawai.nara.jp/10/1035.html"
     },
     {
       "seat_number": 6,
-      "name": "吉川司",
+      "name": "坂本博道",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.koryo.nara.jp/0000003242.html"
+      "source_url": "https://www.town.kawai.nara.jp/10/1035.html"
     },
     {
       "seat_number": 7,
-      "name": "岡本晃隆",
+      "name": "長谷川伸一",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.koryo.nara.jp/0000003242.html"
+      "source_url": "https://www.town.kawai.nara.jp/10/1035.html"
     },
     {
       "seat_number": 8,
-      "name": "小西栄枝",
+      "name": "杦本光清",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.koryo.nara.jp/0000003242.html"
+      "source_url": "https://www.town.kawai.nara.jp/10/1035.html"
     },
     {
       "seat_number": 9,
-      "name": "笹井由明",
+      "name": "大西孝幸",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.koryo.nara.jp/0000003242.html"
+      "source_url": "https://www.town.kawai.nara.jp/10/1035.html"
     },
     {
       "seat_number": 10,
-      "name": "谷禎一",
+      "name": "馬場千惠子",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.koryo.nara.jp/0000003242.html"
+      "source_url": "https://www.town.kawai.nara.jp/10/1035.html"
     },
     {
       "seat_number": 11,
-      "name": "坂野佳宏",
-      "role": null,
+      "name": "岡田康則",
+      "role": "副議長",
       "faction": null,
-      "source_url": "https://www.town.koryo.nara.jp/0000003242.html"
+      "source_url": "https://www.town.kawai.nara.jp/10/1035.html"
     },
     {
       "seat_number": 12,
-      "name": "青木義勝",
+      "name": "疋田俊文",
       "role": "議長",
       "faction": null,
-      "source_url": "https://www.town.koryo.nara.jp/0000003242.html"
-    },
-    {
-      "seat_number": 13,
-      "name": "山田美津代",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.koryo.nara.jp/0000003242.html"
-    },
-    {
-      "seat_number": 14,
-      "name": "吉村眞弓美",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.koryo.nara.jp/0000003242.html"
+      "source_url": "https://www.town.kawai.nara.jp/10/1035.html"
     }
   ]
 }
