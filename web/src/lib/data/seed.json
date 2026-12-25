@@ -2,1937 +2,1804 @@
   "sessions": [
     {
       "id": "r8-may-extra",
-      "name": "令和8年第3回平群町議会臨時会（5月）",
+      "name": "令和8年第2回（5月）三郷町議会臨時会",
       "kind": "臨時会",
       "starts_on": "2026-05-08",
       "ends_on": "2026-05-08",
       "status": "held",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13111.pdf",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/11547.html",
       "sort_order": 1,
-      "summary": "議案等4件を収録。"
+      "summary": "承認3件を収録。いずれも全会一致で原案承認されました。"
     },
     {
       "id": "r8-june",
-      "name": "令和8年第4回平群町議会定例会（6月）",
+      "name": "令和8年第2回（6月）三郷町議会定例会",
       "kind": "定例会",
       "starts_on": "2026-06-09",
-      "ends_on": "2026-06-23",
+      "ends_on": "2026-06-17",
       "status": "held",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html",
       "sort_order": 2,
-      "summary": "議案等20件を収録。一般質問は9名です。"
+      "summary": "同意12件・承認1件・議案8件・報告3件・発議1件の計25件を収録。一般質問は9名です。非核三原則の堅持を求める意見書は賛成多数で可決されました。"
+    },
+    {
+      "id": "r8-august-extra",
+      "name": "令和8年第3回（8月）三郷町議会臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-08-05",
+      "ends_on": "2026-08-05",
+      "status": "held",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14310.html",
+      "sort_order": 3,
+      "summary": "議案1件を収録。一般会計補正予算（第2号）は賛成多数で可決されました。"
     },
     {
       "id": "r8-september",
-      "name": "令和8年第5回平群町議会定例会（9月）",
+      "name": "令和8年第3回（9月）三郷町議会定例会",
       "kind": "定例会",
-      "starts_on": "2026-09-02",
-      "ends_on": "2026-09-18",
+      "starts_on": "2026-09-03",
+      "ends_on": "2026-09-14",
       "status": "held",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
-      "sort_order": 3,
-      "summary": "議案等24件を収録。一般質問は10名です。"
-    },
-    {
-      "id": "r8-october-extra",
-      "name": "令和8年第6回平群町議会臨時会（10月）",
-      "kind": "臨時会",
-      "starts_on": "2026-10-29",
-      "ends_on": "2026-10-29",
-      "status": "held",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13810.pdf",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html",
       "sort_order": 4,
-      "summary": "議案等1件を収録。"
+      "summary": "同意2件・諮問1件・認定2件・議案13件・報告7件の計25件を収録。一般質問は9名です。一般会計・特別会計決算の認定は賛成多数でした。"
     },
     {
       "id": "r8-december",
-      "name": "令和8年第7回平群町議会定例会（12月）",
+      "name": "令和8年第4回（12月）三郷町議会定例会",
       "kind": "定例会",
-      "starts_on": "2026-12-11",
-      "ends_on": "2026-12-23",
+      "starts_on": "2026-12-03",
+      "ends_on": "2026-12-11",
       "status": "held",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html",
       "sort_order": 5,
-      "summary": "議案等27件を収録。一般質問は10名です。"
+      "summary": "議案16件・報告1件・発議3件の計20件を収録。一般質問は7名（2名は取り下げ）です。"
     },
     {
       "id": "r9-march",
-      "name": "令和9年3月定例会（予定）",
+      "name": "令和9年第1回三郷町議会定例会（予定）",
       "kind": "定例会",
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.town.heguri.nara.jp/site/gikai/1893.html",
+      "source_url": "https://www.town.sango.nara.jp/site/gikai/",
       "sort_order": 6,
       "summary": "令和9年3月定例会は開催予定です。資料は未公表のため掲載していません。"
     }
   ],
   "bills": [
     {
-      "id": "heguri-r8-may-extra-01",
-      "session_id": "r8-may-extra",
-      "number_label": "承認第2号",
-      "kind": "承認",
-      "title": "専決処分の承認を求めることについて（平群町税条例の一部を改正する条例について)",
-      "result": "原案承認",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13111.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "heguri-r8-may-extra-02",
+      "id": "sango-r8-may-extra-01",
       "session_id": "r8-may-extra",
       "number_label": "承認第3号",
       "kind": "承認",
-      "title": "専決処分の承認を求めることについて（令和7年度平群町一般会計補正予算（第8号）について）",
-      "result": "原案承認",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13111.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "heguri-r8-may-extra-03",
-      "session_id": "r8-may-extra",
-      "number_label": "議案第26号",
-      "kind": "議案",
-      "title": "平群町国民健康保険税条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13111.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "heguri-r8-may-extra-04",
-      "session_id": "r8-may-extra",
-      "number_label": "同意第2号",
-      "kind": "同意",
-      "title": "監査委員の選任に同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13111.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "heguri-r8-june-01",
-      "session_id": "r8-june",
-      "number_label": "議案第27号",
-      "kind": "議案",
-      "title": "平群町消防団員等公務災害補償条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
-      "source_is_pdf": true,
+      "title": "三郷町税条例の一部改正の専決処分について",
+      "result": "全会一致原案承認",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/11547.html",
+      "source_is_pdf": false,
       "sort_order": 1
     },
     {
-      "id": "heguri-r8-june-02",
-      "session_id": "r8-june",
-      "number_label": "議案第28号",
-      "kind": "議案",
-      "title": "令和8年度平群町一般会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
-      "source_is_pdf": true,
+      "id": "sango-r8-may-extra-02",
+      "session_id": "r8-may-extra",
+      "number_label": "承認第4号",
+      "kind": "承認",
+      "title": "三郷町都市計画税条例の一部改正の専決処分について",
+      "result": "全会一致原案承認",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/11547.html",
+      "source_is_pdf": false,
       "sort_order": 2
     },
     {
-      "id": "heguri-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "議案第29号",
-      "kind": "議案",
-      "title": "令和8年度平群町介護保険特別会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
-      "source_is_pdf": true,
+      "id": "sango-r8-may-extra-03",
+      "session_id": "r8-may-extra",
+      "number_label": "承認第5号",
+      "kind": "承認",
+      "title": "三郷町国民健康保険税条例の一部改正の専決処分について",
+      "result": "全会一致原案承認",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/11547.html",
+      "source_is_pdf": false,
       "sort_order": 3
     },
     {
-      "id": "heguri-r8-june-04",
-      "session_id": "r8-june",
-      "number_label": "同意第3号",
-      "kind": "同意",
-      "title": "公平委員会委員の選任に同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "heguri-r8-june-05",
+      "id": "sango-r8-june-01",
       "session_id": "r8-june",
       "number_label": "同意第4号",
       "kind": "同意",
-      "title": "農業委員会委員の任命に同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
+      "title": "三郷町農業委員の任命につき同意を求めることについて",
+      "result": "全会一致原案同意",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html",
+      "source_is_pdf": false,
+      "sort_order": 1
     },
     {
-      "id": "heguri-r8-june-06",
+      "id": "sango-r8-june-02",
       "session_id": "r8-june",
       "number_label": "同意第5号",
       "kind": "同意",
-      "title": "農業委員会委員の任命に同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
+      "title": "三郷町農業委員の任命につき同意を求めることについて",
+      "result": "全会一致原案同意",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html",
+      "source_is_pdf": false,
+      "sort_order": 2
     },
     {
-      "id": "heguri-r8-june-07",
+      "id": "sango-r8-june-03",
       "session_id": "r8-june",
       "number_label": "同意第6号",
       "kind": "同意",
-      "title": "農業委員会委員の任命に同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
+      "title": "三郷町農業委員の任命につき同意を求めることについて",
+      "result": "全会一致原案同意",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html",
+      "source_is_pdf": false,
+      "sort_order": 3
     },
     {
-      "id": "heguri-r8-june-08",
+      "id": "sango-r8-june-04",
       "session_id": "r8-june",
       "number_label": "同意第7号",
       "kind": "同意",
-      "title": "農業委員会委員の任命に同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
+      "title": "三郷町農業委員の任命につき同意を求めることについて",
+      "result": "全会一致原案同意",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html",
+      "source_is_pdf": false,
+      "sort_order": 4
     },
     {
-      "id": "heguri-r8-june-09",
+      "id": "sango-r8-june-05",
       "session_id": "r8-june",
       "number_label": "同意第8号",
       "kind": "同意",
-      "title": "農業委員会委員の任命に同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
+      "title": "三郷町農業委員の任命につき同意を求めることについて",
+      "result": "全会一致原案同意",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html",
+      "source_is_pdf": false,
+      "sort_order": 5
     },
     {
-      "id": "heguri-r8-june-10",
+      "id": "sango-r8-june-06",
       "session_id": "r8-june",
       "number_label": "同意第9号",
       "kind": "同意",
-      "title": "農業委員会委員の任命に同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
+      "title": "三郷町農業委員の任命につき同意を求めることについて",
+      "result": "全会一致原案同意",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html",
+      "source_is_pdf": false,
+      "sort_order": 6
     },
     {
-      "id": "heguri-r8-june-11",
+      "id": "sango-r8-june-07",
       "session_id": "r8-june",
       "number_label": "同意第10号",
       "kind": "同意",
-      "title": "農業委員会委員の任命に同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
+      "title": "三郷町農業委員の任命につき同意を求めることについて",
+      "result": "全会一致原案同意",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html",
+      "source_is_pdf": false,
+      "sort_order": 7
     },
     {
-      "id": "heguri-r8-june-12",
+      "id": "sango-r8-june-08",
       "session_id": "r8-june",
       "number_label": "同意第11号",
       "kind": "同意",
-      "title": "農業委員会委員の任命に同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
+      "title": "三郷町農業委員の任命につき同意を求めることについて",
+      "result": "全会一致原案同意",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html",
+      "source_is_pdf": false,
+      "sort_order": 8
     },
     {
-      "id": "heguri-r8-june-13",
+      "id": "sango-r8-june-09",
       "session_id": "r8-june",
       "number_label": "同意第12号",
       "kind": "同意",
-      "title": "農業委員会委員の任命に同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
+      "title": "三郷町農業委員の任命につき同意を求めることについて",
+      "result": "全会一致原案同意",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html",
+      "source_is_pdf": false,
+      "sort_order": 9
     },
     {
-      "id": "heguri-r8-june-14",
+      "id": "sango-r8-june-10",
       "session_id": "r8-june",
       "number_label": "同意第13号",
       "kind": "同意",
-      "title": "農業委員会委員の任命に同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
+      "title": "三郷町農業委員の任命につき同意を求めることについて",
+      "result": "全会一致原案同意",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html",
+      "source_is_pdf": false,
+      "sort_order": 10
     },
     {
-      "id": "heguri-r8-june-15",
+      "id": "sango-r8-june-11",
       "session_id": "r8-june",
       "number_label": "同意第14号",
       "kind": "同意",
-      "title": "農業委員会委員の任命に同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
+      "title": "三郷町農業委員の任命につき同意を求めることについて",
+      "result": "全会一致原案同意",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html",
+      "source_is_pdf": false,
+      "sort_order": 11
     },
     {
-      "id": "heguri-r8-june-16",
+      "id": "sango-r8-june-12",
       "session_id": "r8-june",
       "number_label": "同意第15号",
       "kind": "同意",
-      "title": "農業委員会委員の任命に同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
-      "source_is_pdf": true,
+      "title": "三郷町農業委員の任命につき同意を求めることについて",
+      "result": "全会一致原案同意",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "sango-r8-june-13",
+      "session_id": "r8-june",
+      "number_label": "承認第6号",
+      "kind": "承認",
+      "title": "令和８年度三郷町住宅新築資金等貸付事業特別会計補正予算（第１号）の専決処分について",
+      "result": "全会一致原案承認",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html",
+      "source_is_pdf": false,
+      "sort_order": 13
+    },
+    {
+      "id": "sango-r8-june-14",
+      "session_id": "r8-june",
+      "number_label": "議案第26号",
+      "kind": "議案",
+      "title": "令和８年度三郷町一般会計補正予算（第１号）",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html",
+      "source_is_pdf": false,
+      "sort_order": 14
+    },
+    {
+      "id": "sango-r8-june-15",
+      "session_id": "r8-june",
+      "number_label": "議案第27号",
+      "kind": "議案",
+      "title": "令和８年度三郷町介護保険特別会計補正予算（第１号）",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html",
+      "source_is_pdf": false,
+      "sort_order": 15
+    },
+    {
+      "id": "sango-r8-june-16",
+      "session_id": "r8-june",
+      "number_label": "議案第28号",
+      "kind": "議案",
+      "title": "三郷町行政手続条例の一部改正について",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html",
+      "source_is_pdf": false,
       "sort_order": 16
     },
     {
-      "id": "heguri-r8-june-17",
+      "id": "sango-r8-june-17",
       "session_id": "r8-june",
-      "number_label": "同意第16号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命に同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
-      "source_is_pdf": true,
+      "number_label": "議案第29号",
+      "kind": "議案",
+      "title": "三郷町消防団員等公務災害補償条例の一部改正について",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html",
+      "source_is_pdf": false,
       "sort_order": 17
     },
     {
-      "id": "heguri-r8-june-18",
+      "id": "sango-r8-june-18",
       "session_id": "r8-june",
-      "number_label": "同意第17号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命に同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
-      "source_is_pdf": true,
+      "number_label": "議案第30号",
+      "kind": "議案",
+      "title": "財産の取得について",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html",
+      "source_is_pdf": false,
       "sort_order": 18
     },
     {
-      "id": "heguri-r8-june-19",
+      "id": "sango-r8-june-19",
       "session_id": "r8-june",
-      "number_label": "請願第1号",
-      "kind": "請願",
-      "title": "加齢性難聴者への補聴器購入に町独自の助成を求める請願書",
-      "result": "不採択",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
-      "source_is_pdf": true,
+      "number_label": "議案第31号",
+      "kind": "議案",
+      "title": "財産の取得について",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html",
+      "source_is_pdf": false,
       "sort_order": 19
     },
     {
-      "id": "heguri-r8-june-20",
+      "id": "sango-r8-june-20",
+      "session_id": "r8-june",
+      "number_label": "議案第32号",
+      "kind": "議案",
+      "title": "財産の取得について",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html",
+      "source_is_pdf": false,
+      "sort_order": 20
+    },
+    {
+      "id": "sango-r8-june-21",
+      "session_id": "r8-june",
+      "number_label": "議案第33号",
+      "kind": "議案",
+      "title": "町長の専決処分事項の指定について",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html",
+      "source_is_pdf": false,
+      "sort_order": 21
+    },
+    {
+      "id": "sango-r8-june-22",
+      "session_id": "r8-june",
+      "number_label": "報告第2号",
+      "kind": "報告",
+      "title": "令和７年度三郷町一般会計繰越明許費繰越計算書について",
+      "result": "報告受理",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html",
+      "source_is_pdf": false,
+      "sort_order": 22
+    },
+    {
+      "id": "sango-r8-june-23",
+      "session_id": "r8-june",
+      "number_label": "報告第3号",
+      "kind": "報告",
+      "title": "令和７年度三郷町下水道事業会計予算繰越計算書について",
+      "result": "報告受理",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html",
+      "source_is_pdf": false,
+      "sort_order": 23
+    },
+    {
+      "id": "sango-r8-june-24",
+      "session_id": "r8-june",
+      "number_label": "報告第4号",
+      "kind": "報告",
+      "title": "寄附の受け入れについて",
+      "result": "報告受理",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html",
+      "source_is_pdf": false,
+      "sort_order": 24
+    },
+    {
+      "id": "sango-r8-june-25",
       "session_id": "r8-june",
       "number_label": "発議第1号",
       "kind": "発議",
-      "title": "日本政府に非核三原則の堅持を求める意見書（案）",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "heguri-r8-september-01",
-      "session_id": "r8-september",
-      "number_label": "承認第4号",
-      "kind": "承認",
-      "title": "専決処分の承認を求めることについて（令和8年度平群町一般会計補正予算（第2号）について）",
-      "result": "原案承認",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "heguri-r8-september-02",
-      "session_id": "r8-september",
-      "number_label": "議案第30号",
-      "kind": "議案",
-      "title": "平群町税条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "heguri-r8-september-03",
-      "session_id": "r8-september",
-      "number_label": "議案第31号",
-      "kind": "議案",
-      "title": "平群町子ども医療費助成条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "heguri-r8-september-04",
-      "session_id": "r8-september",
-      "number_label": "議案第32号",
-      "kind": "議案",
-      "title": "平群町ひとり親家庭等医療費助成条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "heguri-r8-september-05",
-      "session_id": "r8-september",
-      "number_label": "議案第33号",
-      "kind": "議案",
-      "title": "平群町心身障害者医療費助成条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "heguri-r8-september-06",
-      "session_id": "r8-september",
-      "number_label": "議案第34号",
-      "kind": "議案",
-      "title": "令和8年度平群町一般会計補正予算（第3号）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "heguri-r8-september-07",
-      "session_id": "r8-september",
-      "number_label": "議案第35号",
-      "kind": "議案",
-      "title": "令和8年度平群町下水道事業会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "heguri-r8-september-08",
-      "session_id": "r8-september",
-      "number_label": "議案第36号",
-      "kind": "議案",
-      "title": "令和8年度平群町介護保険特別会計補正予算（第2号）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "heguri-r8-september-09",
-      "session_id": "r8-september",
-      "number_label": "議案第37号",
-      "kind": "議案",
-      "title": "財産の取得について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "heguri-r8-september-10",
-      "session_id": "r8-september",
-      "number_label": "議案第38号",
-      "kind": "議案",
-      "title": "平群町道路線の廃止について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "heguri-r8-september-11",
-      "session_id": "r8-september",
-      "number_label": "同意第18号",
-      "kind": "同意",
-      "title": "公平委員会委員の選任に同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "heguri-r8-september-12",
-      "session_id": "r8-september",
-      "number_label": "同意第19号",
-      "kind": "同意",
-      "title": "固定資産評価審査委員会委員の選任に同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "heguri-r8-september-13",
-      "session_id": "r8-september",
-      "number_label": "諮問第2号",
-      "kind": "諮問",
-      "title": "人権擁護委員候補者の推せんにつき意見を求めることについて",
-      "result": "原案承認",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "heguri-r8-september-14",
-      "session_id": "r8-september",
-      "number_label": "認定第1号",
-      "kind": "認定",
-      "title": "令和7年度平群町一般会計歳入歳出決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "heguri-r8-september-15",
-      "session_id": "r8-september",
-      "number_label": "認定第2号",
-      "kind": "認定",
-      "title": "令和7年度平群町住宅新築資金等貸付事業特別会計歳入歳出決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "heguri-r8-september-16",
-      "session_id": "r8-september",
-      "number_label": "認定第3号",
-      "kind": "認定",
-      "title": "令和7年度平群町国民健康保険特別会計歳入歳出決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "heguri-r8-september-17",
-      "session_id": "r8-september",
-      "number_label": "認定第4号",
-      "kind": "認定",
-      "title": "令和7年度平群町農業集落排水事業特別会計歳入歳出決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "heguri-r8-september-18",
-      "session_id": "r8-september",
-      "number_label": "認定第5号",
-      "kind": "認定",
-      "title": "令和7年度平群町学校給食費特別会計歳入歳出決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "heguri-r8-september-19",
-      "session_id": "r8-september",
-      "number_label": "認定第6号",
-      "kind": "認定",
-      "title": "令和7年度平群町介護保険特別会計歳入歳出決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "heguri-r8-september-20",
-      "session_id": "r8-september",
-      "number_label": "認定第7号",
-      "kind": "認定",
-      "title": "令和7年度平群町奨学資金貸付事業特別会計歳入歳出決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "heguri-r8-september-21",
-      "session_id": "r8-september",
-      "number_label": "認定第8号",
-      "kind": "認定",
-      "title": "令和7年度平群町後期高齢者医療特別会計歳入歳出決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "heguri-r8-september-22",
-      "session_id": "r8-september",
-      "number_label": "認定第9号",
-      "kind": "認定",
-      "title": "令和7年度平群町用地先行取得事業特別会計歳入歳出決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
-      "source_is_pdf": true,
-      "sort_order": 22
-    },
-    {
-      "id": "heguri-r8-september-23",
-      "session_id": "r8-september",
-      "number_label": "認定第10号",
-      "kind": "認定",
-      "title": "令和7年度平群町下水道事業会計決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
-      "source_is_pdf": true,
-      "sort_order": 23
-    },
-    {
-      "id": "heguri-r8-september-24",
-      "session_id": "r8-september",
-      "number_label": "発議第2号",
-      "kind": "発議",
-      "title": "米国政府による国際刑事裁判所（ＩＣＣ）赤根智子所長らに対する制裁措置の撤回を求める意見書（案）",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf",
-      "source_is_pdf": true,
-      "sort_order": 24
-    },
-    {
-      "id": "heguri-r8-october-extra-01",
-      "session_id": "r8-october-extra",
-      "number_label": "議案第39号",
-      "kind": "議案",
-      "title": "令和8年度平群町一般会計補正予算（第4号）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13810.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "heguri-r8-december-01",
-      "session_id": "r8-december",
-      "number_label": "議案第40号",
-      "kind": "議案",
-      "title": "平群町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "heguri-r8-december-02",
-      "session_id": "r8-december",
-      "number_label": "議案第41号",
-      "kind": "議案",
-      "title": "一般職の職員の給与に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "heguri-r8-december-03",
-      "session_id": "r8-december",
-      "number_label": "議案第42号",
-      "kind": "議案",
-      "title": "特別職の職員で常勤のものの給与および旅費に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "heguri-r8-december-04",
-      "session_id": "r8-december",
-      "number_label": "議案第43号",
-      "kind": "議案",
-      "title": "教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "heguri-r8-december-05",
-      "session_id": "r8-december",
-      "number_label": "議案第44号",
-      "kind": "議案",
-      "title": "平群町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "heguri-r8-december-06",
-      "session_id": "r8-december",
-      "number_label": "議案第45号",
-      "kind": "議案",
-      "title": "平群町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "heguri-r8-december-07",
-      "session_id": "r8-december",
-      "number_label": "議案第46号",
-      "kind": "議案",
-      "title": "行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "heguri-r8-december-08",
-      "session_id": "r8-december",
-      "number_label": "議案第47号",
-      "kind": "議案",
-      "title": "平群町ふれあい交流センターの設置及び管理に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "heguri-r8-december-09",
-      "session_id": "r8-december",
-      "number_label": "議案第48号",
-      "kind": "議案",
-      "title": "平群町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "heguri-r8-december-10",
-      "session_id": "r8-december",
-      "number_label": "議案第49号",
-      "kind": "議案",
-      "title": "平群町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "heguri-r8-december-11",
-      "session_id": "r8-december",
-      "number_label": "議案第50号",
-      "kind": "議案",
-      "title": "平群町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "heguri-r8-december-12",
-      "session_id": "r8-december",
-      "number_label": "議案第51号",
-      "kind": "議案",
-      "title": "平群町消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "heguri-r8-december-13",
-      "session_id": "r8-december",
-      "number_label": "議案第52号",
-      "kind": "議案",
-      "title": "令和8年度平群町一般会計補正予算（第5号）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "heguri-r8-december-14",
-      "session_id": "r8-december",
-      "number_label": "議案第53号",
-      "kind": "議案",
-      "title": "令和8年度平群町国民健康保険特別会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "heguri-r8-december-15",
-      "session_id": "r8-december",
-      "number_label": "議案第54号",
-      "kind": "議案",
-      "title": "令和8年度平群町介護保険特別会計補正予算（第3号）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "heguri-r8-december-16",
-      "session_id": "r8-december",
-      "number_label": "議案第55号",
-      "kind": "議案",
-      "title": "令和8年度平群町後期高齢者医療特別会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "heguri-r8-december-17",
-      "session_id": "r8-december",
-      "number_label": "議案第56号",
-      "kind": "議案",
-      "title": "財産の取得について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "heguri-r8-december-18",
-      "session_id": "r8-december",
-      "number_label": "議案第57号",
-      "kind": "議案",
-      "title": "平群町ふれあい交流センターの指定管理者の指定について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "heguri-r8-december-19",
-      "session_id": "r8-december",
-      "number_label": "議案第58号",
-      "kind": "議案",
-      "title": "平群野菊の里斎場の指定管理者の指定について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "heguri-r8-december-20",
-      "session_id": "r8-december",
-      "number_label": "議案第59号",
-      "kind": "議案",
-      "title": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "heguri-r8-december-21",
-      "session_id": "r8-december",
-      "number_label": "同意第20号",
-      "kind": "同意",
-      "title": "教育委員会委員の任命に同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "heguri-r8-december-22",
-      "session_id": "r8-december",
-      "number_label": "発議第3号",
-      "kind": "発議",
-      "title": "平群町税条例の一部を改正する条例について",
-      "result": "否決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
-      "source_is_pdf": true,
-      "sort_order": 22
-    },
-    {
-      "id": "heguri-r8-december-23",
-      "session_id": "r8-december",
-      "number_label": "発議第4号",
-      "kind": "発議",
-      "title": "平群町議会の個人情報の保護に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
-      "source_is_pdf": true,
-      "sort_order": 23
-    },
-    {
-      "id": "heguri-r8-december-24",
-      "session_id": "r8-december",
-      "number_label": "発議第5号",
-      "kind": "発議",
-      "title": "平群町議会会議規則の一部を改正する規則について",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
-      "source_is_pdf": true,
-      "sort_order": 24
-    },
-    {
-      "id": "heguri-r8-december-25",
-      "session_id": "r8-december",
-      "number_label": "発議第6号",
-      "kind": "発議",
-      "title": "社会福祉施設職員等退職手当共済制度における保育所等に対する公費助成制度の継続を求める意見書（案）",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
-      "source_is_pdf": true,
+      "title": "非核三原則の堅持を求める意見書",
+      "result": "賛成多数原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html",
+      "source_is_pdf": false,
       "sort_order": 25
     },
     {
-      "id": "heguri-r8-december-26",
-      "session_id": "r8-december",
-      "number_label": "発議第7号",
-      "kind": "発議",
-      "title": "保育士配置基準引き上げを早期に完全実施し、さらなる改善を求める意見書（案）",
-      "result": "原案可決",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
-      "source_is_pdf": true,
-      "sort_order": 26
+      "id": "sango-r8-august-extra-01",
+      "session_id": "r8-august-extra",
+      "number_label": "議案第34号",
+      "kind": "議案",
+      "title": "令和８年度三郷町一般会計補正予算（第２号）",
+      "result": "賛成多数原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14310.html",
+      "source_is_pdf": false,
+      "sort_order": 1
     },
     {
-      "id": "heguri-r8-december-27",
+      "id": "sango-r8-september-01",
+      "session_id": "r8-september",
+      "number_label": "同意第16号",
+      "kind": "同意",
+      "title": "固定資産評価審査委員会委員の選任につき同意を求めることについて",
+      "result": "全会一致原案同意",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "sango-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "同意第17号",
+      "kind": "同意",
+      "title": "教育委員会委員の任命につき同意を求めることについて",
+      "result": "全会一致原案同意",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "sango-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "諮問第2号",
+      "kind": "諮問",
+      "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
+      "result": "全会一致原案適任",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "sango-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "認定第1号",
+      "kind": "認定",
+      "title": "令和7年度三郷町一般会計、特別会計歳入歳出決算の認定について",
+      "result": "賛成多数原案認定",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "sango-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "認定第2号",
+      "kind": "認定",
+      "title": "令和7年度三郷町下水道事業会計決算の認定について",
+      "result": "全会一致原案認定",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "sango-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "議案第35号",
+      "kind": "議案",
+      "title": "令和8年度三郷町一般会計補正予算（第3号）",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "sango-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "議案第36号",
+      "kind": "議案",
+      "title": "令和8年度三郷町し尿浄化槽管理特別会計補正予算（第1号）",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "sango-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "議案第37号",
+      "kind": "議案",
+      "title": "令和8年度三郷町国民健康保険特別会計補正予算（第1号）",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "sango-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "議案第38号",
+      "kind": "議案",
+      "title": "令和8年度三郷町介護康保険特別会計補正予算（第2号）",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "sango-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "議案第39号",
+      "kind": "議案",
+      "title": "令和8年度三郷町後期高齢者医療特別会計補正予算（第1号）",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "sango-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "議案第40号",
+      "kind": "議案",
+      "title": "令和7年度三郷町下水道事業会計未処分利益剰余金の処分について",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "sango-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "議案第41号",
+      "kind": "議案",
+      "title": "特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "sango-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "議案第42号",
+      "kind": "議案",
+      "title": "三郷町職員の旅費に関する条例の一部改正について",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html",
+      "source_is_pdf": false,
+      "sort_order": 13
+    },
+    {
+      "id": "sango-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "議案第43号",
+      "kind": "議案",
+      "title": "三郷町会計年度任用職員の給与及び費用弁償に関する条例の一部改正について",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html",
+      "source_is_pdf": false,
+      "sort_order": 14
+    },
+    {
+      "id": "sango-r8-september-15",
+      "session_id": "r8-september",
+      "number_label": "議案第44号",
+      "kind": "議案",
+      "title": "町長等の損害賠償責任の一部免責に関する条例の一部改正について",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html",
+      "source_is_pdf": false,
+      "sort_order": 15
+    },
+    {
+      "id": "sango-r8-september-16",
+      "session_id": "r8-september",
+      "number_label": "議案第45号",
+      "kind": "議案",
+      "title": "三郷町子ども医療費助成条例等の一部改正について",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html",
+      "source_is_pdf": false,
+      "sort_order": 16
+    },
+    {
+      "id": "sango-r8-september-17",
+      "session_id": "r8-september",
+      "number_label": "議案第46号",
+      "kind": "議案",
+      "title": "三郷町営住宅使用料条例の一部改正について",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html",
+      "source_is_pdf": false,
+      "sort_order": 17
+    },
+    {
+      "id": "sango-r8-september-18",
+      "session_id": "r8-september",
+      "number_label": "議案第47号",
+      "kind": "議案",
+      "title": "三郷町浸水対策下水道雨水管築造工事（勢野東１工区）受託変更契約の締結について",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html",
+      "source_is_pdf": false,
+      "sort_order": 18
+    },
+    {
+      "id": "sango-r8-september-19",
+      "session_id": "r8-september",
+      "number_label": "報告第5号",
+      "kind": "報告",
+      "title": "令和7年度三郷町の財政の健全化判断比率について",
+      "result": "報告受理",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html",
+      "source_is_pdf": false,
+      "sort_order": 19
+    },
+    {
+      "id": "sango-r8-september-20",
+      "session_id": "r8-september",
+      "number_label": "報告第6号",
+      "kind": "報告",
+      "title": "令和7年度三郷町下水道事業会計に係る資金不足比率について",
+      "result": "報告受理",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html",
+      "source_is_pdf": false,
+      "sort_order": 20
+    },
+    {
+      "id": "sango-r8-september-21",
+      "session_id": "r8-september",
+      "number_label": "報告第7号",
+      "kind": "報告",
+      "title": "令和7年度三郷町浸水対策下水道雨水管築造工事（勢野東２工区）請負契約の契約金額変更に係る専決処分の報告について",
+      "result": "報告受理",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html",
+      "source_is_pdf": false,
+      "sort_order": 21
+    },
+    {
+      "id": "sango-r8-september-22",
+      "session_id": "r8-september",
+      "number_label": "報告第8号",
+      "kind": "報告",
+      "title": "三郷町教育委員会の権限に属する事務の管理及び執行の状況の点検及び評価の結果について",
+      "result": "報告受理",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html",
+      "source_is_pdf": false,
+      "sort_order": 22
+    },
+    {
+      "id": "sango-r8-september-23",
+      "session_id": "r8-september",
+      "number_label": "報告第9号",
+      "kind": "報告",
+      "title": "公益財団法人三郷町文化振興財団の経営状況について",
+      "result": "報告受理",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html",
+      "source_is_pdf": false,
+      "sort_order": 23
+    },
+    {
+      "id": "sango-r8-september-24",
+      "session_id": "r8-september",
+      "number_label": "報告第10号",
+      "kind": "報告",
+      "title": "令和7年度ふるさと寄附金について",
+      "result": "報告受理",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html",
+      "source_is_pdf": false,
+      "sort_order": 24
+    },
+    {
+      "id": "sango-r8-september-25",
+      "session_id": "r8-september",
+      "number_label": "報告第11号",
+      "kind": "報告",
+      "title": "寄附の受け入れについて",
+      "result": "報告受理",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html",
+      "source_is_pdf": false,
+      "sort_order": 25
+    },
+    {
+      "id": "sango-r8-december-01",
       "session_id": "r8-december",
-      "number_label": "選挙",
-      "kind": "その他",
-      "title": "奈良県広域水道企業団議会議員の選挙",
-      "result": "指名推薦",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf",
-      "source_is_pdf": true,
-      "sort_order": 27
+      "number_label": "議案第48号",
+      "kind": "議案",
+      "title": "令和8年度三郷町一般会計補正予算（第4号）",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "sango-r8-december-02",
+      "session_id": "r8-december",
+      "number_label": "議案第49号",
+      "kind": "議案",
+      "title": "令和8年度三郷町国民健康保険特別会計補正予算（第2号）",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "sango-r8-december-03",
+      "session_id": "r8-december",
+      "number_label": "議案第50号",
+      "kind": "議案",
+      "title": "令和8年度三郷町介護保険特別会計補正予算（第3号）",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "sango-r8-december-04",
+      "session_id": "r8-december",
+      "number_label": "議案第51号",
+      "kind": "議案",
+      "title": "令和8年度三郷町下水道事業会計補正予算（第1号）",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "sango-r8-december-05",
+      "session_id": "r8-december",
+      "number_label": "議案第52号",
+      "kind": "議案",
+      "title": "三郷町個別外部監査契約に基づく監査に関する条例の制定について",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "sango-r8-december-06",
+      "session_id": "r8-december",
+      "number_label": "議案第53号",
+      "kind": "議案",
+      "title": "三郷町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "sango-r8-december-07",
+      "session_id": "r8-december",
+      "number_label": "議案第54号",
+      "kind": "議案",
+      "title": "特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "sango-r8-december-08",
+      "session_id": "r8-december",
+      "number_label": "議案第55号",
+      "kind": "議案",
+      "title": "教育長の給与、勤務時間その他の勤務条件に関する条例の一部改正について",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "sango-r8-december-09",
+      "session_id": "r8-december",
+      "number_label": "議案第56号",
+      "kind": "議案",
+      "title": "一般職の職員の給与に関する条例の一部改正について",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "sango-r8-december-10",
+      "session_id": "r8-december",
+      "number_label": "議案第57号",
+      "kind": "議案",
+      "title": "一般職の任期付職員の採用等に関する条例の一部改正について",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "sango-r8-december-11",
+      "session_id": "r8-december",
+      "number_label": "議案第58号",
+      "kind": "議案",
+      "title": "三郷町特別会計条例の一部改正について",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "sango-r8-december-12",
+      "session_id": "r8-december",
+      "number_label": "議案第59号",
+      "kind": "議案",
+      "title": "三郷町国民健康保険税条例の一部改正について",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "sango-r8-december-13",
+      "session_id": "r8-december",
+      "number_label": "議案第60号",
+      "kind": "議案",
+      "title": "三郷町介護保険条例の一部改正について",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html",
+      "source_is_pdf": false,
+      "sort_order": 13
+    },
+    {
+      "id": "sango-r8-december-14",
+      "session_id": "r8-december",
+      "number_label": "議案第61号",
+      "kind": "議案",
+      "title": "三郷町廃棄物の処理及び清掃に関する条例の一部改正について",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html",
+      "source_is_pdf": false,
+      "sort_order": 14
+    },
+    {
+      "id": "sango-r8-december-15",
+      "session_id": "r8-december",
+      "number_label": "議案第62号",
+      "kind": "議案",
+      "title": "三郷町立野共同浴場の設置に関する条例の廃止について",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html",
+      "source_is_pdf": false,
+      "sort_order": 15
+    },
+    {
+      "id": "sango-r8-december-16",
+      "session_id": "r8-december",
+      "number_label": "議案第63号",
+      "kind": "議案",
+      "title": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html",
+      "source_is_pdf": false,
+      "sort_order": 16
+    },
+    {
+      "id": "sango-r8-december-17",
+      "session_id": "r8-december",
+      "number_label": "報告第12号",
+      "kind": "報告",
+      "title": "損害賠償の額の決定に係る専決処分の報告について",
+      "result": "報告受理",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html",
+      "source_is_pdf": false,
+      "sort_order": 17
+    },
+    {
+      "id": "sango-r8-december-18",
+      "session_id": "r8-december",
+      "number_label": "発議第2号",
+      "kind": "発議",
+      "title": "米国産生ジャガイモの輸入解禁に反対する意見書",
+      "result": "全会一致修正可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html",
+      "source_is_pdf": false,
+      "sort_order": 18
+    },
+    {
+      "id": "sango-r8-december-19",
+      "session_id": "r8-december",
+      "number_label": "発議第3号",
+      "kind": "発議",
+      "title": "聴覚に困難のある子どもたちへの支援の充実を求める意見書",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html",
+      "source_is_pdf": false,
+      "sort_order": 19
+    },
+    {
+      "id": "sango-r8-december-20",
+      "session_id": "r8-december",
+      "number_label": "発議第4号",
+      "kind": "発議",
+      "title": "奈良県西和医療センター移転に伴うアクセス道路の整備促進及び当該跡地利用に係る地元三郷町との合意形成を求める意見書",
+      "result": "全会一致原案可決",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html",
+      "source_is_pdf": false,
+      "sort_order": 20
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "heguri-r8-may-extra-01",
+      "bill_id": "sango-r8-may-extra-01",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（平群町税条例の一部を改正する条例について)」は、令和8年第3回平群町議会臨時会（5月）の公式審議結果に承認第2号として掲載されています。結果は「原案承認」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認を求めることについて（平群町税条例の一部を改正する条例について)」は、令和8年第3回平群町議会臨時会（5月）の公式審議結果に承認第2号として掲載されています。結果は「原案承認」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13111.pdf"
+      "summary": "「三郷町税条例の一部改正の専決処分について」は、令和8年第2回（5月）三郷町議会臨時会の公式審議結果に承認第3号として掲載されています。結果は「全会一致原案承認」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三郷町税条例の一部改正の専決処分について」は、令和8年第2回（5月）三郷町議会臨時会の公式審議結果に承認第3号として掲載されています。結果は「全会一致原案承認」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/11547.html"
     },
     {
-      "bill_id": "heguri-r8-may-extra-02",
+      "bill_id": "sango-r8-may-extra-02",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（令和7年度平群町一般会計補正予算（第8号）について）」は、令和8年第3回平群町議会臨時会（5月）の公式審議結果に承認第3号として掲載されています。結果は「原案承認」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認を求めることについて（令和7年度平群町一般会計補正予算（第8号）について）」は、令和8年第3回平群町議会臨時会（5月）の公式審議結果に承認第3号として掲載されています。結果は「原案承認」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13111.pdf"
+      "summary": "「三郷町都市計画税条例の一部改正の専決処分について」は、令和8年第2回（5月）三郷町議会臨時会の公式審議結果に承認第4号として掲載されています。結果は「全会一致原案承認」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三郷町都市計画税条例の一部改正の専決処分について」は、令和8年第2回（5月）三郷町議会臨時会の公式審議結果に承認第4号として掲載されています。結果は「全会一致原案承認」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/11547.html"
     },
     {
-      "bill_id": "heguri-r8-may-extra-03",
+      "bill_id": "sango-r8-may-extra-03",
       "level": "normal",
-      "summary": "「平群町国民健康保険税条例の一部を改正する条例について」は、令和8年第3回平群町議会臨時会（5月）の公式審議結果に議案第26号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「平群町国民健康保険税条例の一部を改正する条例について」は、令和8年第3回平群町議会臨時会（5月）の公式審議結果に議案第26号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13111.pdf"
+      "summary": "「三郷町国民健康保険税条例の一部改正の専決処分について」は、令和8年第2回（5月）三郷町議会臨時会の公式審議結果に承認第5号として掲載されています。結果は「全会一致原案承認」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三郷町国民健康保険税条例の一部改正の専決処分について」は、令和8年第2回（5月）三郷町議会臨時会の公式審議結果に承認第5号として掲載されています。結果は「全会一致原案承認」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/11547.html"
     },
     {
-      "bill_id": "heguri-r8-may-extra-04",
+      "bill_id": "sango-r8-june-01",
       "level": "normal",
-      "summary": "「監査委員の選任に同意を求めることについて」は、令和8年第3回平群町議会臨時会（5月）の公式審議結果に同意第2号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「監査委員の選任に同意を求めることについて」は、令和8年第3回平群町議会臨時会（5月）の公式審議結果に同意第2号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13111.pdf"
+      "summary": "「三郷町農業委員の任命につき同意を求めることについて」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に同意第4号として掲載されています。結果は「全会一致原案同意」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三郷町農業委員の任命につき同意を求めることについて」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に同意第4号として掲載されています。結果は「全会一致原案同意」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html"
     },
     {
-      "bill_id": "heguri-r8-june-01",
+      "bill_id": "sango-r8-june-02",
       "level": "normal",
-      "summary": "「平群町消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に議案第27号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「平群町消防団員等公務災害補償条例の一部を改正する条例について」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に議案第27号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
+      "summary": "「三郷町農業委員の任命につき同意を求めることについて」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に同意第5号として掲載されています。結果は「全会一致原案同意」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三郷町農業委員の任命につき同意を求めることについて」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に同意第5号として掲載されています。結果は「全会一致原案同意」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html"
     },
     {
-      "bill_id": "heguri-r8-june-02",
+      "bill_id": "sango-r8-june-03",
       "level": "normal",
-      "summary": "「令和8年度平群町一般会計補正予算（第1号）について」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に議案第28号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度平群町一般会計補正予算（第1号）について」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に議案第28号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
+      "summary": "「三郷町農業委員の任命につき同意を求めることについて」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に同意第6号として掲載されています。結果は「全会一致原案同意」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三郷町農業委員の任命につき同意を求めることについて」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に同意第6号として掲載されています。結果は「全会一致原案同意」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html"
     },
     {
-      "bill_id": "heguri-r8-june-03",
+      "bill_id": "sango-r8-june-04",
       "level": "normal",
-      "summary": "「令和8年度平群町介護保険特別会計補正予算（第1号）について」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に議案第29号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度平群町介護保険特別会計補正予算（第1号）について」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に議案第29号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
+      "summary": "「三郷町農業委員の任命につき同意を求めることについて」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に同意第7号として掲載されています。結果は「全会一致原案同意」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三郷町農業委員の任命につき同意を求めることについて」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に同意第7号として掲載されています。結果は「全会一致原案同意」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html"
     },
     {
-      "bill_id": "heguri-r8-june-04",
+      "bill_id": "sango-r8-june-05",
       "level": "normal",
-      "summary": "「公平委員会委員の選任に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第3号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「公平委員会委員の選任に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第3号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
+      "summary": "「三郷町農業委員の任命につき同意を求めることについて」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に同意第8号として掲載されています。結果は「全会一致原案同意」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三郷町農業委員の任命につき同意を求めることについて」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に同意第8号として掲載されています。結果は「全会一致原案同意」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html"
     },
     {
-      "bill_id": "heguri-r8-june-05",
+      "bill_id": "sango-r8-june-06",
       "level": "normal",
-      "summary": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第4号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第4号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
+      "summary": "「三郷町農業委員の任命につき同意を求めることについて」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に同意第9号として掲載されています。結果は「全会一致原案同意」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三郷町農業委員の任命につき同意を求めることについて」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に同意第9号として掲載されています。結果は「全会一致原案同意」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html"
     },
     {
-      "bill_id": "heguri-r8-june-06",
+      "bill_id": "sango-r8-june-07",
       "level": "normal",
-      "summary": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第5号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第5号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
+      "summary": "「三郷町農業委員の任命につき同意を求めることについて」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に同意第10号として掲載されています。結果は「全会一致原案同意」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三郷町農業委員の任命につき同意を求めることについて」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に同意第10号として掲載されています。結果は「全会一致原案同意」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html"
     },
     {
-      "bill_id": "heguri-r8-june-07",
+      "bill_id": "sango-r8-june-08",
       "level": "normal",
-      "summary": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第6号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第6号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
+      "summary": "「三郷町農業委員の任命につき同意を求めることについて」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に同意第11号として掲載されています。結果は「全会一致原案同意」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三郷町農業委員の任命につき同意を求めることについて」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に同意第11号として掲載されています。結果は「全会一致原案同意」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html"
     },
     {
-      "bill_id": "heguri-r8-june-08",
+      "bill_id": "sango-r8-june-09",
       "level": "normal",
-      "summary": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第7号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第7号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
+      "summary": "「三郷町農業委員の任命につき同意を求めることについて」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に同意第12号として掲載されています。結果は「全会一致原案同意」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三郷町農業委員の任命につき同意を求めることについて」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に同意第12号として掲載されています。結果は「全会一致原案同意」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html"
     },
     {
-      "bill_id": "heguri-r8-june-09",
+      "bill_id": "sango-r8-june-10",
       "level": "normal",
-      "summary": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第8号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第8号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
+      "summary": "「三郷町農業委員の任命につき同意を求めることについて」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に同意第13号として掲載されています。結果は「全会一致原案同意」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三郷町農業委員の任命につき同意を求めることについて」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に同意第13号として掲載されています。結果は「全会一致原案同意」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html"
     },
     {
-      "bill_id": "heguri-r8-june-10",
+      "bill_id": "sango-r8-june-11",
       "level": "normal",
-      "summary": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第9号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第9号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
+      "summary": "「三郷町農業委員の任命につき同意を求めることについて」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に同意第14号として掲載されています。結果は「全会一致原案同意」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三郷町農業委員の任命につき同意を求めることについて」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に同意第14号として掲載されています。結果は「全会一致原案同意」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html"
     },
     {
-      "bill_id": "heguri-r8-june-11",
+      "bill_id": "sango-r8-june-12",
       "level": "normal",
-      "summary": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第10号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第10号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
+      "summary": "「三郷町農業委員の任命につき同意を求めることについて」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に同意第15号として掲載されています。結果は「全会一致原案同意」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三郷町農業委員の任命につき同意を求めることについて」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に同意第15号として掲載されています。結果は「全会一致原案同意」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html"
     },
     {
-      "bill_id": "heguri-r8-june-12",
+      "bill_id": "sango-r8-june-13",
       "level": "normal",
-      "summary": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第11号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第11号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
+      "summary": "「令和８年度三郷町住宅新築資金等貸付事業特別会計補正予算（第１号）の専決処分について」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に承認第6号として掲載されています。結果は「全会一致原案承認」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度三郷町住宅新築資金等貸付事業特別会計補正予算（第１号）の専決処分について」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に承認第6号として掲載されています。結果は「全会一致原案承認」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html"
     },
     {
-      "bill_id": "heguri-r8-june-13",
+      "bill_id": "sango-r8-june-14",
       "level": "normal",
-      "summary": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第12号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第12号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
+      "summary": "「令和８年度三郷町一般会計補正予算（第１号）」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に議案第26号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度三郷町一般会計補正予算（第１号）」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に議案第26号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html"
     },
     {
-      "bill_id": "heguri-r8-june-14",
+      "bill_id": "sango-r8-june-15",
       "level": "normal",
-      "summary": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第13号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第13号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
+      "summary": "「令和８年度三郷町介護保険特別会計補正予算（第１号）」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に議案第27号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度三郷町介護保険特別会計補正予算（第１号）」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に議案第27号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html"
     },
     {
-      "bill_id": "heguri-r8-june-15",
+      "bill_id": "sango-r8-june-16",
       "level": "normal",
-      "summary": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第14号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第14号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
+      "summary": "「三郷町行政手続条例の一部改正について」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に議案第28号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三郷町行政手続条例の一部改正について」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に議案第28号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html"
     },
     {
-      "bill_id": "heguri-r8-june-16",
+      "bill_id": "sango-r8-june-17",
       "level": "normal",
-      "summary": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第15号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第15号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
+      "summary": "「三郷町消防団員等公務災害補償条例の一部改正について」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に議案第29号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三郷町消防団員等公務災害補償条例の一部改正について」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に議案第29号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html"
     },
     {
-      "bill_id": "heguri-r8-june-17",
+      "bill_id": "sango-r8-june-18",
       "level": "normal",
-      "summary": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第16号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第16号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
+      "summary": "「財産の取得について」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に議案第30号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「財産の取得について」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に議案第30号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html"
     },
     {
-      "bill_id": "heguri-r8-june-18",
+      "bill_id": "sango-r8-june-19",
       "level": "normal",
-      "summary": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第17号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会委員の任命に同意を求めることについて」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に同意第17号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
+      "summary": "「財産の取得について」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に議案第31号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「財産の取得について」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に議案第31号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html"
     },
     {
-      "bill_id": "heguri-r8-june-19",
+      "bill_id": "sango-r8-june-20",
       "level": "normal",
-      "summary": "「加齢性難聴者への補聴器購入に町独自の助成を求める請願書」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に請願第1号として掲載されています。結果は「不採択」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「加齢性難聴者への補聴器購入に町独自の助成を求める請願書」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に請願第1号として掲載されています。結果は「不採択」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
+      "summary": "「財産の取得について」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に議案第32号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「財産の取得について」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に議案第32号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html"
     },
     {
-      "bill_id": "heguri-r8-june-20",
+      "bill_id": "sango-r8-june-21",
       "level": "normal",
-      "summary": "「日本政府に非核三原則の堅持を求める意見書（案）」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に発議第1号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「日本政府に非核三原則の堅持を求める意見書（案）」は、令和8年第4回平群町議会定例会（6月）の公式審議結果に発議第1号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13337.pdf"
+      "summary": "「町長の専決処分事項の指定について」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に議案第33号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「町長の専決処分事項の指定について」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に議案第33号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html"
     },
     {
-      "bill_id": "heguri-r8-september-01",
+      "bill_id": "sango-r8-june-22",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（令和8年度平群町一般会計補正予算（第2号）について）」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に承認第4号として掲載されています。結果は「原案承認」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認を求めることについて（令和8年度平群町一般会計補正予算（第2号）について）」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に承認第4号として掲載されています。結果は「原案承認」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
+      "summary": "「令和７年度三郷町一般会計繰越明許費繰越計算書について」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に報告第2号として掲載されています。結果は「報告受理」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度三郷町一般会計繰越明許費繰越計算書について」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に報告第2号として掲載されています。結果は「報告受理」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html"
     },
     {
-      "bill_id": "heguri-r8-september-02",
+      "bill_id": "sango-r8-june-23",
       "level": "normal",
-      "summary": "「平群町税条例の一部を改正する条例について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第30号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「平群町税条例の一部を改正する条例について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第30号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
+      "summary": "「令和７年度三郷町下水道事業会計予算繰越計算書について」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に報告第3号として掲載されています。結果は「報告受理」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度三郷町下水道事業会計予算繰越計算書について」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に報告第3号として掲載されています。結果は「報告受理」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html"
     },
     {
-      "bill_id": "heguri-r8-september-03",
+      "bill_id": "sango-r8-june-24",
       "level": "normal",
-      "summary": "「平群町子ども医療費助成条例の一部を改正する条例について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第31号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「平群町子ども医療費助成条例の一部を改正する条例について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第31号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
+      "summary": "「寄附の受け入れについて」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に報告第4号として掲載されています。結果は「報告受理」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「寄附の受け入れについて」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に報告第4号として掲載されています。結果は「報告受理」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html"
     },
     {
-      "bill_id": "heguri-r8-september-04",
+      "bill_id": "sango-r8-june-25",
       "level": "normal",
-      "summary": "「平群町ひとり親家庭等医療費助成条例の一部を改正する条例について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第32号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「平群町ひとり親家庭等医療費助成条例の一部を改正する条例について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第32号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
+      "summary": "「非核三原則の堅持を求める意見書」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に発議第1号として掲載されています。結果は「賛成多数原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「非核三原則の堅持を求める意見書」は、令和8年第2回（6月）三郷町議会定例会の公式審議結果に発議第1号として掲載されています。結果は「賛成多数原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14068.html"
     },
     {
-      "bill_id": "heguri-r8-september-05",
+      "bill_id": "sango-r8-august-extra-01",
       "level": "normal",
-      "summary": "「平群町心身障害者医療費助成条例の一部を改正する条例について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第33号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「平群町心身障害者医療費助成条例の一部を改正する条例について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第33号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
+      "summary": "「令和８年度三郷町一般会計補正予算（第２号）」は、令和8年第3回（8月）三郷町議会臨時会の公式審議結果に議案第34号として掲載されています。結果は「賛成多数原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度三郷町一般会計補正予算（第２号）」は、令和8年第3回（8月）三郷町議会臨時会の公式審議結果に議案第34号として掲載されています。結果は「賛成多数原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14310.html"
     },
     {
-      "bill_id": "heguri-r8-september-06",
+      "bill_id": "sango-r8-september-01",
       "level": "normal",
-      "summary": "「令和8年度平群町一般会計補正予算（第3号）について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第34号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度平群町一般会計補正予算（第3号）について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第34号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
+      "summary": "「固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に同意第16号として掲載されています。結果は「全会一致原案同意」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に同意第16号として掲載されています。結果は「全会一致原案同意」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html"
     },
     {
-      "bill_id": "heguri-r8-september-07",
+      "bill_id": "sango-r8-september-02",
       "level": "normal",
-      "summary": "「令和8年度平群町下水道事業会計補正予算（第1号）について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第35号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度平群町下水道事業会計補正予算（第1号）について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第35号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
+      "summary": "「教育委員会委員の任命につき同意を求めることについて」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に同意第17号として掲載されています。結果は「全会一致原案同意」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「教育委員会委員の任命につき同意を求めることについて」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に同意第17号として掲載されています。結果は「全会一致原案同意」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html"
     },
     {
-      "bill_id": "heguri-r8-september-08",
+      "bill_id": "sango-r8-september-03",
       "level": "normal",
-      "summary": "「令和8年度平群町介護保険特別会計補正予算（第2号）について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第36号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度平群町介護保険特別会計補正予算（第2号）について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第36号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
+      "summary": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に諮問第2号として掲載されています。結果は「全会一致原案適任」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「人権擁護委員候補者の推薦につき意見を求めることについて」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に諮問第2号として掲載されています。結果は「全会一致原案適任」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html"
     },
     {
-      "bill_id": "heguri-r8-september-09",
+      "bill_id": "sango-r8-september-04",
       "level": "normal",
-      "summary": "「財産の取得について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第37号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「財産の取得について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第37号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
+      "summary": "「令和7年度三郷町一般会計、特別会計歳入歳出決算の認定について」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に認定第1号として掲載されています。結果は「賛成多数原案認定」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度三郷町一般会計、特別会計歳入歳出決算の認定について」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に認定第1号として掲載されています。結果は「賛成多数原案認定」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html"
     },
     {
-      "bill_id": "heguri-r8-september-10",
+      "bill_id": "sango-r8-september-05",
       "level": "normal",
-      "summary": "「平群町道路線の廃止について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第38号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「平群町道路線の廃止について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に議案第38号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
+      "summary": "「令和7年度三郷町下水道事業会計決算の認定について」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に認定第2号として掲載されています。結果は「全会一致原案認定」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度三郷町下水道事業会計決算の認定について」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に認定第2号として掲載されています。結果は「全会一致原案認定」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html"
     },
     {
-      "bill_id": "heguri-r8-september-11",
+      "bill_id": "sango-r8-september-06",
       "level": "normal",
-      "summary": "「公平委員会委員の選任に同意を求めることについて」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に同意第18号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「公平委員会委員の選任に同意を求めることについて」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に同意第18号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
+      "summary": "「令和8年度三郷町一般会計補正予算（第3号）」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に議案第35号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度三郷町一般会計補正予算（第3号）」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に議案第35号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html"
     },
     {
-      "bill_id": "heguri-r8-september-12",
+      "bill_id": "sango-r8-september-07",
       "level": "normal",
-      "summary": "「固定資産評価審査委員会委員の選任に同意を求めることについて」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に同意第19号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「固定資産評価審査委員会委員の選任に同意を求めることについて」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に同意第19号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
+      "summary": "「令和8年度三郷町し尿浄化槽管理特別会計補正予算（第1号）」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に議案第36号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度三郷町し尿浄化槽管理特別会計補正予算（第1号）」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に議案第36号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html"
     },
     {
-      "bill_id": "heguri-r8-september-13",
+      "bill_id": "sango-r8-september-08",
       "level": "normal",
-      "summary": "「人権擁護委員候補者の推せんにつき意見を求めることについて」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に諮問第2号として掲載されています。結果は「原案承認」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「人権擁護委員候補者の推せんにつき意見を求めることについて」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に諮問第2号として掲載されています。結果は「原案承認」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
+      "summary": "「令和8年度三郷町国民健康保険特別会計補正予算（第1号）」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に議案第37号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度三郷町国民健康保険特別会計補正予算（第1号）」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に議案第37号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html"
     },
     {
-      "bill_id": "heguri-r8-september-14",
+      "bill_id": "sango-r8-september-09",
       "level": "normal",
-      "summary": "「令和7年度平群町一般会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第1号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度平群町一般会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第1号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
+      "summary": "「令和8年度三郷町介護康保険特別会計補正予算（第2号）」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に議案第38号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度三郷町介護康保険特別会計補正予算（第2号）」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に議案第38号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html"
     },
     {
-      "bill_id": "heguri-r8-september-15",
+      "bill_id": "sango-r8-september-10",
       "level": "normal",
-      "summary": "「令和7年度平群町住宅新築資金等貸付事業特別会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第2号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度平群町住宅新築資金等貸付事業特別会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第2号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
+      "summary": "「令和8年度三郷町後期高齢者医療特別会計補正予算（第1号）」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に議案第39号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度三郷町後期高齢者医療特別会計補正予算（第1号）」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に議案第39号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html"
     },
     {
-      "bill_id": "heguri-r8-september-16",
+      "bill_id": "sango-r8-september-11",
       "level": "normal",
-      "summary": "「令和7年度平群町国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第3号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度平群町国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第3号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
+      "summary": "「令和7年度三郷町下水道事業会計未処分利益剰余金の処分について」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に議案第40号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度三郷町下水道事業会計未処分利益剰余金の処分について」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に議案第40号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html"
     },
     {
-      "bill_id": "heguri-r8-september-17",
+      "bill_id": "sango-r8-september-12",
       "level": "normal",
-      "summary": "「令和7年度平群町農業集落排水事業特別会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第4号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度平群町農業集落排水事業特別会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第4号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
+      "summary": "「特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に議案第41号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に議案第41号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html"
     },
     {
-      "bill_id": "heguri-r8-september-18",
+      "bill_id": "sango-r8-september-13",
       "level": "normal",
-      "summary": "「令和7年度平群町学校給食費特別会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第5号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度平群町学校給食費特別会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第5号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
+      "summary": "「三郷町職員の旅費に関する条例の一部改正について」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に議案第42号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三郷町職員の旅費に関する条例の一部改正について」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に議案第42号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html"
     },
     {
-      "bill_id": "heguri-r8-september-19",
+      "bill_id": "sango-r8-september-14",
       "level": "normal",
-      "summary": "「令和7年度平群町介護保険特別会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第6号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度平群町介護保険特別会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第6号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
+      "summary": "「三郷町会計年度任用職員の給与及び費用弁償に関する条例の一部改正について」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に議案第43号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三郷町会計年度任用職員の給与及び費用弁償に関する条例の一部改正について」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に議案第43号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html"
     },
     {
-      "bill_id": "heguri-r8-september-20",
+      "bill_id": "sango-r8-september-15",
       "level": "normal",
-      "summary": "「令和7年度平群町奨学資金貸付事業特別会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第7号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度平群町奨学資金貸付事業特別会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第7号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
+      "summary": "「町長等の損害賠償責任の一部免責に関する条例の一部改正について」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に議案第44号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「町長等の損害賠償責任の一部免責に関する条例の一部改正について」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に議案第44号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html"
     },
     {
-      "bill_id": "heguri-r8-september-21",
+      "bill_id": "sango-r8-september-16",
       "level": "normal",
-      "summary": "「令和7年度平群町後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第8号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度平群町後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第8号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
+      "summary": "「三郷町子ども医療費助成条例等の一部改正について」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に議案第45号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三郷町子ども医療費助成条例等の一部改正について」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に議案第45号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html"
     },
     {
-      "bill_id": "heguri-r8-september-22",
+      "bill_id": "sango-r8-september-17",
       "level": "normal",
-      "summary": "「令和7年度平群町用地先行取得事業特別会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第9号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度平群町用地先行取得事業特別会計歳入歳出決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第9号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
+      "summary": "「三郷町営住宅使用料条例の一部改正について」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に議案第46号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三郷町営住宅使用料条例の一部改正について」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に議案第46号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html"
     },
     {
-      "bill_id": "heguri-r8-september-23",
+      "bill_id": "sango-r8-september-18",
       "level": "normal",
-      "summary": "「令和7年度平群町下水道事業会計決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第10号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度平群町下水道事業会計決算の認定について」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に認定第10号として掲載されています。結果は「原案認定」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
+      "summary": "「三郷町浸水対策下水道雨水管築造工事（勢野東１工区）受託変更契約の締結について」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に議案第47号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三郷町浸水対策下水道雨水管築造工事（勢野東１工区）受託変更契約の締結について」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に議案第47号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html"
     },
     {
-      "bill_id": "heguri-r8-september-24",
+      "bill_id": "sango-r8-september-19",
       "level": "normal",
-      "summary": "「米国政府による国際刑事裁判所（ＩＣＣ）赤根智子所長らに対する制裁措置の撤回を求める意見書（案）」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に発議第2号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「米国政府による国際刑事裁判所（ＩＣＣ）赤根智子所長らに対する制裁措置の撤回を求める意見書（案）」は、令和8年第5回平群町議会定例会（9月）の公式審議結果に発議第2号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13621.pdf"
+      "summary": "「令和7年度三郷町の財政の健全化判断比率について」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に報告第5号として掲載されています。結果は「報告受理」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度三郷町の財政の健全化判断比率について」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に報告第5号として掲載されています。結果は「報告受理」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html"
     },
     {
-      "bill_id": "heguri-r8-october-extra-01",
+      "bill_id": "sango-r8-september-20",
       "level": "normal",
-      "summary": "「令和8年度平群町一般会計補正予算（第4号）について」は、令和8年第6回平群町議会臨時会（10月）の公式審議結果に議案第39号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度平群町一般会計補正予算（第4号）について」は、令和8年第6回平群町議会臨時会（10月）の公式審議結果に議案第39号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13810.pdf"
+      "summary": "「令和7年度三郷町下水道事業会計に係る資金不足比率について」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に報告第6号として掲載されています。結果は「報告受理」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度三郷町下水道事業会計に係る資金不足比率について」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に報告第6号として掲載されています。結果は「報告受理」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html"
     },
     {
-      "bill_id": "heguri-r8-december-01",
+      "bill_id": "sango-r8-september-21",
       "level": "normal",
-      "summary": "「平群町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第40号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「平群町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第40号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
+      "summary": "「令和7年度三郷町浸水対策下水道雨水管築造工事（勢野東２工区）請負契約の契約金額変更に係る専決処分の報告について」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に報告第7号として掲載されています。結果は「報告受理」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度三郷町浸水対策下水道雨水管築造工事（勢野東２工区）請負契約の契約金額変更に係る専決処分の報告について」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に報告第7号として掲載されています。結果は「報告受理」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html"
     },
     {
-      "bill_id": "heguri-r8-december-02",
+      "bill_id": "sango-r8-september-22",
       "level": "normal",
-      "summary": "「一般職の職員の給与に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第41号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「一般職の職員の給与に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第41号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
+      "summary": "「三郷町教育委員会の権限に属する事務の管理及び執行の状況の点検及び評価の結果について」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に報告第8号として掲載されています。結果は「報告受理」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三郷町教育委員会の権限に属する事務の管理及び執行の状況の点検及び評価の結果について」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に報告第8号として掲載されています。結果は「報告受理」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html"
     },
     {
-      "bill_id": "heguri-r8-december-03",
+      "bill_id": "sango-r8-september-23",
       "level": "normal",
-      "summary": "「特別職の職員で常勤のものの給与および旅費に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第42号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「特別職の職員で常勤のものの給与および旅費に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第42号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
+      "summary": "「公益財団法人三郷町文化振興財団の経営状況について」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に報告第9号として掲載されています。結果は「報告受理」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「公益財団法人三郷町文化振興財団の経営状況について」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に報告第9号として掲載されています。結果は「報告受理」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html"
     },
     {
-      "bill_id": "heguri-r8-december-04",
+      "bill_id": "sango-r8-september-24",
       "level": "normal",
-      "summary": "「教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第43号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第43号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
+      "summary": "「令和7年度ふるさと寄附金について」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に報告第10号として掲載されています。結果は「報告受理」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度ふるさと寄附金について」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に報告第10号として掲載されています。結果は「報告受理」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html"
     },
     {
-      "bill_id": "heguri-r8-december-05",
+      "bill_id": "sango-r8-september-25",
       "level": "normal",
-      "summary": "「平群町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第44号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「平群町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第44号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
+      "summary": "「寄附の受け入れについて」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に報告第11号として掲載されています。結果は「報告受理」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「寄附の受け入れについて」は、令和8年第3回（9月）三郷町議会定例会の公式審議結果に報告第11号として掲載されています。結果は「報告受理」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/14564.html"
     },
     {
-      "bill_id": "heguri-r8-december-06",
+      "bill_id": "sango-r8-december-01",
       "level": "normal",
-      "summary": "「平群町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第45号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「平群町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第45号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
+      "summary": "「令和8年度三郷町一般会計補正予算（第4号）」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に議案第48号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度三郷町一般会計補正予算（第4号）」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に議案第48号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html"
     },
     {
-      "bill_id": "heguri-r8-december-07",
+      "bill_id": "sango-r8-december-02",
       "level": "normal",
-      "summary": "「行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第46号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第46号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
+      "summary": "「令和8年度三郷町国民健康保険特別会計補正予算（第2号）」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に議案第49号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度三郷町国民健康保険特別会計補正予算（第2号）」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に議案第49号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html"
     },
     {
-      "bill_id": "heguri-r8-december-08",
+      "bill_id": "sango-r8-december-03",
       "level": "normal",
-      "summary": "「平群町ふれあい交流センターの設置及び管理に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第47号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「平群町ふれあい交流センターの設置及び管理に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第47号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
+      "summary": "「令和8年度三郷町介護保険特別会計補正予算（第3号）」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に議案第50号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度三郷町介護保険特別会計補正予算（第3号）」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に議案第50号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html"
     },
     {
-      "bill_id": "heguri-r8-december-09",
+      "bill_id": "sango-r8-december-04",
       "level": "normal",
-      "summary": "「平群町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第48号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「平群町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第48号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
+      "summary": "「令和8年度三郷町下水道事業会計補正予算（第1号）」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に議案第51号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度三郷町下水道事業会計補正予算（第1号）」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に議案第51号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html"
     },
     {
-      "bill_id": "heguri-r8-december-10",
+      "bill_id": "sango-r8-december-05",
       "level": "normal",
-      "summary": "「平群町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第49号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「平群町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第49号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
+      "summary": "「三郷町個別外部監査契約に基づく監査に関する条例の制定について」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に議案第52号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三郷町個別外部監査契約に基づく監査に関する条例の制定について」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に議案第52号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html"
     },
     {
-      "bill_id": "heguri-r8-december-11",
+      "bill_id": "sango-r8-december-06",
       "level": "normal",
-      "summary": "「平群町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第50号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「平群町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第50号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
+      "summary": "「三郷町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に議案第53号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三郷町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に議案第53号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html"
     },
     {
-      "bill_id": "heguri-r8-december-12",
+      "bill_id": "sango-r8-december-07",
       "level": "normal",
-      "summary": "「平群町消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第51号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「平群町消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第51号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
+      "summary": "「特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に議案第54号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に議案第54号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html"
     },
     {
-      "bill_id": "heguri-r8-december-13",
+      "bill_id": "sango-r8-december-08",
       "level": "normal",
-      "summary": "「令和8年度平群町一般会計補正予算（第5号）について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第52号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度平群町一般会計補正予算（第5号）について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第52号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
+      "summary": "「教育長の給与、勤務時間その他の勤務条件に関する条例の一部改正について」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に議案第55号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「教育長の給与、勤務時間その他の勤務条件に関する条例の一部改正について」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に議案第55号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html"
     },
     {
-      "bill_id": "heguri-r8-december-14",
+      "bill_id": "sango-r8-december-09",
       "level": "normal",
-      "summary": "「令和8年度平群町国民健康保険特別会計補正予算（第1号）について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第53号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度平群町国民健康保険特別会計補正予算（第1号）について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第53号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
+      "summary": "「一般職の職員の給与に関する条例の一部改正について」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に議案第56号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「一般職の職員の給与に関する条例の一部改正について」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に議案第56号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html"
     },
     {
-      "bill_id": "heguri-r8-december-15",
+      "bill_id": "sango-r8-december-10",
       "level": "normal",
-      "summary": "「令和8年度平群町介護保険特別会計補正予算（第3号）について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第54号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度平群町介護保険特別会計補正予算（第3号）について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第54号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
+      "summary": "「一般職の任期付職員の採用等に関する条例の一部改正について」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に議案第57号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「一般職の任期付職員の採用等に関する条例の一部改正について」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に議案第57号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html"
     },
     {
-      "bill_id": "heguri-r8-december-16",
+      "bill_id": "sango-r8-december-11",
       "level": "normal",
-      "summary": "「令和8年度平群町後期高齢者医療特別会計補正予算（第1号）について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第55号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度平群町後期高齢者医療特別会計補正予算（第1号）について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第55号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
+      "summary": "「三郷町特別会計条例の一部改正について」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に議案第58号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三郷町特別会計条例の一部改正について」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に議案第58号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html"
     },
     {
-      "bill_id": "heguri-r8-december-17",
+      "bill_id": "sango-r8-december-12",
       "level": "normal",
-      "summary": "「財産の取得について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第56号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「財産の取得について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第56号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
+      "summary": "「三郷町国民健康保険税条例の一部改正について」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に議案第59号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三郷町国民健康保険税条例の一部改正について」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に議案第59号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html"
     },
     {
-      "bill_id": "heguri-r8-december-18",
+      "bill_id": "sango-r8-december-13",
       "level": "normal",
-      "summary": "「平群町ふれあい交流センターの指定管理者の指定について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第57号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「平群町ふれあい交流センターの指定管理者の指定について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第57号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
+      "summary": "「三郷町介護保険条例の一部改正について」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に議案第60号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三郷町介護保険条例の一部改正について」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に議案第60号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html"
     },
     {
-      "bill_id": "heguri-r8-december-19",
+      "bill_id": "sango-r8-december-14",
       "level": "normal",
-      "summary": "「平群野菊の里斎場の指定管理者の指定について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第58号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「平群野菊の里斎場の指定管理者の指定について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第58号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
+      "summary": "「三郷町廃棄物の処理及び清掃に関する条例の一部改正について」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に議案第61号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三郷町廃棄物の処理及び清掃に関する条例の一部改正について」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に議案第61号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html"
     },
     {
-      "bill_id": "heguri-r8-december-20",
+      "bill_id": "sango-r8-december-15",
       "level": "normal",
-      "summary": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第59号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に議案第59号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
+      "summary": "「三郷町立野共同浴場の設置に関する条例の廃止について」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に議案第62号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「三郷町立野共同浴場の設置に関する条例の廃止について」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に議案第62号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html"
     },
     {
-      "bill_id": "heguri-r8-december-21",
+      "bill_id": "sango-r8-december-16",
       "level": "normal",
-      "summary": "「教育委員会委員の任命に同意を求めることについて」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に同意第20号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「教育委員会委員の任命に同意を求めることについて」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に同意第20号として掲載されています。結果は「原案同意」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
+      "summary": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に議案第63号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に議案第63号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html"
     },
     {
-      "bill_id": "heguri-r8-december-22",
+      "bill_id": "sango-r8-december-17",
       "level": "normal",
-      "summary": "「平群町税条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に発議第3号として掲載されています。結果は「否決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「平群町税条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に発議第3号として掲載されています。結果は「否決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
+      "summary": "「損害賠償の額の決定に係る専決処分の報告について」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に報告第12号として掲載されています。結果は「報告受理」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「損害賠償の額の決定に係る専決処分の報告について」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に報告第12号として掲載されています。結果は「報告受理」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html"
     },
     {
-      "bill_id": "heguri-r8-december-23",
+      "bill_id": "sango-r8-december-18",
       "level": "normal",
-      "summary": "「平群町議会の個人情報の保護に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に発議第4号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「平群町議会の個人情報の保護に関する条例の一部を改正する条例について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に発議第4号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
+      "summary": "「米国産生ジャガイモの輸入解禁に反対する意見書」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に発議第2号として掲載されています。結果は「全会一致修正可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「米国産生ジャガイモの輸入解禁に反対する意見書」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に発議第2号として掲載されています。結果は「全会一致修正可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html"
     },
     {
-      "bill_id": "heguri-r8-december-24",
+      "bill_id": "sango-r8-december-19",
       "level": "normal",
-      "summary": "「平群町議会会議規則の一部を改正する規則について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に発議第5号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「平群町議会会議規則の一部を改正する規則について」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に発議第5号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
+      "summary": "「聴覚に困難のある子どもたちへの支援の充実を求める意見書」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に発議第3号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「聴覚に困難のある子どもたちへの支援の充実を求める意見書」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に発議第3号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html"
     },
     {
-      "bill_id": "heguri-r8-december-25",
+      "bill_id": "sango-r8-december-20",
       "level": "normal",
-      "summary": "「社会福祉施設職員等退職手当共済制度における保育所等に対する公費助成制度の継続を求める意見書（案）」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に発議第6号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「社会福祉施設職員等退職手当共済制度における保育所等に対する公費助成制度の継続を求める意見書（案）」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に発議第6号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
-    },
-    {
-      "bill_id": "heguri-r8-december-26",
-      "level": "normal",
-      "summary": "「保育士配置基準引き上げを早期に完全実施し、さらなる改善を求める意見書（案）」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に発議第7号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「保育士配置基準引き上げを早期に完全実施し、さらなる改善を求める意見書（案）」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に発議第7号として掲載されています。結果は「原案可決」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
-    },
-    {
-      "bill_id": "heguri-r8-december-27",
-      "level": "normal",
-      "summary": "「奈良県広域水道企業団議会議員の選挙」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に選挙として掲載されています。結果は「指名推薦」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「奈良県広域水道企業団議会議員の選挙」は、令和8年第7回平群町議会定例会（12月）の公式審議結果に選挙として掲載されています。結果は「指名推薦」です。公式資料（平群町公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13967.pdf"
+      "summary": "「奈良県西和医療センター移転に伴うアクセス道路の整備促進及び当該跡地利用に係る地元三郷町との合意形成を求める意見書」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に発議第4号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「奈良県西和医療センター移転に伴うアクセス道路の整備促進及び当該跡地利用に係る地元三郷町との合意形成を求める意見書」は、令和8年第4回（12月）三郷町議会定例会の公式審議結果に発議第4号として掲載されています。結果は「全会一致原案可決」です。公式資料（三郷町公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.town.sango.nara.jp/soshiki/30/15069.html"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-june",
-      "member_name": "馬本隆夫",
-      "faction": null,
+      "member_name": "南田善紀",
+      "faction": "新生三郷",
       "topics": [
-        "住民が求めるコミバスを",
-        "公営住宅行政について",
-        "管理不全空き家対策について",
-        "西脇町長、再出馬の可否は"
+        "二十歳の集い参加への合理的配慮と支援体制の構築について",
+        "選ばれる町となるための手法について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
+      "source_url": "https://www.town.sango.nara.jp/uploaded/attachment/11227.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-june",
-      "member_name": "森田勝",
+      "member_name": "髙田好子",
       "faction": null,
       "topics": [
-        "自治会館・集会所は誰のもの",
-        "町内の防災重点ため池の周知を",
-        "総合スポーツセンタープールの跡地利活用計画は",
-        "中東情勢の緊迫化による町の影響と対策について"
+        "情報モラル教育について",
+        "ライフステージに応じた女性の健康課題について",
+        "リサイクルの促進について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
+      "source_url": "https://www.town.sango.nara.jp/uploaded/attachment/11227.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-june",
-      "member_name": "山本隆史",
+      "member_name": "澤美穂",
       "faction": null,
       "topics": [
-        "烏土塚古墳整備事業について"
+        "スターリンクの導入とのどか村地域防災拠点広域避難所の再考を",
+        "発達性協調運動症（DCD）のスクリーニング検査の実施は？",
+        "スクールバトンリレーの実施を"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
+      "source_url": "https://www.town.sango.nara.jp/uploaded/attachment/11227.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-june",
-      "member_name": "関順子",
-      "faction": null,
+      "member_name": "吉村今日子",
+      "faction": "日本共産党議員団",
       "topics": [
-        "国道168号線の交通安全対策について",
-        "教育現場における献血教育の推進について",
-        "プリズムへぐりの外観及び植栽管理について"
+        "学校給食費の実質無償化について",
+        "自衛官の募集のための高校生・大学生の個人情報を記載した名簿の提供について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
+      "source_url": "https://www.town.sango.nara.jp/uploaded/attachment/11227.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-june",
-      "member_name": "植田いずみ",
-      "faction": null,
+      "member_name": "神崎静代",
+      "faction": "日本共産党議員団",
       "topics": [
-        "防災対策の充実について",
-        "リユース拠点の設置を",
-        "生活保護世帯のエアコン設置について"
+        "「信貴山下駅周辺施設整備基本構想」については住民の声をしっかり聞き、町は丁寧な説明を",
+        "補助教材や学用品等に係る保護者負担の軽減を"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
+      "source_url": "https://www.town.sango.nara.jp/uploaded/attachment/11227.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-june",
-      "member_name": "須藤啓二",
-      "faction": null,
+      "member_name": "南真紀",
+      "faction": "新生三郷",
       "topics": [
-        "メガソーラー危険性の放置是正を"
+        "ごみの再資源化をさらに進めるために"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
+      "source_url": "https://www.town.sango.nara.jp/uploaded/attachment/11227.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-june",
-      "member_name": "長良俊一",
-      "faction": null,
+      "member_name": "木口屋修三",
+      "faction": "新生三郷",
       "topics": [
-        "新年度のスタートから2ヶ月",
-        "小・中学校の学校運営協議会について",
-        "財政について"
+        "人や自転車にとって安全で快適な通行空間の整備について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
+      "source_url": "https://www.town.sango.nara.jp/uploaded/attachment/11227.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-june",
-      "member_name": "稲月敏子",
-      "faction": null,
+      "member_name": "辰己圭一",
+      "faction": "新生三郷",
       "topics": [
-        "商業施設の障害者優先駐車場について",
-        "選挙の投票率向上・参政権の保証のために",
-        "末永く美しい桜の花が鑑賞できるように"
+        "自治会館等の照明LED化支援について",
+        "「防災道の駅」の整備について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
+      "source_url": "https://www.town.sango.nara.jp/uploaded/attachment/11227.pdf",
       "sort_order": 8
     },
     {
       "session_id": "r8-june",
-      "member_name": "岩﨑真滋",
-      "faction": null,
+      "member_name": "奥山一臣",
+      "faction": "新生三郷",
       "topics": [
-        "広域行政について",
-        "窓口対応時間の短縮について",
-        "補聴器の購入費補助について"
+        "ペットをつれての同行避難の現状の取り組みと今後の環境について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
+      "source_url": "https://www.town.sango.nara.jp/uploaded/attachment/11227.pdf",
       "sort_order": 9
     },
     {
       "session_id": "r8-september",
-      "member_name": "井戸太郎",
+      "member_name": "髙田好子",
       "faction": null,
       "topics": [
-        "アメリカとイランとの対立によるナフサ不足、急激な価格高騰が起きているが、中学校大規模改修や役場新庁舎建設への影響は",
-        "中国におけるイチゴの品種コピーの損害の現状について",
-        "庁舎を暑くしないための省エネルギー対策を"
+        "高齢者の肺炎予防について",
+        "主権者教育について",
+        "少子化対策について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
+      "source_url": "https://www.town.sango.nara.jp/uploaded/attachment/11596.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-september",
-      "member_name": "岩﨑真滋",
-      "faction": null,
+      "member_name": "神崎静代",
+      "faction": "日本共産党議員団",
       "topics": [
-        "奈良県産木材を使ったイベントを",
-        "近鉄生駒線とコラボ企画について",
-        "避難所での生活環境の維持について"
+        "災害時の使用済み携帯トイレの回収や処理について",
+        "県道信貴山線（三室地区）の歩道の改善を",
+        "教育のICT化について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
+      "source_url": "https://www.town.sango.nara.jp/uploaded/attachment/11596.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-september",
-      "member_name": "植田いずみ",
-      "faction": null,
+      "member_name": "吉村今日子",
+      "faction": "日本共産党議員団",
       "topics": [
-        "生活保護世帯へのエアコン修理費助成制度を",
-        "学校給食の安全確保について"
+        "公正取引委員会の「官製談合」の防止対策の実態調査について",
+        "エアコン設置などに助成を",
+        "三郷小学校のプール授業の民間委託について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
+      "source_url": "https://www.town.sango.nara.jp/uploaded/attachment/11596.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-september",
-      "member_name": "関順子",
+      "member_name": "澤美穂",
       "faction": null,
       "topics": [
-        "公共施設へのマイボトル対応型給水器の設置について",
-        "防災庁設置を契機とした本町の防災力の強化について",
-        "中学校部活動の地域展開の現状について"
+        "学校給食や住民へ安定した有機栽培米の提供を",
+        "ゴミの戸別収集を無償で実施可能か検討を！",
+        "町職員を守るための公務中の「交通事故」等、条件付の失職特例を"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
+      "source_url": "https://www.town.sango.nara.jp/uploaded/attachment/11596.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-september",
-      "member_name": "森田勝",
-      "faction": null,
+      "member_name": "南田善紀",
+      "faction": "新生三郷",
       "topics": [
-        "空き家バンク・定住促進策の検証を",
-        "中央公園の利用促進について",
-        "ＡＩを活用して住民サービス・業務効率の向上を",
-        "総合文化センターどんぐり広場の使用料を徴収すべきでは"
+        "台風など大雨時における通学などの安全確保について",
+        "広域避難と西和地域における広域連携体制の構築について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
+      "source_url": "https://www.town.sango.nara.jp/uploaded/attachment/11596.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-september",
-      "member_name": "山本隆史",
-      "faction": null,
+      "member_name": "南真紀",
+      "faction": "新生三郷",
       "topics": [
-        "消火器具格納箱等状況調査について"
+        "観光資源を結ぶ、広域スタンプラリーの設置を",
+        "感震ブレーカー設置についての啓発を"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
+      "source_url": "https://www.town.sango.nara.jp/uploaded/attachment/11596.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-september",
-      "member_name": "長良俊一",
-      "faction": null,
+      "member_name": "木口屋修三",
+      "faction": "新生三郷",
       "topics": [
-        "学校施設の環境整備について",
-        "平群町の各小学校の学校づくりの現状について",
-        "廃油の利活用について",
-        "基幹産業である農業について",
-        "全国土地改良大会について",
-        "地域公共交通について"
+        "地震災害液状化対策について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
+      "source_url": "https://www.town.sango.nara.jp/uploaded/attachment/11596.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-september",
-      "member_name": "稲月敏子",
-      "faction": null,
+      "member_name": "奥山一臣",
+      "faction": "新生三郷",
       "topics": [
-        "クビアカツヤカミキリ対策について",
-        "夏休暇中の学童保育室での健全な生活保障",
-        "学校給食センター調理場の高温対策について",
-        "白杖での安全な通行を保障するために"
+        "災害時に備えるための「防災人材登録制度」について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
+      "source_url": "https://www.town.sango.nara.jp/uploaded/attachment/11596.pdf",
       "sort_order": 8
     },
     {
       "session_id": "r8-september",
-      "member_name": "馬本隆夫",
-      "faction": null,
+      "member_name": "辰己圭一",
+      "faction": "新生三郷",
       "topics": [
-        "かしのき荘に健康器具の配置を",
-        "動物墓地整備計画について",
-        "消防団員報酬等について",
-        "住民が求めるコミバスについて"
+        "地震から命を守る家具転倒防止器具「設置工事費用」の補助制度創設について",
+        "大規模災害に備えた避難所備品（インスタントハウス）の導入について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
+      "source_url": "https://www.town.sango.nara.jp/uploaded/attachment/11596.pdf",
       "sort_order": 9
     },
     {
-      "session_id": "r8-september",
-      "member_name": "須藤啓二",
-      "faction": null,
-      "topics": [
-        "メガソーラー判決に基づく安全対策を"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.heguri.nara.jp/site/gikai/17142.html",
-      "sort_order": 10
-    },
-    {
       "session_id": "r8-december",
-      "member_name": "森田勝",
+      "member_name": "髙田好子",
       "faction": null,
       "topics": [
-        "ふるさと納税の強化、拡大策は",
-        "町の支払いの一部をカード払い、決済に",
-        "元気な90歳の長寿を祝い、表彰すべきでは",
-        "檪原メガソーラー発電所工事について"
+        "手話リンクについて",
+        "防災キッチンカーの活用と平時からの連携体制について",
+        "役場開庁時間の見直しについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13916.pdf",
+      "source_url": "https://www.town.sango.nara.jp/uploaded/attachment/11891.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-december",
-      "member_name": "岩﨑真滋",
+      "member_name": "澤美穂",
       "faction": null,
       "topics": [
-        "生活道路対策について",
-        "「燃やすしかないごみ」袋表示について",
-        "中央公園と北公園のスロープに手すりを"
+        "木育ファーストトイ事業について",
+        "若年者健診の実施について",
+        "eースポーツで全世代活躍・多世代交流を"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13916.pdf",
+      "source_url": "https://www.town.sango.nara.jp/uploaded/attachment/11891.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-december",
-      "member_name": "長良俊一",
-      "faction": null,
+      "member_name": "吉村今日子",
+      "faction": "日本共産党議員団",
       "topics": [
-        "令和9年度に向けた指針について",
-        "中学校施設の整備について",
-        "感染症予防について",
-        "調整授業時数制度について",
-        "道路整備について",
-        "基幹産業である農業について",
-        "活力あるまちづくりのために"
+        "第10期の介護保険料は値上げしないように",
+        "ふれあい交流センターの行政財産使用許可について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13916.pdf",
+      "source_url": "https://www.town.sango.nara.jp/uploaded/attachment/11891.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-december",
-      "member_name": "山本隆史",
-      "faction": null,
+      "member_name": "神崎静代",
+      "faction": "日本共産党議員団",
       "topics": [
-        "3キリ運動の導入について"
+        "可燃ごみの減量を",
+        "予約しやすい予約制乗り合いタクシーに"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13916.pdf",
+      "source_url": "https://www.town.sango.nara.jp/uploaded/attachment/11891.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-december",
-      "member_name": "植田いずみ",
-      "faction": null,
+      "member_name": "南田善紀",
+      "faction": "新生三郷",
       "topics": [
-        "誰もが無理なく確定申告ができる支援体制を",
-        "小中学校の教材備品化について",
-        "就学援助金制度の入学準備金について",
-        "小学校給食の無償化継続と中学校への拡大を"
+        "「こどもまんなか社会」の実現に向けた、地域の意識づくりと環境整備について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13916.pdf",
+      "source_url": "https://www.town.sango.nara.jp/uploaded/attachment/11891.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-december",
-      "member_name": "稲月敏子",
-      "faction": null,
+      "member_name": "南真紀",
+      "faction": "新生三郷",
       "topics": [
-        "小規模住宅開発地の防犯灯設置について",
-        "クビアカツヤカミキリ対策について",
-        "第10期介護保険料について"
+        "スマートシュリンクの導入について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13916.pdf",
+      "source_url": "https://www.town.sango.nara.jp/uploaded/attachment/11891.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-december",
-      "member_name": "井戸太郎",
-      "faction": null,
+      "member_name": "辰己圭一",
+      "faction": "新生三郷",
       "topics": [
-        "公共交通の現状と、交通に困っている住民への支援について",
-        "小中学校の標準服、制服の価格設定の改善と、購入補助を"
+        "新たな財源確保のため、ネーミングライツ導入の検討を"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13916.pdf",
+      "source_url": "https://www.town.sango.nara.jp/uploaded/attachment/11891.pdf",
       "sort_order": 7
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "馬本隆夫",
-      "faction": null,
-      "topics": [
-        "愛するペット霊園建設へ",
-        "住民が求めるコミバスを",
-        "空き家対策に解体費補助金を",
-        "現地に新庁舎建設を"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13916.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "関順子",
-      "faction": null,
-      "topics": [
-        "町道竜田川駅前線における交通安全対策について",
-        "自治会未加入世帯への広報紙の配布と行政情報の提供について",
-        "子どもたちの遊び場の確保と公園の利用環境の充実について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13916.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "須藤啓二",
-      "faction": null,
-      "topics": [
-        "メガソーラーの有害物質対策",
-        "学校における香害問題について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.heguri.nara.jp/uploaded/attachment/13916.pdf",
-      "sort_order": 10
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "関順子",
+      "name": "神崎静代",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.town.heguri.nara.jp/site/gikai/1857.html"
+      "faction": "日本共産党議員団",
+      "source_url": "https://www.town.sango.nara.jp/site/gikai/2276.html"
     },
     {
       "seat_number": 2,
-      "name": "須藤啓二",
+      "name": "吉村今日子",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.town.heguri.nara.jp/site/gikai/1857.html"
+      "faction": "日本共産党議員団",
+      "source_url": "https://www.town.sango.nara.jp/site/gikai/2276.html"
     },
     {
       "seat_number": 3,
-      "name": "岩崎真滋",
+      "name": "南田善紀",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.town.heguri.nara.jp/site/gikai/1857.html"
-    },
-    {
-      "seat_number": 4,
-      "name": "長良俊一",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.heguri.nara.jp/site/gikai/1857.html"
-    },
-    {
-      "seat_number": 5,
-      "name": "山本隆史",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.heguri.nara.jp/site/gikai/1857.html"
+      "faction": "新生三郷",
+      "source_url": "https://www.town.sango.nara.jp/site/gikai/2276.html"
     },
     {
       "seat_number": 6,
-      "name": "稲月敏子",
+      "name": "南真紀",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.town.heguri.nara.jp/site/gikai/1857.html"
+      "faction": "新生三郷",
+      "source_url": "https://www.town.sango.nara.jp/site/gikai/2276.html"
     },
     {
       "seat_number": 7,
-      "name": "植田いずみ",
+      "name": "高田好子",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.heguri.nara.jp/site/gikai/1857.html"
+      "source_url": "https://www.town.sango.nara.jp/site/gikai/2276.html"
     },
     {
       "seat_number": 8,
-      "name": "山口昌亮",
-      "role": "議長",
+      "name": "澤美穂",
+      "role": null,
       "faction": null,
-      "source_url": "https://www.town.heguri.nara.jp/site/gikai/1857.html"
+      "source_url": "https://www.town.sango.nara.jp/site/gikai/2276.html"
     },
     {
       "seat_number": 9,
-      "name": "井戸太郎",
-      "role": "副議長",
-      "faction": null,
-      "source_url": "https://www.town.heguri.nara.jp/site/gikai/1857.html"
+      "name": "木口屋修三",
+      "role": null,
+      "faction": "新生三郷",
+      "source_url": "https://www.town.sango.nara.jp/site/gikai/2276.html"
     },
     {
       "seat_number": 10,
-      "name": "山田仁樹",
+      "name": "辰己圭一",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.town.heguri.nara.jp/site/gikai/1857.html"
+      "faction": "新生三郷",
+      "source_url": "https://www.town.sango.nara.jp/site/gikai/2276.html"
     },
     {
       "seat_number": 11,
-      "name": "森田勝",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.heguri.nara.jp/site/gikai/1857.html"
+      "name": "奥山一臣",
+      "role": "副議長",
+      "faction": "新生三郷",
+      "source_url": "https://www.town.sango.nara.jp/site/gikai/2276.html"
     },
     {
       "seat_number": 12,
-      "name": "馬本隆夫",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.heguri.nara.jp/site/gikai/1857.html"
+      "name": "伊藤勇二",
+      "role": "議長",
+      "faction": "新生三郷",
+      "source_url": "https://www.town.sango.nara.jp/site/gikai/2276.html"
     }
   ]
 }
