@@ -9,6 +9,6 @@ export const SITE_TITLE = "みらい議会＠岐阜市";
 export const HERO_IMAGE_PATH = "/images/hero-gifu.webp";
 export const HERO_IS_AI_GENERATED = true;
 export const HERO_IMAGE_ALT =
-  "乙川とあま城、桜を望む岐阜市らしい風景のイラスト";
-export const LAST_UPDATED = "2026-12-25";
-export const NEXT_UPDATE = "2027-01-01";
+  "長良川と金華山、岐阜城を望む岐阜市らしい風景のイラスト";
+export const LAST_UPDATED = "2027-01-01";
+export const NEXT_UPDATE = "2027-01-08";
